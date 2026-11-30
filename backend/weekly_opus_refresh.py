@@ -5633,7 +5633,7 @@ SCREEN_FV_FLAG_X = 3.0                # a screen fair value above this multiple 
 CORP_ACTION_LOOKBACK_D = 450          # splits / spin-offs this recent make the per-share history suspect
 SCREEN_PRICE_BAND = (0.67, 1.5)       # screen price vs live quote outside this band -> flag
 SCREEN_TAGS = {"apex", "value_apex", "value_drawdown", "neglect_orphan", "quality_discount",
-               "fresh_crash", "second_opinion"}     # universe tags that are not screen baskets
+               "fresh_crash", "second_opinion", "requested"}     # universe tags that are not screen baskets
 
 
 def _corp_actions(syms, fmp_key, lookback_d=CORP_ACTION_LOOKBACK_D, today=None):
@@ -5754,6 +5754,20 @@ def _pc_has_fresh_view(pr):
     return _pc.has_fresh_view(pr)
 
 
+def _mark_run_stage(stage, state_path=None):
+    """Record how far this week's run got (2026-11-30). The state file used to say "prep" forever, so a
+    finished run and a dead one looked the same. "published" (written by value-publish, the last step
+    of the two main books) releases the run-lock outright. Best-effort: never raises."""
+    sp = Path(state_path) if state_path else RUN_STATE
+    try:
+        st = json.load(open(sp, encoding="utf-8"))
+        st["stage"] = stage
+        st["stage_at"] = datetime.now().isoformat(timespec="seconds")
+        sp.write_text(json.dumps(st), encoding="utf-8")
+    except Exception:
+        pass
+
+
 def _run_in_flight(now=None, state_path=None, published_path=None, window_h=RUN_LOCK_H):
     """Reason string when another weekly run started inside the window and has not published, else None.
     "Published" = the staged frontend baskets file is newer than that run's start (publish_to_frontend
@@ -5765,6 +5779,8 @@ def _run_in_flight(now=None, state_path=None, published_path=None, window_h=RUN_
         started = datetime.fromisoformat(str(st.get("started_at"))[:19])
     except Exception:
         return None                                    # no state, or unreadable -> nothing to protect
+    if st.get("stage") == "published":
+        return None                                    # that run finished (2026-11-30 stage marker)
     now = now or datetime.now()
     age_h = (now - started).total_seconds() / 3600
     if age_h < 0 or age_h > window_h:
@@ -5774,7 +5790,8 @@ def _run_in_flight(now=None, state_path=None, published_path=None, window_h=RUN_
             return None                                # that run reached publish - it is finished
     except Exception:
         pass
-    return (f"a weekly run started {age_h:.1f}h ago (pid {st.get('pid')}, {st.get('started_at')}) "
+    return (f"a weekly run started {age_h:.1f}h ago (pid {st.get('pid')}, {st.get('started_at')}), "
+            f"last stage '{st.get('stage')}' at {st.get('stage_at') or st.get('started_at')}, "
             f"and has not published")
 
 
@@ -6018,6 +6035,32 @@ def prep():
                   f"kept for their re-debate slot)")
     except Exception as _e:
         print(f"WARN: second-opinion union skipped ({_e}) - slot winners outside the screen will not be re-debated")
+    # MANUAL DEBATE REQUESTS (2026-11-30, Bruno: "i want to add them to the next round"). Names listed in
+    # _debate_requests.json get one full debate even when no live screen carries them (the retired
+    # momentum basket's names, for instance). A request is spent once the name has a full debate dated on
+    # or after `requested_on`, so a re-run of prep keeps it and later weeks ignore it. Advisory only:
+    # a debate record, never a seat, weight or grade.
+    manual_requests = {}
+    try:
+        _mr = json.load(open(ROOT / "_debate_requests.json", encoding="utf-8")) or {}
+        _mr_on = str(_mr.get("requested_on") or "")[:10]
+        for _s, _why in (_mr.get("requests") or {}).items():
+            try:
+                _done = str(json.load(open(ROOT / "_archive_prev" / "results_regime" / f"{_s}.json",
+                                           encoding="utf-8")).get("last_full_debate") or "")[:10]
+            except Exception:
+                _done = ""
+            if _done and _mr_on and _done >= _mr_on:
+                continue
+            manual_requests[_s] = str(_why or "requested")
+            sym_meths.setdefault(_s, []).append("requested")
+        if manual_requests:
+            print(f"manual debate requests: {len(manual_requests)} name(s) added for one full debate "
+                  f"{sorted(manual_requests)}")
+    except FileNotFoundError:
+        pass
+    except Exception as _e:
+        print(f"WARN manual debate requests skipped ({_e})")
     _uncovered_held = sorted(s for s in _held_all if s not in sym_meths)
     if _uncovered_held:                                # cannot happen after the unions above - fail loud if it does
         print(f"FAIL-LOUD WARN: held seat(s) missing from the debate universe: {_uncovered_held}")
@@ -6290,6 +6333,8 @@ def prep():
         fresh_requests = (json.load(open(ROOT / "_fresh_view_requests.json", encoding="utf-8")) or {}).get("requests") or {}
     except Exception:
         fresh_requests = {}
+    for _s, _why in manual_requests.items():          # same guaranteed-slot path as a fresh-view request
+        fresh_requests.setdefault(_s, "requested by Bruno: " + _why)
     if fresh_requests:
         seat_relevant |= set(fresh_requests)
         print(f"fresh-view requests: {len(fresh_requests)} name(s) queued for a full debate {sorted(fresh_requests)}")
@@ -8118,6 +8163,7 @@ if __name__ == "__main__":
         sys.exit(0)
     if mode == "prep":
         prep()
+        _mark_run_stage("prepped")
     elif mode in ("macro-refresh", "macro_refresh"):
         # re-read the macro dials into macro_regime.json WITHOUT ticking the debt cycle
         E.load_api_keys()
@@ -8150,6 +8196,7 @@ if __name__ == "__main__":
     elif mode in ("regime-post", "regime_post"):
         import subprocess
         subprocess.run([sys.executable, str(ROOT / "_regime_post.py")] + (["--offline"] if "--offline" in sys.argv else []), check=True)
+        _mark_run_stage("debated")                     # debates + Director done, regime book not yet live
     elif mode in ("skeptic-apply", "skeptic_apply"):
         # Tier-1 corrections write-back (2026-08-05): apply typed skeptic corrections to the debate
         # records + recompute computed{} deterministically, and print the Tier-2 revision list.
@@ -8270,6 +8317,8 @@ if __name__ == "__main__":
         recovery_sleeve("--gcs" in sys.argv)
     elif mode == "value-publish":
         value_publish(push_gcs=("--gcs" in sys.argv))
+        if "--gcs" in sys.argv:
+            _mark_run_stage("published")               # the two main books are live: release the run-lock
     elif mode in ("plain-language", "plain_language"):
         plain_language_check(strict=("--strict" in sys.argv))
     else:
