@@ -1,0 +1,21 @@
+{
+ "symbol": "PWR",
+ "physical_anchor": "Builds and maintains transmission lines, substations, interconnections and generation for utilities and datacenter campuses, with its own transformer and equipment manufacturing arms.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.45,
+ "value_chain_position": "Grid EPC and interconnection leader: utility T&D, renewable and datacenter power build-outs.",
+ "true_competitors": [
+  "MTZ",
+  "EME",
+  "PRIM",
+  "MYRG",
+  "FIX",
+  "J",
+  "ACM",
+  "FLR"
+ ],
+ "chain_fit_confidence": "high"
+}

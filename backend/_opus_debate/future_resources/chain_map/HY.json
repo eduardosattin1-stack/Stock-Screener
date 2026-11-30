@@ -1,0 +1,19 @@
+{
+ "symbol": "HY",
+ "physical_anchor": "Manufactures forklifts and industrial lift trucks, including electric and increasingly automated/robotic warehouse material-handling equipment (plus a Nuvera hydrogen fuel-cell subsidiary).",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Manufactures forklifts and warehouse material-handling equipment, including electric/automated lift trucks that feed the warehouse-robotics buildout.",
+ "true_competitors": [
+  "KION.DE",
+  "6201.T",
+  "JUN3.DE",
+  "KCR.HE",
+  "TEX",
+  "CAT"
+ ],
+ "chain_fit_confidence": "medium"
+}

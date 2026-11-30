@@ -1,0 +1,20 @@
+{
+ "symbol": "AMPX",
+ "physical_anchor": "Silicon-anode lithium-ion cells for drones, robots and aviation",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.6,
+ "value_chain_position": "Battery cell maker feeding unmanned and robotic platforms",
+ "true_competitors": [
+  "SES",
+  "ENVX",
+  "QS",
+  "Sila",
+  "Group14",
+  "Panasonic",
+  "Samsung SDI"
+ ],
+ "chain_fit_confidence": "medium"
+}

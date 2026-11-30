@@ -1,0 +1,119 @@
+{
+ "WLK": {
+  "physical_anchor": "Makes PVC, caustic soda, vinyl and polyethylene commodity chemicals; no rare-earth separation or magnet output",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Commodity chemicals and building products; outside every strategic-metals layer",
+  "true_competitors": ["OXY", "DOW", "LYB", "SHW", "FMC", "SHEL"],
+  "chain_fit_confidence": "low"
+ },
+ "WLTH": {
+  "physical_anchor": "None: consumer robo-advisor and cash-management software platform, no physical product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in the robotics chain; digital wealth platform selling financial services",
+  "true_competitors": ["SOFI", "HOOD", "SCHW", "BETR", "NU"],
+  "chain_fit_confidence": "low"
+ },
+ "WOLF": {
+  "physical_anchor": "Makes silicon carbide wafers and power devices for EV and power electronics; not quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Power semiconductor materials and devices; generic semis caught by the quantum filter",
+  "true_competitors": ["ON", "STM", "IFX", "NVTS", "AOSL", "MCHP"],
+  "chain_fit_confidence": "low"
+ },
+ "WRD": {
+  "physical_anchor": "Develops L4 autonomous driving robotaxi and robobus fleets, with its own sensor and compute stack",
+  "chains": [],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Autonomous-vehicle software and fleet operator; mobility AV, not the factory, warehouse or surgical robotics layers",
+  "true_competitors": ["PONY", "BIDU", "TSLA", "GOOGL", "MBLY", "AUR", "UBER"],
+  "chain_fit_confidence": "low"
+ },
+ "WRN": {
+  "physical_anchor": "Owns the Casino copper-gold-molybdenum-silver porphyry deposit in Yukon, a permitting-stage future mine",
+  "chains": ["copper_electrification"],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.7,
+  "value_chain_position": "Developer at the permitting/feasibility layer of copper; will sell copper concentrate",
+  "true_competitors": ["TECK", "HBM", "ERO", "SCCO", "FCX", "NGEX", "TGB"],
+  "chain_fit_confidence": "high"
+ },
+ "XE": {
+  "physical_anchor": "Designs Xe-100 high-temperature gas-cooled small modular reactors and fabricates TRISO-X fuel",
+  "chains": ["power_for_ai", "uranium_fuel_cycle"],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.3,
+  "value_chain_position": "SMR developer plus HALEU TRISO fuel fabrication; pre-commercial reactor deployments for datacenter and industrial power",
+  "true_competitors": ["OKLO", "SMR", "NNE", "BWXT", "LEU", "CEG", "GEV"],
+  "chain_fit_confidence": "medium"
+ },
+ "XIFR": {
+  "physical_anchor": "Owns contracted wind, solar and storage assets and natural gas pipelines; yieldco generating electrons",
+  "chains": ["power_for_ai"],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.5,
+  "value_chain_position": "Contracted renewable and pipeline asset owner; weak leveraged yieldco with modest datacenter-load exposure",
+  "true_competitors": ["NEP", "BEP", "CWEN", "AY", "NEE", "ORA"],
+  "chain_fit_confidence": "low"
+ },
+ "XMAX": {
+  "physical_anchor": "None identifiable: software/infrastructure listing with no named quantum hardware product",
+  "chains": [],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "No identifiable quantum layer; industry-filter catch",
+  "true_competitors": ["IONQ", "RGTI", "QBTS", "QUBT", "ARQQ"],
+  "chain_fit_confidence": "low"
+ },
+ "XPER": {
+  "physical_anchor": "None: licenses audio, imaging and media software and IP (DTS, TiVo); no robotics hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Consumer-entertainment software and IP licensing; not robotics",
+  "true_competitors": ["DOLB", "ROKU", "ADEA", "IMAX", "RMBS"],
+  "chain_fit_confidence": "low"
+ },
+ "XRAY": {
+  "physical_anchor": "Makes dental implants, clear aligners, consumables and imaging equipment; no surgical robotics platform",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Dental consumables and equipment; medical-device name caught by the surgical-robotics filter",
+  "true_competitors": ["ALGN", "STRA", "HSIC", "ZBH", "PDCO", "BIOLASE"],
+  "chain_fit_confidence": "low"
+ },
+ "YALA": {
+  "physical_anchor": "None: voice social and gaming apps in MENA, pure software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Consumer social software; not in the robotics chain",
+  "true_competitors": ["MOMO", "BIGO", "SNAP", "MTCH", "GRND"],
+  "chain_fit_confidence": "low"
+ },
+ "YEXT": {
+  "physical_anchor": "None: SaaS digital-presence and search listings software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Marketing SaaS; no quantum layer",
+  "true_competitors": ["HUBS", "SPT", "BRZE", "SEMR", "DV", "TWLO"],
+  "chain_fit_confidence": "low"
+ },
+ "ZS": {
+  "physical_anchor": "None: cloud zero-trust security software; post-quantum crypto is a feature, not hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Cybersecurity SaaS; not a quantum hardware, control or networking layer",
+  "true_competitors": ["CRWD", "PANW", "NET", "FTNT", "OKTA", "CHKP"],
+  "chain_fit_confidence": "low"
+ }
+}

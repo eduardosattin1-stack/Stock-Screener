@@ -1,0 +1,19 @@
+{
+ "symbol": "XIFR",
+ "physical_anchor": "Owns and operates contracted wind, solar and natural-gas pipeline/transport infrastructure that physically delivers electricity and gas capacity",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Contracted renewable-generation + gas-pipeline IPP (ex-NextEra Energy Partners) selling firm PPA output — mostly-contracted, not nuclear-levered like the chain's anchor names",
+ "true_competitors": [
+  "NEE",
+  "CWEN",
+  "BEP",
+  "AY",
+  "ORA",
+  "AES"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,20 @@
+{
+ "symbol": "HNRG",
+ "physical_anchor": "Owns and operates the Merom coal-fired power plant and mines the coal feeding it, selling firm baseload power and capacity",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.6,
+ "value_chain_position": "Firm dispatchable IPP in MISO; vertically integrated coal-to-power selling capacity and energy",
+ "true_competitors": [
+  "VST",
+  "TLN",
+  "CEG",
+  "NRG",
+  "AES",
+  "Peabody",
+  "Alliance Resource Partners"
+ ],
+ "chain_fit_confidence": "medium"
+}

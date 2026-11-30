@@ -1,0 +1,19 @@
+{
+  "symbol": "0914.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal moat erosion confirmed, with no primary-source evidence of pricing power or rising returns. Return on invested capital fell from 19.9% (FY2020) and 16.6% (FY2021) to 7.2% (FY2022), 5.2% (FY2023), 3.2% (FY2024) and 2.8% (FY2025) on an invested-capital base of about CNY 199B that has not shrunk. In 2026 it fell further: the unaudited Q3 2026 report (2026-10-28) shows attributable profit of CNY 0.216B (EPS CNY 0.041), EBIT of CNY 0.39B and a gross margin of 14.9%. That annualizes to under 1% on invested capital, far below any cost of capital. The company itself blames lower selling prices and 'intensifying competition' (interim report, 2026-08-26). The Q3 national cement price was down 7.8% year on year while coal rose 30.6%, so the leader takes costs it cannot pass on. That is the opposite of durable pricing power. The HK$21.0 base value capitalizes a recovery in a business whose returns have fallen in each of the last five years, in a market whose demand has shrunk five years running. Being the lowest-cost producer in a melting market is a relative edge, not a value anchor.",
+  "corrections": [
+    "Q3 2026 EBITDA run-rate check: Q3 EBIT CNY 0.39B plus quarterly D&A of about CNY 2.05B (H1 2026 D&A CNY 4.11B) comes to about CNY 2.4B, or about CNY 9.8B annualized. The sop_bear 'trough EBITDA near CNY 11B' is slightly generous, though the adverse level stays near HK$13-14, so no typed change.",
+    "The record's own bear_thesis already fixes the corrupted scan EPS (1.55 TTM vs a real ~CNY 0.86). Net cash of CNY 21.7B (2026-09-30) is consistent with FMP."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP key-metrics (company annual reports FY2020-FY2025): ROIC 19.9% / 16.6% / 7.2% / 5.2% / 3.2% / 2.8%; invested capital about CNY 199B FY2025 (retrieved 2026-11-16)",
+    "Anhui Conch unaudited Q3 2026 report (2026-10-28), via FMP quarterly income statement: revenue CNY 19.30B, gross profit CNY 2.88B (14.9%), EBIT CNY 0.39B, attributable net income CNY 0.216B, EPS CNY 0.0409",
+    "Anhui Conch 2026 interim report (2026-08-26): H1 revenue -10.9%, attributable profit -42.8%; management attributes the decline to weak demand, intensifying competition and lower selling prices (per the forensic dossier)",
+    "FMP quote 2026-11-16: H share HK$17.20, 52-week range HK$15.45-27.14, 200-day average HK$19.14"
+  ]
+}

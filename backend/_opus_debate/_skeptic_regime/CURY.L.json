@@ -1,0 +1,19 @@
+{
+  "symbol": "CURY.L",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is not rebutted by any primary-source evidence of pricing power: on the FY to 30 Apr 2026 accounts, return on invested capital is about 6.3% (5.0% FY25, 3.3% FY24), still below a roughly 9-10% cost of equity for a UK retailer, and gross margin slipped from 18.6% to 18.3% in a year when revenue rose 6.3%. Rising returns from a depressed base are recovery, not durable pricing power. Tangible book is negative (-GBP45m; GBP2.29bn of GBP2.41bn equity is goodwill), so there is no asset floor, and the record's own base case of 160p is only about 8% above 147.9p - the cheapness on the screen is a lease-accounting effect, not an edge.",
+  "corrections": [
+    "The bear case overstates the gross-margin decline: FMP-filed FY26 accounts show gross profit up GBP77m (GBP1,620m to GBP1,697m) on GBP548m more revenue, a margin fall of about 0.3 points (18.6% to 18.3%), not 'about a point' with only 'about GBP11m' of added gross profit. This is footnote-level and does not move any valuation level.",
+    "Lease-inclusive net debt of GBP776m (GBP203m current debt + GBP749m lease liabilities - GBP176m cash) and negative tangible book verify against the FY26 balance sheet."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Currys plc FY results for the year to 30 Apr 2026 (published 2 Jul 2026), via FMP statements: revenue GBP9,254m, gross profit GBP1,697m (FY25 GBP8,706m / GBP1,620m), operating profit GBP220m, net income GBP165m",
+    "Currys plc balance sheet at 30 Apr 2026, via FMP: cash GBP176m, lease liabilities GBP749m, total debt GBP952m, net debt GBP776m, goodwill GBP2,290m, equity GBP2,408m, tangible asset value -GBP45m",
+    "FMP key metrics, FY24-FY26: ROIC 3.3% / 5.0% / 6.3%, ROE 6.9% FY26 - rising but below cost of capital",
+    "FMP quote 16 Nov 2026: 147.9p, 52-week range 116.7p-169.5p"
+  ]
+}

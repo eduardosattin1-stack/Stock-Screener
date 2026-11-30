@@ -1,0 +1,35 @@
+{
+  "symbol": "OTEC.OL",
+  "verdict": "REFUTED",
+  "kill_scope": "numbers",
+  "kill_fact": "The base fair value of 27.0 is a stale mark. It values the Bemobi stake at the 2026-10-09 spike close (R$34.55) and 1.917 kroner per real. On 2026-10-16 Bemobi closed at R$31.83, and on 2026-10-19 the rate was about 1.854 (USD/NOK 9.4036 / USD/BRL 5.0722). Running the record's own schedule on those marks: 32,719,588 x 31.83 x 1.854 / 71.4M = 27.04, plus 1.07 net cash, less 1.67 running costs, gives a net asset value of 26.44. After the record's own 10% discount that is about 23.8 kroner, only about 12.5% above 20.95, which is below the value lane's entry-discount bar. A second problem is that the buyback has stopped. The program's price cap is NOK 20 per share. Pareto bought nothing from 12 to 16 October 2026 (Otello notice dated 2026-10-18) because the stock now trades above the cap. That switches off the discount-closing tool the case relies on, and the bear case names a buyback halt as a failure condition.",
+  "corrections": [
+    "base_fv_px 27.0 -> 23.8: the record's own SOP schedule (stake x Bemobi price x BRL/NOK / 71.4M + 1.07 - 1.67, then less 10%), re-marked to Bemobi R$31.83 (2026-10-16) and BRL/NOK 1.854 (2026-10-19) in place of R$34.55 and 1.917.",
+    "bear_px 15.7 -> 15.15: the same schedule with Bemobi at R$23 and BRL/NOK 1.854 in place of 1.917: 32.72M x 23 x 1.854 / 71.4M = 19.54, plus 1.07, less 1.67, less 20% = 15.15.",
+    "Buybacks: the record treats them as compounding below look-through value. In fact the 8 June 2026 program is capped at NOK 20 per share, and the stock has been above that since 9 October. Zero shares were bought from 12 to 16 October, so the buyback is suspended at today's price unless the board raises the cap.",
+    "On the fair-value dissent: the DCF, EPV and Owner Earnings models score Otello's own wrapper profit and loss (revaluations, dividends, running costs), which carries no information for a holding company. Sum-of-the-parts is the right method here. The moat-erosion flag (returns below cost of capital) also reads the wrapper's P&L, not Bemobi's. The method is defensible, but the inputs feeding the 27.0 figure are stale, so the level is repriced rather than defended.",
+    "Not verified: the 71.4M share count. Treasury shares were 6,160,202 at 2026-10-18, but the total issued count was not stated in any notice found."
+  ],
+  "correction_severity": "material",
+  "revised_fv_px": 23.8,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 27.0,
+      "to": 23.8,
+      "basis": "Record SOP re-marked: BMOB3 close R$31.83 (2026-10-16), BRL/NOK 1.854 (USD/NOK 9.4036 / USD/BRL 5.0722, 2026-10-19); 32,719,588 x 31.83 x 1.854 / 71.4M = 27.04, + 1.07 - 1.67 = 26.44, x 0.90 = 23.8. Stake of 32,719,588 shares (38.22%) per Otello notice 2026-08-12."
+    },
+    {
+      "field": "bear_px",
+      "from": 15.7,
+      "to": 15.15,
+      "basis": "Record bear SOP with FX corrected from 1.917 to 1.854 (2026-10-19): 32.72M x R$23 x 1.854 / 71.4M = 19.54, + 1.07 - 1.67 = 18.94, x 0.80 = 15.15."
+    }
+  ],
+  "evidence": [
+    "2026-08-12 Otello stock-exchange notice (via TipRanks): holds 32,719,588 Bemobi shares, a 38.22% stake, through Otello Technology Investment AS.",
+    "2026-10-18 Otello buyback status notice (Oslo Bors release, mirrored on inderes.dk, status-147): no shares bought 12-16 Oct 2026; program cap NOK 20 per share, maximum 2,192,046 shares, 973,198 bought to date at an average of NOK 17.58; 6,160,202 treasury shares held.",
+    "2026-10-09 Otello buyback status notice (status-146): 26,802 shares bought 5-9 Oct at an average of NOK 19.84, close to the NOK 20 cap.",
+    "Market closes (Yahoo chart API): BMOB3.SA R$34.55 on 2026-10-09 and R$31.83 on 2026-10-16; OTEC.OL 20.95 on 2026-10-19; USD/NOK 9.4036 and USD/BRL 5.0722 on 2026-10-19."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "symbol": "WAL",
+  "verdict": "REFUTED",
+  "kill_fact": "MOAT: no primary-source proof of durable pricing power or rising returns. Filed returns have reset structurally lower and sit at roughly the cost of equity: ROE ~19.7% (FY2022) -> 11.9% (FY2023) -> 11.7% (FY2024) -> 12.7% (FY2025, 10-K filed 2026-02-20); H1-2026 net income to common $437.4M (Q1 $178.9M after the Point Bonita/Cantor charge-offs + Q2 $258.5M, 10-Qs filed 2026-05-08 and 2026-07-31) on ~$7.55B common equity annualizes to ~11.6% ROE / ~12.7% ROTE vs a ~11-12% cost of equity for a beta-heavy regional with a 7.0% TCE ratio. Growth is balance-sheet-funded (TCE ratio fell 7.3% -> 7.0% while tangible assets rose 6.4% in H1-26), funded partly by rate-sensitive escrow/ECR deposits, and the one fee leg that looked like pricing power was guided DOWN by management on 2026-07-22 (non-interest income growth cut to 13-17% from 20-25%, H2 fee income below H1). The $92 base needs ~14% ROTE sustained on a $15.8B (25.9% of HFI loans, 2.29x TCE) lending-to-lenders book that produced two nine-figure losses in three quarters; that is a levered credit spread at ~cost of capital, not a moat. With the terminal-erosion screen flagged and no filed evidence of rising returns, the ~17% discount to $92 is a priced risk premium, not edge.",
+  "corrections": [
+    "Record valuation fields verify against filings (Q2-26 diluted EPS $2.36, Q1-26 $1.67, total equity $8.135B incl. $295M preferred, 30-Jun-26 per 10-Q filed 2026-07-31); price now $76.64 (FMP quote 2026-10-05), so discount to $92 base is ~16.7%, BELOW the 20% STEP-3a entry floor the record claimed it clears at $75.64 on a $94 base - the record's own as_of base is $92, not $94.",
+    "No numeric level moved by this skeptic; kill is moat/thesis, not numbers."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "WAL Form 10-Q filed 2026-07-31 (Q2 2026): net income to common $258.5M, diluted EPS $2.36, 109.3M diluted shares, total stockholders' equity $7.842B incl. $295M preferred, AOCI -$451M; TCE ratio 7.0% vs 7.3% at 2025-12-31; Note 4 non-depository financial institution loans $15,812M (25.9% of HFI).",
+    "WAL Form 10-Q filed 2026-05-08 (Q1 2026): net income to common $178.9M, diluted EPS $1.67, depressed by the 2026-03-06 full charge-off of the $126.4M Point Bonita loan plus $26M on Cantor Group V.",
+    "WAL Form 10-K filed 2026-02-20 (FY2025) via FMP key-metrics: ROE 12.7% (FY2025) vs 11.7% (FY2024), 11.9% (FY2023), 19.7% (FY2022), 18.1% (FY2021) - returns reset ~7pp lower post-2023 and have not recovered.",
+    "WAL Q2-2026 earnings call 2026-07-22: non-interest income growth guidance cut to 13-17% from 20-25%; management: H2 total fee income down vs Q1 and Q2."
+  ]
+}

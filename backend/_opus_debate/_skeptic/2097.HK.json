@@ -1,0 +1,22 @@
+{
+  "symbol": "2097.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Interim dividend was RMB 2.62 per share (about HKD 2.87), not HKD 3.08 as the dossier states; net cash per share after the payout is still about RMB 49.3 = about HKD 54, so the bear SoP's cash leg is unchanged.",
+    "Store count at 2026-06-30 was 63,987 (net +4,164 in 1H 2026 vs +6,534 in 1H 2025), not '50,000-plus'; the saturation point stands but the network is larger and net openings slowed by about a third.",
+    "FY2025 net profit was RMB 5.89bn per FMP (dossier: 5.7bn); footnote only.",
+    "Annualising 1H 2026 EPS (RMB 12.1) understates run-rate: the business is second-half weighted (FY2025 NI RMB 5.89bn vs 1H 2025 RMB 2.72bn, so 2H > 1H). The bear case of HKD 155 is therefore conservative, not optimistic - it does not need lowering.",
+    "Live price has slipped to HKD 168.8 (FMP quote 2026-11-30) from the record's 176.6; 200-day average HKD 244.7, 52-week low 154.5. Upside to base is now about 26%, downside to bear about 8% - the pipeline recomputes."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "HKEX interim results announcement 2026-08-27 (hkexnews 2026082700177): 1H 2026 revenue RMB 15.216bn (+2.3%), net profit about RMB 2.30bn (-14.7%), gross margin 30.4% (-1.2pt), interim dividend RMB 2.62/share, 63,987 stores at 2026-06-30 (as reported by The Standard 2026-08-27 and Pacific Securities).",
+    "FMP balance sheet 2026-06-30: cash + short-term investments RMB 19.923bn, total debt (leases) RMB 0.228bn, net cash about RMB 19.69bn; common shares 379.6m -> RMB 51.9/share before the RMB 2.62 dividend.",
+    "FMP TTM income statement FY2025 (period ending 2025-12-31): revenue RMB 33.55bn, net income RMB 5.89bn, 379.7m weighted shares - confirms second-half weighting vs 1H 2025 net income of about RMB 2.69-2.72bn.",
+    "FMP quote 2026-11-30: HKD 168.8, 52-week range 154.5-464, 200-day average 244.7, market cap HKD 64.1bn."
+  ]
+}

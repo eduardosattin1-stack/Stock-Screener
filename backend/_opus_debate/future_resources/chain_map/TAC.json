@@ -1,0 +1,21 @@
+{
+ "symbol": "TAC",
+ "physical_anchor": "Hydro, gas and wind generation fleet in Alberta/Pacific Northwest with datacenter-targeted supply deals",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.8,
+ "value_chain_position": "Independent power producer selling firm and renewable electrons under contracts and merchant",
+ "true_competitors": [
+  "CEG",
+  "VST",
+  "TLN",
+  "NRG",
+  "CPX.TO",
+  "CWEN",
+  "BEP",
+  "AQN"
+ ],
+ "chain_fit_confidence": "medium"
+}

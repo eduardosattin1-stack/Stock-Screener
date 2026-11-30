@@ -1,0 +1,20 @@
+{
+ "symbol": "BE",
+ "physical_anchor": "Manufactures solid-oxide fuel cell servers that generate on-site firm power for datacenters",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Behind-the-meter generation equipment; sells fuel-cell power systems and service to datacenter and utility buyers",
+ "true_competitors": [
+  "GEV",
+  "CAT",
+  "CMI",
+  "PLUG",
+  "FCEL",
+  "WRT1V.HE",
+  "SIEGY"
+ ],
+ "chain_fit_confidence": "high"
+}

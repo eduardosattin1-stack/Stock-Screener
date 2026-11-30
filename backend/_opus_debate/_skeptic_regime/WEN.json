@@ -1,0 +1,18 @@
+{
+  "symbol": "WEN",
+  "verdict": "REFUTED",
+  "kill_fact": "Primary sources show no durable pricing power or rising returns, only the opposite, so the default moat-erosion kill holds. U.S. same-restaurant sales have been negative for over a year (-7.0% Q2, -5.7% Q3 2026). The brand is now competing on price: the $7.99 Dave's Single combo launched 2026-10-19 while beef inflation runs. Franchisee economics are broken: a 163-unit franchisee (Meritage) is in bankruptcy, royalty deferrals are a stated tool, and breakfast is going location-optional, which cuts system sales and royalties. ROIC is about 5.5%, below cost of capital. Adjusted EBITDA is flat (about $113M a quarter), not rising, and sits under a thin equity layer: book equity is $124M against $2.74B of debt plus $1.31B of leases at 2026-09-27. The cheapness is priced erosion plus leverage, not edge. The $9.50 base case is also only about 13% above $8.30, which does not clear the 20% entry bar, and the $7.35 Trian bid is below market and was rejected, so it is not a floor.",
+  "corrections": [
+    "Load-bearing balance-sheet figures VERIFY against the Q3 2026 10-Q balance sheet (filed 2026-11-05): long-term debt $2,712.7M + current debt $29.75M - cash $373.7M = $2,368.8M net debt ex-leases (record says $2.37B); including $1,310.2M of lease obligations, net debt is $3,679.0M (record says $3.68B). Share count ~190.7M is consistent with the $1.583B market cap at $8.30. No numeric correction needed."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-11-05 Wendy's Q3 2026 results press release (PRNewswire): revenue $547.0M, adjusted EBITDA $113.4M, 9M free cash flow $174.2M, breakfast made location-specific, LOI to acquire up to 163 Meritage restaurants subject to court approval",
+    "2026-11-05 Q3 2026 10-Q balance sheet (period end 2026-09-27, via FMP): total equity $124.5M, long-term debt $2,712.7M, lease obligations $1,310.2M, cash $373.7M, net debt incl. leases $3,679.0M",
+    "2026-11-05 Wendy's press release: independent committee rejects the non-binding Trian-led $7.35/share proposal and adopts a limited-duration rights plan (proposal received 2026-10-28)",
+    "2026-10-19 Wendy's press release: $7.99 Dave's Single combo value launch (price competition, not pricing power)"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "symbol": "NDSN",
+ "physical_anchor": "Makes precision fluid-dispensing, adhesive-application and inspection equipment used on automated production lines",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Factory automation layer: precision dispensing and test/inspection equipment for electronics, medical and packaging lines",
+ "true_competitors": [
+  "GGG",
+  "IEX",
+  "ITW",
+  "CGNX",
+  "KEYS",
+  "TER",
+  "ROK",
+  "6954.T"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,602 @@
+[
+ {
+  "symbol": "ASTE",
+  "name": "Astec Industries, Inc.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 870115008,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 54800000,
+   "ttm_ocf": 105700000,
+   "ttm_capex": -50900000,
+   "ttm_ebitda": 104200000,
+   "ttm_revenue": 1557400000,
+   "rev_yoy": 0.1378,
+   "cash_sti": 64400000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 9289753.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.0508637236084453
+  }
+ },
+ {
+  "symbol": "ASUR",
+  "name": "Asure Software, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 331263306,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 23266000,
+   "ttm_ocf": 24104000,
+   "ttm_capex": -838000,
+   "ttm_ebitda": 32553000,
+   "ttm_revenue": 159203000,
+   "rev_yoy": 0.2059,
+   "cash_sti": 16780000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2373294.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ASYS",
+  "name": "Amtech Systems, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 191713695,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 8737000,
+   "ttm_ocf": 9584000,
+   "ttm_capex": -847000,
+   "ttm_ebitda": 8565000,
+   "ttm_revenue": 81666000,
+   "rev_yoy": -0.0235,
+   "cash_sti": 83109000,
+   "balance_date": "2026-06-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2081277.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ATEC",
+  "name": "Alphatec Holdings, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 1115455356,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 4915000,
+   "ttm_ocf": 61341000,
+   "ttm_capex": -56426000,
+   "ttm_ebitda": 32320000,
+   "ttm_revenue": 839721000,
+   "rev_yoy": 0.1534,
+   "cash_sti": 79936000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 16813441.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 36.070303210463734
+  }
+ },
+ {
+  "symbol": "ATS",
+  "name": "ATS Corporation",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 1660330990,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 444393547,
+   "ttm_ocf": 500479601,
+   "ttm_capex": -56086054,
+   "ttm_ebitda": 283087624,
+   "ttm_revenue": 2866623117,
+   "rev_yoy": 0.0651,
+   "cash_sti": 232299391,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2850819.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AUR",
+  "name": "Aurora Innovation, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 6471432057,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -800000000,
+   "ttm_ocf": -700000000,
+   "ttm_capex": -100000000,
+   "ttm_ebitda": -904000000,
+   "ttm_revenue": 7000000,
+   "rev_yoy": 2.5,
+   "cash_sti": 1034000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 66666667.0,
+   "runway_months": 15.5,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 95792205.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AVR",
+  "name": "Anteris Technologies Global Corp.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 578136034,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -93328000,
+   "ttm_ocf": -90900000,
+   "ttm_capex": -2428000,
+   "ttm_ebitda": -105929000,
+   "ttm_revenue": 2332000,
+   "rev_yoy": 0.0902,
+   "cash_sti": 232756000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 7777333.0,
+   "runway_months": 29.9,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 8117838.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AVTR",
+  "name": "Avantor, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 10394625896,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 439200000,
+   "ttm_ocf": 584700000,
+   "ttm_capex": -145500000,
+   "ttm_ebitda": 909300000,
+   "ttm_revenue": 6635600000,
+   "rev_yoy": 0.0092,
+   "cash_sti": 464300000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 102344415.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 27.872340425531913
+  }
+ },
+ {
+  "symbol": "AXGN",
+  "name": "AxoGen, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 3573687781,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 16312000,
+   "ttm_ocf": 22633000,
+   "ttm_capex": -6321000,
+   "ttm_ebitda": -21239000,
+   "ttm_revenue": 266926000,
+   "rev_yoy": 0.2432,
+   "cash_sti": 348068000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 57341491.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AZTA",
+  "name": "Azenta, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 1985128683,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 27427000,
+   "ttm_ocf": 57506000,
+   "ttm_capex": -30079000,
+   "ttm_ebitda": -94490000,
+   "ttm_revenue": 621703000,
+   "rev_yoy": 0.0467,
+   "cash_sti": 332684000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 43796986.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BAND",
+  "name": "Bandwidth Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 1136083801,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 89500000,
+   "ttm_ocf": 113884000,
+   "ttm_capex": -24384000,
+   "ttm_ebitda": 62218000,
+   "ttm_revenue": 870366000,
+   "rev_yoy": 0.1511,
+   "cash_sti": 175806000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 15350399.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 7.052584185348467
+  }
+ },
+ {
+  "symbol": "BAX",
+  "name": "Baxter International Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 13958049040,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 1000000000,
+   "ttm_ocf": 1640000000,
+   "ttm_capex": -640000000,
+   "ttm_ebitda": 802000000,
+   "ttm_revenue": 11611000000,
+   "rev_yoy": 0.0533,
+   "cash_sti": 1975000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 167352353.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 10.392953929539296
+  }
+ },
+ {
+  "symbol": "BBNX",
+  "name": "Beta Bionics, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 701389236,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -65962000,
+   "ttm_ocf": -59368000,
+   "ttm_capex": -6594000,
+   "ttm_ebitda": -83200000,
+   "ttm_revenue": 127265000,
+   "rev_yoy": 0.4369,
+   "cash_sti": 240204000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5496833.0,
+   "runway_months": 43.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 11834852.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BDX",
+  "name": "Becton, Dickinson and Company",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 59925140000,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 2767000000,
+   "ttm_ocf": 3439000000,
+   "ttm_capex": -672000000,
+   "ttm_ebitda": 4690000000,
+   "ttm_revenue": 20223000000,
+   "rev_yoy": -0.074,
+   "cash_sti": 733000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 497276340,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.5153714773697695
+  }
+ },
+ {
+  "symbol": "BEPC",
+  "name": "Brookfield Renewable Corporation",
+  "sector": "Utilities",
+  "industry": "Renewable Utilities",
+  "mcap": 4639546993,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -961948840,
+   "ttm_ocf": 769266554,
+   "ttm_capex": -1731215394,
+   "ttm_ebitda": -1616775526,
+   "ttm_revenue": 4825351574,
+   "rev_yoy": 0.2776,
+   "cash_sti": 1189751000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 80162403.0,
+   "runway_months": 14.8,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 52555963.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BFLY",
+  "name": "Butterfly Network, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 1497786892,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -27550000,
+   "ttm_ocf": -23398000,
+   "ttm_capex": -4152000,
+   "ttm_ebitda": -45545000,
+   "ttm_revenue": 123254000,
+   "rev_yoy": 0.3935,
+   "cash_sti": 122301000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2295833.0,
+   "runway_months": 53.3,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 22568694.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BILL",
+  "name": "Bill.com Holdings, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 5277510350,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 377949000,
+   "ttm_ocf": 425736000,
+   "ttm_capex": -47787000,
+   "ttm_ebitda": 196115000,
+   "ttm_revenue": 1611193000,
+   "rev_yoy": 0.0742,
+   "cash_sti": 1593537000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 629636978.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 6.516155449128067
+  }
+ },
+ {
+  "symbol": "BKSY",
+  "name": "BlackSky Technology Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 674479028,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -39403000,
+   "ttm_ocf": -12508000,
+   "ttm_capex": -26895000,
+   "ttm_ebitda": 15587000,
+   "ttm_revenue": 132148000,
+   "rev_yoy": 0.299,
+   "cash_sti": 212789000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 3283583.0,
+   "runway_months": 64.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 13434276.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BL",
+  "name": "BlackLine, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 1523094363,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 170823000,
+   "ttm_ocf": 185045000,
+   "ttm_capex": -14222000,
+   "ttm_ebitda": 107332000,
+   "ttm_revenue": 747554000,
+   "rev_yoy": 0.0886,
+   "cash_sti": 531887000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 21211691.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.224427451947707
+  }
+ },
+ {
+  "symbol": "BLCO",
+  "name": "Bausch + Lomb Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 7264346640,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 253796340,
+   "ttm_ocf": 552337266,
+   "ttm_capex": -298540926,
+   "ttm_ebitda": 686000000,
+   "ttm_revenue": 5413000000,
+   "rev_yoy": 0.0878,
+   "cash_sti": 513000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 10745216.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 7.399075500770416
+  }
+ }
+]

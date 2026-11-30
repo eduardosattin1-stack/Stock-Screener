@@ -1,0 +1,20 @@
+{
+  "symbol": "0883.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Oil-spike framing understated: Brent's 52-week high is $119.4 (not ~$113) and its 200-day average is $96.3 (FMP BZUSD, 2026-11-30). H1 2026 net income (RMB 85.9B) therefore embeds roughly $95+ Brent for most of the half, not a late-October blip. Any base fair value built on trailing EPS (H2-25 RMB 1.09 + H1-26 RMB 1.78 = RMB 2.87, about HK$3.38 at CNY/HKD 1.176) is anchored on elevated oil. A cross-check on FY2025 earnings (RMB 120.9B, Brent in the high $60s, EPS about RMB 2.54 = HK$2.99) x 6 plus full net cash HK$6.4 gives about HK$24.3, still above the HK$21.34 price, so the thesis survives. Not re-leveled here because the base build is not visible to the skeptic tier.",
+    "The bear arithmetic verifies at the current FX rate: RMB 95B / 47.53B shares = RMB 2.00 x 1.176 = HK$2.35; net cash RMB 258B (cash plus short-term investments RMB 326.2B less debt RMB 68.1B, 2026-06-30) = RMB 5.43 = HK$6.39 a share, half = HK$3.20. FMP's own netDebt field (-RMB 93.6B) counts cash equivalents only; the 258B figure needs RMB 164.5B of short-term investments to be liquid.",
+    "Unflagged liability: RMB 124.6B of other non-current liabilities (mostly decommissioning provisions) at 2026-06-30, about HK$3.1 a share, sits against the net-cash add-back. It is already expensed through the accounts and is not debt, but a 'net cash as value' argument should not ignore it.",
+    "The Q3 2026 net income figure (RMB 33.3B, +2.7%) is from secondary coverage. FMP has no Q3 statement, so it is unverified against the HKEX filing."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet 0883.HK, period ended 2026-06-30 (H1 2026 interim, HKEX 2026-08-26): cash and short-term investments RMB 326.2B, total debt RMB 68.1B, other non-current liabilities RMB 124.6B",
+    "FMP income statement 0883.HK: H1 2026 net income RMB 85.9B (EPS 1.78) vs H1 2025 RMB 70.0B; H2 2025 RMB 52.6B (EPS 1.09); weighted shares 47.53B",
+    "FMP quote 2026-11-30: 0883.HK HK$21.34 (52-week range 19.92-30.98, 200-day avg 25.01); Brent $91.52 (52-week 58.72-119.4, 200-day avg 96.27); CNY/HKD 1.1762"
+  ]
+}

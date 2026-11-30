@@ -1,0 +1,20 @@
+{
+ "symbol": "HUSQ-A.ST",
+ "verdict": "REFUTED",
+ "kill_fact": "Moat erosion, not a cyclical trough: the primary quarterly filings show gross margin falling even as ~SEK 300m/quarter of savings land (Q3 2026 gross margin 25.6% on SEK 9.01bn sales vs 28.5% in Q3 2025; Q3 2026 reported EBIT -SEK 230m vs +SEK 151m a year earlier). Management concedes the pricing power is gone in both legs of the thesis: Construction has lost volume for 2-3 years because of price increases, and robotic-mower prices are coming down with dealer stock 'slightly higher than we would like' into 2027 (Q2/Q3 2026 calls). ROIC ~6.8% sits below cost of capital. No primary source shows durable pricing power or rising returns, so the SEK 43 base (savings reaching profit) is a hope, not an anchor.",
+ "corrections": [
+  "Load-bearing numbers verify against the Q3 2026 report (FMP quarterly statements): sales SEK 9.012bn, balance-sheet net debt SEK 7.72bn (company figure incl. pensions ~SEK 9.4bn), ~571.9m shares, TTM reported EBIT ~SEK 2.65bn (Q4-25 -846m, Q1-26 1,710m, Q2-26 2,012m incl. one-off SEK 240m tariff refund, Q3-26 -230m). Bear arithmetic (2.6bn x 8.5 - 9.4bn) / 572m = ~SEK 22 is intact; no numeric correction.",
+  "Q2 2026 EBIT of SEK 2.01bn includes the non-recurring SEK 240m US tariff refund; ex-refund TTM EBIT is ~SEK 2.4bn, i.e. the bear's SEK 2.6bn is not conservative."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Husqvarna Q3 2026 interim report (2026-10-21) via FMP quarterly income statement: revenue SEK 9,012m, gross profit SEK 2,305m (25.6%), operating income -SEK 230m; Q3 2025 revenue SEK 9,204m, gross profit SEK 2,622m (28.5%), operating income SEK 151m",
+  "Husqvarna Q3 2026 balance sheet (2026-09-30) via FMP: cash SEK 5.40bn, total debt SEK 13.12bn, net debt SEK 7.72bn; weighted shares 571.9m",
+  "Husqvarna Q3 2026 earnings call (2026-10-21): Construction 'volume decline in the past 2 or 3 years ... because of the price increases'; robotics dealer stock 'slightly higher than we would like'",
+  "Husqvarna Q2 2026 earnings call (2026-07-17): one-off SEK 240m US tariff refund in Q2 EBIT; robotics 'Whilst the price comes down, we also look to address our cost structure'"
+ ],
+ "carried_from_book": "regime"
+}

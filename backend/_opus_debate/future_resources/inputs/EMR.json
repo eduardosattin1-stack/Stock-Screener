@@ -1,0 +1,60 @@
+{
+  "symbol": "EMR",
+  "sector": "Industrials",
+  "signal_type": "future_resources",
+  "company": "Emerson Electric Co.",
+  "metrics_str": "=== FUNDAMENTALS (screener scan, latest fiscal year unless noted) ===\nSector: Industrials\nValuation: Price 164.82 | Fair Value 71.37 | Margin of Safety -57% | P/FCF 35.0x\nRevenue growth: +3.0% YoY | 3-yr CAGR +9.3%\nMargins: Gross 52.8% (expanding) | Net 12.7% | FCF 14.8%\nEPS / guidance delivery: 4.04 latest | +17.8% YoY | 3-yr CAGR -4.3% | beat 7/7 qtrs (100%)\nFCF growth: -8.4% YoY | 3-yr CAGR +3.7%\nReturns / leverage: ROE 27.8% | ROIC 6.5% | Net debt 12.21B\nForward / signals: Consensus fwd EPS growth +10.8% | Margin 1.80sigma vs hist. peak | Insider buy ratio 0.00\nValuation models (stock page): DCF fair value 36.4 | Buffett fair value 71.4\nPer-method margin-of-safety (where models agree = higher-confidence): DCF -100% | EPV -100% | Graham -84% | OwnerErn +21% | IV15 -100%\nQuality / scores: Bull score 7 | Catalyst score 0.8 | Piotroski 9/9 | Altman-Z (solvency) 4.6 | Days to next earnings 4\nAnalyst consensus target: 167.18 (+1% upside)\nPositioning / smart money: Smart-money score 58/100 | Institutional flow 49/100 | Analyst-target velocity +4% (vs yr-ago avg PT)\nTechnical posture (timing context, not thesis): price +12% vs 200d SMA | 87% up the 52-wk range\nMulti-year trajectory (fiscal yr - revenue / net income / EPS):\n  2021: rev 12.93B, NI 2.30B, EPS 3.8268\n  2022: rev 13.80B, NI 3.23B, EPS 4.6034\n  2023: rev 15.16B, NI 13.22B, EPS 3.7277\n  2024: rev 17.49B, NI 1.97B, EPS 3.4286\n  2025: rev 18.02B, NI 2.29B, EPS 4.04\n  CAGRs: bvps_5y +21.5%, eps_5y +1.4%\n\n=== TTM / LATEST QUARTER (FMP, as of 2026-06-30 — USE THESE OVER THE FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\nTTM FCF 3.46B | TTM diluted EPS 4.57 | latest-Q EPS YoY +23%\n\n=== LIVE CORRECTIONS (override the scan's net-debt and insider fields above) ===\nNet debt/cash (recomputed from the balance sheet, 2026-06-30): NET DEBT 11.62B (borrowings 13.26B + capitalized leases 547M, minus cash 2.18B; ex-lease net debt ≈ 11.07B — filings often quote the ex-lease figure; STATE which definition your SoP uses) — this is a LIABILITY; in any Sum-of-Parts SUBTRACT it from enterprise value, NEVER add it back as 'net cash'; use this, not the scan's net_debt above\nInsider (open-market only): 0 buys (0sh) vs 9 sells (52,497sh) — this is the REAL conviction signal, NOT the grant-inflated buy_ratio above\n\n=== ANALYST PRICE TARGETS (FMP, as-of dated — an anchor to BEAT or FADE, not to defer to) ===\nStreet targets: consensus 167.18 | median 171.00 | high 186.00 | low 135.00\nBreadth: last month: 1 PTs avg 180.00 | last quarter: 8 PTs avg 169.75 | last year: 30 PTs avg 163.90\nNewest individual targets (dated — judge freshness yourself):\n  2026-10-15 Mizuho Securities: 180.00 (stock was 161.08)\n  2026-09-24 Stephen Tusa: 177.00 (stock was 156.08)\n  2026-08-28 Morgan Stanley: 135.00 (stock was 157.72)\n  2026-08-24 D.A. Davidson: 155.00 (stock was 157.17)\n  2026-08-14 Varun Govindaraj: 186.00 (stock was 164.05)\nNewest PT is 18 day(s) old\n\n=== SEGMENT REVENUE (FMP, 2025-09-30 - build a TRUE segment Sum-of-Parts: value each segment by its peer multiple, then sum) ===\nIntelligent Devices: 12.40B (69%) | Software and Control: 5.69B (31%)",
+  "dossier": "",
+  "chains": [
+    "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "physical_anchor": "Process and factory automation hardware: valves, actuators, control systems, test and measurement instruments",
+  "commodity_revenue_share": 0.3,
+  "chain_regime": {
+    "robotics_automation": "TAILWIND"
+  },
+  "resource_metrics": {
+    "chain": "robotics_automation",
+    "torque_metrics": false,
+    "commodity_beta_2y": 0.76,
+    "beta_benchmark": "BOTZ",
+    "beta_is_proxy": true,
+    "ndebt_ebitda": 2.39,
+    "commodity_revenue_share": 0.3,
+    "as_of": "2026-11-03",
+    "gm_trajectory": {
+      "direction": "expanding",
+      "gm_recent_to_old": [
+        0.4568,
+        0.4897,
+        0.5079,
+        0.5284
+      ],
+      "delta_3y": 0.0716
+    },
+    "rev_yoy": 0.0482,
+    "fcf_margin": 0.1857,
+    "torque_note": "NON-COMMODITY chain (no spot to lever to): no torque metric. commodity_beta_2y is a PROXY factor-exposure read vs BOTZ, not a commodity torque."
+  },
+  "gates": {
+    "ttm_fcf": 3460000000,
+    "ttm_ocf": 3912000000,
+    "ttm_capex": -452000000,
+    "ttm_ebitda": 5317000000,
+    "ttm_revenue": 18636000000,
+    "rev_yoy": 0.0482,
+    "cash_sti": 2180000000,
+    "balance_date": "2026-06-30",
+    "balance_sheet_stale": false,
+    "monthly_burn": 0.0,
+    "runway_months": null,
+    "growth_capex_fcf_negative": false,
+    "pass_cash": true,
+    "pass_profit": true,
+    "adv_usd": 480951101.0,
+    "royalty_hint": false,
+    "funded_solvency": "moderate",
+    "net_funded_debt_ebitda": 2.3863813229571984
+  }
+}

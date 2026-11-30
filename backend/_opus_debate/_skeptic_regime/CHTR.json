@@ -1,0 +1,19 @@
+{
+  "symbol": "CHTR",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal-erosion moat is not disproven by any primary source: TTM ROIC is ~6.9% (FMP key-metrics TTM, Q2 2026 10-Q basis), below the marginal cost of debt alone (new secured notes 6.05%) and below any equity-inclusive cost of capital, while the core franchise is shrinking at an accelerating rate (internet net losses -117K Q2'25 -> -172K Q2'26; Q2'26 EBITDA ex-transition -3.2%). The 2026-09-16 Cox-market Spectrum launch leads with one year of FREE mobile and a $1,000 bundle savings guarantee - price concession, not pricing power. Equity is ~13% of EV (market cap $13.9B vs pre-Cox net debt $96.2B at 2026-06-30, rising to ~$108-111B plus $6.2B preferred post-Cox), so the residual equity has no floor if the multiple compresses. No evidence of durable pricing power or rising returns that would overturn the deterministic ERODING screen.",
+  "corrections": [
+    "Pre-Cox net debt verified at $96.2B (2026-06-30 balance sheet: total debt $96.71B, cash $0.51B); the record's ~$111B post-Cox figure is consistent only once Cox debt is consolidated (closed 2026-08-20) - unverifiable until the Q3 10-Q on 2026-11-06, no level changed.",
+    "Price verified $103.35 (2026-10-12), at a new 52-week low of $101.60; 50-day avg $137, 200-day avg $172 - the tape confirms the de-rating rather than an overshoot."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-07-24 Q2 2026 10-Q balance sheet (via FMP): total debt $96.71B, cash $0.509B, net debt $96.2B; minority interest $4.95B; stockholders' equity $16.95B",
+    "FMP key-metrics TTM (as of 2026-10-12, Q2 2026 filings): ROIC 6.92%, EV/EBITDA 5.16x, net debt/EBITDA 4.5x, capex/OCF 73.5%",
+    "2026-09-16 Charter press release (PRNewswire) 'Spectrum says Hi to 11+ million homes': former Cox markets moved to Spectrum pricing with one year of free Mobile and a $1,000 Savings Guarantee",
+    "2026-08-31 Charter press release: CFO Jessica Fischer steps down 2026-10-15; 2026-10-07 release sets Q3 results webcast for 2026-11-06"
+  ]
+}

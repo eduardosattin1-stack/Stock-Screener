@@ -1,0 +1,22 @@
+{
+ "symbol": "KARE.AT",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "No load-bearing number moved. Net financial assets reconcile: 2026-06-30 cash EUR 330.4M + short-term investments EUR 391.0M + long-term investments EUR 235.7M x 0.8 = EUR 910.0M, less total liabilities EUR 226.4M = EUR 683.6M = EUR 247.7/share on 2.76M shares (record: EUR 684M / EUR 248). Total debt EUR 1.4M; no preferred stock, no treasury stock, share count flat.",
+  "Footnote: the Q2-2026 drop in retained earnings (EUR 722.9M to 720.8M despite EUR 43.0M Q2 profit) shows the 2025 dividend was already accrued in payables at 2026-06-30, so the NFA figure is already net of it - no double count.",
+  "Footnote: H1 2026 operating profit EUR 82.1M (Q1 36.5M + Q2 45.6M) vs FY2025 EUR 132.8M confirms the step-up; the bear sop's 'after-tax operating profit ~EUR 103M' is the FY2025 operating line after a ~21.7% tax rate (EUR 132.8M x 0.783 = EUR 104M) and does NOT double-count interest income, which sits in the NFA leg.",
+  "Thesis weakness (not a kill): the gap between price (EUR 434) and base FV (EUR 590) requires either a re-rating of the operating business from ~5x after-tax operating profit (EUR 434 - 248 = 186/share x 2.76M = EUR 513M) toward ~9x, or a capital return the controlling family has not signalled in five years. catalyst_status UNVERIFIABLE is accurate: no buyback, no special dividend, no news flow in the licensed feed. The cheapness is partly structural (control discount + 27-share daily volume), so this is a patience/no-catalyst value seat, not a mispriced-event one."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP balance-sheet-statement KARE.AT period 2026-06-30 (H1 2026 interim): cash EUR 330,448k, ST investments EUR 390,963k, LT investments EUR 235,692k, total liabilities EUR 226,384k, total debt EUR 1,376k, AOCI EUR 141,173k",
+  "FMP income-statement KARE.AT FY2025 (2025-12-31): revenue EUR 1,670.4M, operating income EUR 132.8M, net income EUR 103.3M, EPS EUR 37.42 vs FY2024 EUR 40.87, 2.76M shares",
+  "FMP income-statement KARE.AT Q1/Q2 2026 (2026-03-31, 2026-06-30): operating income EUR 36.5M + EUR 45.6M = EUR 82.1M H1",
+  "FMP quote KARE.AT 2026-11-09: price EUR 434, volume 27 shares, market cap EUR 1,197.8M; FMP stock-news search returned no items (no announced capital-return catalyst)"
+ ],
+ "carried_from_book": "regime"
+}

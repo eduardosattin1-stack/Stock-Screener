@@ -1,0 +1,21 @@
+{
+ "symbol": "GEV",
+ "physical_anchor": "Heavy-duty gas turbines, grid transformers and switchgear, and wind and nuclear (SMR) equipment sold to utilities and datacenter power buyers",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Turbine and grid-equipment layer; sells firm generation and electrification gear into the interconnection queue",
+ "true_competitors": [
+  "ENR.DE",
+  "SIE.DE",
+  "7011.T",
+  "ETN",
+  "HUBB",
+  "ABBN.SW",
+  "SU.PA",
+  "6501.T"
+ ],
+ "chain_fit_confidence": "high"
+}

@@ -1,0 +1,19 @@
+{
+ "symbol": "PLXS",
+ "physical_anchor": "contract-manufactures and assembles complex electronic systems (PCB assemblies, box-builds) for OEMs across industrial automation, semiconductor capital equipment and aerospace/defense",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Electronics manufacturing services (EMS) partner building physical hardware for industrial-automation, semicap and A&D OEMs — a diversified toll-taker, not a pure automation play.",
+ "true_competitors": [
+  "Jabil",
+  "Celestica",
+  "Benchmark Electronics",
+  "Sanmina",
+  "Flex Ltd",
+  "Fabrinet"
+ ],
+ "chain_fit_confidence": "medium"
+}

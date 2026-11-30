@@ -1,0 +1,20 @@
+{
+ "symbol": "NEXA",
+ "physical_anchor": "Zinc and copper/lead mines and smelters in Peru and Brazil (Cerro Lindo, Aripuana, Vazante); zinc-dominated, copper a minor share",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.25,
+ "value_chain_position": "Mid-tier base-metal producer and zinc smelter; sells concentrates and metal, mostly zinc",
+ "true_competitors": [
+  "TECK",
+  "HBM",
+  "SCCO",
+  "FCX",
+  "ERO",
+  "GLEN.L",
+  "BHP"
+ ],
+ "chain_fit_confidence": "medium"
+}

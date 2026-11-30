@@ -1,0 +1,21 @@
+{
+ "symbol": "VICR",
+ "physical_anchor": "Makes 48V-to-point-of-load power modules (vertical power delivery) that feed AI accelerator boards",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.55,
+ "value_chain_position": "In-rack/on-board power conversion for AI compute; sells modules to hyperscaler and accelerator OEMs",
+ "true_competitors": [
+  "MPWR",
+  "VRT",
+  "AOSL",
+  "TXN",
+  "ADI",
+  "DLR",
+  "DELTA.TW",
+  "INFN"
+ ],
+ "chain_fit_confidence": "medium"
+}

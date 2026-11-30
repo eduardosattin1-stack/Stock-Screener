@@ -1,0 +1,19 @@
+{
+ "symbol": "KEYS",
+ "physical_anchor": "Electronic test and measurement instruments including quantum control and cryo-characterization tools",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.03,
+ "value_chain_position": "Test and control electronics toll-taker for quantum labs, a small share of a broad 5G/AI/aerospace revenue base",
+ "true_competitors": [
+  "TER",
+  "NATI",
+  "RSOF",
+  "FTV",
+  "ZURICH-INSTRUMENTS",
+  "KEYSIGHT-PEER-ROHDE"
+ ],
+ "chain_fit_confidence": "medium"
+}

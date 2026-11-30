@@ -1,0 +1,26 @@
+{
+  "chain": "rare_earth_strategic",
+  "state": "TAILWIND",
+  "spot": 90.32,
+  "spot_citation": "Pr-Nd oxide $90.32/kg, SMM benchmark SMM-RE-OX-001 as of 2026-06-01 (VAT-excl USD, via rare-earth-mining.com / critical-minerals-news.com press aggregation of SMM); July oxide print is SMM-paywalled — freshest citable oxide number",
+  "vs_incentive_pct": -17.9,
+  "incentive_citation": "DoD-MP Materials 10-year agreement (announced 2025-07): $110/kg NdPr-oxide price floor + $400M equity + guaranteed offtake for 10,000 tpa mine-to-magnet capacity — the cited policy-set price that clears new Western supply (CSIS / Bloomberg / rareearthexchanges.com press)",
+  "one_liner": "DoD $110/kg floor + $12B Project Vault + China entity-lists MP/USAR (2026-06-22); NdPr alloy +21.4% m/m to 2026 high; June oxide $90.32 still -17.9% vs floor - TAILWIND on policy, not spot.",
+  "tripwires_breached": [
+    "rare_earth_policy_repricing (TAILWIND direction): forced-buyer actions live - DoD $110/kg NdPr-oxide floor (2025-07), Project Vault $12B US Strategic Critical Minerals Reserve (2026-02-02), 15-yr 100% offtakes with Nd/Pr/Dy/Tb price floors (USA Rare Earth govt-backed SPV; Serra Verde 2026-04) - PLUS China MOFCOM entity-listing MP Materials & USA Rare Earth among 10 US firms with a dual-use export ban (2026-06-22)"
+  ],
+  "dials": {
+    "spot_ndpr_oxide": "$90.32/kg (SMM Pr-Nd oxide SMM-RE-OX-001, 2026-06-01, via rare-earth-mining.com/critical-minerals-news.com press)",
+    "spot_ndpr_alloy_july": "$133.02/kg, +21.4% m/m from $109.55/kg June benchmark, new 2026 high above the ~$126 March peak (SMM 2026-07-01, via rare-earth-mining.com July 2026 outlook)",
+    "spot_metals_july": "Nd metal $145.88/kg, Pr metal $149.19/kg domestic China; FOB ex-China Nd $160/kg, Pr $165/kg (SMM 2026-07-01, via press); Trading Economics cross-check Nd ~992,500 CNY/t (~$146/kg) late-June, +79.6% y/y",
+    "vs_incentive": "-17.9% = June-1 oxide $90.32 vs DoD $110/kg floor; July's +21% metal/alloy surge implies the oxide is converging on the floor (July oxide print not citable - SMM paywall); SMM morning briefing 2026-07-10: 'Pr-Nd prices hold steady'",
+    "inventories": "No exchange inventory series exists for NdPr. China sintered-NdFeB blank output +1.7% m/m to 32,985 t in June, attributed by SMM to precautionary stockpiling around the 17-June price spike, July forecast pulls back to ~31,731 t (SMM via rare-earth-mining.com); demand-side draw building: US Project Vault $12B strategic reserve covering all USGS-critical minerals (announced 2026-02-02, press)",
+    "term_contracting": "Offtake pace accelerating and now price-floored: USA Rare Earth 15-yr 100% offtake w/ US-government-backed SPV incl. Nd/Pr/Dy/Tb floors (2026, SEC filings); Serra Verde 15-yr 100% offtake w/ floors on all four magnet REs (2026-04); Arafura binding offtakes Hyundai/Kia/Siemens Gamesa + >A$1B conditional govt financing; REalloys offtake feeding US defense stockpile (metalnomist.com 2026-06)",
+    "futures_curve": "n/a - no exchange-traded NdPr futures; term structure as reported = two-tier market with FOB ex-China at a premium to domestic China (Nd $160 vs $145.88/kg, SMM 2026-07-01), the ex-China scarcity signal",
+    "cot": "n/a - FMP COT-report-list retrieved OK on this plan tier (COT is served), but no rare-earth contract exists in the CFTC universe (list spans 66 symbols: metals only GC/SI/HG/PL/PA/HRC/MWP); narrative-only per doc rule",
+    "policy_datelines": "2026-06-22 MOFCOM adds 10 US entities incl. MP Materials + USA Rare Earth to dual-use export-control list, immediate effect (Al Jazeera / Bloomberg / benchmarkminerals); China's Oct-2025 rare-earth export-control suspension expires 2026-11-10 - if it lapses, extraterritorial provisions covering any product w/ Chinese-origin RE content return (CSIS); 2026-02-02 Project Vault $12B reserve; 2025-07 DoD-MP $110/kg floor deal",
+    "market_proxies": "Equities lag the spot surge: MP $52.21 (-14% vs 50dma $60.59, entity-listing overhang), REMX $79.76 (-16% vs 50dma $95.29), Lynas ADR $11.60 (FMP batch-quote 2026-07-10 close) - labeled proxies, not spot"
+  },
+  "dated_instance_md": "| 2026-07-11 | rare_earth_strategic | TAILWIND | Pr-Nd oxide $90.32/kg (SMM 2026-06-01); NdPr alloy $133.02/kg +21.4% m/m (SMM 2026-07-01); -17.9% vs DoD $110/kg floor (DoD-MP 2025-07); MOFCOM entity-lists MP+USAR 2026-06-22; Project Vault $12B 2026-02-02; suspension expiry 2026-11-10 | Forced-buyer policy stack (floor + reserve + floored 15-yr offtakes) plus China escalation reprices ex-China supply - tailwind on policy, not spot, with spot converging toward the floor |",
+  "as_of": "2026-07-11"
+}

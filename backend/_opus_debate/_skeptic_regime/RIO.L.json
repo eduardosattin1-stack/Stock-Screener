@@ -1,0 +1,20 @@
+{
+  "symbol": "RIO.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "The 52-week low is 5,182p per FMP quote (2026-11-09), not 5,054p as the bear case states. The 'bear range has traded' claim is weaker: the low sits about 10% above the 4,690p bear level. No valuation level changes.",
+    "Net debt checks out. At 30 Jun 2026, total debt including leases was $22.85B and cash plus short-term investments was $9.51B, so net debt is about $13.3-13.9B, consistent with the record's $13.4B. Minorities are $6.24B vs $6.27B in the record, so the bear SoP arithmetic holds.",
+    "Context, not a kill: the stock is at 6,416p, 30% below its 52-week high of 9,117p and below both its 50-day (6,955p) and 200-day (7,178p) averages. The market is already pricing the iron-ore and capex de-rate the bear case describes. Capital commitments keep growing: $1.9B for Kangwinan bauxite (22 Oct 2026), about $1B more being assessed for a new Argentina lithium plant (29 Oct 2026), and $144M for Resolution Copper (5 Nov 2026). This weighs on the capital-release and payout part of the thesis. No primary-source disqualifier was found: guidance was kept at Q3 and Oyu Tolgoi is running at about 450ktpa."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-07-29 Rio Tinto H1-2026 interim balance sheet (FMP, filed 29 Jul 2026): total debt $22.852B, cash+ST investments $9.507B, minority interest $6.239B",
+    "2026-10-13 Rio Tinto Q3-2026 production results (Business Wire release): 2026 guidance maintained, Oyu Tolgoi ~450kt annualised, Simandou ~10Mtpa run-rate",
+    "2026-10-22 Rio Tinto release: $1.9B investment in the Kangwinan bauxite project; 2026-11-05 release: $144M ($79M Rio share) for Resolution Copper",
+    "2026-11-09 FMP quote RIO.L: price 6,416p, 52-week range 5,182-9,117p, 50d avg 6,955p, 200d avg 7,178p"
+  ]
+}

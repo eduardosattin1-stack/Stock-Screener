@@ -1,0 +1,20 @@
+{
+ "symbol": "USAR",
+ "physical_anchor": "Builds a sintered NdFeB magnet plant in Oklahoma and owns the Round Top heavy rare earth deposit",
+ "chains": [
+  "rare_earth_strategic"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.8,
+ "value_chain_position": "Magnet and alloy production plus a developer-stage mining asset",
+ "true_competitors": [
+  "MP",
+  "NEO.TO",
+  "LYC.AX",
+  "ILU.AX",
+  "VAC.DE",
+  "IPX.AX",
+  "ARU.AX"
+ ],
+ "chain_fit_confidence": "high"
+}

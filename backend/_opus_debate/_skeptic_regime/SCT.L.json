@@ -1,0 +1,20 @@
+{
+  "symbol": "SCT.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Net debt after the GDT deal is overstated in sop_bear. The record says roughly GBP 400-450m. Arithmetic from the stated funding (FY26 cash GBP 199.9m with no bank debt and GBP 37.9m of leases, plus a GBP 350m placing and about GBP 550m of new debt, against roughly GBP 790m paid for US$1.05bn EV) gives about GBP 240-300m including leases, before deal costs and working capital. I could not confirm the GBP 550m debt figure against the RNS because the web-search budget was exhausted, so the bear floor level does not move.",
+    "Share count: the FMP market cap of GBP 3.36bn at 1,562p implies about 215m shares, against 198.3m weighted basic in FY26. That is consistent with a GBP 350m placing already issued at about 2,100p. The pro-forma share base of about 215m is the right denominator for the 82p bear EPS. Arithmetic: underlying earnings of about GBP 166m (83.2p x 199.6m), plus GDT at about GBP 21m after interest and tax, divided by 215m shares, gives about 86p. The 82p figure is therefore a slightly harsh but defensible bear input.",
+    "Statutory and underlying earnings diverge. FMP shows FY26 statutory diluted EPS of 75p against underlying 83.2p. The FY27 guide for non-underlying costs at 2-2.5x widens that gap. Any multiple applied to underlying EPS should be read with that in mind."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 1950,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement FY to 2026-07-31: revenue GBP 1,975.1m (+35.4%), operating income GBP 215.1m, net income GBP 150.3m, diluted EPS 0.75, diluted weighted shares 199.6m.",
+    "FMP balance sheet 2026-07-31: cash GBP 199.9m, no bank debt, leases GBP 37.9m, net cash GBP 162m. This is pre-GDT, so the net-cash story ends only on completion.",
+    "FMP quote 2026-11-10: 1,562p, market cap GBP 3.36bn (implies about 215m shares after the placing), 52-week range 1,083-2,134p, 50-day average 1,815p. The stock has already de-rated about 27% from its high.",
+    "FY2026 results call 2026-10-14 (dossier SCT.L.md): management names the memory-shortage hardware pull-forward; hardware invoiced income +41.6% against software +25.3%; gross profit as a share of invoiced income down 60bp; FY27 non-underlying costs guided at 2-2.5x. GDT terms announced 2026-09-17 at about US$1.05bn EV (about 13x CY26 EBITDA of about US$80m)."
+  ]
+}

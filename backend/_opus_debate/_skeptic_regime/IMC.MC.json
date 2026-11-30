@@ -1,0 +1,21 @@
+{
+  "symbol": "IMC.MC",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat alert not cleared: no primary-source proof of durable pricing power or returns above the cost of capital could be found. The record's own return on invested capital is about 3.7%, below any plausible cost of capital for a controlled, illiquid Spanish cement-and-property holding. The 'gross margin expanding' signal in the screen is an FMP reclassification artifact (cost of revenue EUR 382.9M in FY2024 vs EUR 28.9M in FY2025 on revenue of EUR 944M vs EUR 967M), not evidence of pricing power. Cement faces the EU free-allowance phase-out from 2026 plus the border carbon levy. With no hard catalyst (SOFT_EXTENDED), a controller who sets the timing of any buy-out, and about EUR 65k of daily turnover, the sum-of-the-parts discount is a structural price for a below-cost-of-capital business, not an edge.",
+  "corrections": [
+    "The screen's gross-margin expansion is a data artifact: FMP moved most operating costs out of cost of revenue between FY2024 and FY2025, so gross margin 'rose' from 60.5% to 97.0%. It must not be read as pricing power.",
+    "Unverified load-bearing input: the bear SoP's holding-level net cash of EUR 349M implies about EUR 505M of net debt inside Realia, given consolidated net debt of EUR 155.5M at Sep-2026 (dossier). FMP's Realia balance sheet for Sep-2026 is empty, and a primary filing (CNMV) could not be fetched this run. The EUR 349M is a claim, not a confirmed fact.",
+    "Price check passed: IMC.MC EUR 3.66 and Realia EUR 1.00 (52-week low EUR 0.892) on 2026-11-16 match the record. The Realia stake (EUR 897M at EUR 0.85, about 1,055M shares) agrees with a 69.88% stake of about 1,510M Realia shares.",
+    "The web search budget was used up and the company IR page returned empty, so no CNMV or IR primary document could be read. The evidence below is FMP-structured data only."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP quote 2026-11-16: IMC.MC EUR 3.66, market cap EUR 1.664B, 52-week range EUR 3.37-4.63, volume 6,327 shares (illiquid).",
+    "FMP quote 2026-11-16: RLIA.MC EUR 1.00, market cap EUR 1.510B, 52-week low EUR 0.892.",
+    "FMP balance sheet IMC.MC 2026-06-30 (Q2): cash EUR 514.6M, total debt EUR 695.7M, minority interest EUR 707.5M, equity attributable EUR 2,664.6M.",
+    "FMP income statement IMC.MC FY2025 vs FY2024: revenue EUR 967.0M vs EUR 943.9M, EBITDA EUR 318.9M vs EUR 312.3M, cost of revenue EUR 28.9M vs EUR 382.9M (reclassification, so the gross-margin signal is an artifact); FY2025 net income EUR 346.6M includes the Giant disposal gain."
+  ]
+}

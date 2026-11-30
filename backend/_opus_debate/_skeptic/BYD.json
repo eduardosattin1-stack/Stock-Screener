@@ -1,0 +1,23 @@
+{
+  "symbol": "BYD",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": "Bear attacked on four fronts and the thesis survives. (1) Stale anchor: none - the SOP is built on post-FanDuel, post-Tunica, post-Shreveport Q3-2026 run-rate segment EBITDAR, not the FY2025 gain-inflated EPS. (2) Number truth: Q3-2026 10-Q (filed 2026-10-28) confirms revenue $990.5M, diluted EPS $1.71, total debt $3.287B incl. $612M leases, cash $297M -> net debt incl. leases $2.99B (record's ~$3.05B is slightly conservative, fine). The share count is overstated: common stock at par $0.01 = $712K -> ~71.2M shares at 2026-09-30 (diluted weighted 73.05M for the quarter; 70.7M implied by the 2026-11-02 market cap), not 72.3M. Re-running the record's own bear schedule: $4.93B / 71.2M = $69.2, less the same ~4.5% Las Vegas/leverage haircut = ~$66 (was $65). Minor. (3) Thesis weakness: the leverage-funded-buyback critique is real and verified - 9M-2026 FCF was about +$7M (Q1 -$21M, Q2 -$165M incl. ~$360M FanDuel tax, Q3 +$44M) against ~$475M of buybacks, funded by ~$626M net debt issuance; long-term debt rose from ~$2.27B to $2.675B ex-leases. But net debt incl. leases ~$3.0B on ~$1.28B corporate-net EBITDAR is ~2.3x - not distressed, and the base at $92 implies ~7.5x EV/EBITDAR, inside the regional-casino range, so the cheapness is not a terminal-multiple illusion. (4) Hidden disqualifier: $800.9M of debt reclassified to current at 2026-09-30 (from $0 at 2026-06-30) - a maturity wall within 12 months that must be refinanced at today's rates (interest expense already up to $33.8M/qtr from $31.4M). At ~2.3x lease-adjusted leverage this is a refinancing-cost drag, not a solvency kill. No litigation, dilution or regulatory action found in FMP news/press releases since 2026-10-01. Price is now $77.04 (2026-11-02, +5.8% on the day) vs the record's $72.21, shrinking upside to base to ~19%.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 65.0,
+      "to": 66.0,
+      "basis": "Q3-2026 10-Q (filed 2026-10-28): common stock $712K at $0.01 par = ~71.2M shares, not 72.3M; record's bear equity $4.93B / 71.2M = $69.2, less the record's own ~4.5% haircut = ~$66."
+    }
+  ],
+  "evidence": [
+    "Boyd Gaming Q3-2026 10-Q balance sheet, filed 2026-10-28 (via FMP): total debt $3,287M incl. $612M leases, short-term debt $800.9M (vs $0 at 2026-06-30), cash $297M, common stock $712K at $0.01 par (~71.2M shares).",
+    "Boyd Gaming Q3-2026 10-Q income/cash-flow statements, filed 2026-10-28 (via FMP): revenue $990.5M, diluted EPS $1.71 on 73.05M weighted shares, OCF $202.6M, capex $158.9M, buybacks $163.9M, net debt issuance +$59.8M; Q2-2026 OCF -$23.5M, net debt issuance +$341.9M.",
+    "Boyd Gaming press release 'Boyd Gaming Reports Third-Quarter 2026 Results', PRNewswire 2026-10-22: reported revenue and EBITDAR each down ~1%; adjusted EPS $1.67 vs $1.72 a year earlier.",
+    "FMP quote 2026-11-02: BYD $77.04, market cap $5.444B (implies ~70.7M shares), 52-week range $65.00-$91.41."
+  ]
+}

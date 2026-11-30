@@ -1,0 +1,21 @@
+{
+  "symbol": "PBT",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "The load-bearing deal facts verify against the primary record: unitholders approved the combination on 2026-11-23 (trustee 8-K, 2026-11-24), and Waddell Ranch was still in excess cost in the November distribution of $0.020923 (8-K, 2026-11-19). FMP market cap $1.327B at $28.48 implies about 46.6M trust units, consistent with 59.3% of about 78.6M pre-raise New PBT shares, plus about 4.3M rights shares at $28.08, for about 82.9M. The $2.42B EV and 19x FY2025 pro forma EBITDA ($127.2M, S-4) hold.",
+    "Minor: the 10-12x mineral-peer EV/EBITDA band behind the $16 bear case is unsourced ('from memory'). The base value of $26.5 already implies about 17.7x FY2025 pro forma EBITDA ((26.5 x 82.88M + $59.5M) / $127.2M), well above that band, so the base leans generous rather than stale. No level is moved, because no primary peer anchor was verified.",
+    "Minor: the 17.96M units of insider selling is unverified against any Form 4 and should carry no weight. The 2026-11-24 rights-offering result is only preliminary, so the final share count can move slightly; at $28.08 per share against $28.48 that is immaterial to the per-share value.",
+    "Thesis caveat: the vote catalyst has FIRED, the price sits above the record's own base value, and there is no dividend floor (board discretion, one initial director, related-party services agreement with Blackbeard). The record already states the reward is unfavourable. The skeptic found no fact that breaks it, but there is no remaining hard catalyst to close the gap upward."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-11-24 Form 8-K (Argent Trust Co., trustee): results of the 2026-11-23 special meeting approving the indenture amendment for the Combination Agreement dated 2026-07-28",
+    "2026-11-19 Form 8-K / trustee release: November distribution $0.020923 per unit, Waddell Ranch in a continuing excess cost position (October distribution was $0.045191, 8-K 2026-10-20)",
+    "2026-10-23 DEFN14A / S-4 proxy-prospectus (PBT Land and Minerals): 59.3% / 40.7% ownership split, FY2025 pro forma adjusted EBITDA $127.2M, pro forma debt $65.0M vs $5.5M cash",
+    "2026-11-25 FMP quote: PBT $28.48, market cap $1.327B, 50-day average $32.22, 52-week range $16.25-$37"
+  ]
+}

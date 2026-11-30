@@ -1,0 +1,27 @@
+{
+  "symbol": "BTU",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "sop_bear nets the 2028 convertible redemption against cash to get net cash of about +$0.01B. The redemption is paid in cash against debt that is already inside the $374.1M of total debt at 2026-09-30, so net cash stays about +$0.06B ($434.3M cash less $374.1M debt, per the Q3 2026 10-Q filed 2026-11-06). On about 122M shares (market cap $2.11B / $17.32), adverse equity is about $1.29B, or about $10.6 before the reclamation-collateral round-up. Applying the record's own +$0.3 round-up gives about $10.9 rather than $10.5. This is footnote-level and leaves the thesis arithmetic intact.",
+    "Live price is $17.32 (FMP quote 2026-11-16), against $17.40 in the record. This is immaterial."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 10.5,
+      "to": 10.9,
+      "basis": "Q3 2026 10-Q (filed 2026-11-06): net cash +$60.2M, with the convert redemption already inside total debt, not -$50M on top. Adverse equity $0.63B + $0.06B = $1.29B / 122M shares = $10.57, plus the record's own +$0.3 reclamation round-up = about $10.9."
+    }
+  ],
+  "evidence": [
+    "Peabody Q3 2026 results press release, 2026-11-04 (PRNewswire): net loss to common $(32.8)M, $(0.27) per diluted share. This verifies the bear's GAAP-loss figure.",
+    "Peabody Q3 2026 10-Q balance sheet and cash flow, filed 2026-11-06 (via FMP): cash $434.3M, total debt $374.1M including $77.5M of leases, net debt -$60.2M; operating cash flow -$1.4M, capex $59.8M, free cash flow -$61.2M. The bear's FCF and balance-sheet claims verify.",
+    "Peabody press release 2026-09-16: full redemption of the 3.250% Convertible Senior Notes due 2028. The redemption is a cash retirement of debt already in total debt, so it does not reduce net cash.",
+    "Securities class action, class period 2024-10-14 to 2026-05-04, lead-plaintiff deadline 2026-08-24 (Rosen Law Firm release, GlobeNewswire, 2026-08-24). The suit is disclosed and centres on the Centurion mine statements; no damages figure or ruling is yet in view, so it is a known overhang, not a hidden disqualifier."
+  ],
+  "notes": "Strongest attack: the base case still rests on Centurion ramping toward its 4.7Mt nameplate, and management admitted on 2026-11-04 that the longwall design was partly ineffective, moving the next longwall move to Q3 2027. That leaves the catalyst soft (catalyst_status is already SOFT_EXTENDED, which is honest). No primary-source fact breaks the thesis: the balance sheet is net cash, there is no debt wall, no dilution and no covenant issue, and every segment had positive adjusted EBITDA in Q3 2026. The cheapness is partly structural (about 72% of revenue is thermal coal) and is not pure mispricing."
+}

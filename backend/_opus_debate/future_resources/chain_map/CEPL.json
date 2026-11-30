@@ -1,0 +1,19 @@
+{
+ "symbol": "CEPL",
+ "physical_anchor": "Designs and manufactures oil-free microturbine power-generation systems sold for behind-the-meter data-center, commercial and industrial power.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Distributed/behind-the-meter generation-equipment maker (microturbines) selling directly into data-center power demand -- the turbines & generation equipment layer of the AI-power chain.",
+ "true_competitors": [
+  "BE",
+  "GNRC",
+  "CMI",
+  "CAT",
+  "FCEL",
+  "BLDP"
+ ],
+ "chain_fit_confidence": "medium"
+}

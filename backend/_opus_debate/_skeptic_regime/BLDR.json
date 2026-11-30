@@ -1,0 +1,20 @@
+{
+  "symbol": "BLDR",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Bear arithmetic verifies against the Q2-2026 10-Q (filed 2026-07-30): net debt $5.17B incl. $647M capitalized leases, cash $65.7M, long-term debt $4.58B. Diluted share count is now ~107.6M (market cap $6.05B / $56.21, 2026-10-26), down from 108.7M Q2 weighted average - buybacks continuing while leverage rises; ~$3.8B equity / 107.6M = ~$35, so bear_px $35 holds.",
+    "Footnote on the base anchor: GAAP EBITDA TTM to Q2-2026 is only ~$1.03B (Q3-25 $376M + Q4-25 $213M + Q1-26 $165M + Q2-26 $279M). The $72 base implies EV ~$12.9B = ~12.5x GAAP TTM EBITDA / roughly 10-11x adjusted - a mid-cycle multiple on trough earnings that are still falling. The strong Q3-2025 quarter ($376M) rolls off on 2026-10-29 against a Q3-2026 adjusted guide of $275-325M, so TTM EBITDA steps down again and net debt/EBITDA rises further toward ~4x. Not a stale-anchor kill (no spin/divestiture; base is a recovery case, not peak financials), but the base requires multiple + earnings recovery together.",
+    "Trough returns are below cost of capital: GAAP EBIT TTM ~$435M on ~$9.2B invested capital (equity $4.0B + net debt $5.17B) is ~4.7% pre-tax ROIC - cheapness is cyclical, not structural edge. Catalyst correctly labelled SOFT_EXTENDED: the next dated events are Q3 results 2026-10-29 and Investor Day 2026-11-17, neither a hard re-rating trigger."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "BLDR 10-Q Q2-2026 balance sheet (filed 2026-07-30, via FMP): total debt $5,238M incl. capital leases $647M, cash $65.7M, net debt $5,173M, equity $4,005M, no preferred.",
+    "BLDR quarterly income statements Q3-2025..Q2-2026 (10-Q/10-K filings 2025-10-30, 2026-02-17, 2026-04-30, 2026-07-30, via FMP): EBITDA $376M/$213M/$165M/$279M; diluted EPS $1.10/$0.28/-$0.43/-$0.04.",
+    "Business Wire 2026-07-30 'Builders FirstSource Reports Second Quarter 2026 Results': net sales $3.9B, -8.8% y/y on lower housing starts and commodity deflation.",
+    "Business Wire 2026-10-01 and 2026-09-03: Q3-2026 results call 2026-10-29; Investor Day 2026-11-17 (NYSE). FMP quote 2026-10-26: $56.21, mkt cap $6.05B, 52w range $49.67-$131.50."
+  ]
+}

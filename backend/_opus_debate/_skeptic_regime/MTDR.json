@@ -1,0 +1,14 @@
+{
+  "symbol": "MTDR",
+  "verdict": "CONFIRMED",
+  "kill_fact": "No kill available. Every load-bearing bear fact independently verifies against MTDR's own filings: net income fell three straight years (2022-2025 = $1,214M / $846M / $885M / $759M, exact match to the 10-Ks), diluted EPS $7.14 to $6.09 (-14.7%), and net debt $3.376B at 3/31/26 (10-Q). The bear case that this is a moatless oil price-taker trading ABOVE intrinsic (price $49.89 vs blended fair value ~$39.59) with rising post-deal leverage and a never-firing catalyst survives the attack intact.",
+  "corrections": "None material. (a) STALE-ANCHOR: no spin/peak-quarter distortion - FV rests on current 10-K/10-Q financials. (b) NUMBER TRUTH: net income path, EPS decline, and net debt (~$3.38B ex-lease) all tie to primary filings; the ~$4.6B pro-forma net debt is directionally correct - the $1.28B Paloma cash deal alone lifts 3/31/26 net debt to ~$4.66B. (c) The catalyst read is if anything understated as a bear point: San Mateo is EXPANDING (acquiring Cardinal Midstream for $752M, 2026-06-29), i.e. buying midstream rather than monetizing it - the 18-month 'unlock' is not merely deferred but moving the opposite direction, consuming cash. (d) The '-115% YoY latest-quarter EPS' figure is a supporting claim I did not re-derive from a quarterly filing; it is not load-bearing (the annual net-income decline already carries the point).",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "evidence": [
+    "MTDR FY2025 10-K (filed 2026-02-26, via FMP income-statement): net income 2022-2025 = $1,214.2M / $846.1M / $885.3M / $759.2M; diluted EPS $7.14 (2024) to $6.09 (2025), -14.7% - confirms three-year earnings decline and falling EPS.",
+    "MTDR Q1-2026 10-Q (filed 2026-05-08, via FMP balance sheet): total debt $3.469B, cash $92.5M, net debt $3.376B - confirms the ~$3.38B ex-lease net debt anchor.",
+    "Business Wire 2026-07-23 (Paloma Permian ~$1.28B cash) and 2026-06-29 (San Mateo acquires Cardinal Midstream, $752M cash) - two large cash outlays into a soft-price window; the midstream is being expanded, not monetized, so the value-unlock catalyst remains unfired.",
+    "FMP analyst price-target consensus (as of 2026-08-02): consensus $70.30 / median $65.50 vs price $49.89 - Street sits ABOVE price, so there is no mispriced terminal-decline pessimism to harvest (negative margin of safety), confirming the bear's 'fairly valued, not cheap' read."
+  ]
+}

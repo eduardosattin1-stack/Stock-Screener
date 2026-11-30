@@ -1,0 +1,35 @@
+{
+  "symbol": "PODD",
+  "verdict": "REFUTED",
+  "kill_fact": "The FCF anchor in the record does not check out. The record capitalises ~$412M of trailing free cash flow. FMP's TTM cash flow to 2026-06-30 (10-Q filed 2026-08-05) shows OCF $511.2M less capex $212.9M = $298.3M FCF, about 28% lower. Re-running the record's own implied multiple (~32.6x EV/FCF behind the ~$185 fair value: 185 x ~70M sh + $0.468B net debt over $412M) on $298M FCF, less $413.5M actual net debt, over ~69.3M diluted shares gives about $134/share. That is BELOW the 2026-10-12 price of $138.45, so the margin of safety is gone. Separately, the moat has been dented: two voluntary Omnipod medical device corrections over manufacturing quality, a 10b-5 securities class action (D. Mass. 26-cv-13062, class period 2025-02-21 to 2026-05-26), and management conceding elevated early Type 2 attrition (Bernstein forum 2026-09-24). Gross margin slipped from 72.5% (Q4-25) to 70.2% (Q2-26).",
+  "corrections": [
+    "Trailing FCF is $298.3M (TTM to 2026-06-30), not ~$412M. Capex of $212.9M and a -$113M working-capital drag absorb most of the $511M OCF.",
+    "Net debt is $413.5M at 2026-06-30 (total debt $948.4M less cash $534.9M), not ~$468M. Cash fell $587M after ~$594M of debt paydown plus a $329.5M buyback.",
+    "Diluted shares are ~69.4M (Q2-26 weighted), down from ~70.7M. Buybacks are accretive, but too small to offset the FCF reset.",
+    "The price has already gone through the record's own bear range: $138.45 on 2026-10-12, against a 52-week range of $126.40-$354.88.",
+    "Hidden disqualifier: a securities class action (lead-plaintiff deadline 2026-08-31) plus two device corrections. This is manufacturing-quality risk, not just competitive risk."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 134,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 185,
+      "to": 134,
+      "basis": "FMP TTM cash flow to 2026-06-30 (10-Q 2026-08-05): FCF $298.3M. The record's implied 32.6x x $298.3M = $9.72B EV, less net debt $413.5M = $9.31B, / 69.4M dil sh = ~$134. The record's base_fv_px field is null; 185 is taken from its risk_reward prose."
+    },
+    {
+      "field": "bear_px",
+      "from": 125,
+      "to": 114,
+      "basis": "Record's own sop_bear 28x de-rate applied to verified TTM FCF $298.3M = $8.35B EV, less net debt $413.5M (2026-06-30 balance sheet) = $7.94B, / 69.4M sh = ~$114. The record's field is null; 125 is the midpoint of the prose $120-130."
+    }
+  ],
+  "evidence": [
+    "FMP cashflow-statements-ttm PODD, period ending 2026-06-30 (10-Q filed 2026-08-05): OCF $511.2M, capex $212.9M, FCF $298.3M, buyback $329.5M, net debt repayment $609.1M",
+    "FMP balance-sheet-statement PODD Q2-2026 (filed 2026-08-05): total debt $948.4M, cash $534.9M, net debt $413.5M. Q2 income statement: revenue $801.7M, gross profit $562.6M (70.2%), diluted shares 69.40M",
+    "FMP quote PODD 2026-10-12: price $138.45, 52-week range $126.40-$354.88, 200-day average $189.49, market cap $9.59B",
+    "Pomerantz LLP release 2026-08-06/2026-08-20 (PRNewswire): securities class action filed in D. Mass., docket 26-cv-13062, class period 2025-02-21 to 2026-05-26, tied to two Omnipod voluntary medical device corrections"
+  ]
+}

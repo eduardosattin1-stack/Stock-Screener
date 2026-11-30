@@ -1,0 +1,17 @@
+{
+ "symbol": "MTW",
+ "physical_anchor": "Manufactures mobile, crawler and tower cranes used in heavy construction, including power-plant, grid and data-center build-out.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Heavy-lift capital-equipment maker — crane fleet sold into general construction, a share of which is power/grid/data-center EPC, alongside commercial and residential building.",
+ "true_competitors": [
+  "TEX",
+  "KCR.HE",
+  "6395.T",
+  "000157.SZ"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,21 @@
+{
+ "symbol": "PRIM",
+ "physical_anchor": "Builds utility power-delivery lines, substations, pipelines and renewable/gas power plants as EPC contractor.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Grid EPC and interconnection: utility transmission/distribution and power-plant construction services.",
+ "true_competitors": [
+  "PWR",
+  "MTZ",
+  "MYRG",
+  "EME",
+  "FIX",
+  "DY",
+  "ACA",
+  "AGX"
+ ],
+ "chain_fit_confidence": "medium"
+}

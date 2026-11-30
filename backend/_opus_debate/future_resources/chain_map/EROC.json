@@ -1,0 +1,19 @@
+{
+ "symbol": "EROC",
+ "physical_anchor": "Designs, manufactures and operates modular distributed power-generation systems (bridge/backup/dispatchable gensets) sited directly at customer facilities",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Behind-the-meter generation-equipment layer — sells, installs and operates/maintains modular power systems for data centers, utilities and industrial customers",
+ "true_competitors": [
+  "GEV",
+  "CMI",
+  "CAT",
+  "GNRC",
+  "BE",
+  "PWR"
+ ],
+ "chain_fit_confidence": "high"
+}

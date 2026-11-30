@@ -1,0 +1,19 @@
+{
+ "symbol": "POET",
+ "physical_anchor": "Designs and manufactures photonic integrated circuits and optical engines (via its Optical Interposer platform) for optical transceivers used in datacenter and telecom interconnects.",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Photonics & lasers layer — a real photonic-chip/optical-engine maker, but today's revenue is almost entirely AI-datacenter optical-interconnect demand rather than quantum-specific programs, so it is a marginal, pre-FCF toll-taker fit (FORM/COHR-class).",
+ "true_competitors": [
+  "COHR",
+  "LITE",
+  "AAOI",
+  "MRVL",
+  "CIEN",
+  "INTC"
+ ],
+ "chain_fit_confidence": "medium"
+}

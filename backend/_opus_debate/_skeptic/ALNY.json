@@ -1,0 +1,23 @@
+{
+ "symbol": "ALNY",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "Net cash, share count and Q3 2026 revenue all check out against the Q3 2026 10-Q (filed 2026-10-29): cash plus short-term investments $3.587B less total debt $1.262B including $249M leases gives $2.325B net cash; Q3 revenue $1.458B; weighted diluted shares 138.0M (basic 133.8M, about $21.79B market cap at $162.70). FMP's own 'netDebt' field (-$0.49B) leaves out the $1.83B of short-term investments and should not be used.",
+  "The record already strips out the $1.87B Q3 2026 tax benefit. Pre-tax income was $296M and operating income $346M, so the stock is not cheap on earnings. Fair value rests on sales multiples, and the $132 adverse case ($20.2B / 138M diluted shares = $146, less pricing haircuts) holds together.",
+  "downside_floor_px $16.9 equals net cash per diluted share ($2.33B / 138M). It is a liquidation-style floor, not a trading floor. The working downside is bear_px $132.",
+  "Pomerantz LLP announced a securities-claim investigation (press releases 2026-11-10 through 2026-11-26). No complaint has been filed and no damages are quantified. This is the 'litigation mode' the bear thesis already names, not a new disqualifier.",
+  "Catalyst: the first 2027 TTR guidance comes on the February 2027 results call. Whether it lands at or below about $4.6B is a soft, binary data point, not a hard dated value-unlock. PENDING_HARD overstates it; the thesis does not depend on it."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "catalyst",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "ALNY 10-Q Q3 2026 balance sheet (filed 2026-10-29, via FMP): cash $1.754B + short-term investments $1.833B; total debt $1.262B incl. $249M leases; deferred tax assets $2.007B",
+  "ALNY 10-Q Q3 2026 income statement (filed 2026-10-29, via FMP): revenue $1.458B, operating income $346M, pre-tax $296M, tax benefit -$1.872B, diluted EPS $15.72 on 138.0M shares",
+  "FMP quote 2026-11-30: $162.70, market cap $21.79B, 52-week range $143.40-$479.79",
+  "Pomerantz LLP press releases 2026-11-10 to 2026-11-26 (investigation only, no complaint filed); Alnylam/Regeneron Livsayis FDA approval release 2026-11-19 (royalty upside, not counted)"
+ ],
+ "carried_from_book": "regime"
+}

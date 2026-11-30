@@ -1,0 +1,23 @@
+{
+ "symbol": "INGR",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "The 2026 guidance was amended to reflect the sale of a majority stake in the Pakistan business (Q2-26 release, 2026-08-04): reported EPS $9.15-$9.75, adjusted EPS $10.30-$10.90 reaffirmed. The SoP should use the post-Pakistan earnings base; the effect is small and does not move the levels.",
+  "The 2026-06-30 10-Q balance sheet shows no separately reported minority interest (FMP: minorityInterest 0), against the $0.1B deducted in sop_bear. That is under $2 per share and conservative in the bear case's favour, so the level is left as it is.",
+  "A new CFO (Diego Reynoso, from 2026-10-01) takes over in the middle of the Tate & Lyle financing and integration. This adds execution risk to the 18-24 month path and is not a numeric correction.",
+  "The verified load-bearing inputs hold: net debt $835M (borrowings $1,783M less $948M cash and $4M short-term investments, 2026-06-30); about 63.9M diluted shares; Q2-26 adjusted EPS $2.82 against reported $1.78; Tate & Lyle offer accepted 2026-07-28, closing H2 2027 subject to regulatory approval. No antitrust Phase 2 referral, litigation or dilution event was found in news up to 2026-10-12. The dividend was raised to $0.83 per quarter on 2026-09-17, which counts against a distress reading.",
+  "The catalyst is soft: Argo normalisation has had no full quarter of proof, because Q3-26 reports in early November, and the deal closes late in the 18-month horizon. The re-rating depends on execution, with no hard event behind it."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "catalyst",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Ingredion Q2 2026 results release, 2026-08-04 (GlobeNewswire): reported/adjusted EPS $1.78/$2.82; amended FY26 guidance reported EPS $9.15-$9.75, adjusted $10.30-$10.90, reflects sale of majority stake in Pakistan business",
+  "Ingredion Form 10-Q for the quarter ended 2026-06-30, filed 2026-08-07 (via FMP): total debt $1,783M, cash and short-term investments $952M, net debt $835M, weighted diluted shares 63.9M, minority interest not separately reported",
+  "Ingredion release 2026-07-28: Tate & Lyle shareholders accepted the 595p all-cash offer; closing expected H2 2027, subject to regulatory conditions",
+  "Ingredion releases 2026-08-20 (Diego Reynoso CFO effective 2026-10-01) and 2026-09-17 (quarterly dividend raised to $0.83)"
+ ],
+ "carried_from_book": "regime"
+}

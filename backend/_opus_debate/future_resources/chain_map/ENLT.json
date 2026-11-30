@@ -1,0 +1,21 @@
+{
+ "symbol": "ENLT",
+ "physical_anchor": "Builds and owns solar, wind and storage generation assets in Israel, Europe and the US",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.85,
+ "value_chain_position": "Renewable independent power producer selling contracted electrons; mostly intermittent, with datacenter PPAs a minor tail",
+ "true_competitors": [
+  "NEE",
+  "BEP",
+  "AES",
+  "ORA",
+  "CWEN",
+  "RNW",
+  "Ormat",
+  "Neoen"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,20 @@
+{
+  "symbol": "TOR.WA",
+  "verdict": "REFUTED",
+  "kill_fact": "The value-lane cheapness is a one-year working-capital artifact and is already priced: FMP quarterly cash flow shows operating cash flow of -127.3M PLN (Q1 2026) and -60.6M (Q2 2026), H1 -187.9M, after a +347.9M Q4 2025 release; cash fell 655.8M -> 453.7M. On verified trailing net profit of ~79.8M PLN (Q4-25 29.8 + Q1-26 10.3 + Q2-26 23.5 + Q3-26 16.3) and 22.97M shares, the record's own base value of 57 PLN sits at the 56.30 PLN quote (~1% margin of safety) against a 28 PLN adverse case, while Q3 2026 operating profit fell to 19.9M on 546.9M revenue (3.6%) vs 22.4M operating income / 24.8M EBIT on 504.6M (4.4-4.9%) a year earlier despite the claimed higher-margin backlog. No edge survives: the 2.8x FCF screen multiple does not reflect run-rate cash generation.",
+  "corrections": [
+    "H1 2026 operating cash flow per FMP is -187.9M PLN (Q1 -127.3M, Q2 -60.6M), not ~-193.5/-194M - footnote-level, direction unchanged.",
+    "Q3 2025 comparison: FMP reports operating income 22.4M and EBIT 24.8M (4.4% / 4.9%); the record uses the EBIT figure. Year-on-year margin compression holds on either basis.",
+    "Q3 2026 FMP row is a partial/flash record (revenue, EBIT, net income only; no cost lines or cash flow) - the full Q3 report has not been verified; the bear's 'weak full Q3 report' trigger remains open."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP cashflow-statement TOR.WA quarterly (Q4 2025 OCF +347.9M; Q1 2026 OCF -127.3M; Q2 2026 OCF -60.6M; cash end Jun-2026 453.7M PLN), retrieved 2026-11-16",
+    "FMP balance-sheet-statement TOR.WA 2026-06-30: cash 453.7M, total debt 78.9M, net cash 374.8M (pre the 2026-07-17 dividend), deferred revenue 134.1M, equity 531.7M PLN, retrieved 2026-11-16",
+    "FMP income-statement TOR.WA quarterly: Q3 2026 revenue 546.9M, operating income 19.9M, net income 16.3M; Q3 2025 revenue 504.6M, operating income 22.4M, EBIT 24.8M; weighted shares 22.97M, retrieved 2026-11-16",
+    "FMP quote TOR.WA 2026-11-16: 56.30 PLN, 50-day avg 67.08, 52-week range 53.5-74.5, market cap 1.293B PLN"
+  ]
+}

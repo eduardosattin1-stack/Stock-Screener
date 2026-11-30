@@ -1,0 +1,20 @@
+{
+ "symbol": "UROY",
+ "physical_anchor": "Holds royalties and physical U3O8 inventory on mines such as Cigar Lake and McArthur River",
+ "chains": [
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "royalty_streamer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Physical trusts and royalties layer; sells uranium plus royalty income",
+ "true_competitors": [
+  "CCJ",
+  "NXE",
+  "SRUUF",
+  "U.UN",
+  "DNN",
+  "UEC",
+  "YCA.L"
+ ],
+ "chain_fit_confidence": "high"
+}

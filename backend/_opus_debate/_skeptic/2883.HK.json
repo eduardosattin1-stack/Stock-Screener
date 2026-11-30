@@ -1,0 +1,19 @@
+{
+  "symbol": "2883.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "The moat screen flags terminal erosion (earns below its cost of capital), and no primary source shows durable pricing power to clear it. COSL is a captive contractor whose parent sets the price. Day rates with CNOOC were held flat in year one of the new three-year frame agreement (Q3 2026 call, 2026-10-26). FMP-filed returns are rising but stay below a roughly 10% cost of equity: ROE was 6.0% in 2022, 7.2% in 2023-24 and 8.2% in 2025, and is about 7.9% trailing at 2026-09-30 (TTM profit about RMB 3.84B on equity of RMB 48.57B). Nine-month 2026 profit is flat (RMB 3.20B vs 3.21B), so the rise in returns has stalled. At 0.64x book (HK$7.695 vs book HK$12.0) the discount is roughly what an 8% ROE is worth (justified P/B = (ROE-g)/(CoE-g), about (8-2)/(10-2) = 0.75x, or about HK$9.0). The cheapness is priced and structural, not an edge.",
+  "corrections": [
+    "Trailing EPS is overstated. The record says HK$1.16. The filed TTM profit to owners is about RMB 3.84B (Q4-25 RMB 0.63B plus 9M-26 RMB 3.20B) on 4.77B shares, which is RMB 0.80, or about HK$0.95 at CNY/HKD 1.18. The adverse case of HK$6.6 is therefore about 6.9x earnings, not 5.7x. bear_px is anchored on 0.55x book, which verifies (equity RMB 48.57B / 4.7716B shares = RMB 10.18, x 1.1798 = HK$12.0), so no level moves.",
+    "Live price is now HK$7.695 (FMP quote 2026-11-03), down from the HK$7.98 used in the record. Net debt of RMB 7.58B including leases verifies against the 2026-09-30 balance sheet."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet, Q3 2026 (2026-09-30): total stockholders' equity RMB 48.57B; common stock 4.7716B shares; total debt RMB 15.05B; cash RMB 7.48B; net debt RMB 7.58B.",
+    "FMP income statement, Q3 2026 (2026-09-30): Q3 net income RMB 1.224B, H1 RMB 1.981B, Q4 2025 RMB 0.632B. 9M 2026 is about RMB 3.20B, flat year on year; TTM EPS is about RMB 0.80.",
+    "FMP key metrics, FY2021-FY2025: ROE 0.8% / 6.0% / 7.2% / 7.2% / 8.2%; ROIC 0.4% / 4.0% / 5.0% / 6.3% / 8.1%. Returns are rising but below the cost of capital.",
+    "COSL Q3 2026 earnings call (2026-10-26, per the dossier): CNOOC day rates were 'overall maintained steady' in the first year of the new three-year frame agreement; capex under RMB 3B in 9M against RMB 8.4B guided. FMP quote 2026-11-03: HK$7.695; CNY/HKD 1.1798."
+  ]
+}

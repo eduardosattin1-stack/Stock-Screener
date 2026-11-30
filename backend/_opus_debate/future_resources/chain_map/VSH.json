@@ -1,0 +1,21 @@
+{
+ "symbol": "VSH",
+ "physical_anchor": "Makes MOSFETs, power capacitors, resistors and inductors used in power conversion",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.1,
+ "value_chain_position": "Passive and discrete component toll-taker into power supplies and industrial gear",
+ "true_competitors": [
+  "ON",
+  "STM",
+  "IFX.DE",
+  "AVX",
+  "KEMET",
+  "MCHP",
+  "6981.T",
+  "NXPI"
+ ],
+ "chain_fit_confidence": "medium"
+}

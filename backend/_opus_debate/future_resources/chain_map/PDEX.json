@@ -1,0 +1,19 @@
+{
+ "symbol": "PDEX",
+ "physical_anchor": "precision motorized surgical and dental handpieces/drive systems it designs and manufactures under contract for device OEMs",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "motion-control & actuator component supplier: builds the powered handpiece/motor modules that OEMs integrate into orthopedic and robotic-adjacent surgical tools",
+ "true_competitors": [
+  "ISRG",
+  "STAAR_PRIVATE",
+  "MICROCHIP_MOTION_PRIVATE",
+  "MAXON_PRIVATE",
+  "PORTESCAP_PRIVATE",
+  "ARTHREX_PRIVATE"
+ ],
+ "chain_fit_confidence": "medium"
+}

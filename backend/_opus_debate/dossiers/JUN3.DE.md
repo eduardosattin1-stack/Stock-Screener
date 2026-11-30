@@ -1,60 +1,56 @@
-# Jungheinrich AG (preference shares, Xetra JUN3.DE) - deep dive on management and the setup
+# Jungheinrich AG (JUN3.DE, Xetra preference shares) - a deep dive on management and the setup
 
-As of 10 November 2026. No earnings-call transcript was available from FMP for this listing, and none could be found on the web for the nine-month statement published today. This dossier therefore reasons from the company's dated releases (first quarter, 23 July 2026 forecast cut, half-year report of 11 August 2026, nine-month statement of 10 November 2026, as reported in the press), the FMP quarterly statements and our screener figures. No management quotes are given because none could be sourced; where we derive a figure, we say so.
+Debate date: 25 November 2026. Continuing coverage; this committee last debated the name in full on 10 November 2026.
+
+Source note: no earnings-call transcript was bundled, FMP carries no transcript or news items for this listing, and this run's web-search budget was exhausted before any new search could be made. This dossier therefore rests on (a) the financial trajectory in our screener, (b) the dated facts this committee verified on 10 November 2026 (the nine-month statement and the reset 2030 targets), (c) the company's own investor-relations calendar, read on 25 November 2026, and (d) FMP price data for Jungheinrich and KION through 25 November 2026. No management quotes are given because none could be sourced this run; none are invented.
 
 ## 1. NARRATIVE ARC
 
-The story has moved from growth ambition to damage control and back to a cautious "trough, then recovery" message.
-
-- Early 2026: the company opened the year with a forecast it had to cut four months later. The first quarter was weak: operating profit (EBIT, earnings before interest and taxes) fell to 56.5 million euros from 104.5 million a year earlier, hit by a strike at the Lueneburg plant and price competition.
-- 23 July 2026: an ad-hoc notice (a mandatory market announcement) revised the full-year forecast for the Industrial Trucks and Services segment and the group to EBIT of 340 to 400 million euros (a 6.2% to 7.0% margin, including about 40 million euros of one-off costs).
-- 11 August 2026: the half-year report showed orders up about 8%, revenue flat at 2,669 million euros, and a group margin near 6.2%.
-- 10 November 2026: the nine-month statement held the 2026 forecast, showed orders up 6.0% to 4,323 million euros, revenue up 1.5% to 4,068 million euros, and reported EBIT of 241.8 million euros (5.9% margin, against 4.0% a year earlier when one-offs were far larger). Adjusted for 36.5 million euros of one-offs, EBIT was 278.3 million euros, a 6.8% margin, down from 8.1% a year earlier. At the same time the company reset its long-term plan: the 2030 targets are now 7 to 8 billion euros of revenue and an 8% to 9% EBIT margin, down from roughly 10 billion euros and about 10% per a German trade report.
-
-The quiet change is the long-term ambition. A 10% margin business has become an 8-9% margin business by the end of the decade, which matters more for the upside than for the downside.
+Over 2021-2024 the story was growth plus automation: revenue rose from 4.24 billion euros (2021) to 5.55 billion (2023), net income held near 270-300 million, and management talked up a 2030 ambition of roughly 10 billion euros of revenue at about a 10% operating margin. In 2025 the story contracted: net income fell to 104 million (earnings per share 1.02 against 2.83 a year earlier) on one-off charges, including the Russia disposal. In 2026 the narrative became defensive. The March 2026 forecast was cut on 23 July 2026 to an operating profit of 340-400 million euros; on 10 November 2026 the forecast was confirmed, but the 2030 targets were reset to 7-8 billion euros of revenue and an 8-9% operating margin. The thread that survived every reset is automation (warehouse systems and autonomous trucks), where nine-month 2026 orders rose about 20% to 878 million euros. The thread that was quietly narrowed is the core truck business, where revenue fell 1.8% over nine months under Chinese price competition and high rates.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 
-| Claim / implied claim | What the numbers show | Read |
+| Claim (dated) | What the numbers show | Read |
 |---|---|---|
-| 2026 forecast (EBIT 340-400m) is achievable | Nine-month reported EBIT 241.8m; Q4 must deliver about 98-158m. Q4 2025 delivered 131.6m reported (FMP). | Plausible at the low-to-mid end. |
-| Margins recover from the trough | Adjusted nine-month margin 6.8% vs 8.1% a year earlier. Reported third quarter derived at about 76m on about 1.40bn (about 5.4%), using FMP's 165.8m half-year EBIT; one press report gives about 97m for the quarter, which may be an adjusted figure - we could not reconcile the two. | No clear recovery yet; flat at best. |
-| Orders signal demand turning | Orders +6.0% for nine months, but the third quarter alone only +2.6% to just under 1.4bn, slightly below expectations. Automation orders +19.9% to 878m; core trucks +3.5%. | Real but slowing; growth comes from the smaller automation arm. |
-| Cash generation (free cash flow above 50m for the year) | Nine-month free cash flow minus 106m euros vs plus 151m a year earlier. Q4 must produce roughly 156m+ to hit the guide. | The weakest link. The screener's 6.7 times price-to-free-cash-flow rests on 2025 cash that 2026 is not repeating. |
-| Gross margin stability | Gross margin about 32.6% in the first half (870m on 2,669m); screen shows 32.2% stable; held through the 2021-22 inflation (29.1% to 30.9%). | Corroborated - pricing power on the product is intact. |
+| 2026 forecast of 340-400 million euros operating profit is achievable (confirmed 10 Nov 2026) | Nine-month reported operating profit 241.8 million (5.9% margin); the fourth quarter needs about 98-158 million | Plausible; the low end is reachable on a normal fourth quarter |
+| One-offs are behind us | Nine-month one-offs 36.5 million, against 162.9 million a year earlier | Matches |
+| Free cash flow above 50 million euros in 2026 | Nine-month free cash flow minus 106 million (plus 151 million a year earlier) | Richer than the numbers; needs roughly 156 million or more in the fourth quarter alone |
+| Pricing power holds | Gross margin 32.2% in 2025, stable; it rose from 29.1% (2019) to 30.9% (2022) through the inflation shock | Matches |
+| Mid-cycle margin of 8-9% by 2030 | Adjusted nine-month margin 6.8% against 8.1% a year earlier; return on invested capital about 5.8% | Target is a recovery, not today's run-rate |
+
+The screen's 6.0 times price-to-free-cash-flow multiple and the 55.5 euro discounted-cash-flow value rest on 2025 cash flow that 2026 is not repeating; the trailing-twelve-month free cash flow of 300 million (to 30 June 2026) predates the third-quarter outflow. Trailing earnings per share is about minus 0.01 euros. The balance sheet is close to neutral: cash of 723 million against debt of 701 million at 30 June 2026.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
 
-Declining through July, stabilising since. The 23 July cut was defensive; the November release is cautious-steady (forecast held, long-term targets lowered to something believable). Bernstein's Philippe Lorrain called the lower targets a risk-reduction step that could attract long-term investors (as reported 10 November 2026). We rate the trajectory as still deteriorating on substance (lower long-term margins, negative cash flow) even as the tone has steadied.
+Declining through 2026, stabilising in November. The July 2026 forecast cut was the low point; the 10 November statement was calmer (forecast confirmed, orders up 6.0%), but cutting the 2030 targets on the same day is a defensive move: management chose to lower the bar rather than defend it. Without a transcript we cannot quote the language shift; the shift is visible in the targets themselves.
 
 ## 4. GUIDANCE CREDIBILITY
 
-Medium-low. The March 2026 forecast lasted four months. The screener shows beats in only 2 of the last 5 quarters and earnings per share down 64% in 2025. The revised July forecast has now been confirmed once (10 November). The 2030 reset is a second admission that earlier ambition was too high. Reliability: Low-to-Medium, improving only if Q4 lands inside the range and cash turns positive.
+Medium-to-low. The March 2026 forecast lasted four months before the July cut. Only two of the last six quarters beat expectations (33%). The November confirmation restores some credibility, but the cash guide (above 50 million) is now the specific promise to test, on 24 March 2027 when full-year results are presented at the balance sheet press conference.
 
 ## 5. ANALYST PRESSURE POINTS
 
-Without a transcript we can only infer the questions: (a) why free cash flow swung to minus 106m and whether the full-year cash guide is still realistic; (b) how much of the margin gap is Chinese price competition (structural) versus volume (cyclical); (c) the German financial regulator's review of the 30 June 2025 accounts tied to the Russia disposal, opened 21 July 2026, for which we found no update; (d) the 45%-plus effective tax rate in the first half (59.0m of tax on 132.2m of pre-tax profit, FMP).
+Recurring concerns, from the dated coverage this committee verified earlier: European forklift demand and Chinese price competition (Bank of America's 8 October 2026 underperform call covered both Jungheinrich and KION); free-cash-flow conversion; an effective tax rate near 45% in the first half of 2026; and the German financial regulator's review of the 30 June 2025 accounts, opened 21 July 2026 and still without a published result as far as we could establish.
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-- Red: nine-month free cash flow minus 106m (10 Nov 2026) against a full-year guide above 50m.
+- Red: nine-month free cash flow minus 106 million euros (10 Nov 2026).
 - Red: 2030 margin target cut to 8-9% from about 10% (10 Nov 2026).
-- Red: adjusted margin 6.8% vs 8.1% a year earlier; third-quarter orders slightly below expectations.
-- Red: regulator review of the June 2025 accounts still open (since 21 July 2026, no result found).
-- Red: effective tax rate near 45% in the first half of 2026.
-- Green: 2026 forecast confirmed on 10 November 2026, no second cut.
-- Green: orders up 6% for nine months; automation orders up about 20%.
-- Green: one-off costs fell to 36.5m from 162.9m a year earlier; reported margin up to 5.9% from 4.0%.
-- Green: gross margin steady near 32%; balance sheet roughly neutral (cash 723m vs debt 701m at 30 June 2026 per FMP).
+- Red: open regulator review of the June 2025 accounts (opened 21 Jul 2026), tied to the Russia disposal.
+- Red: tax rate near 45% (first half 2026); return on invested capital about 5.8%, below the cost of capital.
+- Green: 2026 forecast confirmed rather than cut a second time (10 Nov 2026).
+- Green: one-off costs down to 36.5 million from 162.9 million; orders up 6.0%; automation orders up about 20%.
+- Green: gross margin stable near 32%, and it rose through the 2021-22 inflation.
+- Green: no financing pressure (cash about equal to debt at 30 Jun 2026).
 
 ## 7. HIDDEN SIGNALS
 
-The target reset is the main signal: management is now anchoring the market to a lower, more achievable margin path, which removes a source of future disappointment but also caps the long-term upside the bull case used to lean on. Growth is migrating to automation, a more competitive and project-lumpy business. The listed preference shares carry no vote; control sits with the founding families, so no activist or bid can force value out.
+The share price since our last look has moved with the sector and the market, not with company news: from 23.00 euros (10 Nov close) to 20.16 euros (20 Nov) and 20.48 euros (25 Nov), down about 11%, while KION fell from 35.08 to 30.39 euros (down about 13%) over the same days. The steepest day, 20 November 2026, was a market-wide sell-off (the S&P 500 fell 3.7% that day and 8.6% that week; the volatility index touched 40; European bank shares fell 7.3% over the week). FMP lists no Jungheinrich or KION news item in the window. Management attended the BNP Paribas mid-cap conference on 17 November and is due at the Berenberg conference on 30 November 2026; we found no statement from either.
 
-## 8. CAPITAL-ALLOCATION VERDICT
+## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-Trajectory: DETERIORATING on substance (lower long-term margins, cash outflow this year), with a stabilising tone. The single most important thing for the director: whether the fourth quarter turns cash positive enough to meet the above-50m free-cash-flow guide - that decides whether the low price-to-cash-flow screen is real or a 2025 artifact.
+Trajectory: deteriorating, with a tentative floor. Earnings and cash flow have fallen two years running and the long-term targets were cut, but the 2026 forecast held and orders are growing again. The single most important thing to weigh before sizing: the cheapness on the screen is built on 2025 cash flow, and the fourth quarter of 2026 has to deliver about 156 million euros or more of free cash flow to meet the guide. Until that is shown on 24 March 2027, the value case rests on the price paid, not on proven cash.
 
-Moat: a narrow but real moat from scale, a dense direct sales-and-service network and a large leasing and rental fleet that ties customers in (switching costs on service). Width is narrowing: return on invested capital about 5.8% is below the cost of capital, the margin has slid from about 8% to 6-7%, and management has cut its own end-of-decade margin target. That is an eroding moat trend, though from a cyclical trough rather than a collapse. Secular threat: Chinese low-price competition in standard trucks is a material but manageable pressure, not a terminal one - warehouse automation is a growth adjacency the company is winning in. The cheapness is mostly a cyclical fear print, with a real structural element on margins.
+Moat: a narrow scale-and-service moat (the number-two European maker of forklifts and warehouse equipment, with a dense direct service network and a captive leasing arm that ties customers in). Width judged from the numbers: gross margin stable near 32%, but return on invested capital has fallen to about 5.8% and the operating margin from about 8% to 6-7%, so the moat is narrow and eroding at the edges, chiefly through Chinese price competition in standard trucks. Secular threat: manageable. Automation is a growth line for Jungheinrich rather than a substitute for it, and no structural force threatens the terminal value; the pressure is cyclical demand plus competitive price pressure. The cheapness looks like a cyclical fear-print more than a structurally shrinking base, but the eroding returns argue for a margin of safety, not for paying up.
 
 CREDIBILITY_SCORE: 3 | TRAJECTORY: DETERIORATING | MOAT: NARROW | MOAT_TREND: ERODING | SECULAR_THREAT: manageable

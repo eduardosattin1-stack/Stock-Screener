@@ -1,0 +1,18 @@
+{
+  "symbol": "UNF",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "The $257.91 'standalone floor' is not a standalone valuation — it is UniFirst's last close before the March 11, 2026 announcement (EOD 2026-03-10 = $257.91 exactly), and that price was ALREADY inflated by deal speculation: UNF closed $231.26 on 2026-03-04 and jumped +13.6% to $262.76 on 2026-03-05 on ~11x volume (868,834 vs 76,305) when talks leaked. The unaffected price is ~$231-233. A deal-break reversion points to roughly $230-245 (unaffected price adjusted for the July 1 Q3 beat), i.e. downside of roughly -10% to -15% from the current $270.36, not the claimed ~-5%. Risk/reward on the spread is therefore ~1:1, not the stated 4.4:1.",
+    "The 'clean, debt-light' standalone story omits a disclosed material weakness in internal control over financial reporting (UniFirst FY2025 10-K, filed 2025-10-29; reiterated as an open risk factor in Cintas' June 12, 2026 8-K) — remediation is still listed as unresolved, which argues for a lower, not higher, un-deal multiple.",
+    "Confirmed accurate: deal terms $155.00 cash + 0.7720 CTAS per share (Agreement and Plan of Merger dated March 10, 2026, with Bruin Merger Sub I/II); shareholder approval June 11, 2026 (47,458,203 for vs 10,251 against, >99% of votes cast); FTC Second Request received June 11, 2026 (Cintas 8-K filed June 12, 2026); management still guides to H2 2026 close. Spread is genuinely open as of 2026-07-07: package = 155 + 0.7720 x 178.24 = $292.60 vs UNF $270.36 = +8.2% gross — catalyst live, not fired, not priced-through."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "evidence": [
+    "SEC EDGAR, Cintas Corporation Form 8-K (accession 000095010326008890, event date 2026-06-11, filed 2026-06-12): FTC Second Request received June 11, 2026 under HSR; references Agreement and Plan of Merger dated March 10, 2026 with UniFirst and Bruin Merger Subs; also carries the UniFirst FY2025 10-K material-weakness risk factor (10-K filed 2025-10-29).",
+    "SEC filings (Cintas S-4 / 424B3 accession 000114036126020376; UniFirst DEFM14A): merger consideration $155.00 cash + 0.7720 CTAS shares per UNF share; UniFirst special-meeting result June 11, 2026 — 47,458,203 for, 10,251 against, >99% of votes cast (~95% of shares); closing expected second half of calendar 2026 subject to regulatory clearance.",
+    "FMP EOD price history (retrieved 2026-07-07): UNF closed $231.26 on 2026-03-04 (vol 76,305), $262.76 on 2026-03-05 (vol 868,834, +13.6% leak jump), $257.91 on 2026-03-10 (last pre-announcement close — identical to the board's 'downside floor'), proving the floor is the rumor-inflated pre-deal close, not an unaffected standalone value (~$231).",
+    "FMP live quotes 2026-07-07: UNF $270.36, CTAS $178.24 -> contractual package $292.60, gross spread +8.2%; UNF trades below terms (no trading-through), spread open and consistent with a live Second-Request-gated arb."
+  ]
+}

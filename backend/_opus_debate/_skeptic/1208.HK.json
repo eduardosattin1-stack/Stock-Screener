@@ -1,0 +1,21 @@
+{
+  "symbol": "1208.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Price is stale. 1208.HK closed at HK$6.25 on 2026-11-16 (-4.9% on the day, a 52-week low; 50-day average HK$8.09). The risk/reward line still uses HK$6.98-7.01. The pipeline should recompute the ratios from the live price. The bear level HK$5.30 is now only about 15% below the price, and the base HK$8.70 is about 39% above it.",
+    "By-product prices have fallen further than the bear text says. Silver is US$46.8/oz on 2026-11-16 (the bear cites US$63 in Q3) and gold is US$3,845/oz (bear: US$4,258). By-product credits at Khoemacau, Dugald River, Rosebery and Las Bambas are eroding faster than written. Rough size: about US$0.3B of attributable value at 4-5x EBITDA, or about HK$0.2/share. That is footnote-level against the bear deck, which is driven by copper.",
+    "Copper is US$6.00/lb (about US$13,225/t) on 2026-11-16, down about 8% from its 50-day average of US$6.52 but still about 26% above the bear deck's US$10,500/t. The HK$5.30 bear level is still a valid adverse case, and the tape has not breached it.",
+    "Method caveat (minor, not quantifiable from consolidated data): the SOP subtracts CONSOLIDATED net debt (US$0.74B = US$3.868B debt - US$3.131B cash at 2026-06-30) from ATTRIBUTABLE EV. If a large share of the US$3.13B cash sits inside 62.5%-owned Las Bambas or 55%-owned Khoemacau, the attributable net debt is somewhat higher. The direction is negative for the per-share levels, but the size cannot be verified without the interim note on the debt and cash split by asset."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet (MMG interim, period ended 2026-06-30): total debt US$3.868B, cash US$3.131B, net debt US$0.737B, short-term debt US$2.562B, minority interest US$3.720B of total equity US$9.450B. Issued capital went from US$4.384B (2025-12-31) to US$5.181B, about US$0.8B of new shares. This verifies the bear's net debt, minority, short-term debt and dilution figures.",
+    "FMP quote 2026-11-16: 1208.HK at HK$6.25, market cap HK$80.29B, which implies about 12.85B shares. That matches the bear SOP's implied count (US$9.3B / US$0.72 = about 12.9B).",
+    "FMP commodity quotes 2026-11-16: copper US$5.999/lb, silver US$46.845/oz, gold US$3,844.9/oz.",
+    "MMG Q3 2025 production report (mmg.com investors page): Las Bambas produced 102,875t of copper in the quarter. That is consistent with the bear's Q3 2026 figure of 100,289t being about -3% year on year. The Q3 2026 report itself could not be retrieved, and SMM (2026) reported Las Bambas moly at 1,098t, +61% y/y."
+  ]
+}

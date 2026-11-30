@@ -1,0 +1,598 @@
+[
+ {
+  "symbol": "CDLR",
+  "name": "Cadeler A/S",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "mcap": 511539454,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -533174906,
+   "ttm_ocf": 214417901,
+   "ttm_capex": -747592809,
+   "ttm_ebitda": 389149601,
+   "ttm_revenue": 828841189,
+   "rev_yoy": 0.5385,
+   "cash_sti": 141930040,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 44431242.0,
+   "runway_months": 3.2,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2042778.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CERS",
+  "name": "Cerus Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 411986160,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 494000,
+   "ttm_ocf": 3497000,
+   "ttm_capex": -3003000,
+   "ttm_ebitda": -5158000,
+   "ttm_revenue": 226567000,
+   "rev_yoy": 0.1374,
+   "cash_sti": 57109000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 5925404.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CEVA",
+  "name": "CEVA, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 657268393,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 5656000,
+   "ttm_ocf": 11176000,
+   "ttm_capex": -5520000,
+   "ttm_ebitda": -1718000,
+   "ttm_revenue": 116411000,
+   "rev_yoy": 0.0826,
+   "cash_sti": 220680000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 12143900.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CGNT",
+  "name": "Cognyte Software Ltd.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 581161724,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 34381750,
+   "ttm_ocf": 43103007,
+   "ttm_capex": -8721256,
+   "ttm_ebitda": 25032000,
+   "ttm_revenue": 421711000,
+   "rev_yoy": 0.1199,
+   "cash_sti": 102171000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2374167.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CHKP",
+  "name": "Check Point Software Technologies Ltd.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 16268773340,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 1119490810,
+   "ttm_ocf": 1151049929,
+   "ttm_capex": -31559119,
+   "ttm_ebitda": 926500000,
+   "ttm_revenue": 2756700000,
+   "rev_yoy": 0.027,
+   "cash_sti": 2153900000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 293433852.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 0.8695232580582899
+  }
+ },
+ {
+  "symbol": "CLMT",
+  "name": "Calumet Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 2496538616,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 265100000,
+   "ttm_ocf": 341100000,
+   "ttm_capex": -76000000,
+   "ttm_ebitda": -39000000,
+   "ttm_revenue": 5196299999,
+   "rev_yoy": 0.2837,
+   "cash_sti": 225200000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 36627381.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CLPT",
+  "name": "ClearPoint Neuro, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 236239955,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -33219000,
+   "ttm_ocf": -32174000,
+   "ttm_capex": -1045000,
+   "ttm_ebitda": -26857000,
+   "ttm_revenue": 45493000,
+   "rev_yoy": 0.3251,
+   "cash_sti": 46184000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2768250.0,
+   "runway_months": 16.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 4433630.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CMCO",
+  "name": "Columbus McKinnon Corporation",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 526174272,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -153194000,
+   "ttm_ocf": -125394000,
+   "ttm_capex": -27800000,
+   "ttm_ebitda": 16623000,
+   "ttm_revenue": 1767230000,
+   "rev_yoy": 0.807,
+   "cash_sti": 110900000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 12766167.0,
+   "runway_months": 8.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 5300875.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CMRC",
+  "name": "Commerce.com, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 285899662,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 17700000,
+   "ttm_ocf": 33810000,
+   "ttm_capex": -16110000,
+   "ttm_ebitda": 12869000,
+   "ttm_revenue": 345115000,
+   "rev_yoy": 0.0155,
+   "cash_sti": 161638000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 3198736.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CNMD",
+  "name": "CONMED Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 1418340142,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 132692000,
+   "ttm_ocf": 146313000,
+   "ttm_capex": -13621000,
+   "ttm_ebitda": 211365000,
+   "ttm_revenue": 1369565000,
+   "rev_yoy": 0.0168,
+   "cash_sti": 47972000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 19656478.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.868581467463715
+  }
+ },
+ {
+  "symbol": "COHR",
+  "name": "Coherent, Inc.",
+  "sector": "Technology",
+  "industry": "Hardware, Equipment & Parts",
+  "mcap": 38651169205,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation",
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -1833632000,
+   "ttm_ocf": -59122000,
+   "ttm_capex": -1774510000,
+   "ttm_ebitda": 1714096000,
+   "ttm_revenue": 7907094000,
+   "rev_yoy": 0.3084,
+   "cash_sti": 1752929000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 152802667.0,
+   "runway_months": 11.5,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 1364051484.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "COHU",
+  "name": "Cohu, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 1791666143,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 55854000,
+   "ttm_ocf": 66190000,
+   "ttm_capex": -10336000,
+   "ttm_ebitda": 41845000,
+   "ttm_revenue": 569307000,
+   "rev_yoy": 0.34,
+   "cash_sti": 507948000,
+   "balance_date": "2026-09-26",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 38570047.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 166.62517482517484
+  }
+ },
+ {
+  "symbol": "CORZ",
+  "name": "Core Scientific, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 3541375838,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -1320474000,
+   "ttm_ocf": 449311000,
+   "ttm_capex": -1769785000,
+   "ttm_ebitda": -90318000,
+   "ttm_revenue": 592074000,
+   "rev_yoy": 0.7717,
+   "cash_sti": 803941000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 110039500.0,
+   "runway_months": 7.3,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 183601369.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CRML",
+  "name": "Critical Metals Corp.",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 473319907,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -42621322,
+   "ttm_ocf": -29670388,
+   "ttm_capex": -12950936,
+   "ttm_ebitda": -80060150,
+   "ttm_revenue": 1888146,
+   "rev_yoy": 2.3679,
+   "cash_sti": 102476578,
+   "balance_date": "2026-06-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 3551777.0,
+   "runway_months": 28.9,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 23174098.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CRNC",
+  "name": "Cerence Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 290378250,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 78639000,
+   "ttm_ocf": 84713000,
+   "ttm_capex": -6074000,
+   "ttm_ebitda": 39319000,
+   "ttm_revenue": 309494000,
+   "rev_yoy": 0.2584,
+   "cash_sti": 127607000,
+   "balance_date": "2026-06-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4168699.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CRWV",
+  "name": "CoreWeave, Inc. Class A Common Stock",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 23693734809,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -20421000000,
+   "ttm_ocf": 7197000000,
+   "ttm_capex": -27618000000,
+   "ttm_ebitda": 3457330000,
+   "ttm_revenue": 9885904000,
+   "rev_yoy": 1.2958,
+   "cash_sti": 5589000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1701750000.0,
+   "runway_months": 3.3,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2598074884.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 10.509924003755648
+  }
+ },
+ {
+  "symbol": "CTKB",
+  "name": "Cytek Biosciences, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 861866343,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -13483000,
+   "ttm_ocf": -6591000,
+   "ttm_capex": -6892000,
+   "ttm_ebitda": -29586000,
+   "ttm_revenue": 207645000,
+   "rev_yoy": 0.055,
+   "cash_sti": 255899000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1123583.0,
+   "runway_months": 227.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 13042678.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CWEN",
+  "name": "Clearway Energy, Inc.",
+  "sector": "Utilities",
+  "industry": "Renewable Utilities",
+  "mcap": 6024816994,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": 603000000,
+   "ttm_ocf": 1116000000,
+   "ttm_capex": -513000000,
+   "ttm_ebitda": 1191000000,
+   "ttm_revenue": 1667000000,
+   "rev_yoy": 0.2124,
+   "cash_sti": 333000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 59968478.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 8.518157661647475
+  }
+ },
+ {
+  "symbol": "CXT",
+  "name": "Crane NXT, Co.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 3005041874,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 211400000,
+   "ttm_ocf": 276300000,
+   "ttm_capex": -64900000,
+   "ttm_ebitda": 336100000,
+   "ttm_revenue": 1854900000,
+   "rev_yoy": 0.1748,
+   "cash_sti": 251100000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 31613416.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.321392712826892
+  }
+ },
+ {
+  "symbol": "DDD",
+  "name": "3D Systems Corporation",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 229565760,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -51733000,
+   "ttm_ocf": -39411000,
+   "ttm_capex": -12322000,
+   "ttm_ebitda": -39312000,
+   "ttm_revenue": 395696000,
+   "rev_yoy": 0.0103,
+   "cash_sti": 118404000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 4311083.0,
+   "runway_months": 27.5,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 3976575.0,
+   "royalty_hint": false
+  }
+ }
+]

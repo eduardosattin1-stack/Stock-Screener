@@ -1,0 +1,14 @@
+{
+  "symbol": "GCT",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No thesis-breaking fact found. The bear caution survives primary-source verification: after a ~35-38% one-month run to $43.74 (15.7% below the $51.86 52-week high, well above the $38.02 200-day), the deep-value gap has closed and risk/reward to base FV ~$50 is poor. The load-bearing numbers all verify against the Q1 2026 10-Q (filed 2026-05-07): rev $359.5M (+32.2%), EPS $1.04 (+53%), ex-lease net cash $256.5M (cash+STI $363.2M less $106.7M ST debt, no LT debt), but a net-debtor once the $368M capitalized leases are subtracted. Growth is real and cyclically/competitively uncertain into a two-sided Aug 6 print - the bear's central 'no longer a discount' claim holds.",
+  "corrections": "(1) Gross-margin erosion reversed in the most recent quarter: the bear's '23.9% to 22.9% over 2025' is correct for 2025 (Q2 23.85% -> Q4 22.87%) but Q1 2026 rebounded to 23.9% ($85.85M/$359.49M); only the service-margin compression point stands, not blended GM. (2) '$417M total liquidity' is the stale Q4-2025 figure; as of Q1 2026 liquidity is ~$363M. (3) Insider 'voting with their feet' is backward-looking - open-market selling was concentrated in Q1 2026 (72 sales) and 2025; the CURRENT quarter (Q2 2026) flipped to net acquisition (acquired/disposed ratio 3.25, 158,720 vs 124,621 shares) with zero open-market sales, though still zero open-market buys, so the founder-controlled float overhang is intact.",
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "evidence": [
+    "GCT Q1 2026 10-Q (filed 2026-05-07): revenue $359.49M vs $271.91M PY (+32.2%), diluted EPS $1.04 vs $0.68 (+53%), gross profit $85.85M (GM 23.9%), cash+STI $363.2M, short-term debt $106.7M, capital leases $368.2M, no long-term debt",
+    "FMP quote 2026-08-02: price $43.74, 52w high $51.86 (-15.7%), 200-day avg $38.02, 50-day $35.46; GuruFocus 2026-07-31 'GF Value Says Overvalued' after +38% one-month run",
+    "FMP insider-trade statistics: Q2 2026 acquired/disposed ratio 3.25 (158,720 acquired vs 124,621 disposed, 0 open-market sales) vs Q1 2026 ratio 0.08 (72 open-market sales); 0 open-market purchases in every recent quarter",
+    "GlobeNewswire 2026-07-30: Q2 2026 results scheduled Aug 6, 2026 (routine two-sided print); PRNewswire 2026-07-03 plaintiff-firm fiduciary-duty solicitation (unsubstantiated boilerplate)"
+  ]
+}

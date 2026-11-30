@@ -1,0 +1,20 @@
+{
+ "symbol": "ENS",
+ "physical_anchor": "Makes industrial lead-acid and lithium batteries for datacenter UPS, telecom and forklift and AMR motive power",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Backup power and energy storage hardware; sells to datacenters and material-handling fleets",
+ "true_competitors": [
+  "EOSE",
+  "FLUX",
+  "ABBN.SW",
+  "SU.PA",
+  "VRT",
+  "GS",
+  "6674.T"
+ ],
+ "chain_fit_confidence": "medium"
+}

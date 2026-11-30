@@ -1,0 +1,28 @@
+{
+  "symbol": "MCY",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Investment income run-rate is understated in the adverse case: Q3 2026 pre-tax investment income was $93.3M (about $373M annualized on $7.23B invested), not about $325M. With a 98% combined ratio on about $6.2B of earned premium (+$124M), +$373M investment income, -$40M interest (Q3 interest expense $10.2M), at about 20% tax that is about $366M, or $6.60 per share. At 9.5x that is about $63; cross-checked against 1.1x a stressed book of about $50 (about $55), the midpoint is about $61, not $58.",
+    "Debt fell to $569M at 2026-09-30 from $944M at 2026-06-30 (10-Q balance sheet). Leverage is lower than a mid-year anchor would imply, and there is no preferred stack.",
+    "Load-bearing figures VERIFY against the 2026-11-03 Q3 release: combined ratio 90.2% vs 87.0%, operating EPS $3.49 (9M $10.52), net loss -$0.25 driven by a $207M after-tax realized investment loss, cat losses $23M. Book value $2,804.8M / 55.389M shares = $50.64 per share. The underlying margin turn the bear thesis describes is real, but it is a cyclical normalization, not a broken thesis.",
+    "NOT independently verified: the status of the Eaton subrogation recoverable (about $562M per the dossier's reading of the 2026-06-30 10-Q). The web-search budget was exhausted, so no Mercury-specific settlement could be confirmed. The recoverable is booked but not yet collected, so a settlement below about 55% would hit book value directly, which is a live downside risk to the $50.64 book anchor."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 58.0,
+      "to": 61.0,
+      "basis": "Q3 2026 release (2026-11-03): pre-tax investment income $93.3M/qtr, about $373M/yr vs about $325M assumed; (124+373-40)*0.80/55.389M sh = $6.60 EPS x9.5 = ~$63, blended with 1.1x stressed $50 book (~$55) = ~$61"
+    }
+  ],
+  "evidence": [
+    "2026-11-03 Mercury General Q3 2026 results release (PRNewswire / company IR): combined ratio 90.2% vs 87.0%, operating EPS $3.49 vs $3.86, 9M operating EPS $10.52, net loss -$0.25 per share, after-tax realized investment loss $206.9M, net premiums earned +9.6% to $1,545.4M",
+    "2026-11-03 Form 10-Q (period 2026-09-30, via FMP statements): total equity $2,804.8M, 55.389M shares (BVPS $50.64), long-term debt $569.0M (vs $943.8M at 2026-06-30), cash plus investments $8.53B, Q3 interest expense $10.2M",
+    "2026-08-04 Form 10-Q (period 2026-06-30, via FMP statements): equity $2,836.0M, debt $962.1M; Q2 2026 net income $263.5M (EPS $4.76)",
+    "FMP quote 2026-11-16: price $85.73, 52-week range $81.65-$113.06, 50-day average $99.23 (the post-results sell-off is confirmed)"
+  ]
+}

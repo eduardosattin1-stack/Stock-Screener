@@ -1,0 +1,19 @@
+{
+  "symbol": "1919.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "There is no value edge at HK$17.29: the record's own base fair value is HK$17.5 (about 1% upside) against an adverse case of HK$11.5 (about -33%), and that base sits on 2026 profit inflated by a dated, reversible shock (Hormuz closure from 2026-02-28 plus Red Sea avoidance). Q3 2026 revenue +29% on volume +4.5% shows the rebound is price, not franchise; Xeneta forecasts 2027 spot rates about 30% below Q3 2026 with fleet growth of 6.8% against demand of 2.5-4%. Liner shipping has no durable moat (ROE swings ~4% to 40%+ with rates). Price is 74% up the 52-week range (HK$12.87-18.32) and 9% above the 200-day average (HK$15.46): the market already pays for the windfall. The balance sheet verifies, so this is a thesis kill, not a numbers kill: cheapness on trailing earnings is the war, not edge.",
+  "corrections": [
+    "Load-bearing balance-sheet figures VERIFY against FMP's 2026-06-30 statement: cash and short-term investments RMB141.6B, total debt RMB71.6B incl. RMB30.6B leases, net cash RMB69.9B, parent equity RMB233.7B on 15.265B shares = RMB15.31 book per share, minorities RMB51.5B. The bear arithmetic (YE-2026 book ~RMB16 x 0.6 + ~RMB0.2 = RMB9.8 / 0.8492 = HK$11.5) holds.",
+    "Q3 2026 figures (attributable RMB17.23B, revenue +29%, 7.21M TEU) come from trade press (gCaptain 2026-10-29), not a primary filing read in this pass. FMP carries no Q3 2026 row, and its 'Q2 2026' row is actually H1 (net income RMB13.21B). This pass did not verify them, but no correction is made because they do not move any level."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet 1919.HK at 2026-06-30 (CNY): cash+STI 141,606,741,000; totalDebt 71,553,425,000; netDebt -69,862,751,000; totalStockholdersEquity 233,719,399,000; minorityInterest 51,539,923,000; commonStock 15,265,327,000",
+    "FMP income statement 1919.HK, H1 2026 row (dated 2026-06-30): net income RMB13.21B, EPS RMB0.87; Q4 2025 net income RMB3.80B (pre-shock run rate)",
+    "FMP quote 1919.HK 2026-11-16: HK$17.29, year range 12.87-18.32, 50d 16.91, 200d 15.46",
+    "Company Q3 2026 results as reported by gCaptain 2026-10-29 (attributable RMB17.23B, +81% y/y); Xeneta 2027 rate outlook via FreightWaves 2026-11-09 (dossier-cited; WebSearch budget exhausted, not re-fetched)"
+  ]
+}

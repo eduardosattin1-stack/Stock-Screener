@@ -1,0 +1,601 @@
+[
+ {
+  "symbol": "KE",
+  "name": "Kimball Electronics, Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 434255110,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -5214000,
+   "ttm_ocf": 44878000,
+   "ttm_capex": -50092000,
+   "ttm_ebitda": 90044000,
+   "ttm_revenue": 1456578000,
+   "rev_yoy": -0.0145,
+   "cash_sti": 72763000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 434500.0,
+   "runway_months": 167.5,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 5026225.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "KIDS",
+  "name": "OrthoPediatrics Corp.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 866345594,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 3180000,
+   "ttm_ocf": 12495000,
+   "ttm_capex": -9315000,
+   "ttm_ebitda": 2433000,
+   "ttm_revenue": 264136000,
+   "rev_yoy": 0.1615,
+   "cash_sti": 44229000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4171423.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "KMTS",
+  "name": "Kestra Medical Technologies, Ltd.",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 1595660461,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -122785000,
+   "ttm_ocf": -87724000,
+   "ttm_capex": -35061000,
+   "ttm_ebitda": -130749000,
+   "ttm_revenue": 106726000,
+   "rev_yoy": 0.6072,
+   "cash_sti": 198911000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 10232083.0,
+   "runway_months": 19.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 18776281.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "KOP",
+  "name": "Koppers Holdings Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 565396103,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 120500000,
+   "ttm_ocf": 172000000,
+   "ttm_capex": -51500000,
+   "ttm_ebitda": 18900000,
+   "ttm_revenue": 1907200000,
+   "rev_yoy": -0.0085,
+   "cash_sti": 42800000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 5500278.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 31.573940737661758
+  }
+ },
+ {
+  "symbol": "KOPN",
+  "name": "Kopin Corp.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 479894484,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -17172887,
+   "ttm_ocf": -10589569,
+   "ttm_capex": -6583318,
+   "ttm_ebitda": -895065,
+   "ttm_revenue": 49843607,
+   "rev_yoy": 0.093,
+   "cash_sti": 25845738,
+   "balance_date": "2026-09-26",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1431074.0,
+   "runway_months": 18.1,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 10146585.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "KRNT",
+  "name": "Kornit Digital Ltd.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 644068869,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 342878,
+   "ttm_ocf": 25670948,
+   "ttm_capex": -25328068,
+   "ttm_ebitda": -14542000,
+   "ttm_revenue": 221055000,
+   "rev_yoy": 0.0524,
+   "cash_sti": 376079000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 6285652.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "KRO",
+  "name": "Kronos Worldwide, Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 868986246,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 124800000,
+   "ttm_ocf": 148500000,
+   "ttm_capex": -23699999,
+   "ttm_ebitda": 98800000,
+   "ttm_revenue": 2027300000,
+   "rev_yoy": 0.0875,
+   "cash_sti": 32100000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4081251.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "KVYO",
+  "name": "Klaviyo, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 6537979587,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 229475000,
+   "ttm_ocf": 273967000,
+   "ttm_capex": -44492000,
+   "ttm_ebitda": 45194000,
+   "ttm_revenue": 1465983000,
+   "rev_yoy": 0.2704,
+   "cash_sti": 705439000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 141303568.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 39.23034825870647
+  }
+ },
+ {
+  "symbol": "LAC",
+  "name": "Lithium Americas Corp.",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 290262219,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -1320407814,
+   "ttm_ocf": -35835345,
+   "ttm_capex": -1284572469,
+   "ttm_ebitda": 137176259,
+   "ttm_revenue": 0,
+   "rev_yoy": null,
+   "cash_sti": 961604000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 110033984.0,
+   "runway_months": 8.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 12692016.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "LAR",
+  "name": "Lithium Argentina AG",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 536934000,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -25172515,
+   "ttm_ocf": -25169513,
+   "ttm_capex": -3000,
+   "ttm_ebitda": 33710381,
+   "ttm_revenue": 0,
+   "rev_yoy": null,
+   "cash_sti": 312332000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2097709.0,
+   "runway_months": 148.9,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 9667735.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "LAW",
+  "name": "CS Disco, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 398726767,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -19750000,
+   "ttm_ocf": -15039000,
+   "ttm_capex": -4711000,
+   "ttm_ebitda": -26170000,
+   "ttm_revenue": 171539000,
+   "rev_yoy": 0.1235,
+   "cash_sti": 96781000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1645833.0,
+   "runway_months": 58.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 2876227.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "LEU",
+  "name": "Centrus Energy Corp.",
+  "sector": "Energy",
+  "industry": "Uranium",
+  "mcap": 1672328768,
+  "lane": "b",
+  "chains_hint": [
+   "uranium_fuel_cycle"
+  ],
+  "gates": {
+   "ttm_fcf": -295500000,
+   "ttm_ocf": -59500000,
+   "ttm_capex": -236000000,
+   "ttm_ebitda": 110100000,
+   "ttm_revenue": 454500000,
+   "rev_yoy": 0.0009,
+   "cash_sti": 2236100000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 24625000.0,
+   "runway_months": 90.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 49586457.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "LGN",
+  "name": "Legence Corp. Class A Common stock",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "mcap": 4670528458,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": 298340000,
+   "ttm_ocf": 371730000,
+   "ttm_capex": -73390000,
+   "ttm_ebitda": 319593000,
+   "ttm_revenue": 4348330000,
+   "rev_yoy": 0.8633,
+   "cash_sti": 340778000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 36915163.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 5.335830369294463
+  }
+ },
+ {
+  "symbol": "LMRI",
+  "name": "Lumexa Imaging Holdings, Inc. Common Stock",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 1413007894,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 54206000,
+   "ttm_ocf": 87647000,
+   "ttm_capex": -33441000,
+   "ttm_ebitda": 108562000,
+   "ttm_revenue": 1056406000,
+   "rev_yoy": 0.0529,
+   "cash_sti": 90011000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4223736.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "LPTH",
+  "name": "LightPath Technologies, Inc.",
+  "sector": "Technology",
+  "industry": "Hardware, Equipment & Parts",
+  "mcap": 372167418,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation",
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -10851730273664,
+   "ttm_ocf": -8326301082346,
+   "ttm_capex": -2525429191318,
+   "ttm_ebitda": -12005998,
+   "ttm_revenue": 77426472,
+   "rev_yoy": 0.7653,
+   "cash_sti": 82934165,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 904310856139.0,
+   "runway_months": 0.0,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 13621584.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "LWLG",
+  "name": "Lightwave Logic, Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 428083113,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -21632137,
+   "ttm_ocf": -18357459,
+   "ttm_capex": -3274678,
+   "ttm_ebitda": -24248626,
+   "ttm_revenue": 258585,
+   "rev_yoy": 1.5703,
+   "cash_sti": 87843906,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1802678.0,
+   "runway_months": 48.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 12630809.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "LYB",
+  "name": "LyondellBasell Industries N.V.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 17983568670,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 2414000000,
+   "ttm_ocf": 3706000000,
+   "ttm_capex": -1292000000,
+   "ttm_ebitda": 3726000000,
+   "ttm_revenue": 31964000000,
+   "rev_yoy": -0.0183,
+   "cash_sti": 3227000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 289064327.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 6.142024377318495
+  }
+ },
+ {
+  "symbol": "LYFT",
+  "name": "Lyft, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 6099245814,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 1162422999,
+   "ttm_ocf": 1265501000,
+   "ttm_capex": -103078000,
+   "ttm_ebitda": 132802000,
+   "ttm_revenue": 6908566000,
+   "rev_yoy": 0.1012,
+   "cash_sti": 1904862000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 120797377.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.278897239234173
+  }
+ },
+ {
+  "symbol": "LYTS",
+  "name": "LSI Industries Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 524744508,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 53084000,
+   "ttm_ocf": 58703000,
+   "ttm_capex": -5619000,
+   "ttm_ebitda": 54371000,
+   "ttm_revenue": 758003000,
+   "rev_yoy": 0.2793,
+   "cash_sti": 12805000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4317531.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "MAIR",
+  "name": "Madison Air Solutions Corporation",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 11539620697,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 264300000,
+   "ttm_ocf": 298600000,
+   "ttm_capex": -34300000,
+   "ttm_ebitda": 632500000,
+   "ttm_revenue": 4152200000,
+   "rev_yoy": null,
+   "cash_sti": 2649600000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 64528869,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 6.192916849978003
+  }
+ }
+]

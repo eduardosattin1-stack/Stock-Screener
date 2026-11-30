@@ -1,0 +1,20 @@
+{
+  "symbol": "ABF.L",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is confirmed, not refuted, by the primary numbers: returns are FALLING and sit below a ~8-9% cost of capital (ROIC 9.5% FY2024 -> 7.6% FY2025 -> 6.1% FY2026; ROE 13.0% -> 9.3% -> 8.0%), group gross/operating profit fell GBP1,836M -> 1,629M -> 1,391M (margin 9.1% -> 8.4% -> 7.1%) on flat ~GBP19.5B revenue, Primark margin dropped ~11.9% -> 10.2% with management now spending margin on price to restart volumes, and FY2027 was guided lower again on 2026-11-03 (Sugar gas costs + Hovis first-year loss). There is no primary-source evidence of durable pricing power or rising returns; the cheapness (base FV 2,150p vs 2,015p live, ~7% upside) is a priced structural/cyclical decline, not edge.",
+  "corrections": [
+    "Moat-screen flag 'returns rising' is contradicted by FMP key metrics: ROIC 9.46% (FY2024), 7.62% (FY2025), 6.14% (FY2026) - returns are falling, consistent with the erosion verdict.",
+    "Load-bearing balance-sheet inputs verify (net debt incl. leases ~GBP2.84B, FY2026 EPS 1.32, ~699-705M shares); no level on the valuation schedule needs to move - the kill is the moat/returns layer, not the arithmetic.",
+    "Catalyst PENDING_HARD is generous: the Primark demerger is targeted for December 2027, beyond a 12-month horizon; a separation date is not a value release."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement FY2026 (52 wks to Sep 2026): revenue GBP19,582M, gross/operating profit GBP1,391M vs GBP1,629M FY2025 and GBP1,836M FY2024; net income GBP930M; EPS 1.32 (1.42 FY2025, 1.94 FY2024)",
+    "FMP key metrics FY2026: ROIC 6.14% (7.62% FY2025, 9.46% FY2024), ROE 8.0%, net debt/EBITDA 1.16x, EV GBP15.94B",
+    "ABF FY2026 results call 2026-11-03: FY2027 outlook lower on Sugar (higher European gas costs) and a one-off Hovis first-year loss; Primark FY2026 margin 10.2% vs ~11.9% prior year, Continental Europe LFL -4.7%",
+    "FMP quote 2026-11-10: 2,015p (52-wk 1,559p-2,359p), mkt cap GBP14.08B"
+  ]
+}

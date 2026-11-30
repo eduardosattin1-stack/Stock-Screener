@@ -1,0 +1,21 @@
+{
+ "symbol": "PDYN",
+ "physical_anchor": "Palladyne Pilot AI software kit that runs on third-party industrial robot arms and drones; no hardware of its own",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Robot perception and autonomy software layer for cobots and UAS; sub-scale, pre-FCF",
+ "true_competitors": [
+  "SYM",
+  "RR",
+  "CGNX",
+  "TER",
+  "ISRG",
+  "ROK",
+  "Intrinsic",
+  "Covariant"
+ ],
+ "chain_fit_confidence": "medium"
+}

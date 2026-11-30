@@ -1,0 +1,20 @@
+{
+  "symbol": "NORION.ST",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat screen not overturned: there is no primary-source proof of durable pricing power or structurally rising returns. Nine-month 2026 net profit was SEK 931m vs SEK 1,121m a year earlier (reported RoE 12.6%, about 14% adjusted), so a single 16.4% Q3 print is the only evidence of 'rising returns'. Credit losses run at a high 1.6% of loans, the regulator imposed a SEK 90m anti-money-laundering fee on 2026-05-28, and the record's own adverse case assumes a 10.5% return on tangible equity below an 11% cost of equity. The record's base value of SEK 66 sits BELOW the live SEK 67.20 price (FMP quote 2026-11-25), so there is no margin of safety to absorb the erosion. The value case rests on one quarter of a high-yield niche lender, not on a durable franchise. Separately, the MFN release feed shows no completion notice for the SEK 6.2bn NPL sale announced 2026-08-03, nearly four months on, and the next buyback depends on it.",
+  "corrections": [
+    "Live price is SEK 67.20 (FMP quote 2026-11-25), not 67.50. This is footnote-level and no valuation level moves.",
+    "Checked and confirmed: common tangible equity is about SEK 52/share. FMP's Q3 balance sheet has common equity lines summing to SEK 9,370m (149 + 9,222 + 5 - 6), after the SEK 793m hybrid line was moved from equity into debt (debt rose from 2,895m to 3,801m). Less SEK 372m of intangibles that gives SEK 8,998m, and divided by 172,789,434 shares (cancellation registered 2026-10-30) about SEK 52.1.",
+    "Checked and confirmed: Q3 2026 net profit SEK 397m, EPS SEK 2.19 (the record says 2.18) and SEK 15m of hybrid deductions, all per FMP's statement of the 2026-10-22 interim report."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP quote NORION.ST 2026-11-25: SEK 67.20; 50-day average 65.81; 52-week range 46.7-73.6",
+    "FMP quarterly income statement (Q3 2026 interim report, published 2026-10-22): net income SEK 397m, EPS 2.19, deductions SEK 15m; Q2 2026 net income SEK 232m; Q1 SEK 301m; Q4 2025 SEK 317m",
+    "FMP quarterly balance sheet 2026-09-30 vs 2026-06-30: total equity SEK 9,370m (hybrid line 793m moved out of equity), intangibles SEK 372m, long-term debt SEK 3,801m (was 2,895m)",
+    "Norion Bank release feed on MFN (mfn.se/all/a/norion-bank, read 2026-11-25): NPL sale announced 2026-08-03 with no completion release; buyback completed 2026-09-17; Q3 report 2026-10-22; share-count reduction 2026-10-30; FI AML fee 2026-05-28"
+  ]
+}

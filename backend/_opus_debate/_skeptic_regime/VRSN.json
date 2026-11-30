@@ -1,0 +1,20 @@
+{
+  "symbol": "VRSN",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "MOAT ALERT rejected as a data artefact: the 'earns below cost of capital / returns falling' screen reads negative invested capital and negative book equity (total equity -$2.28B at 2026-09-30, from buybacks). Asset-based returns are RISING, not falling: operating return on assets 46% (FY2021) -> 51% -> 57% -> 67% -> 82% (FY2025); gross margin stable ~88.8% (Q3 2026 $393.2M / $443.0M); operating margin ~67% (Q3 2026 $296.5M). Pricing power is contractual and was exercised again: .com wholesale price increase effective 2026-11-01 under the Commerce cooperative agreement, with the domain base +6.1% y/y and 2026 revenue guide raised four times to $1.755-1.760B.",
+    "HIDDEN DISQUALIFIER not in the bear case: Hagens Berman filed an antitrust class action against Verisign and ICANN on 2026-09-04 alleging monopoly over-charging on .com fees. Early stage, no damages quantified; it is a direct attack on the price-increase mechanism the thesis leans on and belongs in the bear case alongside the cooperative-agreement regulatory risk. Not priced as a kill.",
+    "NUMBER TRUTH verified, no level moves: Q3 2026 FCF $260.7M vs $303.0M (-14% y/y); TTM FCF $1,023.8M (260.7+212.8+265.2+285.1); net debt $1,309.8M = long-term debt $1,785.9M - cash $206.8M - short-term investments $269.3M (record $1.31B correct; FMP's $1.58B netDebt field excludes the short-term investments); diluted shares 90.4M weighted Q3, ~89.7M period-end after $193M of Q3 buybacks is consistent. Bear $220 (20x ~$1.05B FCF less net debt over 89.7M shares) reproduces."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-10-22 VeriSign Q3 2026 10-Q / earnings release (filed 2026-10-22): revenue $443.0M (+5.7% y/y), operating income $296.5M, gross profit $393.2M, FCF $260.7M (OCF $268.3M - capex $7.6M) vs $303.0M in Q3 2025; long-term debt $1,785.9M, cash $206.8M, short-term investments $269.3M, total equity -$2,284.7M",
+    "FY2021-FY2025 10-K data via FMP key-metrics: operating return on assets 0.46 / 0.51 / 0.57 / 0.67 / 0.82 - rising, not falling; ROIC/ROE readings are negative-equity artefacts",
+    "2026-11-11 VeriSign press release (Business Wire): .web launch approved by ICANN, Sunrise 2026-12-10 to 2027-01-11 - optionality, unquantified, correctly carried at zero in the bear case",
+    "2026-09-04 Hagens Berman press release (Business Wire): antitrust class action filed against Verisign and ICANN over .com fees - open litigation risk to the pricing mechanism"
+  ]
+}

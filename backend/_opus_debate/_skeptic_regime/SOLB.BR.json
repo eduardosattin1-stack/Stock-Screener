@@ -1,0 +1,20 @@
+{
+  "symbol": "SOLB.BR",
+  "verdict": "REFUTED",
+  "kill_fact": "The moat is eroding and the primary numbers show no durable pricing power. Underlying EBITDA has fallen for three straight years (about EUR 1.0bn in 2024, EUR 881m in 2025, EUR 720-740m guided for 2026 after the 2026-10-19 cut). The EBITDA margin went from about 21% in 2025 to 18.1% in Q2 2026 and 16.8% in Q3 2026. Seaborne soda-ash prices were still falling in Q3 2026, and Chinese producers have not closed capacity. Trailing ROIC is about 1.9% (FMP TTM, 2026-11-10), well below a high-single-digit cost of capital. Trailing free cash flow is flattered by capex running at only about 0.50x depreciation, and 9M-2026 free cash flow was only EUR 70m against a dividend of about EUR 257m a year. At EUR 24.28 the record's base fair value of EUR 26.0 is only about 7% above the price, far short of the regime's entry-discount floor, while the bear value of EUR 15.0 is about 38% below it. The stock looks cheap because a commodity producer earning below its cost of capital has been structurally de-rated, not because it is mispriced.",
+  "corrections": [
+    "Price is EUR 24.28 (FMP quote, 2026-11-10), not EUR 24.40 in the record. Immaterial.",
+    "Net debt verifies at EUR 1,843m at 2026-09-30 (total debt EUR 2,209m less EUR 366m cash). This matches the record's EUR 1.84bn. Minority interest is EUR 65m. No valuation level moves.",
+    "FMP's TTM ROIC is about 1.9% (operating ROCE 7.5%) and capex/depreciation is 0.50x. Both strengthen the bear case qualitatively; no level changes."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Solvay Q3 2026 balance sheet at 2026-09-30 (via FMP): total debt EUR 2,209m, cash EUR 366m, net debt EUR 1,843m, minority interest EUR 65m, total equity EUR 1,280m.",
+    "FMP key-metrics TTM and quote (2026-11-10): ROIC 1.9%, EV/EBITDA 6.77x, net debt/EBITDA 2.85x, capex/depreciation 0.50x, price EUR 24.28, 52-week range EUR 22.58-29.16.",
+    "Solvay guidance update of 2026-10-19 and Q3 2026 release of 2026-11-04 (per the forensic dossier): 2026 underlying EBITDA cut to EUR 720-740m, free cash flow cut to EUR 120-150m, Q3 EBITDA EUR 173m (-26.6% organic, 16.8% margin), leverage 2.4x, Jubail still shut.",
+    "Solvay FY2025 call (2026-02-24): management answered 'Not yet' when asked about Chinese soda-ash capacity closures; S&P confirmed the BBB- rating in June 2026 (per the dossier)."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "symbol": "GMAB.CO",
+  "verdict": "CONFIRMED",
+  "kill_fact": "No kill fact found. The bear inputs verify against the Q3 2026 filing (2026-11-05): net debt $3,338M including $206M leases, Q3 interest expense $111M vs $25M interest income, Q3 revenue $1,187M and operating income $441M. The anchor is post-event (post-Merus balance sheet, post-October Phase III readouts), so it is not stale. The strongest open attack is unchanged and already priced into the adverse case rather than a disqualifier: the Darzalex royalty end-date is not quantified in any primary source reviewed, and it is the largest single SoP part. Remaining upside to the 4,340 DKK base is about 23% from 3,529 DKK against about 31% downside to the 2,420 DKK adverse case, after the stock doubled in three months, so the asymmetry is thin. No covenant, litigation or regulatory action surfaced; the only dilution was a routine employee-warrant capital increase of 164,828 shares (2026-11-10, about 0.3%).",
+  "corrections": [
+    "Price has moved from 3,581 DKK (record as_of 2026-11-10) to 3,529 DKK (FMP quote 2026-11-16). This is not a valuation level, so no typed correction is needed.",
+    "Share count: Q3 2026 diluted weighted average is 620.69M ADS, which equals 62.07M ordinary shares. The adverse SoP equity of $22.66B / 62.07M = $365 per share = about 2,446 DKK at 6.70. The record keeps 2,420 DKK as its conservative figure, which is within rounding, so there is no level change."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Genmab Q3 2026 balance sheet (filed 2026-11-05, via FMP): cash $1,860M, total debt $5,198M incl. $206M leases, net debt $3,338M",
+    "Genmab Q3 2026 income statement (filed 2026-11-05, via FMP): revenue $1,187M, operating income $441M, interest expense $111M, interest income $25M, diluted weighted shares 620.69M ADS",
+    "Genmab company announcement 2026-11-10 (GlobeNewswire): capital increase of 164,828 shares from employee warrant exercise",
+    "FMP quote GMAB.CO 2026-11-16: 3,529 DKK, 52-week range 1,512 to 3,947, 50-day average 2,713"
+  ]
+}

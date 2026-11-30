@@ -1,81 +1,69 @@
-# Forensic Dossier — Adobe Inc. (ADBE)
+# Adobe (ADBE): a deep dive on management and the setup
+*Prepared 2026-11-30 from five earnings calls (2025-09-11 through 2026-09-10), the screener financials, the Q3 fiscal 2026 10-Q figures (period ended 2026-08-28) and dated news through 2026-11-30. Live price $234.79 (Nasdaq, US dollars, 2026-11-30).*
 
-*A deep dive on management and the setup, drawn from five consecutive earnings calls (Q2 FY25 through Q2 FY26) cross-referenced against the screener's hard financials.*
+**Bottom line.** Management's numbers keep holding up: seven straight quarterly earnings beats, revenue growing 11-12%, and free cash flow of about $10.6 billion over the trailing twelve months (TTM). What has changed is the shape of growth. Adobe chose in mid-2026 to give its tools away at the entry level to win the next generation of users, and the cost is visible: net new ARR (annual recurring revenue added in a quarter) fell about a third year over year in Q3, gross margin slipped about 1.2 points, and the whole top team turned over in a single year. The story is credible, but it is a company in the middle of a pivot, not a steady compounder on autopilot.
 
-## 1. NARRATIVE ARC
+## 1. Narrative arc
 
-Adobe's story over these five quarters is the story of a high-quality franchise trying to out-run a market that has decided it is a casualty of artificial intelligence (AI — software that can generate images, text, and designs on its own).
+- **Q3 fiscal 2025 (2025-09-11):** a confident "AI is additive" story. AI-influenced ARR "has now surpassed $5 billion", and AI-first ARR had already beaten the full-year target. Digital Media ARR growth was quoted around 11%.
+- **Q4 fiscal 2025 (2025-12-10):** the plan for 2026 is set: "total Adobe ARR growth target of over 10%". The Semrush acquisition (search and AI-search visibility tools for marketers) is announced. Management still talks about pricing power: "a lot of value to pricing opportunity with professionals".
+- **Q1 fiscal 2026 (2026-03-12):** the segments are renamed (Creativity and Productivity; Customer Experience Orchestration). An analyst notes "the net new ARR number was down a touch". AI-first ARR "more than tripled".
+- **Q2 fiscal 2026 (2026-06-11):** the pivot. "We believe now is the time to aggressively acquire the next generation of Adobe loyalists", via free onboarding and paywalls. Semrush closes and is folded into the 10%+ ARR target. The CFO, Dan Durn, leaves.
+- **Q3 fiscal 2026 (2026-09-10):** a succession quarter. Shantanu Narayen hands the chief executive role to Anil Chakravarthy (effective 2026-12-01); an interim CFO presents. The story is now user counts: over 1 billion monthly active users, premium creative users over 100 million and up more than 70%, AI-first ARR over $650 million and up more than 150%.
 
-In mid-2025 (Q2 FY25, June 12), management's message was confident and additive: AI is "an accelerant," not a threat. The frame was "AI-influenced ARR" (annual recurring revenue — the run-rate of subscription revenue) "already contributing billions" and a small but fast-growing "AI book of business... tracking ahead of the $250 million" target. The pitch: Firefly, Acrobat AI Assistant, and GenStudio layer new money on top of an untouched $20 billion core.
+The arc moves from "AI makes our paying base worth more" to "AI lets us reach far more people, and we will monetise them later". The second claim is real but has not yet been proven in revenue.
 
-By Q3 FY25 (September 11) the confidence peaked — "AI represents a tectonic technology shift and... the biggest opportunity for Adobe in decades," AI-influenced ARR "surpassed $5 billion," and management raised targets. Q4 FY25 (December 10) added a strategic acquisition (Semrush) and an FY26 ARR-growth target of "over 10%."
+## 2. Claims versus financials
 
-Then the tone changes. Q1 FY26 (March 12) carried two jarring items in the same breath as good numbers: the CEO announced he would step down, and management flagged that "tremendous MAU growth in our new initiatives... dampens ARR in the short term." The word "dampens" is new.
-
-Q2 FY26 (June 11) is the pivot quarter and the most important call in the set. Management declared that "relative even to the beginning of fiscal 26, AI is accelerating customer behavior at an unprecedented speed and we need to evolve our strategy." The conclusion: go aggressively freemium (free product first, paywall later), "defer previously planned Creative Cloud second half line optimizations" (i.e., shelve planned price increases), and accept that "the strategic shift... lowers our second half ARR growth expectations from individual subscribers." In one year the narrative travelled from "AI is pure upside on an untouched core" to "we must restructure how we monetize the core before someone else does it for us."
-
-## 2. CLAIMS vs FINANCIALS (forensic)
-
-| Management claim | The hard numbers | Verdict |
+| Claim | What the numbers show | Verdict |
 |---|---|---|
-| "Record revenue... double-digit growth" every quarter | Revenue +10.5% year-on-year; 5-yr trajectory 15.8B (2021) -> 23.77B (2025); Q2 FY26 $6.62B, +11% | Matches. The top line is genuinely, durably double-digit. |
-| Best-in-class profitability | Gross margin 88.6%, net margin 30.0%, free-cash-flow margin 41.4%, operating margin >47% (per analyst Q2 FY26) | Matches and then some. These are elite, stable margins. |
-| EPS compounding | EPS 10.02 (2021) -> 16.7 (2025); +35% year-on-year last fiscal year; trailing-twelve-month diluted EPS $17.48; "beat 7/7 quarters" | Matches. Earnings power is rising, helped by buybacks shrinking the share count (book value per share is down ~3%/yr — cash returned, not destroyed). |
-| Free-cash-flow strength | Trailing-twelve-month free cash flow $10.63B; free-cash-flow growth +25.9% year-on-year | Matches. Cash generation is the bedrock of the bull case. |
-| AI is monetizing, not eroding | AI-first ARR tripled year-on-year to ">$500M"; generative-credit consumption +3x quarter-on-quarter; AI-influenced ARR >$5B | Partly verified, partly unfalsifiable. The AI-first dollars are real but small (~2% of revenue). The bigger "AI-influenced" figure is a management-defined attribution number, not an audited line. |
-| FY26 ARR growth "over 10%" / "10.2%" | Confirmed via web: the 10.2% target is **maintained only because it now folds in ~$480M of acquired Semrush ARR**; organically the ARR guide was **cut ~2 points** to fund the freemium pivot | **The story is richer than the trajectory.** The headline ARR number is propped up by an acquisition; the organic engine is decelerating by management's own choice. |
+| Double-digit growth continues | Revenue $19.41B (FY23) -> $21.50B (FY24) -> $23.77B (FY25); Q3 FY26 $6.76B, +12% | Matches |
+| Earnings compound faster than revenue | EPS $11.83 -> $12.36 -> $16.70 (FY25); TTM diluted EPS $17.92; seven beats in seven quarters | Matches (FY25 helped by tax and buybacks) |
+| AI is accretive, not a cost | Q3 FY26 gross margin 88.1% versus about 89.3% for the fiscal year; cost of delivering subscriptions up about 24% year over year in Q3 | Richer than the numbers: AI compute and freemium cost real margin |
+| 10.2% ARR growth target for FY26 | Includes Semrush, bought in 2026; organic growth is lower; Q3 net new ARR down about 36% year over year | Flattered by the acquisition |
+| Capital return | Diluted shares falling from about 427M (FY25) toward about 395M in Q3 FY26; about $9.3B of TTM buybacks; $24.6B authorisation remaining | Matches and is the strongest support |
+| Balance sheet | Net debt about $1.12B including leases (borrowings $6.36B + leases $0.40B - cash and short-term investments $5.64B) against $10.6B TTM free cash flow | Very strong |
 
-The divergence that matters: the income statement (revenue, margins, EPS, cash) is pristine, but the forward-looking subscription metric the market actually rates Adobe on — organic ARR growth — is being deliberately slowed, and the headline is being held up by M&A.
+## 3. Tone and confidence trajectory: stable, turning defensive at the margin
 
-## 3. TONE & CONFIDENCE TRAJECTORY
+Tone stayed upbeat in every call, but the vocabulary shifted. In 2025 the language was about pricing ("seat-based pricing to a value-based pricing", December 2025). By June 2026 it was about reach and funnels ("aggressively acquire", "paywalls"). In September 2026 the interim CFO answered a guidance question with "Nothing changing in the business at all" and blamed a "slight FX headwind" for raising the full-year guide by less than the quarterly beat. That is reasonable but defensive.
 
-**Trajectory: Declining (from offensive to defensive).**
+## 4. Guidance credibility: high
 
-- Q2 FY25: offensive. "I'm more bullish... we've re-architected the business to be this AI-driven growth" (Narayen).
-- Q3 FY25: peak offensive. "biggest opportunity for Adobe in decades"; targets raised.
-- Q4 FY25: still confident but acquisitive — reaching for Semrush to extend the story.
-- Q1 FY26: the hinge. CEO exit announced; "dampens ARR in the short term" enters the script.
-- Q2 FY26: defensive-urgent. "we need to evolve our strategy and execution"; "now is the time to aggressively acquire"; deferring price increases. This is the language of a company reacting to a changing battlefield, not dictating it. Note the new candor on margin trade-offs and the repeated insistence "we do not intend to be short term at all" — a tell that the market is pressing exactly there.
+Revenue and EPS beat consensus in every reported quarter: Q4 FY25 ($5.50 versus $5.40), Q1 FY26 ($6.06 versus $5.87), Q2 FY26 ($5.96 versus $5.82), Q3 FY26 ($6.13 versus $6.08). The full-year targets were raised twice. The pattern is mild sandbagging (guiding low and beating). The ARR target is the one place where the reported figure is helped by an acquisition rather than organic delivery.
 
-## 4. GUIDANCE CREDIBILITY
+## 5. Analyst pressure points
 
-**Reliability: High on delivery, but with a fresh credibility dent on the headline.**
+- **Net new ARR** was flagged in March 2026 and fell sharply in Q3. Management points to Q4 seasonality ("Q4 will be larger than the Q3 number") without giving an organic figure.
+- **Freemium conversion:** analysts asked how price is traded against users (Wells Fargo, September 2026). The answer, "we are constantly calibrating", gave no conversion rates.
+- **Pricing power against AI-native tools** (Canva, Figma, image and video models) is asked about in every call and answered with product lists, not with retention or price data.
+- **New leadership's fiscal 2027 plan:** Citi cut the stock to Sell on 2026-11-04, warning that fiscal 2027 growth estimates may be too high. The new chief executive's first guidance, due 2026-12-09, is the open question.
 
-On the numbers they control, Adobe is a metronome: a 7-for-7 (now effectively 8-for-8) earnings-beat record, raised targets through FY25, and an FY26 EPS guide lifted to $24.35–$24.45. Delivery is not in question.
+## 6. Red flags and green flags
 
-The dent is qualitative. Telling investors the FY26 ARR target is "maintained" at ~10% while quietly funding that number with ~$480M of bought Semrush ARR and cutting the organic guide is technically true but optically generous. It is sandbagging in reverse — dressing a deceleration as continuity. A director should treat the EPS line as trustworthy and the ARR headline as needing the organic-vs-acquired split before it can be relied upon.
+- Red: a complete leadership turnover in 2026 (CFO exit announced June 2026; CEO handover 2026-12-01; interim CFO).
+- Red: net new ARR down about a third in Q3 FY26; gross margin down about 1.2 points.
+- Red: no open-market insider buying; 12 insider sales (125,000 shares), including the outgoing chief executive.
+- Red: the FY26 ARR target relies on Semrush.
+- Green: seven straight beats; free cash flow up 25% in FY25; TTM free cash flow about $10.6B (41% margin).
+- Green: share count shrinking about 7-8% a year; minimal net debt.
+- Green: premium creative users up more than 70%; AI-first ARR over $650M and up more than 150% (Q3 FY26).
+- Green: dated partnerships after the call: Disney multi-year AI alliance (2026-11-09) and expanded Google partnership (2026-11-10, Acrobat inside Google Workspace), plus the CX Enterprise Coworker agent inside ChatGPT, Claude, Gemini and Copilot (2026-11-04). These put Adobe inside the AI platforms rather than beside them.
 
-## 5. ANALYST PRESSURE POINTS
+## 7. Hidden signals
 
-Three questions recur and grow sharper:
+- The renaming of segments in March 2026 and the shift of reporting toward "business professionals and consumers" and monthly users makes year-over-year comparison of the old Digital Media ARR harder.
+- Adobe now talks about "consumption and outcome based pricing" next to subscriptions: an admission that seat counts alone may not be the right meter in an agent world.
+- The incoming chief executive comes from the enterprise marketing side, not the creative side. His first answers stressed "the world goes from this world of SaaS to agentic software", which suggests a willingness to change the model, and with it, the risk of a reset year.
 
-1. **"Is the core actually accelerating, or just the new AI bucket?"** Goldman's Kash Rangan pushed hardest (Q2 FY25): is there evidence the AI push is "tangibly, quantifiably moving the pace of creative adoption" in the core $20B, "or may not be manifest in financial metrics"? Narayen answered with usage anecdotes (generations, exports, MAU), not core-ARR acceleration — a non-answer that, a year later, the freemium pivot effectively concedes.
-2. **"Why isn't margin falling, and should you spend more to grow faster?"** (Wells Fargo's Turrin, Q3 FY25 and Q1 FY26). The Q2 FY26 pivot is the answer arriving late: yes, they will trade near-term ARR for acquisition.
-3. **"How do you monetize the freemium funnel on the back side?"** (Jefferies' Brent Thill, Q1 FY26). Management's answer leans entirely on the historical Acrobat funnel as proof — a real precedent, but an unproven map onto Firefly/Express in an AI-commoditized image-generation market.
+## 8. Capital-allocation verdict
 
-## 6. RED FLAGS / GREEN FLAGS
+**Trajectory: turning (pivoting).** The cash engine is intact and is being returned aggressively, while the growth model is being rebuilt around free users and AI agents under new leadership.
 
-🔴 **CEO and CFO both leaving inside one year.** Narayen (18 years, the architect of the cloud transition) is exiting once a successor is named; CFO Dan Durn is departing "outside the software industry" (Q2 FY26). A leadership vacuum during the most consequential strategy change in a decade is the single biggest governance risk here.
-🔴 **Deliberate organic-ARR deceleration** masked by acquired ARR (Q2 FY26).
-🔴 **Deferred price increases** — pricing power is the heart of a software moat; voluntarily not pulling that lever signals competitive pressure.
-🔴 **Real insider selling.** Open-market activity is 1 buy (10,000 shares) against 5 sells (77,091 shares); the CEO sold ~$18m of stock. Net insiders are leaning out, not in.
+**The single most important thing to weigh:** whether the fiscal 2027 plan that the new chief executive gives on 2026-12-09 holds double-digit organic ARR growth and stable margins. If it does, the stock at about 8.6 times TTM free cash flow is a fear print. If it resets growth to mid-single digits with lower margins, the low multiple is closer to fair.
 
-🟢 **Elite, stable economics** — 89% gross margin, 41% free-cash-flow margin, 27% return on invested capital, ~$10.6B trailing free cash flow.
-🟢 **AI is monetizing on the new products** — generative credits +3x quarter-on-quarter, AI-first ARR tripling, retention rising with AI usage ("direct correlation between increased use of AI and retention," Q3 FY25).
-🟢 **Genuine valuation reset** — ~8.8x price-to-free-cash-flow for a 30%-net-margin compounder is a multiple normally reserved for no-growth businesses.
+**Moat:** switching costs and an intangible brand standard (PDF, Photoshop and Premiere file formats and workflows, enterprise content supply chains). Returns remain very high (return on invested capital 27%, return on equity 40%), but gross margin is slipping under AI compute cost and the entry-level creative tier is being contested by AI-native tools. That reads as a narrow but real moat, stable for now, not a wide and widening one.
 
-## 7. HIDDEN SIGNALS
+**Secular threat:** AI displacement of creative work is material, not terminal. The professional and enterprise base (workflows, compliance, commercially safe models, document standards) is sticky, while the casual and entry tier is genuinely exposed. The cheapness is mostly a fear print on a still-growing cash base, not a structurally shrinking one, but the threat is real enough that the discount should not be treated as free money.
 
-- **The org chart was renamed.** Between Q3 FY25 and Q1 FY26, David Wadhwani's title shifts from "President of Digital Media" to "President of Creativity and Productivity," and Anil Chakravarthy's from "Digital Experience" to "Customer Experience Orchestration." Re-badging segments around AI workflows is the internal version of the external re-positioning.
-- **"Influenced ARR" is doing heavy lifting.** Management leans on the large, self-defined "AI-influenced" number ($5B+) far more than the small, hard "AI-first" number (~$500M). The gap between an attribution metric and a billed metric is where optimism hides.
-- **Capital allocation turned acquisitive at the bottom.** After years of buyback-first discipline, Adobe bought Semrush — a defensive bolt-on for "generative engine optimization" (getting brands found inside AI chatbots), an admission that search-and-discovery itself is moving to AI surfaces Adobe doesn't own.
-
-## 8. CAPITAL-ALLOCATION VERDICT (for the director)
-
-**Trajectory: PIVOTING.** This is not a deteriorating business — the financials forbid that reading — but it is a franchise mid-pivot, voluntarily slowing its headline growth metric to defend its position against AI, while simultaneously losing both its CEO and CFO. The single most important thing to weigh before sizing: **the value case (a 30%-margin, $10B-free-cash-flow compounder at ~9x cash flow) is strong and largely independent of any catalyst, but there is no hard, dated event that forces a re-rating** — the thesis depends on management executing a multi-year freemium-monetization bet through a leadership transition, against a secular AI tide. That is a buy-the-quality-and-wait setup, not a primed pain trade.
-
-**Moat:** intangible-brand plus switching-costs (Photoshop/Acrobat workflow habit, file-format standards, enterprise integration). The returns evidence — 27% return on invested capital, 89% gross margin, 41% free-cash-flow margin — is best-in-class and, by the screener's read, *stable*, not falling. But the qualitative moat tell is flashing: voluntarily deferring price increases and racing to give product away free is the behaviour of a moat under pressure, not a moat widening. I judge the moat **WIDE but with an ERODING trend** — wide today, with the first cracks (pricing restraint, freemium defense) visible at the edges.
-
-**Secular threat:** generative-AI displacement is the live structural risk — LLMs collapsing the marginal cost of "good-enough" creative output, capping Adobe's pricing power and average revenue per user. I rate it **material, not terminal.** Adobe's commercially-safe models, enterprise lock-in, and the fact that AI usage is *raising* retention argue against terminal impairment, but the freemium pivot is direct evidence the threat is real enough to reshape strategy. The cheapness is therefore mostly a fear-print on a wide-moat compounder — but a fear-print with a genuine secular question attached, not a pure mispricing.
-
-CREDIBILITY_SCORE: 4 | TRAJECTORY: PIVOTING | MOAT: WIDE | MOAT_TREND: ERODING | SECULAR_THREAT: material
+CREDIBILITY_SCORE: 4 | TRAJECTORY: PIVOTING | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: material

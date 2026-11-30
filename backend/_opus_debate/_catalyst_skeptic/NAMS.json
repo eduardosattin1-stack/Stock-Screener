@@ -1,0 +1,22 @@
+{
+  "symbol": "NAMS",
+  "verdict": "REFUTED",
+  "kill_fact": "The underwritten catalyst (a US FDA approval decision by 31 Dec 2026) does not exist. No US NDA has been submitted; the company's own Q2-2026 release (5 Aug 2026) gives no US filing timeline and guides only a PREVAIL interim analysis in 4Q2026 with the result expected in 1Q2027, completion end-2027 if not stopped early. The only dated regulatory event in 2026, European Commission approval of Ubeslo/Evlarco, already FIRED on 21 Sep 2026 and its economics are royalty-sized (Menarini holds EU rights; low-double-digit to mid-twenties royalties). The next value-forcing event is quarter-windowed, falls outside the event window, and its modal public outcome is a DSMB 'continue' with no efficacy data; RBC (5 Oct 2026, PT cut $50 to $42) puts interim success at only 35-38%, citing too few MACE-3 events. There is no deal, no contractual payout and no backstop: the floor is ~$5-6/share net cash, ~75% below the price. This is a long-dated single-molecule outcomes binary, not a dated event-driven special situation.",
+  "corrections": [
+    "Strike the 31 Dec 2026 FDA decision date: no US NDA filed; US filing is post-PREVAIL (completion guided end-2027 unless stopped early), so a US decision is a 2028-2029 event on the base path. Replace the catalyst with 'PREVAIL DSMB interim recommendation, 1Q2027 (quarter-windowed, outside window)'.",
+    "catalyst_status: EC approval (21 Sep 2026) already fired; record's SOFT_EXTENDED understates it - the board catalyst is NOT_LIVE.",
+    "target_px 60.0 exceeds the record's own SoP event-win value ($57, range $55-60) and the street is moving down (RBC $50 -> $42 on 2026-10-05). The bull SoP also omits Merck's oral PCSK9 Lipfendra (enlicitide), FDA-approved 17 Jul 2026 with 56-59% placebo-adjusted LDL-C lowering vs obicetrapib's ~33-42%, which pressures the $3-4B peak-sales assumption for the US add-on oral slot.",
+    "Floor/share count: company reports 117,651,697 shares at 30 Jun 2026 (record uses 119.5M, presumably incl. pre-funded warrants); $678.3M cash less ~$64M Q3 burn = ~$614M = ~$5.2-5.8/share hard cash. The $8 floor includes unbacked royalty/pipeline optionality; the board's $14 floor is unsupported.",
+    "Interim probability: RBC's 35-38% interim success estimate is above the record's ~20% early-stop assumption (bull-favourable), but it does not fix the catalyst - the event remains outside window and soft-dated, and the price ($22.47-23.03) is near the 52-week low of $21.02."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "revised_floor_px": null,
+  "evidence": [
+    "2026-08-05 NewAmsterdam Pharma Q2 2026 corporate update (GlobeNewswire / 8-K ex.99.1): cash, equivalents and marketable securities $678.3M at 30 Jun 2026; Q2 net loss $64.1M; 117,651,697 shares outstanding; PREVAIL interim analysis 4Q2026 with result expected 1Q2027; EC decision expected later in 2026; no US NDA timeline. https://www.globenewswire.com/news-release/2026/08/05/3339184/0/en/NewAmsterdam-Pharma-Provides-Corporate-Update-and-Reports-Second-Quarter-Financial-Results.html",
+    "2026-09-21 NewAmsterdam/Menarini press release: European Commission approval of Ubeslo (obicetrapib) and Evlarco (obicetrapib+ezetimibe), first approval worldwide; Menarini holds EU rights, NAMS receives tiered low-double-digit to mid-twenties royalties plus up to EUR833M milestones; no US/FDA timeline. https://www.globenewswire.com/news-release/2026/09/21/3365512/0/en/newamsterdam-pharma-and-menarini-group-receive-european-commission-approval-for-ubeslo-obicetrapib-monotherapy-and-evlarco-obicetrapib-plus-ezetimibe-fixed-dose-combination.html",
+    "2026-07-17 Merck press release: FDA approval of LIPFENDRA (enlicitide), first once-daily oral PCSK9 inhibitor, LDL-C -56% (CORALreef Lipids) and -59% (CORALreef HeFH) vs placebo. https://www.merck.com/news/mercks-lipfendra-enlicitide-is-the-first-and-only-once-daily-oral-pcsk9-inhibitor-approved-by-the-u-s-fda-to-reduce-ldl-c-in-adults-with-hypercholesterolemia/",
+    "2026-10-05 RBC Capital (via Investing.com): PT cut $50 -> $42, Outperform; 35-38% probability of success at PREVAIL interim, risk driven by potentially too few MACE-3 events; stock $23.03, 52-week low $21.02. https://www.investing.com/news/analyst-ratings/rbc-capital-cuts-newamsterdam-pharma-stock-price-target-on-trial-risk-93CH-4932367"
+  ]
+}

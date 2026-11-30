@@ -1,0 +1,21 @@
+{
+  "symbol": "SLM",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Capital is thinner than the bear text says. Common equity Tier 1 (CET1) was 11.2% at Q3 2026 (2026-10-22 call), down from 11.8% at Q2 and 12.4% at Q1. The record cites only the Q2 figure. Total risk-based capital is 12.5%. Management still plans to use most of the remaining buyback authorization (about $111M) before year end, with the stock now about 28% below its 2026 average buyback price.",
+    "2026 buybacks averaged $23.02 a share (18.1M shares, 9% of shares outstanding), and Q3 buybacks averaged $25.06, not $25.69 as the dossier states. Footnote only.",
+    "The bear sum-of-the-parts arithmetic checks out against the Q3 2026 10-Q balance sheet. Total equity is $2,255.5M. Taking out $251.1M of preferred and $57.9M of goodwill leaves tangible common of about $1,946M, which is about $10.49 a share on 185.6M weighted shares. Total debt is $6.43B and cash plus short-term investments is $5.05B. The bear $12 level (1.1x tangible book, 6x a $2.00 EPS) is supported.",
+    "The bear case missed one point. Management attributes all of the $45M charge-off guide raise to the third-party debt-resolution segment and says the rest of the book is in line with or slightly better than plan. It also confirms that the Q4 guide includes the gain on the Sixth Street seed sale and the release of the $1.44B held-for-sale balance. The fragility is that 2026 earnings, and the 2027 path, depend on loan-sale and partner gains plus reserve releases. On rough arithmetic, without those gains the run rate is closer to about $1 a share. The $21 base implies about 2x tangible book, which only holds if loan sales resume above threshold in 2027. Management says it 'currently believe[s]' they will. That is a soft assumption, not a dated fact."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-10-22 SLM Q3 2026 earnings call (FMP transcript): CET1 11.2%, total risk-based capital 12.5%, 30+ day delinquency 4.2% vs 4.0%, provision $214M, net charge-off guide $400-420M all attributed to the debt-resolution segment, planned October whole-loan sale cancelled, 2026 EPS guide $1.95-2.05, YTD buyback 18.1M shares at $23.02, most remaining authorization to be used by year end",
+    "2026-10-22 SLM 10-Q balance sheet as of 2026-09-30 (FMP statements): total equity $2,255.5M, preferred $251.1M, goodwill $57.9M, total debt $6,434.7M, cash and short-term investments $5,053.6M; Q3 net income -$32.3M, EPS -$0.19 on 185.6M weighted shares",
+    "2026-11-16 FMP quote: $16.54, a new 52-week low of $16.39 (high $31.06); 50-day average $21.81",
+    "2026-10-23 to 2026-10-30 press releases (Levi & Korsinsky, SBS, SueWallSt): only shareholder investigation notices, no filed class action and no regulatory action found as of 2026-11-16"
+  ]
+}

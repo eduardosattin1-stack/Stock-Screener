@@ -1,0 +1,20 @@
+{
+  "symbol": "GBX",
+  "verdict": "REFUTED",
+  "kill_fact": "The moat screen flags GBX as earning below its cost of capital, and no primary source shows durable pricing power or rising returns to overturn that. The FQ3-2026 filing (period ended 2026-05-31, filed 2026-07-01) shows net debt of $1.532B, more than the $1.295B market cap. Trailing ROIC is about 1.8% against the 'nearly 11%' peak-year claim. Gross margin was 14.1% in Q3, down from about 19% in FY25. FY26 EPS guidance was cut twice, from $3.75-4.75 to $3.00-3.15, and backlog shrank from 16.6k to 13.8k cars. The only improving economics are in leasing, and debt-funded used-car purchases ($227M in Q3, trailing FCF about -$119M) pay for that growth. Taken together, this is a levered cyclical earning below its cost of capital, not a moat. The record's own risk/reward points the same way: downside to $32 is about 24%, against about 12% upside to the $47 base.",
+  "corrections": [
+    "Price has drifted to $41.86 from the $42.09 anchor (FMP quote, 2026-09-29). This is immaterial.",
+    "Load-bearing balance-sheet inputs verify against the FQ3-2026 10-Q: net debt $1,531.9M, total debt $1,805.6M, cash $273.7M, shareholders' equity $1,573.2M, minority interest $123.1M, goodwill plus intangibles $394.6M. Tangible book is about $1.18B, roughly $38 per share. The record's bear anchors hold, and no numeric level moves.",
+    "The FQ4 order release (3,400 cars, ~$600M, 2026-09-22) is a soft positive. It does not show pricing power or returns above the cost of capital, and FQ4 margins and FY27 guidance are not yet reported."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "GBX 10-Q FQ3 2026 (period 2026-05-31, filed 2026-07-01, via FMP balance-sheet-statement): netDebt $1,531.9M, totalDebt $1,805.6M, totalStockholdersEquity $1,573.2M, minorityInterest $123.1M",
+    "Greenbrier press release 2026-07-01 'Third Quarter Financial Results' (8-K): Q3 EPS $0.60, revenue $577M, FY26 EPS guidance narrowed to $3.00-3.15 (from $3.75-4.75 in Oct-2025)",
+    "Greenbrier press release 2026-08-31: CEO Lorie Tekorius retires effective 2027-01-06; successor Brian Comstock",
+    "Greenbrier press release 2026-09-22: FQ4 orders 3,400 railcars (~$600M) incl. 780 for Saudi Railway Company; FMP quote 2026-09-29 $41.86, mkt cap $1.295B"
+  ]
+}

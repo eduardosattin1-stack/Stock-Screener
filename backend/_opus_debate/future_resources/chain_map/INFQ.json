@@ -1,0 +1,21 @@
+{
+ "symbol": "INFQ",
+ "physical_anchor": "Builds neutral-atom quantum computers, optical atomic clocks and quantum sensors (lasers, vacuum cells)",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Qubit hardware platform plus quantum sensing and clocks, with government and defense contracts",
+ "true_competitors": [
+  "IONQ",
+  "RGTI",
+  "QBTS",
+  "QUBT",
+  "PASQAL",
+  "QUERA",
+  "QNTM",
+  "HON"
+ ],
+ "chain_fit_confidence": "high"
+}

@@ -1,0 +1,16 @@
+{
+  "symbol": "FHB",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source proof of durable pricing power or rising returns: return on equity has fallen from 11.7% (FY2022) to 10.0% (FY2025), roughly at a regional bank's ~10-11% cost of equity. Q3 2026 EPS of $0.52 fell 12% y/y (vs $0.59) and full-year loan growth guidance was cut to 1-2% on 2026-10-23. The one moat asset, the Hawaii two-bank deposit franchise, is being diluted by the all-stock TriCo deal: about 67M new shares (121.7M to about 188.7M), TBV/share diluted about 6% from $14.97, buyback paused. The deal moves the mix toward competitive mainland markets, which is where the Q3 losses came from ($12.5M Seattle office partial charge-off, NCOs 60bp). The NIM recovery (3.19% to 3.30%) is rate-cycle sensitivity, not franchise pricing power. Even the record's own base fair value of $27 is only 15% above the $23.44 price, below the 20% entry-discount bar. The cheapness is priced structural mediocrity, not edge.",
+  "corrections": "Load-bearing numbers verify: price $23.44 and market cap $2.85B (about 121.7M shares) per the FMP quote of 2026-11-25; Q3 2026 EPS $0.52 vs $0.59 a year earlier; TBV/share $14.97 at Q3 2026; TriCo shareholder approvals obtained 2026-10-29. No level corrections. The bear case of $18.5 stands.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP key-metrics FY2021-FY2025 (company 10-K data): ROE 10.0% FY2021, 11.7% FY2022, 9.5% FY2023, 8.8% FY2024, 10.0% FY2025; ROIC fell from 9.5% (FY2022) to negative (FY2025, a bank-metric artifact), so there is no rising-returns trend",
+    "First Hawaiian Q3 2026 earnings release/call 2026-10-23: EPS $0.52 vs $0.59 y/y, loans -$115M q/q, FY loan growth guide cut to 1-2%, $12.5M Seattle office partial charge-off, NCO 60bp, NIM 3.30%",
+    "GlobeNewswire joint release 2026-10-29: First Hawaiian and TriCo shareholder approvals of the all-stock acquisition (2.095 FHB shares per TCBK share)",
+    "FMP quote 2026-11-25: FHB $23.44, market cap $2.852B, 52-week range $23.05-$30.58 (trading at its 52-week low)"
+  ]
+}

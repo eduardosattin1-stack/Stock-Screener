@@ -1,0 +1,19 @@
+{
+ "symbol": "LGN",
+ "physical_anchor": "Designs, installs and services the mechanical, electrical, plumbing and cooling systems inside buildings and data centers",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.02,
+ "value_chain_position": "Grid-adjacent EPC/MEP layer: builds and maintains the electrical, mechanical and cooling infrastructure that lets data centers and buildings draw and manage power",
+ "true_competitors": [
+  "EME",
+  "FIX",
+  "MYRG",
+  "IESC",
+  "LMB",
+  "PWR"
+ ],
+ "chain_fit_confidence": "medium"
+}

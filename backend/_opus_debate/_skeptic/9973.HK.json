@@ -1,0 +1,21 @@
+{
+  "symbol": "9973.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Price has moved: FMP quote 2026-11-30 HK$21.00 (52-week low HK$19.95), down from the record's HK$22.46. This is a price move, not a fair-value change; the stock has kept making new lows, which fits the lock-up overhang point but does not break the thesis.",
+    "FY2024 free cash flow is RMB 39.0B on FMP's FY2024 cash-flow statement (operating cash RMB 46.4B less capital spending RMB 7.4B), not the RMB 41.9B the bear text quotes. FY2025 is RMB 13.1B, against RMB 12.9B quoted. Neither figure is a valuation input.",
+    "The RMB 158.8B trade and bills payable at 2026-09-30 is partly a reclassification. In FMP's Q2 2026 balance sheet, payables were RMB 95.3B and other current liabilities were RMB 90.1B. At Q3 they were RMB 158.8B and RMB 36.9B. Total current liabilities moved only from RMB 217.9B to RMB 232.7B. The supplier-float point stands (liabilities are RMB 253.0B of RMB 321.0B assets, 78.8%), but this is not a RMB 63B jump in supplier credit within one quarter.",
+    "Earnings quality: operating profit for the four quarters to Q3 2026 (FMP) was RMB 16.5B before tax, about RMB 13.2B after a roughly 20% tax rate. Reported attributable profit was RMB 18.5B. Core after-tax profit is therefore close to the bear case's RMB 14B, and the HK$29 base value is roughly 10.8 times core profit if net cash gets no credit. The base value needs at least partial credit for the net cash to hold, so this is a judgement risk, not a numeric error."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet, quarter ended 2026-09-30 (Q3 2026 filing): cash plus short-term investments RMB 122.86B; total debt including leases RMB 13.04B; accounts payable RMB 158.81B; total liabilities RMB 252.96B against total assets RMB 321.02B; ordinary shares about 5.806B. The bear case's net cash, leverage and share count all verify.",
+    "FMP income statements, quarters Q4 2025 to Q3 2026: attributable profit RMB 4.59B + 4.13B + 4.38B + 5.40B = RMB 18.49B; operating profit RMB 4.08B + 2.61B + 3.86B + 5.99B = RMB 16.53B; Q3 2026 revenue RMB 97.94B, gross margin 16.3%. This verifies the RMB 18.5B four-quarter profit and shows about RMB 7.4B of non-operating contribution.",
+    "FMP cash-flow statements, FY2024 and FY2025: free cash flow RMB 38.98B (FY2024) and RMB 13.09B (FY2025); FY2024 payables rose RMB 23.7B, which flattered that year's cash flow. FMP has no 2026 cash-flow figures.",
+    "HKEX allotment-results announcement, 2025-09-24 (hkexnews 2025092401262): H-share IPO at HK$30.75, listing on 2025-09-25. The 12-month lock-up for pre-listing holders therefore ended around 2026-09-25. FMP quote, 2026-11-30: HK$21.00, 52-week range HK$19.95 to HK$34.06."
+  ]
+}

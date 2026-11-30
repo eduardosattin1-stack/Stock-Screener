@@ -1,0 +1,19 @@
+{
+ "symbol": "SXI",
+ "physical_anchor": "Manufactures electromagnetic components - custom magnetics, reed switches and specialty relays - sold into grid, industrial-automation and aerospace equipment via its Electronics segment",
+ "chains": [
+  "power_for_ai",
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Grid & automation component layer (Electronics segment: magnetics/relays for transformer, switchgear and motion-control OEMs) inside a diversified industrial conglomerate that also makes food-service equipment and engraving tools",
+ "true_competitors": [
+  "LFUS",
+  "APH",
+  "TEL",
+  "ST",
+  "CTS"
+ ],
+ "chain_fit_confidence": "medium"
+}

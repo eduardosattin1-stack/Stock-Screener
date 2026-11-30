@@ -1,0 +1,20 @@
+{
+ "symbol": "ERO",
+ "physical_anchor": "Mines and produces copper concentrate (Caraiba, Tucuma, Brazil) plus some gold",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.85,
+ "value_chain_position": "Mid-tier copper producer; sells concentrate",
+ "true_competitors": [
+  "HBM",
+  "CS.TO",
+  "FCX",
+  "SCCO",
+  "CMCL",
+  "LUN.TO",
+  "TGB"
+ ],
+ "chain_fit_confidence": "high"
+}

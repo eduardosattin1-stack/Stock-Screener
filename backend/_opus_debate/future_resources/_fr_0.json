@@ -1,0 +1,342 @@
+{
+ "AA": {
+  "physical_anchor": "Smelts primary aluminum and refines bauxite into alumina",
+  "chains": [
+   "copper_electrification"
+  ],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.85,
+  "value_chain_position": "Majors and mid-tier producers: sells alumina and primary aluminum ingot, a grid-cable and electrification metal",
+  "true_competitors": [
+   "CENX",
+   "KALU",
+   "NHYKY",
+   "RIO",
+   "BHP",
+   "AWCMY",
+   "S32.AX",
+   "ARNC"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "AAON": {
+  "physical_anchor": "Builds rooftop HVAC and datacenter cooling units",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.3,
+  "value_chain_position": "Datacenter thermal equipment toll-taker; sells cooling units into AI load build-outs, not power generation",
+  "true_competitors": [
+   "TT",
+   "CARR",
+   "LII",
+   "JCI",
+   "VRT",
+   "MOD",
+   "TRANE",
+   "DKIN"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "ABT": {
+  "physical_anchor": "No physical robotics anchor; diversified devices, diagnostics and nutrition",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Diversified medtech; not a surgical-robot platform",
+  "true_competitors": [
+   "MDT",
+   "BSX",
+   "SYK",
+   "JNJ",
+   "ISRG",
+   "DHR",
+   "ZBH"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ACIW": {
+  "physical_anchor": "None; payments software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Payments software; no physical quantum product",
+  "true_competitors": [
+   "FIS",
+   "FISV",
+   "JKHY",
+   "GPN",
+   "NCNO",
+   "BILL"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ACLS": {
+  "physical_anchor": "Makes ion implanters for semiconductor fabs (no quantum product)",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Semicap equipment; generic semiconductor tool vendor, not a quantum layer",
+  "true_competitors": [
+   "AMAT",
+   "LRCX",
+   "KLAC",
+   "ONTO",
+   "VECO",
+   "ENTG",
+   "AXTI"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ACM": {
+  "physical_anchor": "Engineering and program-management services; no owned physical asset",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.1,
+  "value_chain_position": "Design and consulting for infrastructure; some power work but no firm physical anchor",
+  "true_competitors": [
+   "J",
+   "KBR",
+   "FLR",
+   "PWR",
+   "STN",
+   "TTEK",
+   "WSP.TO"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ADBE": {
+  "physical_anchor": "None; creative software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Creative and document software",
+  "true_competitors": [
+   "ADSK",
+   "CRM",
+   "INTU",
+   "MSFT",
+   "FIG",
+   "CVLT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ADEA": {
+  "physical_anchor": "None; patent licensing for media and semiconductors",
+  "chains": [],
+  "business_model": "royalty_streamer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "IP licensor; no robotics hardware",
+  "true_competitors": [
+   "RMBS",
+   "IDCC",
+   "XPER",
+   "QCOM",
+   "ARM",
+   "DLB"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ADI": {
+  "physical_anchor": "Analog and mixed-signal chips; no quantum-specific product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Generic analog semiconductor vendor",
+  "true_competitors": [
+   "TXN",
+   "NXPI",
+   "MCHP",
+   "ON",
+   "IFX",
+   "STM",
+   "MPWR"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ADP": {
+  "physical_anchor": "None; payroll and HR services",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Payroll processing services",
+  "true_competitors": [
+   "PAYX",
+   "PAYC",
+   "PCTY",
+   "WDAY",
+   "DAY",
+   "TNET"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ADSK": {
+  "physical_anchor": "None; CAD and design software (digital-twin software only)",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Design software; no physical robot or sensor",
+  "true_competitors": [
+   "DASTY",
+   "PTC",
+   "ANSS",
+   "BSY",
+   "NEM.DE",
+   "SNPS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AEIS": {
+  "physical_anchor": "Precision power conversion supplies used in semicap and industrial tools; no quantum or robot product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Component supplier to semi-equipment makers; chain link too thin",
+  "true_competitors": [
+   "MKSI",
+   "COHU",
+   "ENPH",
+   "VICR",
+   "ICHR",
+   "UCTT",
+   "BEL"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AGX": {
+  "physical_anchor": "Builds gas-fired and other power plants as EPC contractor (Gemma Power)",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.8,
+  "value_chain_position": "Grid and generation EPC; builds the plants that serve datacenter load",
+  "true_competitors": [
+   "PWR",
+   "MTZ",
+   "PRIM",
+   "EME",
+   "FIX",
+   "STRL",
+   "ACM",
+   "FLR"
+  ],
+  "chain_fit_confidence": "high"
+ },
+ "AGYS": {
+  "physical_anchor": "None; hospitality software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Hospitality software",
+  "true_competitors": [
+   "PAR",
+   "TOST",
+   "NCR",
+   "SABR",
+   "OLO",
+   "LSPD"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ALAB": {
+  "physical_anchor": "Connectivity chips and retimers for AI servers; not quantum",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "AI-datacenter semiconductor; not a quantum layer or power equipment",
+  "true_competitors": [
+   "AVGO",
+   "MRVL",
+   "CRDO",
+   "NVDA",
+   "MTSI",
+   "SMTC",
+   "CLS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ALG": {
+  "physical_anchor": "Builds vegetation and infrastructure maintenance machinery; no robotics or power link",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Mowing, road and municipal equipment OEM",
+  "true_competitors": [
+   "DE",
+   "TTC",
+   "AGCO",
+   "OSK",
+   "CAT",
+   "ASTE",
+   "HY"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ALGN": {
+  "physical_anchor": "Clear dental aligners and intraoral scanners; not surgical robotics",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Dental devices",
+  "true_competitors": [
+   "XRAY",
+   "ZBH",
+   "STMN",
+   "SDC",
+   "HOLX",
+   "DENT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ALRM": {
+  "physical_anchor": "None; cloud software for smart-home security",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Connected-property software",
+  "true_competitors": [
+   "RING",
+   "ADT",
+   "RSKD",
+   "SMRT",
+   "CSCO",
+   "RSI"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AMAT": {
+  "physical_anchor": "Semiconductor fab deposition and etch tools; no quantum-specific product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Broad semicap toll-taker; not tied to the quantum chain",
+  "true_competitors": [
+   "LRCX",
+   "KLAC",
+   "TEL",
+   "ASML",
+   "ASMI",
+   "ONTO",
+   "ACLS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AMD": {
+  "physical_anchor": "CPUs and GPUs; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Merchant compute chips",
+  "true_competitors": [
+   "NVDA",
+   "INTC",
+   "AVGO",
+   "QCOM",
+   "ARM",
+   "MRVL"
+  ],
+  "chain_fit_confidence": "low"
+ }
+}

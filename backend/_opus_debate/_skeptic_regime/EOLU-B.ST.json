@@ -1,0 +1,19 @@
+{
+  "symbol": "EOLU-B.ST",
+  "verdict": "REFUTED",
+  "kill_fact": "MOAT / returns below cost of capital: no primary-source evidence of durable pricing power or rising through-cycle returns. FMP annual statements show net income 2021-2025 of -24m, +117m, +573m, +155m, -346m SEK (cumulative ~SEK 475m over five years, ~6% a year on SEK 1.3-1.6bn equity), gross profit swinging from +1,004m (2023) to -336m (2025, impairment year). A base fair value of SEK 56 (about 1.0x attributable book of SEK 55.4/share at 2026-09-30) needs the developer to earn its cost of equity; its own cycle record says it does not, so the stock's ~0.8x book is a fair print, not an edge. Pipeline shrinking (portfolio 13,243 MW vs 25,363 MW a year earlier, backlog SEK 70m vs 348m, 147 MW under construction, per the Q3 report 2026-11-13) and management's 'offense' language mean the net cash is not a locked floor.",
+  "corrections": [
+    "Load-bearing balance-sheet numbers verify against FMP Q3 2026 (30 Sep 2026): cash SEK 1,000m, total debt SEK 490m, net cash SEK 510m (company-reported SEK 530m) = ~SEK 20.5-21.3/share on ~24.8m shares; inventory SEK 1,039m; minority interest SEK 71m (~SEK 2.9/share); parent equity SEK 1,374m (~SEK 55.4/share). No number correction needed - the kill is the return profile, not the arithmetic.",
+    "Live price SEK 44.30 (FMP quote 2026-11-25) vs record SEK 44.15 - immaterial."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement Q3 2026 (period end 2026-09-30): cash 1,000m, total debt 490m, net debt -510m, inventory 1,039m, parent equity 1,374m, minority 71m SEK",
+    "FMP income-statement annual FY2021-FY2025: net income -24m / 117m / 573m / 155m / -346m SEK; FY2025 gross profit -336m on revenue 3,911m",
+    "Eolus Q3 2026 interim report (eolus.com, 2026-11-13, via forensic dossier): portfolio 13,243 MW (25,363 MW a year earlier), order backlog SEK 70m (SEK 348m), 147 MW under construction, 2025-2027 profit target withdrawn at year-end report 2026-01-27",
+    "FMP quote 2026-11-25: SEK 44.30, 50-day average 48.67, market cap SEK 1.10bn"
+  ]
+}

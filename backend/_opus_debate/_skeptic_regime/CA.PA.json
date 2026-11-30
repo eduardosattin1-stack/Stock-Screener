@@ -1,0 +1,20 @@
+{
+  "symbol": "CA.PA",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal-erosion moat, not disproved: Carrefour earns well below its cost of capital and the return is falling. FMP FY key-metrics give ROIC of 5.1% (FY2024) falling to 4.3% (FY2025), and ROE fell from 6.7% to 2.9%. Gross margin is flat at about 19% (EUR 16.13bn / 83.45bn in FY2024 vs EUR 16.02bn / 84.02bn in FY2025), so EUR 1bn+ a year of cost savings is going back to customers as price cuts and is not being kept. Operating income is EUR 2.158bn in FY2025 against EUR 2.280bn in FY2024. Capex/D&A is 0.65x in FY2025, which means the asset base is under-invested, and management has now committed an extra EUR 200m a year to hypermarkets to 2030. No primary source shows durable pricing power or rising returns. The base fair value of EUR 15.00 is only about 8% above the EUR 13.85 live price, so the claimed cheapness is not real edge. The low price reflects a geared, low-return grocer whose 2026 targets were cut eight months into the new plan.",
+  "corrections": [
+    "Live price is EUR 13.85 on FMP (2026-11-25, Euronext Paris); the record says EUR 13.885. This is footnote-level and no valuation level moves.",
+    "FMP FY2025 ROIC is 4.3%; the record cites 4.6%. This is the same direction, below cost of capital either way.",
+    "Every load-bearing income figure verified against the FY2025 statements: revenue EUR 84.02bn, operating income EUR 2.158bn, net income EUR 319m, EPS EUR 0.47, diluted shares 682.9m, discontinued-ops loss EUR 658m. FY2025 EV less market cap gives net debt of about EUR 9.41bn, which is consistent with the record's EUR 9.413bn."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income-statement CA.PA FY2025 vs FY2024 (period ending 2025-12-31): operating income EUR 2.158bn vs 2.280bn; net income EUR 319m vs 723m; EPS 0.47 vs 1.08; gross profit EUR 16.02bn vs 16.13bn.",
+    "FMP key-metrics CA.PA FY2025 / FY2024 / FY2023: ROIC 4.32% / 5.14% / 3.11%; ROE 2.9% / 6.7% / 14.4%; capex/depreciation 0.65 / 0.79 / 0.81; EV EUR 19.13bn vs market cap EUR 9.72bn at FY2025.",
+    "FMP quote CA.PA 2026-11-25: price EUR 13.85, 52-week range 12.885-17.54, 50-day average 14.96, 200-day average 15.85, market cap EUR 9.80bn.",
+    "Company guidance cut of 2026-10-20 (margin gain 0-15bp vs at least 25bp; adjusted EPS stable vs high-single-digit growth; net FCF in slight decline) and the 2026-11-17 hypermarket plan (EUR 200m a year to 2030), as recorded in dossiers/CA.PA.md. FMP news and press-release search returned no items, so this was not independently re-fetched."
+  ]
+}

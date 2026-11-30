@@ -1,0 +1,21 @@
+{
+  "symbol": "ORI",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "MOAT screen is a false positive for an insurer: 'earns below cost of capital' comes from an ROIC (~3.7%) that treats the whole investment portfolio/float as invested capital. Equity returns are above a ~9-10% P&C cost of equity: ROE 15.2% (FY2024), 15.8% (FY2025), annualized operating ROE 12.1% in Q2 and Q3 2026 (CEO, Q3 call 2026-10-22). 'Gross margin' is not a meaningful line for a P&C/title insurer. Primary-source pricing power: mid-teens rate increases on commercial auto AND general liability in Q3 2026, stated as above observed and anticipated loss trends, with retention stable near 80%, and 16+ straight quarters of favorable commercial-auto reserve development. Returns are NOT rising, though: they are falling with the cycle (about 14% in 2025 down to 12.1%). The moat holds, but it does not compound into this soft market.",
+    "Dossier's '$2.11B net cash' overstates liquidity. The 10-Q (filed 2026-10-30) shows $336M cash plus $3.53B short-term investments against $1.75B debt. That money is investment float backing reserves, and FMP computes net DEBT of $1.41B. The bear case correctly does not add it, so this is not load-bearing.",
+    "Book value is rate-sensitive: AOCI swung from +$8.5M (2026-06-30) to -$301.6M (2026-09-30), and stockholders' equity fell from $6.07B to $5.88B in Q3. The company-reported BVPS of $24.65 verifies (Q3 call). Equity divided by ~239.8M shares gives about $24.50, so the 1.2-1.25x soft-market P/B floor maps to about $29.4-30.8, which is consistent with the $30 bear case.",
+    "No valuation edge at today's price: live $39.94 (FMP quote 2026-11-16) against base FV $40.50 is about 1% upside, versus about 25% downside to the $30 bear case. The bear-side facts all verify (op EPS $0.73 vs $0.78; specialty favorable development 0.8 pts vs 3.4 pts; adverse GL and financial-indemnity development; organic specialty NPW +4.4%; $20M credit charge = 1.4 pts of expense ratio; mortgage rates 'a 7% in front'). The thesis survives on facts but offers no margin of safety. That is for the Director to weigh; it is not a numbers error."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "ORI Q3 2026 earnings call transcript, 2026-10-22: combined ratio 96.1% vs 95.3%; specialty CR 96.0% with 0.8 pts favorable development vs 3.4 pts; GL and financial indemnity elevated unfavorable development; mid-teens rate increases on commercial auto and GL above loss trend, ~80% retention; op ROE 12.1%; BVPS $24.65; organic specialty NPW +4.4%",
+    "ORI Form 10-Q for Q3 2026 (filed 2026-10-30, via FMP balance sheet): total stockholders' equity $5,875.3M (vs $6,072.8M at 2026-06-30), AOCI -$301.6M, long-term debt $1,749.7M, cash $336M plus short-term investments $3,526.4M",
+    "ORI FY2024/FY2025 10-K key metrics (FMP): ROE 15.2% / 15.8%; ROIC ~3.5-3.7% is a float-denominator artifact for an insurer",
+    "FMP quote 2026-11-16: ORI $39.935, 52-week range $36.65-$46.76"
+  ]
+}

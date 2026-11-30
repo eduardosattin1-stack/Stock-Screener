@@ -1,0 +1,28 @@
+{
+ "symbol": "ROCK",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "Bear-case arithmetic does not close: the record's own schedule gives EV+proceeds $2.00B - $1.20B net debt ex-leases = $0.80B, + ~$0.08B H2 continuing FCF = ~$0.88B equity / 29.7M shares = ~$29.6/share, not $30.6. bear_px corrected to 29.6 (adverse range $27-30).",
+  "Load-bearing inputs verify against the Q2 2026 10-Q (filed 2026-08-05): long-term debt $1,218.1M, lease obligations $151.2M, cash $15.1M -> net debt $1,354M incl. leases / $1,203M ex-leases; share count ~29.66M (market cap $1,234M / $41.61). D.S. Brown sale for $208M cash to Saint-Gobain confirmed (2026-10-15), close expected Q4 2026 subject to conditions - proceeds not yet received, so the deleveraging is pending, not banked.",
+  "Not a kill but the live risk: Q3 2026 results on 2026-11-05 are the first post-pre-buy quarter; the thesis is a ~3.8-3.9x levered residential repair/remodel bet with consolidated FCF negative in H1 2026. Base $55 implies ~8.5-9x continuing EBITDA (guide $310-326M incl. ~$20M Infrastructure) - full but supported by the ~10x private mark on D.S. Brown."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "numbers",
+ "revised_fv_px": 55.0,
+ "corrections_typed": [
+  {
+   "field": "bear_px",
+   "from": 30.6,
+   "to": 29.6,
+   "basis": "Record's own SOP: ($2.00B EV+proceeds - $1.203B net debt ex-leases per 10-Q 2026-06-30 + $0.08B H2 FCF) / 29.66M shares = $29.6"
+  }
+ ],
+ "evidence": [
+  "Gibraltar 10-Q Q2 2026 balance sheet (filed 2026-08-05, via FMP): LT debt $1,218.1M, leases $151.2M, cash $15.1M, net debt $1,354.1M",
+  "Business Wire 2026-10-15: Gibraltar to sell Infrastructure business (D.S. Brown) to Saint-Gobain for $208M cash, close expected Q4 2026",
+  "Business Wire 2026-10-22: Q3 2026 results to be released 2026-11-05 07:30 ET",
+  "FMP quote 2026-11-02: $41.61, market cap $1,234.2M (implies ~29.66M shares), 52w range $33.56-63.59"
+ ],
+ "carried_from_book": "regime"
+}

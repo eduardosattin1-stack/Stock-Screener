@@ -1,0 +1,19 @@
+{
+ "symbol": "NUCL",
+ "physical_anchor": "Explores for and aims to develop uranium mineral deposits (per FMP's dedicated Uranium industry tag); no verifiable production or revenue yet.",
+ "chains": [
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Early-stage uranium exploration/development — pre-resource, pre-revenue.",
+ "true_competitors": [
+  "UEC",
+  "DNN",
+  "NXE",
+  "UUUU",
+  "EU",
+  "PDN.AX"
+ ],
+ "chain_fit_confidence": "medium"
+}

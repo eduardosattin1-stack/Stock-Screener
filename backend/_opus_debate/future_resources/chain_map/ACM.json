@@ -1,0 +1,20 @@
+{
+ "symbol": "ACM",
+ "physical_anchor": "Designs and builds infrastructure (power, water, transportation, environmental) as a global engineering & construction / program-management contractor, including grid and power-plant EPC work.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.03,
+ "value_chain_position": "Diversified global E&C firm; one of several segments does grid EPC / interconnection and power-infrastructure construction feeding the datacenter power buildout.",
+ "true_competitors": [
+  "PWR",
+  "MTZ",
+  "EME",
+  "FLR",
+  "J",
+  "AGX",
+  "MYRG"
+ ],
+ "chain_fit_confidence": "medium"
+}

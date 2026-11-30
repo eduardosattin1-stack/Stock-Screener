@@ -1,0 +1,20 @@
+{
+ "symbol": "FLNC",
+ "physical_anchor": "Integrates utility-scale lithium-ion battery energy storage systems and dispatch software",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Grid equipment layer; sells storage systems and services that firm grid and datacenter-adjacent capacity",
+ "true_competitors": [
+  "TSLA",
+  "ENPH",
+  "STEM",
+  "Sungrow",
+  "CATL",
+  "BYD",
+  "NRG"
+ ],
+ "chain_fit_confidence": "medium"
+}

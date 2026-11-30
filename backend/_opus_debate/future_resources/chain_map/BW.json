@@ -1,0 +1,21 @@
+{
+ "symbol": "BW",
+ "physical_anchor": "Industrial boilers, steam generation and environmental systems, now sold as on-site gas-fired power equipment for datacenters",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.5,
+ "value_chain_position": "Generation equipment layer: modular boilers/steam plants and aftermarket for firm on-site power; pre-FCF order ramp",
+ "true_competitors": [
+  "GEV",
+  "Siemens Energy",
+  "Mitsubishi Heavy",
+  "BWXT",
+  "Bloom Energy",
+  "Doosan Enerbility",
+  "Wartsila",
+  "Caterpillar"
+ ],
+ "chain_fit_confidence": "medium"
+}

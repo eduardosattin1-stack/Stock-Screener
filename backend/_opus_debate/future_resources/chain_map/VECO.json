@@ -1,0 +1,18 @@
+{
+ "symbol": "VECO",
+ "physical_anchor": "Manufactures thin-film deposition (MOCVD, MBE), ion-beam and laser-annealing tools used to fabricate compound-semiconductor, photonic and advanced-packaging devices.",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Cryogenics/photonics-adjacent equipment layer — a real toll-taker into photonic and compound-semi fabs, some of which build quantum-photonic hardware, but the bulk of revenue is generic LED/data-storage/advanced-packaging capex, not quantum-specific.",
+ "true_competitors": [
+  "COHR",
+  "FORM",
+  "AMAT",
+  "AIXA",
+  "ICHR"
+ ],
+ "chain_fit_confidence": "medium"
+}

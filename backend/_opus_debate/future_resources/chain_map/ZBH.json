@@ -1,0 +1,19 @@
+{
+ "symbol": "ZBH",
+ "physical_anchor": "ROSA robotic-arm surgical systems and the orthopedic knee/hip implants placed with them.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.1,
+ "value_chain_position": "Surgical robotics layer — sells the ROSA robotic-assisted surgery platform plus the implants it seats, monetizing every robotic procedure.",
+ "true_competitors": [
+  "ISRG",
+  "SYK",
+  "MDT",
+  "JNJ",
+  "GMED",
+  "SNN"
+ ],
+ "chain_fit_confidence": "high"
+}

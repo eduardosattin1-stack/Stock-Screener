@@ -1,0 +1,607 @@
+[
+ {
+  "symbol": "MATV",
+  "name": "Mativ Holdings, Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 623117646,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 98500000,
+   "ttm_ocf": 136700000,
+   "ttm_capex": -38200000,
+   "ttm_ebitda": 198600000,
+   "ttm_revenue": 1974000000,
+   "rev_yoy": -0.0043,
+   "cash_sti": 97300000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4167015.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "MBGL",
+  "name": "Mobility Global Inc",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 6769632016,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": null,
+   "ttm_ocf": null,
+   "ttm_capex": null,
+   "ttm_ebitda": null,
+   "ttm_revenue": null,
+   "rev_yoy": null,
+   "cash_sti": 351000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": null,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 93292541.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "MCHP",
+  "name": "Microchip Technology Incorporated",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 30672443618,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 1455400000,
+   "ttm_ocf": 1529100000,
+   "ttm_capex": -73700000,
+   "ttm_ebitda": 1831900000,
+   "ttm_revenue": 5603400000,
+   "rev_yoy": 0.3302,
+   "cash_sti": 457000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 1104420415.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.7801813379024773
+  }
+ },
+ {
+  "symbol": "MDB",
+  "name": "MongoDB, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 24813249480,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 667341000,
+   "ttm_ocf": 674944000,
+   "ttm_capex": -7603000,
+   "ttm_ebitda": 112224000,
+   "ttm_revenue": 2782770000,
+   "rev_yoy": 0.2545,
+   "cash_sti": 2411254000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 347146412.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 93.44421737111008
+  }
+ },
+ {
+  "symbol": "MDLN",
+  "name": "Medline Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 34891471058,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 1895000000,
+   "ttm_ocf": 2381000000,
+   "ttm_capex": -486000000,
+   "ttm_ebitda": 2617000000,
+   "ttm_revenue": 30680000000,
+   "rev_yoy": 0.1349,
+   "cash_sti": 3608000000,
+   "balance_date": "2026-09-26",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 391731049.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.808495056755767
+  }
+ },
+ {
+  "symbol": "MEI",
+  "name": "Methode Electronics, Inc.",
+  "sector": "Technology",
+  "industry": "Hardware, Equipment & Parts",
+  "mcap": 352886025,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation",
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -13300001,
+   "ttm_ocf": 5100000,
+   "ttm_capex": -18400000,
+   "ttm_ebitda": 64000000,
+   "ttm_revenue": 1044099999,
+   "rev_yoy": 0.0136,
+   "cash_sti": 116200000,
+   "balance_date": "2026-08-01",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1108333.0,
+   "runway_months": 104.8,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 9242729.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "MFP",
+  "name": "Midera Food Processing, Inc.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 2048516414,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": null,
+   "ttm_ocf": null,
+   "ttm_capex": null,
+   "ttm_ebitda": 117515000,
+   "ttm_revenue": 916046000,
+   "rev_yoy": null,
+   "cash_sti": 49200000,
+   "balance_date": "2026-10-03",
+   "balance_sheet_stale": false,
+   "monthly_burn": null,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 12281460.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "MIDD",
+  "name": "The Middleby Corporation",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 5836437000,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 424518000,
+   "ttm_ocf": 438696000,
+   "ttm_capex": -14178000,
+   "ttm_ebitda": 619533000,
+   "ttm_revenue": 3234457000,
+   "rev_yoy": -0.1665,
+   "cash_sti": 104327000,
+   "balance_date": "2026-10-03",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 66936216,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1452.3161453930684
+  }
+ },
+ {
+  "symbol": "MIR",
+  "name": "Mirion Technologies, Inc.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 4102173392,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 171100000,
+   "ttm_ocf": 212700000,
+   "ttm_capex": -41600000,
+   "ttm_ebitda": 227700000,
+   "ttm_revenue": 1079600000,
+   "rev_yoy": 0.1965,
+   "cash_sti": 416200000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 54304927.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.163346613545817
+  }
+ },
+ {
+  "symbol": "MKSI",
+  "name": "MKS Inc.",
+  "sector": "Technology",
+  "industry": "Hardware, Equipment & Parts",
+  "mcap": 12937149277,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation",
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 551000000,
+   "ttm_ocf": 730000000,
+   "ttm_capex": -179000000,
+   "ttm_ebitda": 1212000000,
+   "ttm_revenue": 4772000000,
+   "rev_yoy": 0.2456,
+   "cash_sti": 676000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 346821070.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.145879732739421
+  }
+ },
+ {
+  "symbol": "MMEDV",
+  "name": "MiniMed Group, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 495600000,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": null,
+   "ttm_ocf": null,
+   "ttm_capex": null,
+   "ttm_ebitda": null,
+   "ttm_revenue": null,
+   "rev_yoy": null,
+   "cash_sti": null,
+   "balance_date": null,
+   "balance_sheet_stale": null,
+   "monthly_burn": null,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 4016059.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "MNTN",
+  "name": "MNTN, Inc Class A",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 369853795,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 73219000,
+   "ttm_ocf": 73082000,
+   "ttm_capex": 137000,
+   "ttm_ebitda": 66642000,
+   "ttm_revenue": 323559000,
+   "rev_yoy": 0.186,
+   "cash_sti": 252322000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 10315202.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "MP",
+  "name": "MP Materials Corp.",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 6401603018,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -537267000,
+   "ttm_ocf": -54611000,
+   "ttm_capex": -482656000,
+   "ttm_ebitda": 107430000,
+   "ttm_revenue": 399479000,
+   "rev_yoy": 0.7164,
+   "cash_sti": 1337911000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 44772250.0,
+   "runway_months": 29.9,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 218995483.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "MRAM",
+  "name": "Everspin Technologies, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 240680433,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -6442000,
+   "ttm_ocf": 4216000,
+   "ttm_capex": -10658000,
+   "ttm_ebitda": -6953000,
+   "ttm_revenue": 69059000,
+   "rev_yoy": 0.2874,
+   "cash_sti": 43042000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 536833.0,
+   "runway_months": 80.2,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 8252692.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "MSTR",
+  "name": "Strategy Inc",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 31230470700,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -16777363000,
+   "ttm_ocf": -7362000,
+   "ttm_capex": -16770001000,
+   "ttm_ebitda": -4698061000,
+   "ttm_revenue": 495083000,
+   "rev_yoy": 0.0424,
+   "cash_sti": 5905913000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1398113583.0,
+   "runway_months": 4.2,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 1825034170.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "MTRX",
+  "name": "Matrix Service Company",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "mcap": 221212088,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -8381000,
+   "ttm_ocf": -4152000,
+   "ttm_capex": -4229000,
+   "ttm_ebitda": 14211000,
+   "ttm_revenue": 881150000,
+   "rev_yoy": 0.0804,
+   "cash_sti": 182381000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 698417.0,
+   "runway_months": 261.1,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 5017094.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "MTW",
+  "name": "The Manitowoc Company, Inc.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 814212309,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 49300000,
+   "ttm_ocf": 93300000,
+   "ttm_capex": -43999999,
+   "ttm_ebitda": 141700000,
+   "ttm_revenue": 2380400000,
+   "rev_yoy": 0.1021,
+   "cash_sti": 64700000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 6454938.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.199091597274792
+  }
+ },
+ {
+  "symbol": "MTX",
+  "name": "Minerals Technologies Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 1855395830,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 128600000,
+   "ttm_ocf": 235300000,
+   "ttm_capex": -106700000,
+   "ttm_ebitda": 69100000,
+   "ttm_revenue": 2169700000,
+   "rev_yoy": 0.0476,
+   "cash_sti": 379000000,
+   "balance_date": "2026-10-04",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 6901124.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 8.108072916666666
+  }
+ },
+ {
+  "symbol": "MXL",
+  "name": "MaxLinear, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 3811990000,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -20617000,
+   "ttm_ocf": -7247000,
+   "ttm_capex": -13370000,
+   "ttm_ebitda": 33151000,
+   "ttm_revenue": 660528000,
+   "rev_yoy": 0.5602,
+   "cash_sti": 81085000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1718083.0,
+   "runway_months": 47.2,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 109996982.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NATL",
+  "name": "NCR Atleos Corporation",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 3600872156,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 273000000,
+   "ttm_ocf": 441000000,
+   "ttm_capex": -168000000,
+   "ttm_ebitda": 873000000,
+   "ttm_revenue": 4397000000,
+   "rev_yoy": 0.0195,
+   "cash_sti": 311000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 18299317.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.310344827586207
+  }
+ }
+]

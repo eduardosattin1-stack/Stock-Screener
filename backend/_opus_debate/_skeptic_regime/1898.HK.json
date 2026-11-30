@@ -1,0 +1,21 @@
+{
+  "symbol": "1898.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Headline net cash of CNY 22.2B (cash 97.34B less debt 75.10B at 2026-09-30, FMP) is not shareholder cash: per the H1-2026 interim (HKEX 2026-08-21, as cited in the dossier) CNY 11.99B is restricted and the consolidated finance company holds parent-group deposits booked in other payables (CNY 52.1B at 2026-06-30), and 40.7B of minority interest sits ahead of H holders. Any base case that credits the full CNY 22.2B (about HKD 1.96 a share at HKDCNY 0.8515) overstates per-share value; the base should carry at most zero net cash. Not typed because the base schedule was not visible to this tier.",
+    "Earnings momentum is rolling over, not rising: standalone Q3-2026 attributable profit CNY 4.60B vs CNY 4.78B in Q3-2025 (-3.8% y/y, FMP quarterly income statement), while the 9M figure (+15%) is carried by H1 coal prices. Volume is down 8.1% over 9M and unit cost up about CNY 41/t.",
+    "Tape contradicts the thesis: the share is at its 52-week low (HKD 9.22 on 2026-11-25 vs 52w high 15.24, 50d avg 10.12, 200d avg 11.71) and has fallen about 32% since 2026-06-01 (13.54) with no single-day gap, i.e. a steady repricing of the coal cycle, not a one-off dislocation.",
+    "Bear arithmetic verifies: CNY 5.70 x 1.1732 (CNYHKD, FMP 2026-11-25) = HKD 6.69; book value per share CNY 168.43B / 13.26B shares = CNY 12.70 = HKD 14.90, so 6.69 is 0.45x book as stated. Base HKD 10.79 = about 0.72x book and roughly 6.6x the Q3 run-rate EPS (CNY 0.35 x 4 = 1.39), which is not demanding; the thesis survives as a cheap-but-cyclical value name with a SOFT catalyst (Yulin phase-two start-up guided Nov-2026, unconfirmed)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet 1898.HK quarter ending 2026-09-30: cash CNY 97.34B, total debt 75.10B (netDebt -22.24B), minority interest 40.71B, shareholders' equity 168.43B, other current liabilities 54.99B",
+    "FMP income statement 1898.HK Q3-2026 (period ending 2026-09-30): attributable net income CNY 4.60B, EPS 0.35, vs Q3-2025 CNY 4.78B, EPS 0.36",
+    "China Coal Energy H1-2026 interim results announcement, HKEX 2026-08-21 (per forensic dossier): restricted deposits CNY 11.99B; parent-group finance-company deposits in other payables CNY 52.1B at 2026-06-30",
+    "FMP quote 2026-11-25: 1898.HK HKD 9.22 (52w range 9.17-15.24, 200d avg 11.71); FMP FX 2026-11-25 HKDCNY 0.8515 / CNYHKD 1.1732"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "symbol": "SNN",
+ "physical_anchor": "Builds the CORI surgical robotic-arm platform used for robotic-assisted knee replacement, alongside its core orthopedic implants and wound-care products.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Surgical robotics layer — sells the CORI robotic system and associated instrumentation into orthopedic surgery, a minority of a broader traditional-ortho/wound-care business.",
+ "true_competitors": [
+  "SYK",
+  "ZBH",
+  "GMED",
+  "MDT",
+  "ISRG",
+  "THINK Surgical (private)"
+ ],
+ "chain_fit_confidence": "medium"
+}

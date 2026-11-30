@@ -1,0 +1,20 @@
+{
+  "symbol": "066575.KS",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is not rebutted by primary data: LG Electronics earns below its cost of capital and returns are falling, not rising. FMP-reported return on invested capital went from 5.8% (FY2023) to 5.4% (FY2024) to 3.7% (FY2025), and return on equity was 4.0% in FY2025. The record cites a 6.4% FY2025 return on invested capital; that is still below a Korean large-cap cost of capital, and the FMP figure is lower still. Q4 2025 was an operating loss (-109bn won, net loss -828bn won). The 2026 recovery does not show durable pricing power: Q2 2026 operating profit of 1.58tn won included about 300bn won of one-off tariff refunds, and preliminary Q3 2026 operating profit of 781.8bn won fell 50.5% from Q2 and missed consensus by about 20% on cost pressure (7 Oct 2026). The 5GW data-centre cooling agreement has no disclosed value or minimum volume. The preferred-share discount has no forcing event to close it. No primary source shows rising returns or pricing power, so the screen's default (ERODING, value-destroying) stands.",
+  "corrections": [
+    "Return on invested capital for FY2025 is 3.7% per FMP key-metrics (FY2025), not the 6.4% the record cites. Either figure is below the cost of capital, and returns fell from 5.8% (FY2023) and 5.4% (FY2024).",
+    "The live price is 58,000 won for the preferred and 156,000 won for the ordinary (FMP quote, 26 Oct 2026), a ratio of about 37.2%. That is narrower than the August low of about 34.5% that the bear case uses. The 42,000-won bear level still holds as an adverse case.",
+    "Trailing EBITDA from Q3 2025 to Q2 2026 is about 7.46tn won (FMP quarterly). The bear case's 4.5tn-won core EBITDA is a stress assumption, not a misstatement. No level moved."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP /stable/key-metrics 066570.KS, retrieved 2026-10-26: ROIC 5.85% (FY2023), 5.37% (FY2024), 3.74% (FY2025); ROE 4.02% (FY2025)",
+    "FMP /stable/income-statement 066570.KS quarterly, retrieved 2026-10-26: Q4-2025 operating income -109.0bn won, net income -828.2bn won; Q2-2026 operating income 1,579.1bn won, gross profit 6,676.6bn won on revenue of 23,826.5bn won",
+    "LG Electronics Q3 2026 preliminary earnings release, 2026-10-07 (from the dossier, carried forward): operating profit 781.8bn won, down 50.5% q/q, about 20% below consensus; Q2 included about 300bn won of one-off tariff refunds",
+    "FMP /stable/quote, 2026-10-26: 066575.KS at 58,000 won, 066570.KS at 156,000 won; FMP balance sheet Q2-2026: net debt 4,128.9bn won"
+  ]
+}

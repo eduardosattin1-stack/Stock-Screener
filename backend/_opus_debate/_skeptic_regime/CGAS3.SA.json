@@ -1,0 +1,20 @@
+{
+  "symbol": "CGAS3.SA",
+  "verdict": "REFUTED",
+  "kill_fact": "There is no value edge to underwrite. The bear-side inputs all reconcile to FMP's Q2-26 statements: net debt R$7.27B (total debt R$9.993B incl. R$35M leases, less R$2.722B cash and short-term investments), TTM EBITDA R$3.74B, 132.5M shares, TTM dividends R$1.64B against TTM net income R$1.53B, and about R$1.2B of net new debt. On those numbers the record's own R$125 base fair value is about 6.4x EV/EBITDA and only 4% above the R$120 print, against 21% downside to the R$95 bear case. The R$120 print is itself not a usable entry. CGAS3 traded 0 shares on the quote day, and R$120 equals both the prior close and the 52-week low, so the 'cheapness' signal is a stale last trade on an illiquid common line. The preferred line (CGAS5) printed R$115.12 on 600 shares. The 5.5x P/FCF that flagged the name is a data artifact: FMP's capex field reads 0 in Q3-25, Q4-25 and Q2-26, while the same statements show R$358-395M per quarter of network investment. The payout runs above earnings, partly funded with debt, while the controlling Cosan/Compass group is under stress, and the Q2-26 interest expense of R$371M compares with R$232M in Q2-25. The tariff-review catalyst cannot be verified. The thesis is a fairly priced regulated utility, with negative skew and no way to exit at size.",
+  "corrections": [
+    "Stale anchor (minor): every figure runs only through Q2-26 (2026-06-30). Q3-26 results are due or just out (days_to_earnings -1), FMP does not hold them yet, and they could not be checked.",
+    "FMP's capex field reads 0 in Q3-25 as well as in Q4-25 and Q2-26 (the bear named only Q4-25 and Q2-26). The cash-flow line investmentsInPropertyPlantAndEquipment shows R$380.9M in Q3-25, R$395.3M in Q4-25, R$367.6M in Q1-26 and R$358.1M in Q2-26. This confirms that the screen's FCF is overstated and that true FCF is roughly half of it.",
+    "Not checked: FMP's netDebt field (R$8.98B) leaves out the R$1.71B of short-term investments. The record's R$7.27B (which subtracts them) is the correct figure. R$2.71B of 'other non-current liabilities' was not broken down, and debt-like items in it would lower the bear case further. No number was changed."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet, quarter ended 2026-06-30 (CGAS3.SA): totalDebt R$9,993.4M (short-term R$615.2M, long-term R$9,343.2M, leases R$34.9M); cash and short-term investments R$2,722.4M; equity R$1,599.0M; total assets R$16,195.1M.",
+    "FMP income statements Q3-25 to Q2-26: EBITDA R$998.2M / R$938.0M / R$891.2M / R$915.3M (TTM R$3.74B); net income R$403.1M / R$467.5M / R$279.3M / R$383.6M (TTM R$1.53B); Q2-26 interest expense R$371.0M vs R$231.5M in Q2-25; 132.52M weighted shares.",
+    "FMP cash-flow statements Q3-25 to Q2-26: dividends paid R$1,099.8M (Q4-25) and R$539.9M (Q2-26); net debt issuance +R$833.9M (Q4-25), +R$1,412.8M (Q1-26), -R$966.2M (Q2-26), -R$78.2M (Q3-25); the capitalExpenditure field is 0 in Q3-25, Q4-25 and Q2-26, while investmentsInPropertyPlantAndEquipment is R$358-395M every quarter.",
+    "FMP batch quote, 2026-11-09/10: CGAS3.SA price R$120.00, volume 0, previous close R$120, 52-week range R$120.00-R$144.97; CGAS5.SA R$115.12 on 600 shares. The company IR site (HTTP 403) and the ARSESP tariff-review status were not reachable this run because the web-search budget was used up."
+  ]
+}

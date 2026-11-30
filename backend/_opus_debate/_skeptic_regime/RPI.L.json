@@ -1,0 +1,19 @@
+{
+  "symbol": "RPI.L",
+  "verdict": "REFUTED",
+  "kill_fact": "No margin of safety and an unverifiable, peak-flattered anchor. At 533p (FMP close 2026-10-26) the stock trades AT the record's own 530p base value - the record itself says it only becomes attractive near 420p - so a value-lane seat has no entry discount against a regime floor of at least 20-25%. That base is built on an H1-2026 half that the bear schedule shows was flattered by about $15m of one-off cheap-memory gain (profit per board $12.2 falling toward $8.5-9) and on revenue growth that is mostly DRAM cost passed through (units +17% vs price +42%), while cash runs the wrong way (inventory about $145m -> $263m in six months, year-end net debt guided $40-50m, free cash flow '2028 at the earliest', trailing P/FCF over 400x). The October tape (shares -20% from 664.5p on 2026-10-09 with no company announcement, alongside Micron -13%) shows the market pricing the memory cycle turning, which pulls fair value toward the 310p bear case rather than the base. The load-bearing H1 figures could NOT be independently re-verified this run: the 2026-09-24 interim results document on the company IR site is an image-only scanned PDF (no text layer), the FMP MCP endpoints returned 'Method not found', Quartr requires a subscription, and the web-search budget was exhausted. Under the skeptic default, an unverified thesis with zero discount to its own fair value does not survive.",
+  "corrections": [
+    "None numeric. The record's own valuation fields (bear 310p, base 530p, bull 880p) were not moved because the underlying H1-2026 inputs could not be re-read against the primary filing this run.",
+    "Context check (IR site, FY25): revenue $323.2m and gross profit $77.8m, a 24.1% gross margin. The bear's H1-2026 gross margin of about 23% therefore came in BELOW FY25 even with the about $15m one-off memory gain included, so the underlying margin excluding that gain is weaker still. This supports the bear's lower profit-per-board path; it does not support the base case."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "investors.raspberrypi.com/reports (read 2026-10-26): 'Interim results 2026' dated 24 Sep 2026 (document /reports/48/document, presentation /reports/48/presentation). The document is an image-only scanned PDF with a single 2480x3508 raster image per page and no text layer, so the H1 figures could not be machine-verified.",
+    "investors.raspberrypi.com homepage (read 2026-10-26): FY25 revenue $323.2M, gross profit $77.8M (24.1% gross margin), 75% of units industrial and embedded.",
+    "Record backend/_opus_debate/results_regime/RPI.L.json risk_reward plus dossier dossiers/RPI.L.md (run 2026-10-26): price 533p vs base 530p, 'attractive near 420p'. H1-2026 inventory $145m->$263m, year-end net debt guide $40-50m, free cash flow '2028 at the earliest' (taken from the 2026-09-24 interim and 2026-09-29 fact-check; not re-verified this run).",
+    "FMP price data quoted in the dossier: 664.5p on 2026-10-09 -> 533p on 2026-10-26 (-20%) with no company announcement on the IR regulatory news page; Micron -13% over the same span."
+  ]
+}

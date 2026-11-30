@@ -1,0 +1,21 @@
+{
+  "symbol": "ENVA",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "The break was not an operating miss. The cause was the 2026-09-14 withdrawal of the OCC and Federal Reserve applications for Grasshopper Bancorp; in the same release Enova reaffirmed 2026 guidance and said it would speed up buybacks. The Q2-2026 print (2026-07-23) was strong: diluted EPS $4.00 (+40%), adjusted EPS $4.31 (+33%), originations +27%, revenue +22%. So the crash removed the bank-charter option premium. It did not reset the operating business. The trailing quality metrics still describe the business as it is, but the ~$100 of charter premium built from December 2025 to August 2026 should not be counted back into fair value.",
+    "Insider-timing correction to the bear's 'insiders sold' point: Executive Chairman David Fisher exercised $20.73 options and sold 9,491 shares at $244.01 (2026-08-25) and 9,078 shares at $239.16 (2026-08-26), about three weeks before the withdrawal. He sold another 20,750 shares at $178.24 on 2026-09-17, after the break. There were no open-market buys. The pre-withdrawal sales give the securities-fraud investigations (at least 8 plaintiff firms between 2026-09-15 and 2026-10-01) a scienter angle. That makes a filed class action more likely, which is a lasting headline and legal-cost overhang, not a one-day event. It does not move the valuation levels.",
+    "Not independently verified against a primary source: the claim that 20 state attorneys general sent a July 2026 opposition letter targeting the NetCredit bank-partnership structure. Treat state enforcement on the consumer book as an unconfirmed tail risk, not a dated fact. The $115 bear level already prices a consumer haircut.",
+    "Price check: FMP quote on 2026-10-05 is $178.03 (50-day average $223.98, 200-day $182.26, 52-week range $103.02-$267.45). The record's $177.70 is current, and the $200 base (about 11x the roughly $18 FY26 EPS implied by the reaffirmed 30-35% growth guide) is not contradicted by any newer guidance."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-09-14 Enova press release 'Enova Withdraws Bank Regulatory Applications' (PRNewswire): withdrew OCC/Fed applications for the Grasshopper Bancorp acquisition, reaffirmed 2026 guidance, intends to accelerate share repurchases",
+    "2026-07-23 Enova press release 'Enova Reports Second Quarter 2026 Results': originations +27%, revenue +22%, diluted EPS $4.00 (+40%), adjusted EPS $4.31 (+33%)",
+    "SEC Form 4 filings 0001193125-26-371385 (filed 2026-08-27; Fisher sales at $244.01/$239.16 on 2026-08-25/26) and 0001193125-26-396711 (filed 2026-09-21; Fisher sold 20,750 shares at $178.24 on 2026-09-17)",
+    "2026-09-15 to 2026-10-01 plaintiff-firm notices (Holzer, Levi & Korsinsky, Glancy, Kirby McInerney, Wolf Popper and others) announcing securities investigations tied to the 2026-09-14 withdrawal and the 22-23% one-day drop"
+  ]
+}

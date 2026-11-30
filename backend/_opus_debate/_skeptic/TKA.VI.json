@@ -1,0 +1,22 @@
+{
+ "symbol": "TKA.VI",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "Moat screen premise is wrong on returns: the deterministic flag says earns_below_cost_of_capital and returns falling, but reported ROIC ran 7.2% (2021), 9.8% (2022), 8.5% (2023), 8.5% (2024), 9.0% (FY2025), and ROCE rose from 10.8% (2024) to 13.1% (2025). For an A3-rated, low-leverage three-player telecom, a cost of capital of about 6-7% puts these returns above the hurdle, stable to rising. The book is not value-destroying.",
+  "The gross-margin erosion is real but modest: Q3 2026 gross margin was 35.8% (525/1,465) against 37.8% in Q3 2025 (530/1,401), driven by low-margin equipment sales and energy costs. That is a mix and cost effect, not proof of pricing power. Austria remains the eroding leg.",
+  "Load-bearing inputs verify: net debt excluding leases is EUR 143 mn at 2026-09-30 (short-term debt 1,131 + long-term debt 34 - cash 742 - short-term investments 280); leases are EUR 1,367 mn; there are 664.08 mn shares; Q3 2026 revenue was EUR 1,465 mn and net income EUR 194 mn. The live price is EUR 8.46. The bear level of EUR 7.0 (about 8x FCF after leases of about EUR 0.85 per share, with Belarus at zero) is arithmetically consistent and is left unchanged.",
+  "No pricing-power proof was found: Austrian service revenue is still declining and the company has stopped disclosing Austrian ARPU. The thesis survives as a cash-yield and low-multiple case, not as a moat case."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP key-metrics, annual FY2021-FY2025, from company annual reports: ROIC 7.2%/9.8%/8.5%/8.5%/9.0%; ROCE 13.4%/14.7%/11.8%/10.8%/13.1%; net debt/EBITDA 1.07x (FY2025).",
+  "FMP quarterly income statement for Q3 2026 (period ending 2026-09-30; results release 2026-10-20): revenue EUR 1,465 mn, gross profit EUR 525 mn, EBITDA EUR 598 mn, net income EUR 194 mn. Q3 2025 comparison: revenue EUR 1,401 mn, gross profit EUR 530 mn, EBITDA EUR 572 mn.",
+  "FMP quarterly balance sheet, 2026-09-30: cash EUR 742 mn, short-term investments EUR 280 mn, short-term debt EUR 1,131 mn, long-term debt EUR 34 mn, lease liabilities EUR 1,367 mn. Net debt excluding leases is about EUR 143 mn.",
+  "FMP quote, 2026-11-30: EUR 8.46; 52-week range EUR 8.31-10.50; 200-day average EUR 9.53."
+ ],
+ "carried_from_book": "regime"
+}

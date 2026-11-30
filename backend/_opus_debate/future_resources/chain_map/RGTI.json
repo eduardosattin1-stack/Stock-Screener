@@ -1,0 +1,21 @@
+{
+ "symbol": "RGTI",
+ "physical_anchor": "Fabricates its own superconducting qubit chips (Fab-1, Novera on-prem systems) and the cryogenic gate-model systems built around them",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.95,
+ "value_chain_position": "Qubit hardware platform with in-house chip fab; sells Novera QPUs and cloud access, mostly government/R&D revenue",
+ "true_competitors": [
+  "IONQ",
+  "QBTS",
+  "QNT",
+  "IBM",
+  "GOOGL",
+  "IQM",
+  "OXIG",
+  "Alice & Bob"
+ ],
+ "chain_fit_confidence": "high"
+}

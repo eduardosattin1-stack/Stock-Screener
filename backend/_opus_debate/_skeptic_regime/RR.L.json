@@ -1,0 +1,20 @@
+{
+  "symbol": "RR.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Net cash at 30-Jun-2026 is GBP 2,136m per the company's H1-2026 results release (30-Jul-2026), not the GBP 2.37bn (about 29p/share) the record and dossier take from the FMP feed (cash+ST investments less debt). That is about 26p a share, not 29p. The bear arithmetic moves from about 880p to about 877p, which still rounds to the record's 900p, so no typed level moves.",
+    "Earnings quality: H1-2026 underlying operating profit of GBP 2,534m includes a GBP 497m net benefit from Civil Aerospace contractual-margin improvements (LTSA catch-ups). Management says the H2 contribution will be smaller, and net LTSA balance growth fell to GBP 86m (H1-2025: GBP 472m). About 20% of H1 profit is catch-up, not run-rate. This supports the bear's 'self-help largely done' argument but does not break the thesis, because FY2026 guidance was raised to GBP 4.7-4.9bn underlying operating profit (from 4.0-4.2bn) and FCF to GBP 3.8-4.0bn.",
+    "Flying hours, the bear's central driver: FY2026 large-engine flying hours are now guided to the LOWER end of 115-120% of 2019 (H1 was 113%, +4% y/y), and management flags the Middle East conflict and supply-chain cost (GBP 77m of extra charges; a GBP 150-200m cash impact in 2026). The volume risk the bear names is real and is already visible in guidance, but it is a slowdown, not a reversal.",
+    "Statutory vs underlying: the dossier is right that the screen's 2,478p fair value is a statutory artifact. H1-2025 PBT of GBP 4,841m included a GBP 679m disposal gain plus large non-operating items. H1-2026 underlying EPS is 22.17p (basic 19.32p), consistent with the about 44p FY2026 consensus the record uses."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Rolls-Royce Holdings plc 2026 Half Year Results, 30-Jul-2026 (rolls-royce.com/investors/results-reports-and-presentations/financial-results/rr-holdings-plc-2026-half-year-results.aspx): underlying revenue GBP 11,279m, underlying operating profit GBP 2,534m (22.5% margin), FCF GBP 1,964m, net cash GBP 2,136m, gross debt GBP 2.7bn, underlying EPS 22.17p",
+    "Same release, 30-Jul-2026: FY2026 guidance raised to underlying operating profit GBP 4.7-4.9bn and FCF GBP 3.8-4.0bn; H1 included a GBP 497m contractual-margin benefit, with a smaller H2 contribution expected; flying hours at the lower end of 115-120% of 2019; GBP 1.4bn of the GBP 2.5bn 2026 buyback done; GBP 7-9bn 2026-28 programme",
+    "Rolls-Royce press releases, Oct-2026 (rolls-royce.com/media/press-releases.aspx): Avolon order for 70 Trent 7000 (13-Oct-2026), Saudi licensing (01-Oct-2026), CorporateCare Enhanced (19-Oct-2026). No trading update, profit warning or guidance cut found on the first page of the listing"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "symbol": "FTV",
+ "physical_anchor": "Manufactures precision test-and-measurement instruments and industrial sensors (Tektronix oscilloscopes, Fluke meters, Gems Sensors) used to build and validate automation lines.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Machine-vision/sensing and test-instrumentation layer — sells the measurement, calibration and quality-control instruments factory-automation lines are built and certified on.",
+ "true_competitors": [
+  "KEYS",
+  "AME",
+  "ROP",
+  "NDSN",
+  "MKSI",
+  "TDY"
+ ],
+ "chain_fit_confidence": "medium"
+}

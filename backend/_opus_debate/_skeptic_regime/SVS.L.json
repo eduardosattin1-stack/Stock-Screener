@@ -1,0 +1,19 @@
+{
+  "symbol": "SVS.L",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is unrebutted: there is no primary-source proof of durable pricing power or returns above the cost of capital. FMP FY data shows ROIC of 10.8% in 2021, 8.1% in 2022, 2.2% in 2023, 3.1% in 2024 and 5.7% in 2025, against invested capital of 972m. The recovery is cyclical and still below any reasonable WACC of about 9-10%. The 31 July 2026 Eastdil deal then adds about 685m of goodwill and acquired intangibles, and about 411m of debt-funded cash, onto that ~972m base, which dilutes group ROIC further. Net debt including leases moved from 87.7m (FMP balance sheet, 31 Dec 2025) to 300.2m (30 Jun 2026), before the ~411m cash consideration. The business is a people business whose producers capture the upcycle. The stock now trades at 1,140p, a fresh 52-week high (year high 1,142p), only about 4% below the record's own 1,190p base. That leaves no margin of safety to pay for the sub-WACC economics and the more cyclical, more leveraged mix.",
+  "corrections": [
+    "The dossier calls the moat trend STABLE and the ROIC fall 'cyclical, not structural'. Even granting that, peak-cycle ROIC (10.8% in 2021) only just reached the cost of capital, and the trough-to-now path (2.2% to 5.7%) has not crossed it. The deterministic erosion=CAP flag stands.",
+    "Load-bearing balance-sheet figures verify: H1-26 net debt including leases is 300.2m (total debt 812.9m, cash 512.7m) and FY25 ROIC is 5.7%. FMP market cap of 1,895m at 1,140p implies about 166m shares, consistent with the Eastdil consideration shares having been issued. The bear SOP's 479p route implies about 174m shares, so it is slightly conservative. No level change is needed."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP key-metrics FY2021-FY2025 (Savills plc annual reports): ROIC 10.8% / 8.1% / 2.2% / 3.1% / 5.7%; invested capital 972m at 31 Dec 2025.",
+    "FMP balance sheet 30 Jun 2026 (Savills H1-26 interim report): total debt 812.9m incl. 257.5m leases, cash 512.7m, net debt 300.2m; 31 Dec 2025 net debt 87.7m.",
+    "Savills H1-26 results and call, 13 Aug 2026: Eastdil Secured completed 31 Jul 2026, ~411m cash consideration, 350m USD bridge with a one-year initial term, and leverage added to principal risks (per dossier transcript extract).",
+    "FMP quote, 2 Nov 2026: 1,140p, a 52-week high (yearHigh 1,142p, yearLow 791p), market cap 1,895m."
+  ]
+}

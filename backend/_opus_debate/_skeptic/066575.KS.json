@@ -1,0 +1,21 @@
+{
+  "symbol": "066575.KS",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is not rebutted by any primary source. The final Q3 2026 results (LG newsroom, 28 Oct 2026) show segment operating margins of 2.9% (TV/MS, 146.7bn on 5.02tn), 3.7% (appliances/HS, 259.2bn on 7.04tn) and 4.0% (HVAC/ES, 87.2bn on 2.17tn), and management's own Q4 outlook guides continued memory/panel cost pressure, TV demand down year on year and limited appliance/auto recovery - the opposite of pricing power. Through-cycle returns are falling and below the cost of capital: FMP annual ROIC 7.9% (FY22) -> 5.8% (FY23) -> 5.4% (FY24) -> 3.7% (FY25), ROE 4.0% FY25. The 2026 profit rebound (9M OP 4.03tn, +55.9%) is front-loaded in Q1-Q2 (Q2 flattered by ~300bn of one-off tariff refunds), Q3 OP margin was 3.3% vs 3.1% a year earlier, and the prior Q4 (Q4 2025) was an operating loss of -109bn - so there is no durable evidence of rising returns. The cheapness reads as earned (thin-margin, Chinese-pressured hardware) plus a structural preferred-share discount with no forcing event; the 3tn+ cooling order book is real but undisclosed in margin/terms and is ~4.0% margin today.",
+  "corrections": [
+    "Record bear cites FY2025 ROIC 6.4%; FMP key-metrics shows FY2025 ROIC 3.7% (ROCE 6.0%) - returns are lower than the record states, strengthening the below-cost-of-capital read. No valuation level moves.",
+    "Preliminary Q3 figures (781.8bn OP) are now confirmed by the final 28 Oct 2026 release (781.9bn OP, revenue 23.82tn); the 9M OP of 4.03tn is consistent with the record's ~4.5tn 2026 EBITDA/OP anchor only if Q4 is not loss-making, which management's Q4 outlook does not support.",
+    "Upside fact the record lacks: AIDC cooling cumulative orders exceeded 3tn won through Q3 (vs ~600bn at H1) and all 730,000 treasury shares bought in 2026 will be cancelled in Q4 - neither is preferred-specific, neither closes the pref discount, and neither proves pricing power.",
+    "Live price 56,700 won (FMP quote 2026-11-03) vs record 58,300; pref/ordinary ratio 36.9% (56,700/153,700). Ordinary is down ~65% from its 438,000 52-week high."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "LG Electronics newsroom, 'LG Electronics Releases Third Quarter 2026 Financial Results', 2026-10-28: revenue 23.82tn, OP 781.9bn; HS OP 259.2bn on 7.04tn, MS 146.7bn on 5.02tn, VS 190.3bn on 2.83tn, ES 87.2bn on 2.17tn; Q4 outlook: memory/panel cost pressure continues, TV demand to decline YoY; 730,000 treasury shares to be cancelled in Q4; AIDC cooling orders >3tn won. https://www.lg.com/global/newsroom/news/corporate/lg-electronics-releases-third-quarter-2026-financial-results/",
+    "LG Electronics newsroom, preliminary Q3 2026 earnings, 2026-10-07: OP 781.8bn, -50.5% QoQ, +13.5% YoY. https://www.lg.com/global/newsroom/news/corporate/lg-electronics-releases-preliminary-earnings-for-third-quarter-2026/",
+    "FMP key-metrics 066570.KS (annual, from company filings): ROIC FY22 7.9%, FY23 5.8%, FY24 5.4%, FY25 3.7%; ROE FY25 4.0%. FMP quarterly income statement: Q4 2025 operating income -109.0bn won.",
+    "FMP balance sheet 066570.KS as of 2026-06-30: total debt 14.20tn, cash 10.07tn, net debt 4.13tn (matches record); FMP quote 2026-11-03: 066575.KS 56,700 won, 066570.KS 153,700 won."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "symbol": "CF",
+  "verdict": "REFUTED",
+  "kill_fact": "The sum-of-the-parts bridge omits the noncontrolling interest. CF's Q2 2026 Form 10-Q (filed 2026-08-06) shows total equity of $8,920M against stockholders' equity of $5,748M - a $3,172M noncontrolling interest (CHS Inc's stake in CF Industries Nitrogen LLC, plus a small recent Blue Point JV partner contribution). The record capitalises CONSOLIDATED EBITDA (its own anchors - TTM EBITDA $3,948M and management's ~$2.9B mid-cycle baseline - are both consolidated), sums operating parts to $19.26B, then bridges to equity by subtracting ONLY net debt of $1.13B. It never subtracts the minority claim, and the words 'noncontrolling', 'minority' and 'CHS' appear nowhere in the record. That claim is not cosmetic: TTM net earnings attributable to noncontrolling interests are $401M (869+676+495+460 = $2,500M consolidated vs 727+615+404+353 = $2,099M attributable), i.e. 16.0% of consolidated earnings; FY2025 was $343M of $1,798M (19.1%) and FY2024 $259M of $1,477M (17.5%). Deducting the CHS-attributable carrying value (~$2.95B, i.e. the $3,172M balance less ~$116M of Q2 JV-partner contributions and the NCI earnings accrued against Blue Point, so as not to double-count the separately-valued Blue Point line) takes base fair value from $124.50 to $105.3. Against a live price of $120.62 (2026-08-18, FMP quote), the residual the record calls 'thin' is in fact negative ~13%: the stock trades ABOVE its own corrected base case, not below it. The same omission inflates the peer cheapness argument - CF's EV/EBITDA is 4.98x excluding the minority and 5.78x including it, which removes the discount to Nutrien's 7.1x that the record leans on.",
+  "corrections": "1) LOAD-BEARING, MATERIAL: noncontrolling interest of ~$2.95B is missing from every level of the SoP bridge. Carried through the record's own schedule: base $124.50 -> $105.3; bear $78.00 -> $66.00 (bear operating parts $13.0B x the same 15.3% NCI ratio = $1.99B, giving 13.0+0.3-0.5-1.13-1.99 = $9.68B over 152.0M shares = $63.7, plus the record's own +$2 cross-check uplift); bull $163.00 -> $139.00 (25.1x15.3% = $3.84B, giving 25.1+1.2+0.6-1.13-3.84 = $21.93B over 149.0M = $147.2, then the record's own 173->163 trim factor of 0.942). NOTE for the Director: the corrected bear of $66 sits BELOW the actual 52-week low of $75.42, so the record's empirical cross-check no longer supports its own bear level - the market has never printed the mechanical bear, which argues the multiple-compression assumption is harsher than the tape, not that the NCI deduction is wrong. 2) MINOR, no level moves: the TTM EBITDA anchor of $3,948M (which verifies exactly: 823+871+1111+1143) is itself inflated by the ~$170M Orica/Nelson Brothers litigation settlement gain booked in Q2 2026, so the 4.87x EV/EBITDA and the '$3.95B trailing' framing are flattered by a non-recurring item on top of the war-inflated price deck. 3) EVERYTHING ELSE IN THE BEAR CASE VERIFIES AND SURVIVES: net debt $1,133M (3,216 long-term debt + 397 lease obligations - 2,480 cash, exactly as stated, at 2026-06-30); 153.6M weighted-average shares; Q2 2026 diluted EPS $4.73; the consensus fade path FY2027 $10.99 / FY2028 $9.02 / FY2029 $7.45 / FY2030 $7.23 against $13.49 trailing is confirmed live; 52-week low $75.42 and 52-week high $141.96 confirmed. There is no hidden litigation, covenant, dilution or regulatory disqualifier - the disqualifier is a missing line in the equity bridge. catalyst_status FIRED is correct and, if anything, understated: the price has drifted a further $2.87 to $120.62 since the record's as_of date.",
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 105.3,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 124.5,
+      "to": 105.3,
+      "basis": "CF Q2 2026 Form 10-Q filed 2026-08-06: total equity $8,920M vs stockholders' equity $5,748M = $3,172M noncontrolling interest, omitted from the record's bridge. Deduct the CHS-attributable ~$2.95B (excludes ~$116M Q2 Blue Point JV-partner contributions to avoid double-counting the separately valued Blue Point line). Record's own schedule: 19.26 + 0.6 + 0.4 - 1.13 - 2.95 = $16.18B over 153.6M shares = $105.3."
+    },
+    {
+      "field": "bear_px",
+      "from": 78.0,
+      "to": 66.0,
+      "basis": "Same omission carried through the record's bear schedule at the same 15.3% NCI-to-operating-parts ratio ($2.95B / $19.26B): 13.0 x 0.153 = $1.99B. 13.0 + 0.3 - 0.5 - 1.13 - 1.99 = $9.68B over 152.0M shares = $63.7, plus the record's own +$2 cross-check uplift = $66. NCI economic share independently corroborated at 16.0% of TTM consolidated net earnings ($401M of $2,500M, Q3-2025 through Q2-2026 filings)."
+    },
+    {
+      "field": "bull_px",
+      "from": 163.0,
+      "to": 139.0,
+      "basis": "Same omission carried through the record's bull schedule: 25.1 x 0.153 = $3.84B NCI. 25.1 + 1.2 + 0.6 - 1.13 - 3.84 = $21.93B over 149.0M shares = $147.2, then the record's own 173-to-163 haircut factor of 0.942 = $139. Source: CF Q2 2026 10-Q balance sheet, 2026-06-30, filed 2026-08-06."
+    }
+  ],
+  "evidence": [
+    "CF Industries Holdings Form 10-Q for the quarter ended 2026-06-30, filed 2026-08-06 (SEC CIK 0001324404), consolidated balance sheet: cash and equivalents $2,480M; long-term debt $3,216M; lease obligations $397M (net debt $1,133M); total stockholders' equity $5,748M; TOTAL equity $8,920M - implying a $3,172M noncontrolling interest that the record's SoP bridge never deducts.",
+    "Same 10-Q, consolidated statement of operations, Q2 2026: net earnings $869M vs net earnings attributable to common stockholders $727M ($142M to noncontrolling interests); diluted EPS $4.73 on 153.9M diluted shares - confirming both the 16% Q2 miss versus the $5.65 consensus and the size of the minority claim.",
+    "CF Industries FY2025 Form 10-K, filed 2026-02-25: FY2025 net earnings $1,798M vs $1,455M attributable to common ($343M, 19.1%, to noncontrolling interests); FY2024 Form 10-K filed 2025-02-20: $1,477M vs $1,218M ($259M, 17.5%). The minority claim is persistent and large, not a one-quarter artefact.",
+    "FMP consensus and quote retrieved 2026-08-18: FY2027 EPS $10.99 (7 analysts), FY2028 $9.02, FY2029 $7.45, FY2030 $7.23 against $13.49 trailing - the bear's earnings-fade path verifies; live price $120.62, 52-week range $75.42-$141.96, market cap $18.53B (153.6M shares)."
+  ]
+}

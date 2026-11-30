@@ -1,0 +1,19 @@
+{
+  "symbol": "PROX.BR",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal-erosion moat screen not overturned by any primary source: the Q2 2026 release (2026-07-31) shows domestic services revenue flat (-0.1%), domestic EBITDA +0.3% pro forma, group EBITDA -3.0% pro forma, Global EBITDA -34.9% to EUR 29m with FY guide cut at the top end (EUR 100-130m to 110-120m), H1 organic FCF EUR -25m (worse than H1 2025's -5m) against a ~EUR 50m FY guide that does not cover the EUR 0.30 dividend plus hybrid coupons, and a mobile market management itself calls 'highly promotional'. On 2026-10-01 the Scarlet flanker raised data allowances 50-100% at unchanged prices (more-for-same, i.e. effective price cuts against Digi). Returns stay below cost of capital (ROIC ~5.7%) with no evidence of rising returns or durable pricing power beyond a one-off January inflation indexation; the equity is a ~2.6x-levered claim on a 2028-2030 FCF recovery promised by a management team with a low credibility record on Global. Price has already slid from EUR 6.01 (2026-09-29 dossier) to ~EUR 5.50 ahead of Q3 results on 2026-10-30.",
+  "corrections": [
+    "Bear thesis cites FMP quarterly FCF of +62m (Q1 2026) and -21m (Q2 2026), implying ~+41m for H1; the company's own Q2 2026 release reports H1 2026 organic FCF of EUR -25m (vs -5m H1 2025). The primary figure is worse and strengthens the bear; no valuation level moves because the record's schedule is built on the FY ~EUR 50m guide and the 2030 EUR 400m target, not the H1 sum.",
+    "Global FY2026 EBITDA guide is EUR 110-120m (narrowed 2026-07-31), not the EUR 100-130m range the dossier carries; Q2 Global EBITDA was EUR 29m (-34.9% y/y)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Proximus Group press release 'Financial results - Second quarter 2026', 2026-07-31 (proximus.com/news/2026/202607-financial-results-q2-2026.html): domestic services revenue -0.1%, domestic EBITDA EUR 441m +0.3% pro forma, group EBITDA EUR 470m -3.0% pro forma, Global EBITDA EUR 29m -34.9%, H1 organic FCF EUR -25m, FY guide organic FCF ~EUR 50m, capex up to EUR 1.3bn, net debt/EBITDA <3.0x, Global EBITDA EUR 110-120m, mobile market 'highly promotional'.",
+    "Proximus press release 'Scarlet upgrades its mobile plans: more data and more minutes at the same competitive price', 2026-10-01 (proximus.com/news/2026/202610-scarlet-mobile-upgrade-more-data-more-minutes.html): data allowances raised 5->10GB, 10->15GB, 20->35GB, 50->65GB at unchanged EUR 8/10/13/18 prices for new and existing customers.",
+    "Proximus news index (proximus.com/news/, read 2026-10-26): no results or guidance update since 2026-07-31; Q3 2026 results scheduled 2026-10-30 (Euronext/investor calendars).",
+    "Test-Aankoop Invest, 2026-10-06 (secondary): stock down >16% YTD, Belgian results weak partly on Digi entry."
+  ]
+}

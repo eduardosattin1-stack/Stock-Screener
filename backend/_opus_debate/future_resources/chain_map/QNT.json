@@ -1,0 +1,21 @@
+{
+ "symbol": "QNT",
+ "physical_anchor": "Builds trapped-ion quantum computers (H-series/Helios) with high-fidelity logical-qubit demonstrations plus the Guppy/Nexus software stack",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.95,
+ "value_chain_position": "Qubit hardware platform plus error-correction software stack; sells system access and government/enterprise contracts",
+ "true_competitors": [
+  "IONQ",
+  "QBTS",
+  "RGTI",
+  "IBM",
+  "GOOGL",
+  "PSIQ",
+  "Atom Computing",
+  "QuEra"
+ ],
+ "chain_fit_confidence": "high"
+}

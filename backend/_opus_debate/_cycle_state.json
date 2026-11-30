@@ -1,11 +1,11 @@
 {
- "phase": "DISCIPLINE",
- "weeks_in_phase": 18,
- "pending_target": "FORCING",
- "pending_count": 1,
+ "phase": "FORCING",
+ "weeks_in_phase": 2,
+ "pending_target": null,
+ "pending_count": 0,
  "seeded": true,
  "transition_blocked": false,
  "transition_implied": null,
- "asof": "2026-11-16",
+ "asof": "2026-11-30",
  "prior_phase": "DISCIPLINE"
 }

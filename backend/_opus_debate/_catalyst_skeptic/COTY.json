@@ -1,0 +1,16 @@
+{
+  "symbol": "COTY",
+  "verdict": "REFUTED",
+  "kill_fact": "The catalyst this line was boarded for has already fired, and no new one has replaced it. The forced index selling (S&P MidCap 400 to SmallCap 600, announced by S&P Dow Jones Indices on 5 June 2026 and effective 22 June 2026) is done, and the shares are about 51% above that window's $1.82 low. What remains is a management goal: Consumer Beauty strategic review decisions 'by the end of CY26' (19 August 2026 results release). It is not binding. The SEC EDGAR index checked on 5 October 2026 shows no transaction 8-K, no agreement, no held-for-sale disclosure and nothing at all after the 25 September DEFR14A. The only 8-Ks since the 19 August results are officer changes (items 5.02, filed 20 August and 11 September). There is no buyer, no price and no break-price floor. The record's own numbers put the upside to the $3.10 event win at about +12.5% and the downside to the derived $1.75 at about -36.5%, with the probability-weighted $2.42 about 12% below the $2.755 price. The asymmetry runs the wrong way, and the downside is an estimate rather than a contractual floor, with secured noteholders ranking ahead of the equity since the July 2026 downgrade.",
+  "corrections": "Minor: the end-of-CY26 review target is in the company's own 19 August 2026 results release (8-K Exhibit 99.1), not only on the call. It is still a non-binding management timetable. Spot-checked against that release: Prestige FY26 revenue $3,805.8m and adjusted EBITDA $779.1m; Consumer Beauty $2,000.8m and $67.8m; debt $3,088.2m, cash $176.1m, net debt $2,912.1m; free cash flow $348.2m; Gucci consideration $250m upfront plus $150m by 30 September 2027 with up to $30m contingent. All match the record. The SoP levels ($3.10 / $2.42 / $1.75) are not contested; the kill is on the catalyst and the floor, not the numbers.",
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "revised_floor_px": null,
+  "evidence": [
+    "2026-06-05 S&P Dow Jones Indices press release (press.spglobal.com, 'Marvell Technology and Flex Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600'): COTY moves from the S&P MidCap 400 to the SmallCap 600, effective 22 June 2026. The forced-flow catalyst has FIRED.",
+    "2026-08-19 Coty 8-K Exhibit 99.1 earnings release (sec.gov/Archives/edgar/data/1024305/000102430526000045): Consumer Beauty review to complete by 'the end of CY26'. Non-binding. Segment, debt and FCF figures match the record.",
+    "2026-10-05 SEC EDGAR filing index for CIK 1024305: latest filings are DEFR14A (25 Sep), DEF 14A/DEFA14A/ARS (24 Sep) and 8-K items 5.02 (11 Sep, 20 Aug). No transaction 8-K, merger agreement or held-for-sale disclosure.",
+    "2026-07-07 Coty 8-K items 8.01/9.01 (Gucci licence return to Kering): the Prestige profit pool shrinks from 30 June 2027, so the bull SoP's Prestige leg depends on a licence that has already been contracted away."
+  ]
+}

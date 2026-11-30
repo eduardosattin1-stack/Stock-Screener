@@ -1,0 +1,19 @@
+{
+ "symbol": "TDY",
+ "physical_anchor": "Machine-vision and infrared imaging sensors/cameras (Teledyne DALSA, FLIR) used in automation and inspection",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Machine vision and sensing layer: sells industrial cameras and sensors",
+ "true_competitors": [
+  "CGNX",
+  "KEYS",
+  "ZBRA",
+  "OUST",
+  "BASLER.DE",
+  "HON"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,21 @@
+{
+  "symbol": "9973.HK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Load-bearing balance-sheet and earnings figures verify against the 2026-09-30 quarterly statements (FMP): cash + short-term investments RMB 122.86B, total debt incl. leases RMB 13.04B, trade/bills payable RMB 158.81B, liabilities RMB 252.96B of RMB 321.02B assets (78.8%), share count 5.806B, TTM net profit Q4-25..Q3-26 = 4.59+4.13+4.38+5.40 = RMB 18.49B, of which non-operating other income = 1.68+2.76+1.94+1.02 = RMB 7.39B. The bear arithmetic is internally consistent.",
+    "Footnote: the jump in trade payables from RMB 95.3B (2026-06-30) to RMB 158.8B (2026-09-30) is mostly a feed reclassification - other current liabilities fell from RMB 90.1B to 36.9B in the same quarter, so total current liabilities only rose RMB 14.8B. The 'cash is supplier float' point stands but the float did not suddenly balloon in Q3.",
+    "Valuation check: base FV HK$29.0 = HK$168B market value = about RMB 142.6B at 0.8478, i.e. ~7.7x reported TTM profit, or ~10.8x core earnings (TTM operating profit RMB 16.5B taxed at ~20% = ~RMB 13.2B) with ZERO credit for the RMB 110B net cash. Not a stale anchor: Q3 2026 is the latest quarter and it is the record operating quarter, but the FV does not need margin expansion beyond current levels.",
+    "Unverified by this skeptic (web-search budget exhausted this turn): the ~40% October 2026 domestic volume decline and the IPO lock-up expiry date. Neither is a load-bearing input to the base FV; both are already priced into the bear case (HK$15.6) and the stock sits near its 52-week low (HK$21.74 vs high HK$34.06, FMP quote 2026-11-16)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet, 9973.HK quarter ended 2026-09-30 (CNY): cashAndShortTermInvestments 122,856,008,000; totalDebt 13,035,210,000; accountPayables 158,812,279,000; totalLiabilities 252,960,241,000; totalAssets 321,020,790,000; commonStock (shares) 5,805,976,000.",
+    "FMP balance sheet, 9973.HK quarter ended 2026-06-30: accountPayables 95,323,541,000; otherCurrentLiabilities 90,060,038,000 (vs 36,935,761,000 at 2026-09-30) - reclassification, not new float.",
+    "FMP income statements, 9973.HK quarters 2025-12-31 to 2026-09-30: net income 4.585B / 4.132B / 4.378B / 5.395B RMB; other income net 1.676B / 2.761B / 1.938B / 1.018B; Q3-2026 operating income 5.989B, gross margin 16.3%.",
+    "FMP quote 9973.HK 2026-11-16: price HK$22.46, market cap HK$130.37B, 52-week range HK$21.74-34.06."
+  ]
+}

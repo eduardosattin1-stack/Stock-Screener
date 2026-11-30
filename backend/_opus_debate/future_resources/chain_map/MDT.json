@@ -1,0 +1,20 @@
+{
+ "symbol": "MDT",
+ "physical_anchor": "Hugo robotic-assisted surgery system (soft-tissue surgical robot) among a much larger implant and device portfolio",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.03,
+ "value_chain_position": "Surgical robotics challenger to ISRG; a small share of a diversified medtech",
+ "true_competitors": [
+  "ISRG",
+  "SYK",
+  "JNJ",
+  "ZBH",
+  "SNN",
+  "PRCT",
+  "BSX"
+ ],
+ "chain_fit_confidence": "medium"
+}

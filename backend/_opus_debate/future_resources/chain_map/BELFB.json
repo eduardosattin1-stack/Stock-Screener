@@ -1,0 +1,20 @@
+{
+ "symbol": "BELFB",
+ "physical_anchor": "Makes power supplies, magnetics and connectors used in datacenter and industrial power conversion",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "Component layer: power conversion and magnetics sold into datacenter, networking and industrial equipment",
+ "true_competitors": [
+  "VICR",
+  "APH",
+  "TEL",
+  "DLTR.TO",
+  "AEIS",
+  "PLXS",
+  "6963.T"
+ ],
+ "chain_fit_confidence": "medium"
+}

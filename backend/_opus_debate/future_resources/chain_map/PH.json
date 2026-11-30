@@ -1,0 +1,22 @@
+{
+ "symbol": "PH",
+ "physical_anchor": "Hydraulic, pneumatic and electromechanical motion-control components, filtration and engineered materials sold into factories, aerospace and power/datacenter cooling.",
+ "chains": [
+  "robotics_automation",
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Motion & control layer: actuators, valves, hydraulics, fluid connectors and thermal/filtration kit sold to OEMs (toll-taker, diversified).",
+ "true_competitors": [
+  "ETN",
+  "ROK",
+  "EMR",
+  "DOV",
+  "ITW",
+  "IR",
+  "SMC",
+  "BOSCH-REXROTH"
+ ],
+ "chain_fit_confidence": "medium"
+}

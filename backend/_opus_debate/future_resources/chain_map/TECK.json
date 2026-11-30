@@ -1,0 +1,21 @@
+{
+ "symbol": "TECK",
+ "physical_anchor": "Copper mines (Quebrada Blanca, Highland Valley, Carmen de Andacollo) plus zinc",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.55,
+ "value_chain_position": "Majors and mid-tier producers: sells copper concentrate and zinc",
+ "true_competitors": [
+  "FCX",
+  "SCCO",
+  "BHP",
+  "RIO",
+  "ANTO.L",
+  "FM.TO",
+  "LUN.TO",
+  "FQVLF"
+ ],
+ "chain_fit_confidence": "high"
+}

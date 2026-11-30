@@ -1,0 +1,23 @@
+{
+  "symbol": "INSP",
+  "verdict": "REFUTED",
+  "kill_fact": "The $74 base fair value cannot be defended against the dissenting absolute models from primary filings: their inputs are not wrong for this business. Inspire's best-ever GAAP operating income was $51.0M on $912.0M revenue (FY2025 10-K, 5.6% margin); TTM to 2026-09-30 operating income is about $16M, Q3 2026 was a $28.7M operating loss (10-Q filed 2026-11-02), and stripping the $24.1M restructuring and $7M legal charge still leaves Q3 at roughly break-even. TTM stock pay of $116.8M exceeds TTM free cash flow of $97.9M, so owner earnings are negative and returns sit below the cost of capital (moat-erosion screen confirmed, not rebutted: 86% gross margin proves price per device held, not rising returns). Equity of $74 x ~29.0M shares = ~$2.15B less ~$441M net cash = ~$1.70B EV, which needs ~$153M of after-tax operating profit at a 9% cost of capital, i.e. a ~21% GAAP operating margin on ~$900M of revenue - about 4x the peak year - while revenue is falling 7.9% y/y and management guides only low-single-digit 2027 growth, with the dedicated CPT code not effective until 2028-01-01.",
+  "corrections": "Load-bearing inputs verify: net cash ~$441M (cash+ST $328.0M + LT investments $142.4M - leases $28.6M, no debt, 2026-09-30) and ~29.0M shares (Q3 2026 weighted 28.93M) - the downside floor of $15.20 holds. The base fair value does not: re-derived on the record's own revenue/margin facts, 2027 revenue ~$900M x a normalized ~10% GAAP operating margin (nearly 2x the FY2025 peak, crediting the ~$30M Project Horizon savings) = ~$90M EBIT, ~$71M after 21% tax, capitalised at ~18x (a growth multiple that already pays for the 2028 code recovery) = ~$1.28B EV + $441M net cash = ~$1.72B / 29.0M = ~$59; set base at $58 (live price $55.06 on 2026-11-25), leaving ~5% upside rather than 34%. Bull $96 and bear $45 left as recorded (not re-underwritten here); floor $15.20 verified.",
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 58.0,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 74.0,
+      "to": 58.0,
+      "basis": "FY2025 10-K (filed 2026-02-13) peak GAAP op income $51.0M on $912.0M rev; Q3 2026 10-Q (filed 2026-11-02) op loss $28.7M, net cash ~$441M, 28.93M shs. ~$900M 2027 rev x 10% normalized op margin x (1-21%) = $71M x 18 = $1.28B EV + $0.441B net cash = $1.72B / 29.0M = ~$59, rounded to $58; $74 would need a ~21% margin (~4x peak)."
+    }
+  ],
+  "evidence": [
+    "Inspire Medical Systems 10-Q for Q3 2026 (filed 2026-11-02, via FMP statements): revenue $206.7M (vs $224.5M Q3 2025), gross profit $177.9M (86%), operating loss $28.7M, cash+ST investments $328.0M, LT investments $142.4M, lease liabilities $28.6M, no debt, weighted shares 28.93M.",
+    "Inspire Medical Systems 10-K FY2025 (filed 2026-02-13, via FMP statements): revenue $912.0M, operating income $51.0M (5.6% margin, the company's best year), pre-tax income $65.7M, net income $145.4M lifted by a $79.7M tax benefit; FY2024 operating income $36.1M, FY2023 operating loss $40.3M.",
+    "TTM cash flow to 2026-09-30 (10-Q filed 2026-11-02, via FMP): operating cash flow $135.0M, capex $37.1M, free cash flow $97.9M, stock-based compensation $116.8M, buybacks $50.0M.",
+    "Q3 2026 earnings call 2026-11-02 (per dossier): initial 2027 outlook low-single-digit growth; AMA Category I single-lead code approved 2026-10-01, effective 2028-01-01; Q3 included $24.1M restructuring and $7M legal settlement."
+  ]
+}

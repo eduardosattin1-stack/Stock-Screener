@@ -1,0 +1,35 @@
+{
+  "symbol": "TE.PA",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact. Every load-bearing bear-side number verifies against the 2026-07-30 H1 primary source: the ~EUR 2.9bn optical net cash (FMP 2026-06-30 balance sheet: cash EUR 4,490.4M, total debt EUR 1,627.4M, net debt -EUR 2,863.0M), the EUR 4.1bn customer-advance offset (contract liabilities EUR 4,158.3M; CFO: 'net contract liability of EUR 4.1 billion'), the ~EUR 900M economic net cash (CFO verbatim: 'T.EN's economic net cash position is more than EUR 900 million'), the 4.3% Project Delivery margin / -45% segment EBITDA / '5% plus' guidance cut, the ~50% net-profit fall (H1 2026 net income EUR 96.6M vs EUR 189.3M H1 2025), the 30-32% tax rate, and the 173M share count (FMP shares-float 2026-08-10: 173,205,619 outstanding). The bear's soft-catalyst attack is also verbatim-supported: only 'a very small minority' of the EUR 30-40M/quarter cost bleed is baked into guidance, signed recoveries are 'booked at cost and are therefore dilutive', and the CEO explicitly refused to quantify the recoverable percentage. The thesis survives; what does not survive intact is the SoP arithmetic.",
+  "corrections": "MATERIAL SoP DEFECT - unallocated corporate cost is never charged. The sum-of-the-parts adds segment EBITDA (TPS + Project Delivery) and calls the total 'normalized ~EUR 700M EBITDA', then capitalizes it. But Technip Energies reports corporate cost BELOW the segments: management guided 2026 corporate cost of EUR 65-70M on the 2026-07-30 call (H1 2026 actual EUR 42M), and the reaffirmed 2028 EUR 800M framework is a GROUP EBITDA number, i.e. already net of it. Segment sum EUR 700M therefore equals only ~EUR 635M of normalized GROUP EBITDA. The record's own EPS cross-check ('~EUR 2.20 normalized EPS') is implicitly net of corporate cost, so the two cross-checks inside the record contradict each other - proof the EV build dropped the line. Correcting it: capitalize EUR 65M (the low end management said the underlying run rate is tracking to) at each case's own blended multiple. Bear blended 6.03x -> -EUR 392M EV -> EUR 24.5. Base blended 6.89x -> -EUR 448M EV -> EUR 30.4. Bull blended 7.40x -> -EUR 481M EV -> EUR 35.3. Consequence: at EUR 29.86 (2026-08-10 close) the base-case upside collapses from ~+10% to ~+2%, and the enterprise trades at ~6.7x normalized GROUP EBITDA (EV EUR 4.27bn / EUR 635M) - ABOVE, not inside, the 5-6x Saipem/Worley/KBR band the record itself cites. The claimed 'modest ~10-15% discount to honest intrinsic value' is, on corrected arithmetic, roughly no discount at all. NOT corrected (checked and verified as stated): share count 173M, economic net cash EUR 900M, the EUR 4.1bn advance offset, and the SOFT_EXTENDED catalyst label - the recovery signatures are undated ('in the weeks to come') and Hormuz de-escalation is a macro factor outside the company's control, so the soft classification is right and the risk_reward's 'no structural downside floor beneath the equity' is confirmed (net current asset value is -EUR 1.49bn; economic net cash is only ~EUR 5/share).",
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 30.4,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 27.0,
+      "to": 24.5,
+      "basis": "2026-07-30 H1 call: 2026 corporate cost guided EUR 65-70M, charged below the segments and excluded from the record's segment-sum SoP. Bear case EV EUR 3,739M / segment EBITDA EUR 620M = 6.03x blended; EUR 65M x 6.03 = EUR 392M. (3,739 - 392 + 900 economic net cash) / 173.2M shares = EUR 24.5."
+    },
+    {
+      "field": "base_fv_px",
+      "from": 33.0,
+      "to": 30.4,
+      "basis": "Same omission. Base EV EUR 4,820M / segment EBITDA EUR 700M = 6.89x blended; EUR 65M x 6.89 = EUR 448M. (4,820 - 448 + 900) / 173.2M shares (FMP shares-float 2026-08-10: 173,205,619) = EUR 30.4. Cross-check: implied EV EUR 4,372M / EUR 635M normalized GROUP EBITDA (EUR 700M segments less EUR 65M corporate) = 6.9x."
+    },
+    {
+      "field": "bull_px",
+      "from": 38.0,
+      "to": 35.3,
+      "basis": "Same omission. Bull EV EUR 5,700M (record's own figure) / segment EBITDA EUR 770M = 7.40x blended; EUR 65M x 7.40 = EUR 481M. (5,700 - 481 + 900) / 173.2M shares = EUR 35.3."
+    }
+  ],
+  "evidence": [
+    "Technip Energies H1 2026 results call, 2026-07-30 - CFO Bruno Vibert: 'Corporate costs totaled EUR 42 million' in H1 and guidance of 'a corporate cost of EUR 65 million to EUR 70 million' for 2026; the reaffirmed EUR 800M 2028 target is a group EBITDA figure. This is the unallocated cost the record's segment-sum SoP never charges.",
+    "Technip Energies H1 2026 results call, 2026-07-30 - CFO: 'Gross cash increased to its highest ever position of EUR 4.8 billion... significantly in excess of the net contract liability of EUR 4.1 billion. And T.EN's economic net cash position is more than EUR 900 million.' Confirms the bear's honest-net-cash figure and the advance-inflated optical cash; CEO repeats 'a material net cash position to close to EUR 1 billion'.",
+    "FMP balance sheet, fiscal period ending 2026-06-30 (filed 2026-06-30): cash and equivalents EUR 4,490.4M, total debt EUR 1,627.4M (incl. the new EUR 500M bond), net debt -EUR 2,863.0M, contract/deferred revenue liabilities EUR 4,158.3M; H1 2026 net income EUR 96.6M vs EUR 189.3M in H1 2025 (-49%). Verifies the ~EUR 2.9bn optical net cash, the EUR 4.1bn advance offset and the ~50% profit fall.",
+    "Technip Energies H1 2026 results call, 2026-07-30 - CEO Arnaud Pieton on the catalyst: 'the 2026 outlook could be... affected on the top line if things were worsening'; asked what share of the EUR 30-40M/quarter cost is assumed recovered, answered 'a very, very small minority'; signed recoveries are 'booked at cost and are therefore dilutive to Project Delivery margins'; signatures 'in the weeks to come'. Confirms SOFT_EXTENDED and the undated, non-binding nature of the re-rating driver."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "symbol": "MBB.DE",
+  "verdict": "REFUTED",
+  "kill_fact": "Outside Friedrich Vorwerk, MBB's portfolio lost money in Q3-2026, so the parts valuation overstates the non-Vorwerk pieces. Group operating income was EUR 42.7m against Vorwerk's own EUR 56.6m (EBIT EUR 68.5m). That puts everything else (Aumann, DTS IT, the consumer units and holding costs) at roughly EUR -14m to -26m for the quarter. Group revenue was flat year on year (EUR 318.1m vs EUR 316.8m) while Vorwerk grew EUR 26m, so non-Vorwerk revenue fell about 22% (EUR 115m to EUR 90m). Profit to MBB shareholders was EUR 9.7m (EPS EUR 1.87, down 48% from EUR 3.58), about EUR 7.6m short of MBB's ~36% share of Vorwerk's EUR 47.9m. Rebuilt at today's prices, with no positive value for the loss-making rest, the parts come to about EUR 205 against a price of EUR 201. There is no discount, and the record's own base of EUR 228 was already short of the 20% entry bar. Moat alert: at Vorwerk it is a consolidation artefact (returns rising, see corrections), but that does not save the holding-level value case.",
+  "corrections": [
+    "The moat-erosion screen misreads Vorwerk. FMP's cost-of-revenue line changes definition between quarters, which makes gross margin look like it is eroding. Vorwerk's Q3-2026 EBITDA was EUR 76.6m on EUR 228.3m revenue (33.5% margin), up from EUR 48.5m on EUR 202.0m (24.0%) in Q3-2025, so its returns are rising. Whether the margin lasts (project close-out gains) is not proven: no transcript or interim text was readable.",
+    "Earnings below the cost of capital (ROE about 4%) is real at the MBB holding level. About EUR 380m of cash sits outside the two listed subsidiaries earning little, and the non-Vorwerk operating units lost money in Q3-2026.",
+    "Look-through parts at 2026-11-30 prices: Vorwerk 7.2m shares x EUR 85.50 = EUR 616m = EUR 118/share (5.20m MBB shares); Aumann stake about EUR 13/share; net cash outside the listed subsidiaries about EUR 65-73/share; DTS IT and others valued at most about EUR 15/share given the Q3 loss; minus holding costs about EUR 12. That gives roughly EUR 199-207, point EUR 205, versus the record's base of EUR 228."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 205.0,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 228.0,
+      "to": 205.0,
+      "basis": "FMP Q3-2026 statements (period 2026-09-30, interim statement 2026-11-12): group operating income EUR 42.7m vs Vorwerk EUR 56.6m, so the non-Vorwerk units lost money. Parts rebuilt at 2026-11-30 quotes: Vorwerk 7.2m x EUR 85.50 / 5.20m = EUR 118 + Aumann ~13 + holding net cash ~71 + others ~15 - holding costs ~12 = ~EUR 205."
+    }
+  ],
+  "evidence": [
+    "MBB SE Q3-2026 income statement and balance sheet (period ending 2026-09-30, interim statement published 2026-11-12, via FMP): revenue EUR 318.1m, operating income EUR 42.7m, profit from continuing operations EUR 39.5m, of which EUR 9.7m to MBB shareholders (EPS EUR 1.87 vs EUR 3.58 in Q3-2025); minority interest EUR 344m; total debt EUR 98.9m; cash and short-term investments EUR 685m; weighted shares 5.20m.",
+    "Friedrich Vorwerk Group SE Q3-2026 income statement (period ending 2026-09-30, via FMP): revenue EUR 228.3m, EBITDA EUR 76.6m, operating income EUR 56.6m, net income EUR 47.9m, EPS EUR 2.40; Q3-2025: revenue EUR 202.0m, EBITDA EUR 48.5m.",
+    "XETRA quotes 2026-11-30 (FMP): MBB EUR 201.00 (market cap EUR 1.045bn, volume 638), Vorwerk EUR 85.50 (market cap EUR 1.71bn, 52-week low EUR 55.10), Aumann EUR 14.05 (market cap EUR 163m).",
+    "MBB preliminary Q3 release 2026-10-21 (headline, from the dossier): adjusted EBITDA +25% to EUR 84m, margin guidance raised to 22-24%. These are adjusted group figures that the reported group operating income does not reproduce."
+  ]
+}

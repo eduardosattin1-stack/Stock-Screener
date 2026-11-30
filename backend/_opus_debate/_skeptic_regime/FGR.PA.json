@@ -1,0 +1,20 @@
+{
+  "symbol": "FGR.PA",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source proof of durable pricing power or rising returns: return on invested capital has fallen three years running (6.8% FY2023 -> 6.4% FY2024 -> 6.2% FY2025, FMP key-metrics from reported statements), below a plausible French-risk cost of capital of ~7-8%, and operating margin slipped from 10.6% (FY2023) to 9.8% (FY2025) while revenue grew 17%. The only 'moat' is a finite, state-regulated motorway concession whose economics the state is unilaterally re-taxing (proposed levy 4.6% -> up to 12.2% in the 2027 budget, not passable into tolls) - a contractual franchise being clawed back is not pricing power. Moat erosion stands; the screen's below-cost-of-capital flag is confirmed by the reported numbers.",
+  "corrections": [
+    "The screen's 'gross-margin eroding' input is partly a data artifact: FMP reclassifies cost of revenue between years (gross margin 12.7% FY2022, 83.6% FY2024, 12.9% FY2025), so gross margin is not a usable trend. The erosion conclusion rests instead on operating margin (10.5% FY2022, 10.6% FY2023, 10.1% FY2024, 9.8% FY2025) and ROIC (6.8% -> 6.2%), which are consistently down.",
+    "'Returns rising' in the screen is not supported: ROE fell 15.7% (FY2023) -> 15.5% (FY2024) -> 13.6% (FY2025) and ROIC fell 6.8% -> 6.4% -> 6.2%.",
+    "Price check: FMP quote EUR 108.00 on 2026-11-25 vs record EUR 108.25 - immaterial. Valuation levels (bear 75 / base 128 / bull 152) not re-derived; the kill is on the moat layer, not the arithmetic."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP key-metrics (annual, reported EUR statements) FY2025 dated 2025-12-31: ROIC 6.17%, ROE 13.6%, net debt/EBITDA 2.31; FY2024 ROIC 6.40%; FY2023 ROIC 6.80%",
+    "FMP income-statement FY2025 dated 2025-12-31: revenue EUR 26.12bn, operating income EUR 2.57bn (9.8%), net income EUR 1.022bn, EPS 11.01 vs FY2024 revenue EUR 24.02bn, operating income EUR 2.42bn (10.1%), net income EUR 1.041bn; FY2023 operating income EUR 2.378bn on EUR 22.37bn (10.6%)",
+    "FMP quote 2026-11-25: FGR.PA EUR 108.00, 52-week range 96.26-147.50, 200-day average 122.11 (stock has de-rated ~27% from the high on the levy/traffic overhang)",
+    "Eiffage Q3 2026 revenue release 2026-11-12 (per record/dossier, not independently re-fetched): guidance reaffirmed only 'at unchanged French taxation'; APRR revenue -0.3% in Q3 2026"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "symbol": "IPX",
+ "physical_anchor": "Produces low-cost titanium metal powder and mill products from mineral-sands feedstock using its proprietary HAMR process",
+ "chains": [
+  "rare_earth_strategic"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.85,
+ "value_chain_position": "Mining/refining layer - domestic titanium metal producer (DPA Title III-funded) building a Tennessee critical-minerals supply chain ex-China; pre-revenue at scale",
+ "true_competitors": [
+  "MP",
+  "USAR",
+  "ATI",
+  "TMC",
+  "VHM.AX",
+  "ILU.AX"
+ ],
+ "chain_fit_confidence": "medium"
+}

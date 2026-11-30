@@ -1,0 +1,22 @@
+{
+  "symbol": "TRI.PA",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Load-bearing numbers verify against the FY2026 (to 2026-08-31) statements: revenue EUR 3,800.0m, operating income EUR 364.2m (9.6%), net income EUR 285.6m, EPS 14.9; cash EUR 585.3m vs total debt EUR 134.7m (incl. EUR 53.6m leases) = net cash EUR 450.6m; equity EUR 2,232.4m, goodwill+intangibles EUR 562.5m (tangible BV ~EUR 88/sh). No preferred stack, minorities EUR 0.5m.",
+    "Share count: quote market cap EUR 2,340m / EUR 123.10 implies ~19.01m shares, consistent with the record's ~19.0m.",
+    "Bear-case footnote (no level change): the record's 6.5% adverse margin is HARSHER than the actual FY2025 destocking trough, when operating margin held at 9.2% (EUR 335.9m on EUR 3,660.2m). The EUR 95 bear is therefore conservative, not understated; it is kept as-is.",
+    "Stale-anchor check: base anchors on FY2026 operating profit (9.6% margin, H2 10.1%) - a recovery year, not the FY2024 peak (12.7% margin, EUR 499m). At EUR 123.1 the EV (~EUR 1.89bn) is ~5.2x FY2026 EBIT; EUR 150 implies ~6.6x - not built on peak numbers.",
+    "Unresolved thesis risk (not a kill): recovery is shipment-led (dealer deliveries ~+7% volume vs flat European registrations, France -6%, Germany -1.7%, own-network sales ~-5%, Q4 LFL +1.7%, H1 FY2027 motorhome production held flat) - classic channel-fill setup that preceded FY2025. Catalyst is SOFT_EXTENDED; there is no hard dated catalyst. The 2026-11-24 annual-results outlook wording could not be independently verified here (FMP news empty for the symbol; web search budget exhausted)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement TRI.PA FY ended 2026-08-31: cash 585.3m, totalDebt 134.7m, netDebt -450.6m, equity 2,232.4m, goodwill+intangibles 562.5m",
+    "FMP income-statement TRI.PA FY2026/FY2025/FY2024 (to 08-31): operating income 364.2m / 335.9m / 499.0m on revenue 3,800.0m / 3,660.2m / 3,926.3m; EPS 14.90 / 12.38 / 19.39",
+    "FMP quote TRI.PA 2026-11-30: price EUR 123.10, market cap EUR 2,340m, 52-week range 122.0-178.8",
+    "Trigano full-year sales release 2026-09-23 (via dossier): Q4 LFL +1.7%, European motorhome registrations flat, France -6.0%, Germany -1.7%, H1 FY2027 motorhome production held flat"
+  ]
+}

@@ -1,0 +1,601 @@
+[
+ {
+  "symbol": "HY",
+  "name": "Hyster-Yale Materials Handling, Inc.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 281382665,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 4700000,
+   "ttm_ocf": 66600000,
+   "ttm_capex": -61900000,
+   "ttm_ebitda": -39600000,
+   "ttm_revenue": 3358700000,
+   "rev_yoy": -0.1418,
+   "cash_sti": 58500000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 11079927.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "IART",
+  "name": "Integra LifeSciences Holdings Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 1098549781,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 71581000,
+   "ttm_ocf": 140398000,
+   "ttm_capex": -68817000,
+   "ttm_ebitda": 233777000,
+   "ttm_revenue": 1656786000,
+   "rev_yoy": 0.0084,
+   "cash_sti": 311930000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 11673046.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 7.33565657783673
+  }
+ },
+ {
+  "symbol": "ICHR",
+  "name": "Ichor Holdings, Ltd.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 991638557,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -67238000,
+   "ttm_ocf": -38448000,
+   "ttm_capex": -28790000,
+   "ttm_ebitda": 49591000,
+   "ttm_revenue": 1103156999,
+   "rev_yoy": 0.1523,
+   "cash_sti": 213503000,
+   "balance_date": "2026-09-25",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5603167.0,
+   "runway_months": 38.1,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 46497913.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ICUI",
+  "name": "ICU Medical, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 4416533382,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 208599000,
+   "ttm_ocf": 279244000,
+   "ttm_capex": -70645000,
+   "ttm_ebitda": 284930000,
+   "ttm_revenue": 2182806000,
+   "rev_yoy": -0.0593,
+   "cash_sti": 301780000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 53909925.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.00792901570577
+  }
+ },
+ {
+  "symbol": "IE",
+  "name": "Ivanhoe Electric Inc.",
+  "sector": "Basic Materials",
+  "industry": "Copper",
+  "mcap": 877946691,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification"
+  ],
+  "gates": {
+   "ttm_fcf": -156739000,
+   "ttm_ocf": -120800000,
+   "ttm_capex": -35939000,
+   "ttm_ebitda": 4150000,
+   "ttm_revenue": 3186000,
+   "rev_yoy": -0.1342,
+   "cash_sti": 214844000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 13061583.0,
+   "runway_months": 16.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 12390334.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "IIIV",
+  "name": "i3 Verticals, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 477939960,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 50308000,
+   "ttm_ocf": 55683000,
+   "ttm_capex": -5375000,
+   "ttm_ebitda": 37271000,
+   "ttm_revenue": 218690000,
+   "rev_yoy": -0.0555,
+   "cash_sti": 3687000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 6951060,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "IMMR",
+  "name": "Immersion Corporation",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 217167240,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 61134000,
+   "ttm_ocf": 77123000,
+   "ttm_capex": -15989000,
+   "ttm_ebitda": 75943000,
+   "ttm_revenue": 1733061000,
+   "rev_yoy": 0.0412,
+   "cash_sti": 220948000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 3603900.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "IMXI",
+  "name": "International Money Express, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 164998940,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 47669000,
+   "ttm_ocf": 67890000,
+   "ttm_capex": -20221000,
+   "ttm_ebitda": 57174000,
+   "ttm_revenue": 510602000,
+   "rev_yoy": -0.1832,
+   "cash_sti": 211191000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 16658799.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "INDI",
+  "name": "indie Semiconductor, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 335610660,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -96457000,
+   "ttm_ocf": -87684000,
+   "ttm_capex": -8773000,
+   "ttm_ebitda": -108898000,
+   "ttm_revenue": 247714000,
+   "rev_yoy": 0.1395,
+   "cash_sti": 134249000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 8038083.0,
+   "runway_months": 16.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 8212039.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "INFQ",
+  "name": "Infleqtion Inc",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 1434405631,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -29645408,
+   "ttm_ocf": -22746408,
+   "ttm_capex": -6899000,
+   "ttm_ebitda": -107892343,
+   "ttm_revenue": 31243000,
+   "rev_yoy": 0.7794,
+   "cash_sti": 478715000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2470451.0,
+   "runway_months": 193.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 49593059.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "INFU",
+  "name": "InfuSystem Holdings, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 292689260,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 13266000,
+   "ttm_ocf": 25217000,
+   "ttm_capex": -11951000,
+   "ttm_ebitda": 26196000,
+   "ttm_revenue": 144436000,
+   "rev_yoy": 0.024,
+   "cash_sti": 9108000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2467424.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "INIO",
+  "name": "INNIO N.V. Ordinary Shares",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 9000000000,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 493266490,
+   "ttm_ocf": 680661306,
+   "ttm_capex": -187394816,
+   "ttm_ebitda": 545699998,
+   "ttm_revenue": 3514799999,
+   "rev_yoy": null,
+   "cash_sti": 1195800000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 64038372,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 8.222387396952822
+  }
+ },
+ {
+  "symbol": "INMD",
+  "name": "InMode Ltd.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 736565402,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 71655840,
+   "ttm_ocf": 72806763,
+   "ttm_capex": -1150923,
+   "ttm_ebitda": 76169000,
+   "ttm_revenue": 373598000,
+   "rev_yoy": 0.025,
+   "cash_sti": 512727000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4915878.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "INTC",
+  "name": "Intel Corp.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 291262000000,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 3768000000,
+   "ttm_ocf": 17472000000,
+   "ttm_capex": -13704000000,
+   "ttm_ebitda": 3013000000,
+   "ttm_revenue": 59892000000,
+   "rev_yoy": 0.1208,
+   "cash_sti": 54005000000,
+   "balance_date": "2026-09-26",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 7227194318.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 2.4367654797403966
+  }
+ },
+ {
+  "symbol": "IONQ",
+  "name": "IonQ, Inc.",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 9687171200,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -688541000,
+   "ttm_ocf": -644828000,
+   "ttm_capex": -43713000,
+   "ttm_ebitda": 3408035000,
+   "ttm_revenue": 380439000,
+   "rev_yoy": 3.7653,
+   "cash_sti": 997912000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 57378417.0,
+   "runway_months": 17.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 395844803.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "IRTC",
+  "name": "iRhythm Holdings, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 3344328588,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 7381000,
+   "ttm_ocf": 55557000,
+   "ttm_capex": -48176000,
+   "ttm_ebitda": 913000,
+   "ttm_revenue": 854044000,
+   "rev_yoy": 0.2156,
+   "cash_sti": 560719000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 93934587.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 101.88398250364507
+  }
+ },
+ {
+  "symbol": "ITT",
+  "name": "ITT Inc.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 18933592000,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 646200000,
+   "ttm_ocf": 770800000,
+   "ttm_capex": -124600000,
+   "ttm_ebitda": 1033000000,
+   "ttm_revenue": 5179600000,
+   "rev_yoy": 0.3582,
+   "cash_sti": 558100000,
+   "balance_date": "2026-10-03",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 150097536.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.913225543794347
+  }
+ },
+ {
+  "symbol": "J",
+  "name": "Jacobs Solutions Inc.",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "mcap": 17787587220,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": 528501000,
+   "ttm_ocf": 622638000,
+   "ttm_capex": -94137000,
+   "ttm_ebitda": 1019859000,
+   "ttm_revenue": 15776851000,
+   "rev_yoy": 0.3118,
+   "cash_sti": 1257681000,
+   "balance_date": "2026-10-02",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 194674830.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.5654086959440936
+  }
+ },
+ {
+  "symbol": "KC",
+  "name": "Kingsoft Cloud Holdings Limited",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 1814157946,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 1401762999,
+   "ttm_ocf": 6144127999,
+   "ttm_capex": -4742365000,
+   "ttm_ebitda": 4281618384,
+   "ttm_revenue": 11006440969,
+   "rev_yoy": 0.3046,
+   "cash_sti": 4730965751,
+   "balance_date": "2026-06-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 18818877.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1.011611325741926
+  }
+ },
+ {
+  "symbol": "KDK",
+  "name": "Kodiak AI, Inc. Common Stock",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 222451124,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -145458000,
+   "ttm_ocf": -123067000,
+   "ttm_capex": -22391000,
+   "ttm_ebitda": -54835000,
+   "ttm_revenue": 9351000,
+   "rev_yoy": -0.0455,
+   "cash_sti": 113644000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 12121500.0,
+   "runway_months": 9.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 8400222.0,
+   "royalty_hint": false
+  }
+ }
+]

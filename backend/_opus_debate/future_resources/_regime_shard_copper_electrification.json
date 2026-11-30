@@ -1,0 +1,22 @@
+{
+  "chain": "copper_electrification",
+  "state": "NEUTRAL",
+  "spot": 6.28,
+  "spot_citation": "FMP HGUSD (COMEX high-grade copper) close 2026-07-10: $6.28/lb (~$13,845/t at 2,204.62 lb/t; COMEX basis carries a Section-232 tariff premium over LME)",
+  "vs_incentive_pct": -30.8,
+  "incentive_citation": "Greenfield incentive price >$20,000/t — Crux Investor, 'Copper Market in 2026: Inventory Paradox Meets Structural Demand', 2026-02-18, quoting Merlin Marr-Johnson (CEO, Fitzroy Minerals): 'greater than $20,000 per tonne incentive prices are needed to bring that supply forward'",
+  "one_liner": "Tariff/flow-driven highs, not scarcity: visible stocks building (COMEX record 652kt), Macquarie sees surpluses thru 2028, and spot sits ~31% below the cited $20k/t greenfield incentive.",
+  "tripwires_breached": [],
+  "dials": {
+    "spot_vs_incentive": "HG $6.28/lb = ~$13,845/t (FMP HGUSD, 2026-07-10) vs cited greenfield incentive >$20,000/t (Crux Investor 2026-02-18, Fitzroy Minerals CEO) = -30.8%; spot below incentive means no new-supply wave is being cleared, but the doc's TAILWIND gate (spot > incentive) is NOT met",
+    "price_trend": "Spot +10.3% above 200d avg ($5.698) and ~flat vs 50d avg ($6.267); year range $4.32-$6.65, June 2026 spike to ~$6.68 then consolidation (FMP HGUSD EOD, 2026-05-25..2026-07-10)",
+    "inventories": "BUILDING on aggregate, US-skewed: visible stocks +870kt since early 2025 (444kt in 2025 + 429kt YTD 2026), COMEX at record 652.2kt (up from ~80kt Feb-2025), ~550kt more off-exchange in the US; LME ~352.1kt is a local 3-month low yet multi-year-high territory. Sources: IndexBox/Macquarie 2026-07-09; TradingKey 2026-06-26; combined LME+COMEX+SHFE >1Mt highest since 2003 per Crux Investor 2026-02-18",
+    "futures_curve": "Mixed / tariff-distorted: LME structure flipped contango -> backwardation intraday 2026-06-03 (SMM Yangshan report, no spread size given); COMEX trades at a persistent premium to LME on refined-copper tariff bets (TradingKey 2026-06-26). NOT the clean backwardation of mid-2025, and not confirmed contango either",
+    "cot_positioning": "FMP CFTC COT (plan tier SERVES it), HG as of 2026-07-07: non-commercials 96,440 long vs 32,168 short = net +64,272 contracts (38.4% vs 12.8% of OI) - crowded spec long, easing from net +78,833 on 2026-06-02; commercials heavily net short (64.3% of OI short)",
+    "supply_demand_balance": "Macquarie via IndexBox 2026-07-09: 2025 surplus ~600kt (actual), 2026e +262kt, 2027-28e >700kt/yr average; tightness called a 'false impression' driven by US tariff hedging, not physical scarcity. Counterpoint: concentrate market tight, cumulative ~3Mt deficit projected by 2036 (S&P Global / Fastmarkets 2026 outlooks, via search)",
+    "offtake_contracting_pace": "No formal term-contracting tell for copper (narrative dial): US industrial-base buildout supported by policy - electrical-grid equipment gets a 15% transitional Section-232 rate through 2027-12-31, a deliberate accommodation to grid/datacenter copper demand (White & Case / GHY / Plante Moran, April 2026)",
+    "policy_datelines": "Section 232 restructure effective 2026-04-06: 50% on most copper articles (Annex I-A), 25% on Annex I-B, full customs value; 85% US-smelted/cast content qualifies for reduced 10% rate (June 2026); refined-copper phased tariff (15% Jan-2027 rising to 30% in 2028) pending the President's call after the Commerce Dept update due 2026-06-30 - no decision reported in sources as of 2026-07-10 (TradingKey 2026-06-26; Congress.gov CRS IN12614). Goldman raised year-end 2026 LME forecast $12,465 -> $13,735/t, sees >$14,000/t possible in H2-2026 if refined tariff lands (TradingKey 2026-06-26)"
+  },
+  "dated_instance_md": "| 2026-07-11 | copper_electrification | NEUTRAL | HG $6.28/lb (FMP HGUSD 2026-07-10) ~= $13.8k/t, -31% vs >$20k/t greenfield incentive (Crux Investor 2026-02-18); COMEX stocks record 652kt, visible +870kt since early-2025, Macquarie surpluses 262kt 2026e / >700kt-yr 2027-28e (IndexBox 2026-07-09); LME curve flipped to backwardation 2026-06-03 (SMM); COT spec net long +64k easing (CFTC 2026-07-07); S232 restructure eff 2026-04-06, refined-Cu phased tariff pending post-2026-06-30 review | Price strength is tariff/financial-flow-driven while the physical market builds stock in surplus; spot below incentive blocks new supply - neither the TAILWIND gates nor the building-stocks+contango HEADWIND tripwire fully met |",
+  "as_of": "2026-07-11"
+}

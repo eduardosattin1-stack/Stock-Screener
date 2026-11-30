@@ -1,0 +1,28 @@
+{
+ "symbol": "DY",
+ "verdict": "REFUTED",
+ "kill_fact": "The $230 base fair value cannot be defended against the dissenting cash models from primary filings: Dycom converts adjusted EBITDA into free cash flow poorly as a STRUCTURAL feature, not only this year. Reported FCF was FY22 $152M, FY23 -$36M, FY24 $40M, FY25 $99M, FY26 $402M (the last flattered by a $206M Q4 receivables release in the acquisition quarter) - roughly 20-25% of adjusted EBITDA over five years - and the first nine months of FY27 are -$98M (Q1 -$94.9M, Q2 +$34.2M, Q3 -$37.4M; Q3 receivables +$273M). The DCF-FCFF/EPV -100% prints are partly artifacts (acquisition-year working capital, $301M Q4 FY26 non-operating charge, NTI intangible amortization), but the owner-earnings and IV15 dissent are directionally right. $230 implies about $9.8B EV / ~9.4x FY28 adjusted EBITDA net of SBC on a flat-ish FY28 (FTTH guided down, Communications mid-single-digit growth, Building Systems margin guided from ~24% to high-teens/low-20s) and ~28x normalized FCF. Repriced on the record's own structure: about $190.",
+ "corrections": [
+  "Base fair value repriced 230 -> 190: FY28 adjusted EBITDA ~$1.09B (Communications ~+5% revenue at ~13% margin, Building Systems normalized to ~20% per management's own FY28 guide, corporate cost unchanged) less SBC ~$42M = ~$1.05B x 8.0x = ~$8.38B EV; less net debt ~$2.65B (Q3 FY27 net debt incl. leases $2.854B at 2026-10-31, credited with ~$200M net Q4 seasonal cash release after buybacks under the new $200M program) = ~$5.73B / 30.3M diluted shares = ~$189. Cross-check: normalized FCF ~$300M (about 27% of EBITDA, above the 5-year ~20-25% average to credit scale) = ~$9.9/share x 19x = ~$188.",
+  "Bear-side inputs verify against the Q3 FY27 10-Q (filed 2026-11-24): total debt $3.057B incl. $238M leases, cash $202.8M, net debt $2.854B; Q3 OCF $14.1M, capex $51.5M, FCF -$37.4M; buyback $100.5M in Q3. Shares outstanding 29.82M at 2026-11-20 (diluted ~30.3M used). Record bear $138 stands.",
+  "Plaintiff-firm 'investigation' notices (2026-11-24, 2026-11-28) are routine post-drop solicitations, not a filed disqualifier; noted, not load-bearing.",
+  "At the live $180.42 the repriced base leaves ~5% upside against ~24% downside to the $138 bear - no margin of safety for a value seat."
+ ],
+ "correction_severity": "material",
+ "kill_scope": "numbers",
+ "revised_fv_px": 190.0,
+ "corrections_typed": [
+  {
+   "field": "base_fv_px",
+   "from": 230.0,
+   "to": 190.0,
+   "basis": "Q3 FY27 10-Q 2026-11-24 net debt $2.854B (credit ~$200M Q4 release -> $2.65B); FY28 adj EBITDA ~$1.09B - SBC $42M = $1.05B x 8.0x = $8.38B EV -> $5.73B equity / 30.3M dil. shs = ~$189; FCF cross-check FY22-FY26 10-K FCF avg ~20-25% of adj EBITDA -> ~$300M x 19x / 30.3M = ~$188"
+  }
+ ],
+ "evidence": [
+  "Dycom 10-Q Q3 FY27 (period 2026-10-31, filed 2026-11-24): total debt $3.057B incl. $238M capitalized leases, cash $202.8M, net debt $2.854B; Q3 OCF $14.1M, capex $51.5M, FCF -$37.4M, receivables change -$272.9M, repurchases $100.5M",
+  "Dycom 10-K FY22-FY26 cash flow statements (FY26 filed 2026-03-09): FCF FY22 $151.6M, FY23 -$36.2M, FY24 $40.5M, FY25 $98.6M, FY26 $401.7M (Q4 FY26 receivables release $205.7M); 10-Qs FY27 Q1 FCF -$94.9M (filed 2026-05-28), Q2 +$34.2M (filed 2026-08-27)",
+  "Dycom press release 2026-11-24 (GlobeNewswire): Q3 FY27 revenue $2.056B (+41.6%, +11.2% organic), adjusted EBITDA $311.7M (15.2%), backlog $12.911B",
+  "Dycom press release 2026-11-24: new $200M repurchase program; 29,821,320 shares outstanding at 2026-11-20"
+ ]
+}

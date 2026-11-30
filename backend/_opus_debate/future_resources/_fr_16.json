@@ -1,0 +1,336 @@
+{
+ "U": {
+  "physical_anchor": "No physical product; game-engine and ad-tech software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Software; no chain layer",
+  "true_competitors": [
+   "APP",
+   "RBLX",
+   "EA",
+   "TTWO",
+   "ADBE",
+   "NVDA"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "UBER": {
+  "physical_anchor": "Ride/delivery marketplace; AV fleets are partner-owned, no robot of its own",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Platform demand aggregator; not a robotics maker",
+  "true_competitors": [
+   "LYFT",
+   "DASH",
+   "GRAB",
+   "TSLA",
+   "WAYMO",
+   "BIDU"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "UMC": {
+  "physical_anchor": "Mature-node silicon wafers; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Generic foundry; not a quantum layer",
+  "true_competitors": [
+   "TSM",
+   "GFS",
+   "SMIC",
+   "TSEM",
+   "HHGRACE",
+   "SSNLF"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "VALE": {
+  "physical_anchor": "Mines iron ore and nickel and produces copper concentrate/cathode via Vale Base Metals (Sossego, Salobo)",
+  "chains": [
+   "copper_electrification"
+  ],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.15,
+  "value_chain_position": "Diversified miner; iron ore dominant, copper and nickel a minority of revenue",
+  "true_competitors": [
+   "RIO",
+   "BHP",
+   "FCX",
+   "TECK",
+   "GLEN.L",
+   "SCCO",
+   "FMG.AX"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "VEEV": {
+  "physical_anchor": "No physical product; life-sciences cloud software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Vertical SaaS; no chain layer",
+  "true_competitors": [
+   "IQV",
+   "CRM",
+   "VEEV",
+   "MDRX",
+   "DOCS",
+   "PEGA"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "VICR": {
+  "physical_anchor": "Makes 48V-to-point-of-load power modules (vertical power delivery) that feed AI accelerator boards",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.55,
+  "value_chain_position": "In-rack/on-board power conversion for AI compute; sells modules to hyperscaler and accelerator OEMs",
+  "true_competitors": [
+   "MPWR",
+   "VRT",
+   "AOSL",
+   "TXN",
+   "ADI",
+   "DLR",
+   "DELTA.TW",
+   "INFN"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "VNT": {
+  "physical_anchor": "Fuel dispensers, vehicle diagnostics and repair tools; no chain-specific hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Diversified industrial technology; not in these chains",
+  "true_competitors": [
+   "DOV",
+   "ITW",
+   "FTV",
+   "IEX",
+   "HUBB",
+   "NDSN"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "VPG": {
+  "physical_anchor": "Foil resistors, strain gauges and load cells; sensing component maker with only incidental robotics sales",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Sensor component supplier with no material chain revenue",
+  "true_competitors": [
+   "HBM",
+   "MEAS",
+   "TE",
+   "KEYS",
+   "ALGM",
+   "ROK"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "VRSN": {
+  "physical_anchor": "No physical product; domain registry and DNS infrastructure services",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Internet registry; payments/identity-style toll, not quantum hardware",
+  "true_competitors": [
+   "GDDY",
+   "AKAM",
+   "NET",
+   "CSCO",
+   "ICANN",
+   "TUCOWS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "VRT": {
+  "physical_anchor": "Builds datacenter power distribution, UPS, switchgear and liquid/air cooling systems",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.75,
+  "value_chain_position": "Grid-to-chip critical power and thermal equipment for AI datacenters; toll-taker on each build",
+  "true_competitors": [
+   "ETN",
+   "SBGSY",
+   "ABBNY",
+   "GEV",
+   "HUBB",
+   "NVT",
+   "MTZ",
+   "ATS"
+  ],
+  "chain_fit_confidence": "high"
+ },
+ "WDAY": {
+  "physical_anchor": "No physical product; HR/finance cloud software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise SaaS; no chain layer",
+  "true_competitors": [
+   "ADP",
+   "ORCL",
+   "SAP",
+   "PAYC",
+   "PCTY",
+   "CRM"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "WDC": {
+  "physical_anchor": "Hard disk drives and flash storage; conventional storage, not cryo/quantum components",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Generic storage hardware; AI-storage demand but not quantum",
+  "true_competitors": [
+   "STX",
+   "MU",
+   "SNDK",
+   "KIOXIA",
+   "SSNLF",
+   "HPE"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "WLDN": {
+  "physical_anchor": "Engineering and consulting services for utilities and energy efficiency; makes and moves nothing physical",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Services/consulting; grid-adjacent but no equipment layer",
+  "true_competitors": [
+   "PWR",
+   "MTZ",
+   "EME",
+   "APG",
+   "TTEK",
+   "ACM"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "WST": {
+  "physical_anchor": "Elastomer stoppers and injectable drug packaging; no robotics link",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Pharma packaging; not in the robotics chain",
+  "true_competitors": [
+   "BDX",
+   "SHL.DE",
+   "GXI.DE",
+   "STVN",
+   "OWENS",
+   "AMCR"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "WTS": {
+  "physical_anchor": "Plumbing valves, backflow preventers and water heating products; no chain-specific equipment",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Building-products industrial; not in these chains",
+  "true_competitors": [
+   "MWA",
+   "FBIN",
+   "ZWS",
+   "XYL",
+   "AOS",
+   "FERG"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "XYL": {
+  "physical_anchor": "Pumps, meters and water treatment equipment; water infrastructure, not power for AI or robotics",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Water-tech industrial; not in these chains",
+  "true_competitors": [
+   "PNR",
+   "FLS",
+   "ITT",
+   "DHR",
+   "WTS",
+   "AWK"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "XYZ": {
+  "physical_anchor": "No physical product; payments and consumer fintech network",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Payments platform (Visa rule); no chain layer",
+  "true_competitors": [
+   "PYPL",
+   "V",
+   "MA",
+   "FI",
+   "SHOP",
+   "AFRM"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "YMM": {
+  "physical_anchor": "Online freight-matching platform in China; no robot or vehicle of its own",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Logistics marketplace software; no chain layer",
+  "true_competitors": [
+   "UBER",
+   "DIDI",
+   "CHRW",
+   "JBHT",
+   "XPO",
+   "LYFT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "YOU": {
+  "physical_anchor": "Biometric identity kiosks and app; no robotics hardware chain exposure",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Identity software with airport pods; not a robotics layer",
+  "true_competitors": [
+   "IDEX",
+   "MORPHO",
+   "TSA",
+   "AXON",
+   "OKTA",
+   "ID.me"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ZBH": {
+  "physical_anchor": "Orthopedic implants plus the ROSA robotic knee/spine surgical platform",
+  "chains": [
+   "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.08,
+  "value_chain_position": "Surgical robotics as a minor attached platform to an implant franchise",
+  "true_competitors": [
+   "ISRG",
+   "SYK",
+   "JNJ",
+   "MDT",
+   "SNN",
+   "GMED",
+   "PRCT"
+  ],
+  "chain_fit_confidence": "low"
+ }
+}

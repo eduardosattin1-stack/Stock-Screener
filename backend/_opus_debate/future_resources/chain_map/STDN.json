@@ -1,0 +1,21 @@
+{
+ "symbol": "STDN",
+ "physical_anchor": "TRISO and advanced nuclear fuel fabrication / fuel-cycle services (pre-revenue)",
+ "chains": [
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Fuel fabrication and services layer; sells advanced fuel to reactor developers and utilities",
+ "true_competitors": [
+  "BWXT",
+  "LEU",
+  "LTBR",
+  "CCJ",
+  "Framatome",
+  "Urenco",
+  "X-energy",
+  "TerraPower"
+ ],
+ "chain_fit_confidence": "medium"
+}

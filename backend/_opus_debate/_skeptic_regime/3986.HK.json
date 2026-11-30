@@ -1,0 +1,15 @@
+{
+  "symbol": "3986.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "MOAT: the deterministic screen flags terminal-erosion (earns below cost of capital, returns falling) and no primary source could be reached to prove durable pricing power. The record's own data says the 2026 margin jump is a price cycle, not a moat: gross margin 66% in Q2 2026 vs a 36-44% history, a 7.7% ROIC in fiscal 2025 before the boom, and a 2021-23 bust in which net income fell 93% (CNY 2.30B to 161M). The record's own base case (HK$300) sits about 8% below the HK$327 price, and its bear case (HK$150) sits 54% below. Without primary-source proof that the returns will last, the default REFUTED stands.",
+  "corrections": "No numeric correction. The load-bearing figures could not be checked against a primary filing in this session: the FMP MCP returned 'Method not found' on the quote, statements and news endpoints, Quartr needs a Pro subscription, and the shared web-search budget was used up. The dossier also notes that no FMP transcript exists for 3986.HK or 603986.SS. Open issues the bear case depends on: about CNY 2.0B of the CNY 6.0B Q2 2026 pre-tax profit is non-operating and not broken out; negative G&A (-125M) and negative selling expense (-62M) in the FMP feed flatter the operating margin; CNY 8.6B of unrealized investment gains sit in other comprehensive income and would shrink if memory prices fall; and CNY 4.18B of inventory bought at peak prices is a write-down risk.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "backend/_opus_debate/dossiers/3986.HK.md (prepared 2026-10-26, from FMP quarterly statements through 2026-06-30): gross margin about 36% in Q2 2025 vs 66% in Q2 2026; ROIC 7.7% in FY2025; about 2.0B of the 6.0B Q2 2026 pre-tax profit is non-operating; 8.6B of unrealized gains in OCI; inventory 4.18B. SECONDARY source, derived from FMP; no primary filing was checked.",
+    "backend/_opus_debate/dossiers/3986.HK.md: FY2021 to FY2023 revenue fell from CNY 8.34B to 5.75B and net income from 2.30B to 161M, so the business has already shown a full memory price-cycle reversal (FMP annual statements; SECONDARY source).",
+    "Verification attempt on 2026-10-26: FMP MCP quote, statements and news endpoints returned 'Method not found'; Quartr search_companies returned subscription_required; WebSearch was refused (session budget used up). No primary-source proof of durable pricing power or rising returns was found."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "symbol": "OXIG.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No load-bearing number moved. Footnote: FMP's FY26 (31 Mar 2026) balance sheet gives cash 106.9m against bank debt 12.9m and leases 31.6m, so net cash was 62.4m including leases and 94.0m excluding them. The record's ~70m today after the 100m buyback has to be read as before leases. sop_bear already deducts leases inside its 20m central-costs line, so its arithmetic stands. Strongest attack, not a kill: the 3,170p base implies about 1.73bn market cap, so about 1.66bn EV on ~70m net cash, which is ~20.5x the FY27 adjusted operating profit of ~81m. That is a full multiple resting on an AT order book that management itself called a sizable and rising datacom share (orders for datacom and AR glasses doubled; datacom orders up ~200% in FY26). The adverse case (1,900p, ~13-14x segment profit after a datacom pause) prices this concentration and is credible. NOT independently verified (no primary source reached this run, web-search budget exhausted): the 13-Oct-2026 trading update (H1 orders +44%, AT orders >+125%, ~75% datacom), the FY27 81m guide being held, the 54.6m share count from the 06-Nov-2026 notice, and the Berenberg cut. The 54.6m count is consistent with FY26 weighted shares of 57.0m less buyback cancellations. No litigation, covenant, dilution or regulatory disqualifier was found. Catalyst is correctly labelled SOFT_EXTENDED, an order book and not a hard event.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet FY2026 (period end 2026-03-31): cash 106.9m GBP, total debt 44.5m incl. leases 31.6m, net debt -62.4m, equity 340.2m",
+    "FMP income statement FY2026 (2026-03-31): revenue 423.2m (FY25 restated 500.6m), operating income 63.7m, net income 48.2m, weighted shares 57.0m",
+    "FY2026 results call transcript 2026-06-09 (FMP): AT orders +28%, high-teens AT revenue growth guided for FY27 toward a 10-12% margin; datacom orders ~+200%, a sizable part of the FY27/FY28 order book",
+    "FMP quote 2026-11-09: 2,574p, market cap 1.406bn, 52w range 1,776-3,331p, 50d avg 2,772p"
+  ]
+}

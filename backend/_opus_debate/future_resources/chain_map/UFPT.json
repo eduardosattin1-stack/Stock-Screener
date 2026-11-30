@@ -1,0 +1,19 @@
+{
+ "symbol": "UFPT",
+ "physical_anchor": "Manufactures single-use surgical instrument components, foam padding, and custom-molded medical device parts as a contract manufacturer to device OEMs.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Contract-manufacturing/component supplier feeding single-use instrument components into the surgical-robotics value chain — a toll-taker on procedure volume for OEMs like Intuitive, not an OEM itself.",
+ "true_competitors": [
+  "ATRI",
+  "ICUI",
+  "TFX",
+  "NDSN",
+  "INTG",
+  "MASI"
+ ],
+ "chain_fit_confidence": "medium"
+}

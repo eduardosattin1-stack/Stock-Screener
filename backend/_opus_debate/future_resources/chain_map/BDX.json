@@ -1,0 +1,18 @@
+{
+ "symbol": "BDX",
+ "physical_anchor": "Manufactures BD Kiestra automated microbiology lab systems and BD Rowa robotic pharmacy-dispensing systems, alongside core syringes/needles/diagnostics hardware.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Lab and pharmacy automation layer (Kiestra/Rowa robotics) sitting inside a much larger diversified medtech consumables business — genuine but small slice of total revenue.",
+ "true_competitors": [
+  "OMCL",
+  "DHR",
+  "SHL.DE",
+  "ABT",
+  "TMO"
+ ],
+ "chain_fit_confidence": "medium"
+}

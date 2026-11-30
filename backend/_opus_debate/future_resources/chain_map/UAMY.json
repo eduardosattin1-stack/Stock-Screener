@@ -1,0 +1,21 @@
+{
+ "symbol": "UAMY",
+ "physical_anchor": "Antimony oxide and metal smelting/processing plus zeolite and mining claims, US-based",
+ "chains": [
+  "rare_earth_strategic"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.8,
+ "value_chain_position": "Ex-China antimony processor and miner selling oxide to flame retardant and defense markets",
+ "true_competitors": [
+  "PPTA",
+  "ALM.TO",
+  "LTR.AX",
+  "Nyrstar",
+  "Hunan Gold",
+  "Tri-Star",
+  "MP",
+  "Jervois"
+ ],
+ "chain_fit_confidence": "high"
+}

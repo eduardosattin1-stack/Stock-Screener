@@ -1,0 +1,60 @@
+{
+  "symbol": "TDY",
+  "sector": "Technology",
+  "signal_type": "future_resources",
+  "company": "Teledyne Technologies Incorporated",
+  "metrics_str": "=== FUNDAMENTALS (screener scan, latest fiscal year unless noted) ===\nSector: Technology\nValuation: Price 625.41 | Fair Value 429.89 | Margin of Safety -31% | P/FCF 27.6x\nRevenue growth: +7.9% YoY | 3-yr CAGR +3.9%\nMargins: Gross 39.2% (contracting) | Net 14.6% | FCF 17.6%\nEPS / guidance delivery: 18.88 latest | +9.7% YoY | 3-yr CAGR +4.5% | beat 7/7 qtrs (100%)\nFCF growth: -3.1% YoY | 3-yr CAGR +39.7%\nReturns / leverage: ROE 8.4% | ROIC 6.2% | Net debt 2.29B\nForward / signals: Consensus fwd EPS growth +8.5% | Margin 1.33sigma vs hist. peak | Insider buy ratio 0.00\nValuation models (stock page): DCF fair value 233.9 | Buffett fair value 429.9\nPer-method margin-of-safety (where models agree = higher-confidence): DCF -100% | EPV -100% | Graham -100% | OwnerErn -100% | IV15 -100%\nQuality / scores: Bull score 7 | Catalyst score 0.5 | Piotroski 7/9 | Altman-Z (solvency) 5.5 | Days to next earnings 88\nAnalyst consensus target: 703.33 (+12% upside)\nPositioning / smart money: Smart-money score 43/100 | Institutional flow 51/100 | Analyst-target velocity +10% (vs yr-ago avg PT)\nTechnical posture (timing context, not thesis): price -1% vs 200d SMA | 66% up the 52-wk range\nMulti-year trajectory (fiscal yr - revenue / net income / EPS):\n  2021: rev 4.61B, NI 445M, EPS 10.05\n  2022: rev 5.46B, NI 789M, EPS 16.53\n  2023: rev 5.64B, NI 886M, EPS 18.49\n  2024: rev 5.67B, NI 819M, EPS 17.21\n  2025: rev 6.12B, NI 895M, EPS 18.88\n  CAGRs: bvps_5y +6.6%, eps_5y +17.1%\n\n=== TTM / LATEST QUARTER (FMP, as of 2026-09-27 — USE THESE OVER THE FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\nTTM FCF 1.15B | TTM diluted EPS 21.88 | latest-Q EPS YoY +25%\n\n=== LIVE CORRECTIONS (override the scan's net-debt and insider fields above) ===\nNet debt/cash (recomputed from the balance sheet, 2026-09-27): NET DEBT 1.47B (borrowings 2.03B + capitalized leases 0M, minus cash 562M; ex-lease net debt ≈ 1.47B — filings often quote the ex-lease figure; STATE which definition your SoP uses) — this is a LIABILITY; in any Sum-of-Parts SUBTRACT it from enterprise value, NEVER add it back as 'net cash'; use this, not the scan's net_debt above\nInsider (open-market only): 0 buys (0sh) vs 27 sells (77,149sh) — this is the REAL conviction signal, NOT the grant-inflated buy_ratio above\n\n=== ANALYST PRICE TARGETS (FMP, as-of dated — an anchor to BEAT or FADE, not to defer to) ===\nStreet targets: consensus 704.33 | median 745.00 | high 830.00 | low 465.00\nBreadth: last month: 3 PTs avg 738.67 | last quarter: 5 PTs avg 738.20 | last year: 17 PTs avg 703.41\nNewest individual targets (dated — judge freshness yourself):\n  2026-10-26 Barclays: 646.00 (stock was 625.41)\n  2026-10-23 James Ricchiuti: 775.00 (stock was 620.47)\n  2026-10-22 Stifel Nicolaus: 795.00 (stock was 630.10)\n  2026-09-15 Needham: 760.00 (stock was 597.11)\n  2026-08-13 Morgan Stanley: 715.00 (stock was 686.49)\nNewest PT is 0 day(s) old\n\n=== SEGMENT REVENUE (FMP, 2025-12-28 - build a TRUE segment Sum-of-Parts: value each segment by its peer multiple, then sum) ===\nDigital Imaging: 3.16B (52%) | Instrumentation: 1.46B (24%) | Aerospace and Defense Electronics: 1.06B (17%) | Engineered Systems: 436M (7%)",
+  "dossier": "",
+  "chains": [
+    "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "physical_anchor": "Machine-vision cameras, thermal imagers and industrial sensors (Teledyne FLIR, DALSA, e2v)",
+  "commodity_revenue_share": 0.3,
+  "chain_regime": {
+    "robotics_automation": "TAILWIND"
+  },
+  "resource_metrics": {
+    "chain": "robotics_automation",
+    "torque_metrics": false,
+    "commodity_beta_2y": 0.44,
+    "beta_benchmark": "BOTZ",
+    "beta_is_proxy": true,
+    "ndebt_ebitda": 1.27,
+    "commodity_revenue_share": 0.3,
+    "as_of": "2026-10-26",
+    "gm_trajectory": {
+      "direction": "compressing",
+      "gm_recent_to_old": [
+        0.4269,
+        0.4329,
+        0.4294,
+        0.3922
+      ],
+      "delta_3y": -0.0347
+    },
+    "rev_yoy": 0.0857,
+    "fcf_margin": 0.176,
+    "torque_note": "NON-COMMODITY chain (no spot to lever to): no torque metric. commodity_beta_2y is a PROXY factor-exposure read vs BOTZ, not a commodity torque."
+  },
+  "gates": {
+    "ttm_fcf": 1147700000,
+    "ttm_ocf": 1280700000,
+    "ttm_capex": -133000000,
+    "ttm_ebitda": 1647800000,
+    "ttm_revenue": 6519800000,
+    "rev_yoy": 0.0857,
+    "cash_sti": 562400000,
+    "balance_date": "2026-09-27",
+    "balance_sheet_stale": false,
+    "monthly_burn": 0.0,
+    "runway_months": null,
+    "growth_capex_fcf_negative": false,
+    "pass_cash": true,
+    "pass_profit": true,
+    "adv_usd": 286143306.0,
+    "royalty_hint": false,
+    "funded_solvency": "strong",
+    "net_funded_debt_ebitda": 1.274048488008342
+  }
+}

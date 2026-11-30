@@ -1,0 +1,20 @@
+{
+ "symbol": "NAS.OL",
+ "verdict": "REFUTED",
+ "kill_fact": "The moat screen flags this as terminal erosion, and nothing in the primary record shows durable pricing power. Norwegian is a commodity short-haul airline. Q3 2026 yield fell 1% y/y, fare increases to pass through fuel 'didn't stick' in Q2 2026 (2026-07-14 call), and the CEO flags continuing yield pressure from aggressive competitors in Norway (2026-10-28 call). Gross margin fell from 20.1% in FY2023 to 16.1% in FY2024 and 16.3% in FY2025 (FMP annual statements), and reported ROIC is about 0.4%, below the cost of capital. 2027 fuel is only about 25% hedged at USD 1,500-1,600 a tonne, so the earnings path depends on the oil price, not on any franchise. The value case (base NOK 14 vs NOK 11.675) is a cyclical, fuel-dependent rebound bet on a business that earns below its cost of capital, not a mispriced durable asset.",
+ "corrections": [
+  "Net debt including leases checks out against the 2026-09-30 balance sheet: NOK 6.10bn per FMP (cash NOK 11.22bn; borrowings NOK 4.71bn; leases NOK 12.61bn). The record says NOK 6.06bn. The gap is immaterial and moves no valuation level.",
+  "Share count is about 1.05bn before the roughly 300m NLTG consideration shares (market cap NOK 12.28bn / NOK 11.675). The record's dilution figure of about 28% is consistent with this."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP balance sheet, Q3 2026 (2026-09-30): cash NOK 11.222bn, borrowings NOK 4.708bn, capitalised leases NOK 12.612bn, net debt NOK 6.098bn, equity NOK 9.209bn",
+  "FMP annual income statements FY2023-FY2025: gross margin 20.1% -> 16.1% -> 16.3%; FY2025 net income NOK 2.71bn includes aircraft buy-out gains (NOK 590m booked per the 2025-05-08 call)",
+  "Q3 2026 earnings call, 2026-10-28: yield down 1%, about 25% of 2027 fuel hedged, hedging at USD 1,500-1,600/t 'not very attractive', competitors 'very aggressive on pricing' in Norway",
+  "Q2 2026 earnings call, 2026-07-14: fare increases to cover fuel 'didn't stick'; NLTG deal for about SEK 3.5bn cash plus about 300m new shares; FMP quote 2026-11-02: NOK 11.675, market cap NOK 12.28bn"
+ ],
+ "carried_from_book": "regime"
+}

@@ -1,0 +1,16 @@
+{
+  "symbol": "NOG",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No load-bearing correction. The bear case's numbers verify against the Q3 2026 10-Q (filed 2026-11-06): net debt $2.590B (total debt $2.616B, cash $26.4M), down from $2.677B at 2026-06-30; weighted shares 105.94M; Q3 GAAP net loss -$111.8M. Market cap is $2.49B at $23.35 (FMP 2026-11-10), about 106.5M shares, so the record's per-share arithmetic ($1.78B equity / ~106M shares = ~$16.7 bear) holds. Q3 GAAP gross profit was negative (-$76.9M on $345.9M revenue net of hedge marks), consistent with the bear's 'GAAP losses again in Q3' point; it is a hedge-mark/impairment effect, not a cash-flow break. No new equity raise, covenant event or litigation found in press releases 2026-08-19 to 2026-11-10; the only financing was $500M senior notes (priced 2026-08-19, refinancing, net debt fell). The dividend was re-declared at $0.45 on 2026-11-03. The thesis is not killed but remains what the bear says it is: a leveraged long-dated oil call with net debt > market cap and no moat. Cheapness is commodity-cycle pricing, not a mispriced franchise.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "NOG 10-Q Q3 2026 balance sheet (filed 2026-11-06, via FMP): total debt $2,616.2M, cash $26.4M, net debt $2,589.8M; Q2 2026 net debt $2,677.2M",
+    "NOG 10-Q Q3 2026 income statement (filed 2026-11-06, via FMP): revenue $345.9M, net loss -$111.8M, weighted shares 105.94M (Q1 2026: 98.50M; Q4 2025: 97.71M)",
+    "Business Wire 2026-11-03: NOG declares $0.45 quarterly dividend payable 2027-01-29; Business Wire 2026-11-05: Q3 2026 results, production guidance raised",
+    "Business Wire 2026-08-19: pricing of $500M private offering of senior notes; FMP quote 2026-11-10: $23.35, market cap $2.488B"
+  ]
+}

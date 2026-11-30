@@ -1,0 +1,19 @@
+{
+  "symbol": "VC",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source proof of durable pricing power; the filed quarters show the moat eroding. Gross margin fell from 14.3% (Q3 2025: 131/917) to 12.9% (Q4 2025), 11.8% (Q1 2026), 12.3% (Q2 2026) and 4.8% reported in Q3 2026 (47/970). Even after adding back the full $77M warranty charge, Q3 2026 gross margin is about 12.8%, roughly 1.5 points below a year earlier, while memory-chip cost recovery is still being negotiated. FY2025 return on invested capital was about 8.5%, at or below a roughly 9-10% cost of capital for a cyclical Tier-1 auto supplier. Carmakers are insourcing cockpit software and set contractual annual price-downs, so this is a price-taker. Bookings are $3.9B year to date against a $6B target, down from $7.4B in 2025, which weakens the 2028-29 revenue base. The low multiple is structural (terminal-erosion profile), not mispricing edge. The $65 bear case ($400M EBITDA at about 4x) is the more likely anchor than the $98 base.",
+  "corrections": [
+    "The record's load-bearing numbers check out against the Q3 2026 10-Q/8-K (filed 2026-10-22): revenue $970M, gross profit $47M, warranty charge $77M, total debt $459M including $129M of leases, cash $464M, net cash about $5M. No numeric correction is needed; the kill is on the moat, not the arithmetic.",
+    "Q3 2026 diluted EPS was $0.19 (a miss against a $2.25 consensus), and management cut its full-year adjusted EBITDA outlook in the Q3 2026 release. Interim CFO Colleen Myers takes over when Jerome Rouquet leaves on 2026-11-30 (8-K/PR 2026-10-27)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Visteon Q3 2026 results press release and 10-Q, filed 2026-10-22: revenue $970M, cost of sales $923M, gross profit $47M, $77M warranty charges on two cluster programs, full-year adjusted EBITDA outlook cut; balance sheet at 2026-09-30 shows cash $464M, debt $459M including $129M of leases (FMP statements, from the SEC filing)",
+    "Visteon quarterly filings Q3 2025 (2025-10-23) through Q2 2026 (2026-07-23): gross margin 14.3% / 12.9% / 11.8% / 12.3%, a steady decline before the warranty quarter (FMP income statements, from the SEC filings)",
+    "Visteon FY2025 10-K (filed 2026-02-19): return on invested capital about 8.5%, EV/EBITDA about 5.2x (FMP key metrics derived from the 10-K)",
+    "Visteon press release 2026-10-27: CFO Jerome Rouquet departs effective 2026-11-30, interim CFO named; Q3 2026 earnings call 2026-10-22: bookings $3.9B year to date against a $6B target, with decisions possibly slipping into 2027"
+  ]
+}

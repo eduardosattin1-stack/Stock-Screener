@@ -1,0 +1,20 @@
+{
+  "symbol": "3750.HK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Footnote only: the 19.6 yuan/share net cash (cash + short-term investments 432.6bn less total debt 342.9bn, 4.588bn shares) is the consolidated figure and ignores 36.3bn of minority interest on the 2026-09-30 balance sheet; netting minorities would trim it to about 11.7 yuan/share (about HK$9-10 per H share), well inside the bear/base spread. No level moved.",
+    "Context, not a correction: the H share at HK$320.8 is down about 60% from its 52-week high of HK$794.5 and below its 50-day (HK$410) and 200-day (HK$577) averages; quarterly EPS has fallen 4.90 -> 4.63 yuan Q2 -> Q3 2026, and catalyst_status is SOFT_EXTENDED, so there is no hard event to close the gap to the HK$400 base.",
+    "Live H-share premium verified at about 24.6% (HK$320.8 vs 300750.SZ CNY218.8 x 1.1767 CNY/HKD = HK$257.5). Part of the HK$400 base relies on that premium, which can compress with no change in the business - the bear already prices this at 5%.",
+    "Hidden-disqualifier screen was limited: FMP returned no stock news since 2026-11-01 and the session's web-search budget was used up, so recent litigation, placement or US-listing actions (CATL has been on the US DoD 1260H list since January 2025) could not be checked after 2026-11-01."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement 300750.SZ Q3 2026 (period ending 2026-09-30): revenue CNY165.22bn, gross profit CNY34.18bn (gross margin 20.7%), net income CNY21.25bn, EPS 4.63; Q2 2026 EPS 4.90, gross margin 22.9%",
+    "FMP balance sheet 300750.SZ at 2026-09-30: cash plus short-term investments CNY432.59bn, total debt CNY342.86bn (net cash CNY89.7bn, about 19.6/share), inventory CNY144.77bn, minority interest CNY36.34bn",
+    "FMP quotes on 2026-11-30: 3750.HK HK$320.8 (52-week range 292.2-794.5), 300750.SZ CNY218.8, CNY/HKD 1.1767; implied H-share premium about 24.6%, which verifies the bear arithmetic: 16 x 11 + 19.6 = 195.6 yuan x 1.177 x 1.05 = about HK$242 against the record's HK$240"
+  ]
+}

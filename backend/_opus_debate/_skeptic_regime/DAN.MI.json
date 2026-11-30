@@ -1,0 +1,20 @@
+{
+  "symbol": "DAN.MI",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Live price EUR 50.15 (FMP quote 2026-11-25) vs record EUR 50.20 - immaterial.",
+    "Unverified input, not corrected: the EUR 1.02B 'adjusted net cash' used in every SoP case could not be tied to a primary filing in this pass. FMP FY2026 balance sheet shows gross cash+ST investments EUR 3,541.8M vs total debt EUR 874.2M (gross net cash EUR 2.67B) with EUR 3,145.7M other current liabilities (largely customer advances). The record's haircut to ~EUR 1.0B is the conservative reading; if the company's reported net financial position is higher, FV rises, not falls. No number moved.",
+    "Valuation is not real edge: the ordinary trades ~4% below the record's own EUR 52 FV on the full ordinary+savings count; the share-class discount (savings ~EUR 35) is structural under family control with no catalyst to close it. Stock is -35% from its 52-week high EUR 77.5 and below its 200d average (EUR 62.7) - the tape has already de-rated the flat-earnings, slightly-lower-backlog guide. Thesis as written (thin margin of safety) survives; it is not a buy case."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement FY ended 2026-06-30: revenue EUR 3,833.5M (-8.7% y/y vs 4,200.0M), EBITDA EUR 438.9M (vs 437.8M), net income EUR 230.4M, EPS EUR 3.22 on 71.573M weighted shares - matches the record's share count and earnings.",
+    "FMP balance sheet 2026-06-30: cash+ST investments EUR 3,541.8M, total debt EUR 874.2M, other current liabilities EUR 3,145.7M, treasury stock EUR -153.8M - confirms gross cash is largely customer-advance funded.",
+    "Danieli FY2025/26 results page (danieli.com/en/investors/results.htm, as cited in dossier dated 2026-11-25): Plant Making EBITDA EUR 367.6M, Steel Making (ABS) EBITDA EUR 71.3M and net loss EUR 7.5M, order book EUR 6,038M; FY2026/27 guide revenue EUR 3.9-4.2B, EBITDA EUR 430-450M, backlog EUR 5.8-6.0B - segment sum 438.9M reconciles to FMP group EBITDA.",
+    "FMP quote 2026-11-25: price EUR 50.15, 52w range 45.9-77.5, 50d avg 52.28, 200d avg 62.66; FMP stock-news search returned no items (no litigation/dilution/regulatory disqualifier surfaced)."
+  ]
+}

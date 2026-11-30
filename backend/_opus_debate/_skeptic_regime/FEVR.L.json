@@ -1,0 +1,21 @@
+{
+  "symbol": "FEVR.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Net cash: the bear SoP uses about GBP 55m; the 2026-06-30 balance sheet shows cash GBP 68m less GBP 4m of lease debt = GBP 64m net cash. Using GBP 55m is defensible only as a forward figure after the GBP 60m buyback in progress, and that buyback also shrinks the share count, so the per-share effect is close to zero. Footnote level; the bear level of 560p (535p before rounding) stands.",
+    "US adjusted EBITDA falling to GBP 4.1m from GBP 5.0m comes from press coverage and could not be checked against the RNS in this pass. The company's 2026-09-10 call does confirm the direction ('In the U.S., we saw a reduction in EBITDA margin as expected'), so the claim stands as directional.",
+    "The 15% 2027 margin is consensus that management endorsed on the call ('about 12.5% moving up to high 14%-15%'), backed by a Molson Coors US profit guarantee that management says covers 'a very high proportion' of the incremental 2026-28 EBITDA. That makes the margin step better protected than the 2023 target that was withdrawn. It is not a full guarantee, so the bear's credit of 535p rounded to 560p is reasonable.",
+    "Limited check: the FMP MCP returned 'Method not found', Quartr needs a subscription, the session's WebSearch budget was used up, and the IR URLs returned 404. Verification used the company's own 2026-09-10 interim call transcript (cached FMP) and the 2026-06-30 balance sheet carried in the input bundle."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-09-10 Fevertree interim 2026 results call (CFO Andy Branchflower): H1 adjusted EBITDA margin +20bp to 10.9%; consensus FY26 margin about 12.5% moving to high-14%-15% in 2027; about 60% EBITDA uplift over two years 'materially underpinned by guaranteed U.S. profits'; US tariff refunds in H2 2026 offset a GBP 2.6m EPR provision (one-off); bottles and cans hedged for energy across 2026-2028 (analyst: 'at slightly higher rates'); GBP 60m buyback extension; share count down about 7% over 18 months including the Molson Coors equity issue.",
+    "2026-09-10 call: 'In the U.S., we saw a reduction in EBITDA margin as expected, largely reflecting up-weighted marketing investment'; at least GBP 100m free cash flow expected across 2027 and 2028.",
+    "Balance sheet 2026-06-30 (FMP, from the interim filing): cash GBP 68m, total debt GBP 4m (leases only), net cash GBP 64m.",
+    "2024-09-12 interim 2024 call: the earlier 15% EBITDA-margin target for 2024 was withdrawn. This supports the bear's point about a record of missed margin targets."
+  ]
+}

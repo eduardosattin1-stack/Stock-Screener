@@ -1,0 +1,20 @@
+{
+ "symbol": "RAL",
+ "physical_anchor": "Precision test-and-measurement instruments (Tektronix oscilloscopes, EA power analyzers) and transformer/grid asset condition-monitoring hardware (Qualitrol) — physical sensing/instrumentation boxes, not software.",
+ "chains": [
+  "power_for_ai",
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Instrumentation toll-taker straddling two chains: grid equipment (Qualitrol transformer/asset monitors sold to utilities) and machine-vision/sensing test gear (Tektronix/EA) sold into industrial and automation OEMs — a 2025 Fortive spinoff, diversified rather than a pure play on either.",
+ "true_competitors": [
+  "KEYS",
+  "TDY",
+  "AME",
+  "MKSI",
+  "A",
+  "ROP"
+ ],
+ "chain_fit_confidence": "medium"
+}

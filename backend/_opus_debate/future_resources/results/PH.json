@@ -1,0 +1,60 @@
+{
+  "symbol": "PH",
+  "sector": "Industrials",
+  "signal_type": "future_resources",
+  "chains": [
+    "robotics_automation",
+    "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "value_chain_position": "Motion & control layer: actuators, valves, hydraulics, fluid connectors and thermal/filtration kit sold to OEMs (toll-taker, diversified).",
+  "live_price": 906.24,
+  "price_currency": "USD",
+  "valuation": {
+    "live_price": 906.24,
+    "price_currency": "USD",
+    "quote_listing": "PH",
+    "bear_px": 525.0,
+    "base_fv_px": 880.0,
+    "bull_px": 1060.0,
+    "downside_floor_px": null,
+    "valuation_method": "sop",
+    "horizon_months": 12,
+    "as_of": "2026-11-25"
+  },
+  "cost_curve_verified": "Margins AGREE, leverage DISAGREES. This is not a commodity cost curve (15% commodity revenue share, no AISC to check). Proxy TTM EBITDA margin 27.2% ($6.10B on $22.41B) agrees with the company-reported Q1 FY27 adjusted EBITDA margin of 28.5% and adjusted segment margin of 28.6% (2026-11-05 release); the gap is add-backs. Proxy gross-margin trajectory (33.9% to 37.7%, expanding) agrees with the reported record margins. Proxy net debt to EBITDA of 1.62x DISAGREES with the balance sheet: net debt was $16.77B at 2026-09-30 after Filtration Group closed, 2.75x TTM EBITDA, and the $2.55B CIRCOR Aerospace purchase (closed 2026-11-24) lifts it to roughly $19B, about 2.8-2.9x pro forma, just under management's stated 3x ceiling. Proxy FCF margin 17.2% vs the FY27 FCF guide of $3.5-4.0B (Zacks, single-sourced) on a larger revenue base implies about 15-16%: mild disagreement, explained by acquisition interest and integration cost.",
+  "bull_thesis": "Parker is a motion-control and filtration toll-taker whose components are designed into aircraft and factory platforms, and the operating engine is the strongest it has been in years. Q1 FY27 (reported 2026-11-05) delivered sales of $6.0B (+18%), organic growth of 11.5% (first double-digit quarter in over three years), rolling 12-month orders +13%, a record backlog of about $13B (roughly 75% converts within a year), adjusted segment margin of a record 28.6% (+120bp) and adjusted EPS of $8.90 (+23%). FY27 guidance was raised to adjusted EPS of $36.45-37.25 and margin of 27.7-28.1%. Management has beaten 7 of 7 quarters and has a long record of integrating acquisitions and lifting their margins; Filtration Group adds $220M of cost synergies (only $40M in FY27 guidance), CIRCOR Aerospace adds a high-margin aerospace OEM business, and the FY31 target is a 30% segment margin. Both chains it serves read supportive today: the robotics/automation cycle (ISM PMI 54.5, new orders 55.3, record Fanuc/ABB orders) and power/data-center build-out. Capex is only about 2% of sales, so nearly all EBITDA growth turns into cash that pays the acquisition debt down from about 2.9x toward 2x within about two years, after which buybacks resume. If the plan lands, FY28 EBITDA near $7.4B at peer-like multiples (aerospace 23x, industrial 19x) supports about $1,060 per share.",
+  "bear_thesis": "The quality is real, but the price already assumes it, and the balance sheet has been spent. At $906 the market pays about 19-20x forward EBITDA and about 24.6x the raised FY27 adjusted EPS mid-point, and adjusted EPS flatters: Q1 GAAP EPS was $6.92 vs $8.90 adjusted, a 22% gap that grows with each deal. In 13 months Parker bought Curtis, Filtration Group and CIRCOR Aerospace (about 9x sales); net debt went to about $19B, near the 3x ceiling, so the buyback that powered past EPS growth is gone. Insiders sold 26 times with zero open-market buys. Revenue was flat FY23-FY25; this year's growth is partly cycle (the industrial PMI) and partly acquired, and Diversified Industrial (about 67% of sales) is the cyclical half. DOWNSIDE TORQUE, priced: this is a non-commodity name, so there is no fcf_torque_10pct metric; the factor beta is 0.58 against the robotics ETF (BOTZ), so a 10% fall in that factor maps to about -5.8% or roughly $53 per share before any earnings change. In earnings terms, a 10% organic drop in Diversified Industrial sales (about $1.5B) at Parker's typical 35% decremental margin removes about $0.55B of EBITDA (about 8%) and about $3.40 of EPS after tax; a FY2020-style downturn (industrial EBITDA down about 15%) at a trough industrial multiple of 13x and aerospace at 16x gives about $525 per share, 42% below today, with leverage rising above 3x at exactly the wrong time. The order-reporting switch to a rolling 12-month basis would make that turn slow to appear in the data.",
+  "sop_bull": "About $1,060 per share. Aerospace Systems (33% of sales; NTM EBITDA about $2.5B with CIRCOR) at 23x = $57.5B; Diversified Industrial incl. Filtration Group (NTM EBITDA about $4.8B in a firm cycle) at 19x = $91.2B; full Filtration Group synergies ($220M) at 18x = $4.0B; corporate costs (-$0.25B) at 15x = -$3.75B. Enterprise value $149.0B, less pro forma net debt of about $18.5B (ex-lease $16.77B at 2026-09-30 plus $2.55B CIRCOR, less about $0.8B of Q2 cash after dividends) = $130.5B, over about 126.1M shares = about $1,035, plus a partial 12-month roll-forward of debt paydown and growth = about $1,060.",
+  "sop_bear": "About $525 per share, ASSUMING THE CHAIN REGIME TURNS AGAINST IT (industrial PMI below 50, automation orders falling). Diversified Industrial EBITDA down 15% (about $4.6B to $3.9B) at a trough 13x = $50.7B; Aerospace Systems EBITDA about $2.3B (OEM delivery slips, aftermarket holds) at 16x = $36.8B; corporate costs at 12x = -$3.0B. Enterprise value about $84.5B, less net debt of about $18.5B = $66.0B, over 126.1M shares = about $523. Torque check: the 0.58 factor beta alone implies about -$53 per share on a 10% factor fall; the full bear adds the multiple compression that Parker's history shows in downturns (2020 and 2022 troughs at 10-12x EBITDA).",
+  "sop_fair_value": 880,
+  "sop_breakdown": "Today's SoP: Aerospace Systems NTM EBITDA about $2.4B at 20x = $48.0B; Diversified Industrial incl. Filtration Group about $4.6B at 17x = $78.2B; half-credit for the unrealized Filtration Group synergies (about $180M at 17x) = $1.5B; corporate costs -$0.25B at 15x = -$3.75B. Enterprise value about $124.0B less net debt about $18.5B (ex-lease definition) = $105.5B over 126.1M shares = about $836 today. Rolled forward 12 months (about 9% EBITDA growth, about $2.9B of net debt paydown from FCF after dividends) gives about $948, discounted back one year at a 9% cost of equity plus the $8 dividend = about $880 base case. Cross-check: about 24x the FY27 adjusted EPS mid-point of $36.85, or about a 4.3% FCF yield on the $3.75B guide mid-point at fair value.",
+  "risk_reward": "Unfavorable at $906.24: the base case (about $880) sits slightly below the price, the bull case (about $1,060) is about $154 above, and the adverse case (about $525) is about $381 below. Downside to break is roughly 2.5 times the upside to the bull case, and there is no upside to the base case.",
+  "catalyst_status": "SOFT_EXTENDED",
+  "catalyst_status_note": "No fixed-date event drives this record (Lane B owns catalysts). Dated items: FY27 guidance raised 2026-11-05 (adjusted EPS $36.45-37.25, per the company release and Zacks); CIRCOR Aerospace closed 2026-11-24 for $2.55B (company and KKR releases); Parker presents at the UBS industrials conference on 2026-12-01; management signalled a new five-year framework once revenue passes $25B, with no date given. Filtration Group synergy delivery ($40M in FY27, $220M run-rate) is a soft catalyst with no fixed date and no contractual payout.",
+  "peer_comps_note": "Chain-map competitors ETN, ROK, EMR, DOV, ITW, IR (plus private Bosch Rexroth and Tokyo-listed SMC). Parker's about 19-20x forward EBITDA sits at the top of the diversified-industrial group (DOV, ITW, EMR, IR typically mid-to-high teens) and near the electrification leader ETN; the premium is justified only by the aerospace half, which is why the SoP values aerospace at 20x (between TransDigm-like and Woodward-like levels) and the industrial half at 17x. On those parts the stock is fully valued; no peer multiple in the chain map supports a discount thesis.",
+  "verdict": "B",
+  "conviction": 3,
+  "value_conviction": 2,
+  "consensus_delta": "The street is not looking the wrong way; it is, if anything, ahead of the numbers. Consensus target $1,150 (median $1,205) implies about 31x FY27 adjusted EPS, but the newest targets have been cut toward the price (UBS $950 on 2026-10-14, Stifel $1,002 on 2026-10-19), and analyst-target velocity is -1% year on year. The assumption we dispute is that adjusted EPS is the right earnings base: the 22% GAAP gap is real acquisition cost, and FY27 FCF guidance of $3.5-4.0B on a much larger revenue base shows acquisition interest absorbing the acquired cash flow. Where the street is right: the operating momentum (11.5% organic, record backlog, raised guidance) is genuine and the regime for both of its chains is supportive. There is no hidden-value gap to arbitrage at $906.",
+  "valley_of_death": "No cash-burn hump or maturity wall: TTM FCF is $3.85B and solvency is strong (Altman-Z 4.3). The 3-9 month risks are (1) the industrial cycle: Diversified Industrial is about two-thirds of sales, the robotics chain reads TAILWIND but ISM prices at 77.9 signal a margin squeeze, and a PMI roll-over would hit orders that now report on a smoothing rolling 12-month basis; (2) leverage at about 2.8-2.9x pro forma just after CIRCOR closed, leaving no room for buybacks in a sell-off and no room for a fourth deal; (3) integration: two acquisitions in one quarter with $40M of synergies in this year's guide.",
+  "positioning_washout": "No mechanical seller. Parker is a large-cap, widely held S&P 500 industrial (average daily value about $498M) with a $2.00 quarterly dividend that is not at risk. The only sell pressure in evidence is insiders (26 open-market sales, 0 buys) and a valuation-led de-rating by sell-side analysts in October 2026; neither is a forced liquidation. A sector-wide industrial sell-off on a cycle turn is the realistic washout path, and that is what would deliver an entry price.",
+  "forcing_function": "No hard date forces a re-rating. Watch points: fiscal Q2 FY27 results (around early February 2027, about 75 days out) for the first quarter with CIRCOR and full Filtration Group and the debt paydown pace; the UBS conference on 2026-12-01; and the promised new five-year framework (date not given). A downward move toward about $750 (about 15% below the base case) or a cycle-driven sell-off would be the forcing event for us, not a company announcement.",
+  "moderator_conclusion": "Wait for a better price. Parker is one of the best-run industrials in the chain - credible management (7 of 7 beats, two guidance raises this fiscal year), expanding margins, a durable aerospace aftermarket and real switching costs - and both of its chains read supportive. But at $906.24 the stock trades at about our base-case value of about $880, so there is no margin of safety, while the adverse case sits about 42% lower because Diversified Industrial is cyclical and leverage is now near 3x after three acquisitions in 13 months. Cost-curve check: margins agree with the company's reported figures, but the 1.62x leverage proxy is stale and the true figure is about 2.8-2.9x pro forma. The level we would act at is about $750 or lower (roughly 15% below the base case, where the bear case downside shrinks to a manageable ratio against the bull case), or evidence of rapid debt paydown that restores buybacks. Value case on its own: fairly priced, clean but adjusted-heavy forensics - no discount to own.",
+  "interrogator_score": 4,
+  "trajectory": "STRENGTHENING",
+  "source": "opus_fr_mod",
+  "transcript_source": "fmp",
+  "moat": "WIDE",
+  "moat_trend": "WIDENING",
+  "secular_threat": "manageable",
+  "numeric_gate": "WARN",
+  "numeric_gate_reasons": [
+    "NO_UPSIDE"
+  ],
+  "computed": {
+    "price_drift_pct": 0.67,
+    "bear_return_pct": -42.07,
+    "floor_distance_pct": 42.07
+  }
+}

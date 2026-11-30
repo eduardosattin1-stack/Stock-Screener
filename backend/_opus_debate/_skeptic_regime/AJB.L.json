@@ -1,0 +1,20 @@
+{
+  "symbol": "AJB.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Balance sheet at 2026-03-31 verifies: cash GBP 167.6m, lease liabilities GBP 12.1m, no bank debt, net cash GBP 155.4m. Shares outstanding 391.5m (FMP float data 2026-11-30) match the ~392m used. FY25 diluted EPS 26p (FY to 2025-09-30), so the 29.76p FY26 / 33.81p FY27 consensus implies ~14% / ~14% growth, consistent with the H1 FY26 underlying EPS +18%.",
+    "Bear-side caveats that do not break the arithmetic: (1) the base case capitalises FY27 consensus that still assumes the client-cash interest margin holds as the BoE cuts - an outlook miss at the 2026-12-03 results is the live risk, not a hidden one; (2) the bear floor 445p (15x FY26) sits above the 414.4p 52-week low, so the downside is not a hard floor (numeric gate already WARNs); (3) H1 underlying PBT margin slipped 44.9% -> 43.2% on marketing spend. None is a kill fact: no litigation, covenant, dilution or regulatory action found; the 2026-10-28 Budget removed rather than added regulatory overhang.",
+    "Live quote 565.5p (FMP 2026-11-30 intraday) vs 567p in the record - immaterial."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet, AJ Bell plc half-year to 2026-03-31: cash GBP 167,591k, lease obligations GBP 12,143k, total debt = leases only, net debt -GBP 155,448k",
+    "FMP income statement, AJ Bell plc FY to 2025-09-30: revenue GBP 317.8m, net income GBP 105.1m, diluted EPS 26p, diluted shares 411.3m",
+    "FMP shares-float 2026-11-30: 391,513,855 shares outstanding (Companies House source); FMP quote 2026-11-30: 565.5p, 52w range 414.4-662.5p",
+    "AJ Bell plc Interim Results RNS 2026-05-21 (as cited in dossier): underlying PBT GBP 79.0m, underlying pre-tax margin 43.2% vs 44.9%, net exceptional gain GBP 13.8m (GBP 21.4m disposal less GBP 7.6m Touch impairment)"
+  ]
+}

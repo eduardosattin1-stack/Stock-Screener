@@ -1,21 +1,20 @@
 {
   "symbol": "CMCSA",
   "verdict": "REFUTED",
-  "kill_fact": "Moat erosion is confirmed by primary sources and there is no evidence of durable pricing power. On the Q3 2026 call (2026-10-22) management said domestic broadband ARPU (revenue per user) is still DECLINING year over year. The decline only 'narrowed sequentially by 190 basis points', and connectivity revenue fell 2.6% and connectivity EBITDA fell 4.4%, with fixed wireless and fiber 'irrational pricing' named as the cause. Management is buying share back with price cuts, a five-year price guarantee and free mobile lines, which is the opposite of pricing power. Return on invested capital is about 6.1% TTM (FMP key-metrics, 10-Q dated 2026-09-30), below any reasonable cost of capital, and Q3 2026 total revenue was $29.30B against $31.20B a year earlier. The cheapness (about 5x EV/EBITDA, an 18.8% FCF yield) is a structural price for a melting core, not mispricing.",
+  "kill_fact": "Terminal moat erosion with no primary-source proof of durable pricing power: the 2026-10-22 Q3 8-K shows Connectivity & Platforms EBITDA $7.59B (-4.4% y/y), residential connectivity EBITDA -5.8%, and domestic broadband customer losses widening to 144k from 91k a year earlier, with management conceding fixed wireless 'continues to take share' and fiber 'irrational pricing'. TTM ROIC is 6.1% (FMP key-metrics TTM, Q3-2026 filing) - below a ~7-8% cost of capital - so the ~5x EV/EBITDA cheapness is a structurally melting, sub-cost-of-capital core priced as such, not an edge. The only re-rating lever (NBCU+Sky spin) is SOFT: 'mid-2027', no Form 10 on EDGAR, no debt split, buybacks suspended.",
   "corrections": [
-    "ROIC: the record's bear case cites 6.8%. FMP key-metrics TTM to 2026-09-30 gives 6.1%, so returns are worse than stated, not 'rising'.",
-    "Buybacks: these are not merely 'reported on hold' (press, 2026-11-08). The CFO said on the Q3 2026 call (2026-10-22) that repurchases were paused as of July 1 and expected 'to remain in place at least through the separation' (mid-2027). The paused per-share accretion lever is company-confirmed.",
-    "Q3 2026 FCF of $4.2B included 'favorable timing impacts that we expect to reverse in the fourth quarter' (CFO, 2026-10-22). The $17.1B TTM FCF anchor is modestly flattered.",
-    "Live price is $25.61 (2026-11-16), against $24.51 in the record. Net debt of $79.77B (borrowings $87.37B less cash $7.60B, 2026-09-30) VERIFIES."
+    "ROIC is 6.1% TTM per the Q3-2026 filing-based metrics, not the 6.8% the record cites (worse, footnote-level).",
+    "Load-bearing balance-sheet numbers VERIFY: total debt $87.37B, cash $7.60B, net debt $79.77B at 2026-09-30; implied share count ~3.54B (mkt cap $89.88B / $25.38). Bear SOP arithmetic (~$80B equity / 3.54B = ~$22.6) holds; no level moved.",
+    "Live price is $25.38 (close 2026-11-24), not $24.51."
   ],
   "correction_severity": "minor",
   "kill_scope": "moat",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "2026-10-22 Comcast Q3 2026 earnings call (FMP transcript): connectivity revenue -2.6%, EBITDA -4.4%; 'year-over-year declines in convergence ARPA and broadband ARPU narrowed sequentially by 190 basis points'; share repurchases paused as of July 1 'at least through the separation'; Q3 FCF of $4.2B includes timing that reverses in Q4.",
-    "2026-10-22 Comcast 10-Q balance sheet, period ending 2026-09-30 (FMP): total debt $87.366B, cash $7.596B, net debt $79.77B, matching the record.",
-    "2026-09-30 TTM key metrics (FMP, from 10-Q filings): ROIC 6.1%, EV/EBITDA 5.07x, net debt/EBITDA 2.37x, FCF yield 18.8%. Returns are below cost of capital.",
-    "2026-10-22 Comcast 10-Q income statement (FMP): Q3 2026 revenue $29.298B against $31.198B in Q3 2025 (-6.1% reported, which includes the Versant spin); weighted diluted shares 3.562B."
+    "Comcast Q3-2026 earnings release / 8-K, 2026-10-22: Connectivity & Platforms EBITDA $7.59B (-4.4%), residential -5.8%, broadband net losses 144k vs 91k prior year; buybacks suspended through the separation; FCF $4.2B (-14.8%).",
+    "Comcast 10-Q balance sheet 2026-09-30 (filed 2026-10-22, via FMP): total debt $87.366B, cash $7.596B, net debt $79.770B; TTM ROIC 6.1%, net debt/EBITDA 2.37x.",
+    "SEC EDGAR full-text search through 2026-11-25: no Form 10 for the NBCUniversal/Sky separation announced 2026-06-29; timing only 'mid-2027' guidance (per dossier dated 2026-11-25).",
+    "Comcast press release 2026-11-23 (Business Wire): CFO at UBS conference 2026-12-07 - next read, no new capital-allocation disclosure yet."
   ]
 }

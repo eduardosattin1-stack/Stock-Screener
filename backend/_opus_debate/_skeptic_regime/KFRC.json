@@ -1,0 +1,28 @@
+{
+  "symbol": "KFRC",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact. The load-bearing facts check out against the Q3-2026 10-Q (filed 2026-10-28) and the call: revenue $357.8M (+7.5% y/y), net debt $111.0M (total debt $111.2M, cash $0.25M), about 17.2M weighted diluted shares. But the headline earnings anchor is overstated. Q3 EPS of $0.90 includes a $0.12 one-off, tax-free gain on corporate-owned life insurance (CFO, Q3 call 2026-10-26). Clean EPS was $0.78 (+24% y/y, not +43%). The clean operating margin was about 5.7%, not 6.3%; the gain added 60bp. So the Q3 run rate annualises to about $3.12, not $3.60: the stock trades at about 18.7x that clean run rate, not 16x. The Q4 guide of $0.62-0.70 annualises to only about $2.64.",
+  "corrections": [
+    "Q3-2026 EPS $0.90 includes a $0.12 non-recurring, tax-free COLI gain. Clean EPS is $0.78 (+24% y/y). Clean operating income is about $20.4M (5.7% margin, about +36% y/y), not $22.5M / +50%. The Q3 tax rate of 28.6% was flattered by the same gain.",
+    "The 'Q3 run rate annualises to about $3.60' figure should read about $3.12, so the price is about 18.7x the clean run rate, not 16x. FY2026 EPS tracks to about $2.75 GAAP, or about $2.63 excluding the gain (Q1 $0.46 + Q2 $0.73 + Q3 $0.78 clean + Q4 guide midpoint $0.66).",
+    "Base earnings cross-check: a 6.6% operating margin in 2027 on $1.47B runs ahead of management's own path (at least 8% only at $1.7B of revenue, with Workday benefits not arriving until late 2027/2028). From a clean 5.7% Q3 margin, interpolating gives about 6.1% at $1.47B. That is about $90M of operating income, less $5M interest, less 29% tax = about $60M, or about $3.50 a share at 17x = about $59.5. Blended with the unchanged 3.0x-GP leg ($66 before trim), the base is about $62, not $64.",
+    "Q3 operating cash flow was $9.5M, held back by a large client's payment delay that was resolved in early October. Buybacks were halted in Q3 to hold debt flat (no repurchases; $6.7M of dividends). The 2026 year-to-date buybacks plus dividends of about $35M exceeded operating cash flow, which confirms the bear's leverage point."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 62.0,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 64.0,
+      "to": 62.0,
+      "basis": "Q3-2026 call 2026-10-26: $0.12 of the $0.90 EPS was a one-off tax-free COLI gain (60bp of the operating margin). The earnings leg is re-cut on a clean 5.7% margin path: 6.1% on $1.47B = $90M EBIT - $5M interest, 29% tax = $60M / 17.2M sh = $3.50 x 17 = $59.5. Averaged with the unchanged 3.0x-GP leg ($66) = $62."
+    }
+  ],
+  "evidence": [
+    "Kforce Q3-2026 10-Q (FMP balance sheet, filed 2026-10-28): total debt $111.235M, cash $0.25M, net debt $110.985M; Q3 diluted weighted shares 17.23M; Q3 revenue $357.755M, net income $15.445M.",
+    "Kforce Q3-2026 earnings call (2026-10-26), CFO Jeff Hackman: EPS of $0.90 'benefited ... by the recognition of a $0.12 gain under our corporate-owned life insurance policies'; operating margin of 6.3% 'benefited by 60 basis points due to the gain'; Q4 guide revenue $352-360M, EPS $0.62-0.70, tax rate about 28.7%; no Q3 buybacks.",
+    "Kforce Q3-2026 cash flow statement (FMP, filed 2026-10-28): operating cash flow $9.529M, capex $3.636M, dividends $6.703M, repurchases $0.07M. Q1/Q2-2026 operating cash flow -$4.06M / -$2.67M, funded by $40.7M of net debt issuance.",
+    "Kforce Q3-2026 press release (Business Wire, 2026-10-26): revenue $357.8M, +7.5% y/y, above the top of guidance. FMP quote 2026-11-02: $58.27, 52-week range $24.49-$61.75."
+  ]
+}

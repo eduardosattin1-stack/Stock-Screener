@@ -1,0 +1,20 @@
+{
+ "symbol": "RR",
+ "physical_anchor": "Service robots (ADAM robotic barista, Dex, Matradee) deployed in restaurants and hospitality",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Humanoid/service-robot developer: sells and leases robots to hospitality and retail",
+ "true_competitors": [
+  "SERV",
+  "SYM",
+  "TSLA",
+  "KSCP",
+  "ISRG",
+  "ZBRA",
+  "AIRO"
+ ],
+ "chain_fit_confidence": "medium"
+}

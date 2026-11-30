@@ -1,0 +1,20 @@
+{
+ "symbol": "ON",
+ "physical_anchor": "SiC/power semiconductors and image sensors sold into datacenter power conversion and industrial machine vision",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.12,
+ "value_chain_position": "Power semiconductors layer feeding datacenter/industrial power; AI-power exposure still a minority of revenue",
+ "true_competitors": [
+  "IFNNY",
+  "STM",
+  "NXPI",
+  "WOLF",
+  "TXN",
+  "MPWR",
+  "ADI"
+ ],
+ "chain_fit_confidence": "medium"
+}

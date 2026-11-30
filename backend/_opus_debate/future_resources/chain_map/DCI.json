@@ -1,0 +1,19 @@
+{
+ "symbol": "DCI",
+ "physical_anchor": "Manufactures filtration systems, including a Gas Turbine Systems line supplying inlet-air filtration for gas turbines used in power generation, alongside a far larger core engine/industrial filtration business",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Niche equipment toll-taker in the generation-equipment layer via its Gas Turbine Systems inlet-air filtration line feeding grid/datacenter gas-turbine buildout — sits alongside a much larger mobile/off-road engine filtration business that has no chain tie, so the genuine exposure is a small slice of total revenue",
+ "true_competitors": [
+  "PH",
+  "CMI",
+  "MMM",
+  "IEX",
+  "FTV",
+  "DOV"
+ ],
+ "chain_fit_confidence": "medium"
+}

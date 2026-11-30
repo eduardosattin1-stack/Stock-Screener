@@ -1,0 +1,20 @@
+{
+ "symbol": "NXE",
+ "physical_anchor": "Rook I high-grade Athabasca Basin uranium project (Arrow deposit), permitted and pre-production",
+ "chains": [
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 1.0,
+ "value_chain_position": "Greenfield uranium mine developer, pre-revenue; sells U3O8 into utility term contracts once built",
+ "true_competitors": [
+  "CCJ",
+  "DNN",
+  "UEC",
+  "FCU.TO",
+  "PDN.AX",
+  "BOE.AX",
+  "EFR.TO"
+ ],
+ "chain_fit_confidence": "high"
+}

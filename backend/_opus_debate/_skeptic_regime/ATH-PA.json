@@ -1,0 +1,20 @@
+{
+  "symbol": "ATH-PA",
+  "verdict": "REFUTED",
+  "kill_fact": "The moat screen flags Athene as terminal-eroding (earns below its cost of capital, returns stable), and I found no primary-source proof of durable pricing power or rising returns that would clear it. The only primary growth evidence is Apollo's adjusted spread-related earnings (Q3 2026 release, 2026-11-03), and that sits beside a GAAP net loss and a trailing diluted EPS of -$0.09. Athene's statutory capital, the figure that actually supports a non-cumulative dividend, is not in any input and I could not verify it. The parent's own hybrid funding cost also undercuts the redemption leg: on 2026-11-09 Apollo priced 30-year junior subordinated notes at 7.550%, which is about where the ATH-PA floating coupon resets after June 2029. A par call in 2029 is therefore the issuer's option, not a forced event, and this name's upside is capped at par ($25.00) while the bear level is $18.00. Under the moat rule, the absence of proof is a kill.",
+  "corrections": [
+    "Not a kill but recorded for the Director: Athene's senior credit is intact at the primary level. On 2026-08-05 it issued $1.0B of 6.150% senior notes due 2036 at T+155bp, rated Baa1 / A- / BBB+, so the bear thesis's implied distress yield (~10%) is a stress assumption, not current pricing.",
+    "Bear-case reset arithmetic: the 4.253% contractual spread over a ~3% three-month base gives ~7.25%, or ~7.5% only if the post-LIBOR spread adjustment (~0.26%) is included. The bear_px of $18.00 is not moved by this.",
+    "The 'catalyst' (a June-2029 par call) is SOFT: it depends on Athene's refinancing cost versus the reset coupon, and Apollo's 7.55% hybrid print on 2026-11-09 suggests the two are close, so redemption is not assured."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-08-05 Athene Holding FWP pricing term sheet (SEC, accession 0001193125-26-335486): $1.0B 6.150% senior notes due 2036, T+155bp, re-offer 6.169%, expected ratings Baa1/A-/BBB+.",
+    "2026-11-09 Apollo press release (GlobeNewswire): priced $600M of 7.550% fixed-rate resettable junior subordinated notes due 2056, the parent's current hybrid funding cost.",
+    "2026-11-03 Apollo Q3 2026 results release and ATH 8-K (SEC, accession 0001527469-26-000081): record adjusted SRE alongside GAAP investment-related losses. ATH Q3 10-Q filed 2026-11-05 (accession 0001527469-26-000085); no statutory-capital figure was verified.",
+    "2026-11-09 FMP quote ATH-PA: $22.55, 52-week low $22.20, 50-day average $23.12, 200-day average $23.90 (market data, not a filing)."
+  ]
+}

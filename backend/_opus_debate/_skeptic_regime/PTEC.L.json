@@ -1,0 +1,20 @@
+{
+  "symbol": "PTEC.L",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is not rebutted; the company's own 10-Nov-2026 trading update confirms it. Management raised 2026 adjusted EBITDA to more than EUR 300m but warned 2027 will be tougher: third-party PMR suppliers are taking more of the US wallet share (the Hard Rock Digital engine), the Brazil market shutdown will cost more in 2027, and the UK Remote Gaming Duty rise (21% to 40%, April 2026) has a full-year effect plus higher European taxes. 2027 consensus is about EUR 266m, below the 2026 figure, so 2026 is a peak-anchor year. Statutory accounts still do not confirm the adjusted earnings: the FY2025 continuing loss was EUR -166m (FY2024: EUR -136m) and FY2025 free cash flow was only EUR 49m against EUR 235m in FY2024. No primary source shows durable pricing power or returns above the cost of capital.",
+  "corrections": [
+    "The bear case's Caliente/Mexico 50%-tax hit is not quantified in the 10-Nov-2026 update. Mexico and Colombia drove +14% LatAm B2B revenue (EUR 99.9m) in July-October, helped by the World Cup. Treat the Mexico damage as unproven rather than confirmed. The 2027 risk is better evidenced by US PMR wallet-share loss, Brazil and the UK duty.",
+    "Hidden disqualifier not in the bear record: the Brazil betting shutdown sits with Congress and the courts, and a Supreme Court justice has suspended the challenges. Its effect is open-ended into 2027.",
+    "Net debt check: the H1-2026 balance sheet shows cash of EUR 427m against debt of EUR 354m including leases, a net cash position of about EUR 72m. That is consistent with the bear's 'about zero after the Snaitech payments', so no level moves."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-11-10 Playtech RNS trading update (1 Jul-31 Oct 2026), via casinos.com and europeangaming.eu reporting of the RNS dated 2026-11-11: FY26 adjusted EBITDA above EUR 300m; tougher 2027 from PMR competition in the US, Brazil shutdown and the full-year UK RGD; 2027 consensus about EUR 266m. I could not open the RNS itself: the web-search budget for this turn ran out before I could search for it.",
+    "FY2025 annual report (period ending 2025-12-31), FMP statements: revenue EUR 750m, continuing net loss EUR -166m, operating cash flow EUR 94m, free cash flow EUR 49m (FY2024: EUR 235m).",
+    "H1 2026 balance sheet (2026-06-30), FMP statements: cash EUR 427m, total debt EUR 354m including leases, about EUR 72m net cash.",
+    "2026-03-26 Final Results RNS (lse.co.uk): the FY2025 statutory loss widened (also reported by AJ Bell)."
+  ]
+}

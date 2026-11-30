@@ -1,0 +1,20 @@
+{
+  "symbol": "CARG",
+  "verdict": "REFUTED",
+  "kill_fact": "The claimed cheapness is a headline-FCF artifact, not edge: TTM FCF of ~$325M (FMP sum of Q4-25..Q3-26 10-Q cash flows) is flattered by cash taxes of only ~$9.1M paid ($2.0M+$0+$0+$7.1M) against ~$60M normal tax, while deferred-tax add-backs ran ~$24.5M and stock pay ~$51.5M. Normalized owner earnings are ~$220M (~$2.45/sh on ~89M shares), i.e. ~14x at $34.55 for a narrow-moat listings marketplace whose own management concedes AI-chatbot routing gives it only 'pretty indirect' attribution (Q3-2026 call, 2026-11-05). The record's own base FV ($31) sits ~10% BELOW the live price ($34.55, FMP quote 2026-11-09), so there is no margin of safety at all, let alone the >=20% STEP-3a entry discount (would need <= ~$24.80). Value-lane thesis has no edge at today's price.",
+  "corrections": [
+    "Load-bearing balance-sheet inputs verify: no borrowings, cash $164.9M vs capitalized leases $182.3M -> net debt incl. leases $17.4M (~$0.20/sh) at 2026-09-30 (10-Q filed 2026-11-05).",
+    "Company-defined non-GAAP Q3-2026 FCF was $73.9M (press release 2026-11-05) vs FMP OCF-minus-capex $79.8M; footnote-level, does not move the record's levels.",
+    "Record's bear owner earnings ($2.10/sh) is a stressed assumption; a straight normalization of TTM (FCF 325 - SBC 52 - ~51 tax catch-up) gives ~$2.45/sh. Inside bear-case judgement; no level moved."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-11-05 CarGurus Q3-2026 10-Q (FMP statements, accepted 2026-11-05): OCF $80.8M, capex $1.0M, SBC $13.0M, deferred tax $7.9M, income taxes paid $7.1M; cash $164.9M, lease obligations $182.3M, debt $0.",
+    "2026-08-06 / 2026-05-07 / 2026-02-19 10-Q/10-K cash flows (FMP): income taxes paid $0 / $0 / $2.0M; SBC $13.4M / $13.3M / $11.9M; buybacks $27.7M / $174.4M / $57.0M.",
+    "2026-11-05 GlobeNewswire 'CarGurus Announces Third Quarter 2026 Results': revenue $258M +12% y/y, GAAP net income from continuing ops $52.8M +2% y/y, non-GAAP FCF $73.9M, new $250M buyback.",
+    "2026-11-09 FMP quote: CARG $34.55, mkt cap $3.077B (~89.1M shares), 52-wk range $26.39-$41.22; 2026-10-15 COO open-market sale of 10,000 sh at $30.31."
+  ]
+}

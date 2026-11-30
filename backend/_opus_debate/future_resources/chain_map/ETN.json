@@ -1,0 +1,21 @@
+{
+ "symbol": "ETN",
+ "physical_anchor": "Makes switchgear, transformers, UPS and power distribution for datacenters and the grid",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Grid and datacenter electrical equipment layer; sells into interconnection and datacenter queues",
+ "true_competitors": [
+  "GEV",
+  "SU.PA",
+  "ABBN.SW",
+  "VRT",
+  "HUBB",
+  "PRY.MI",
+  "SIE.DE",
+  "POWL"
+ ],
+ "chain_fit_confidence": "high"
+}

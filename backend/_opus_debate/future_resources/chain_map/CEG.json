@@ -1,0 +1,20 @@
+{
+ "symbol": "CEG",
+ "physical_anchor": "Operates the largest US nuclear fleet, selling firm carbon-free electricity and datacenter PPAs",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.85,
+ "value_chain_position": "Nuclear-levered IPP layer; sells firm power under PPAs to hyperscalers and wholesale markets",
+ "true_competitors": [
+  "VST",
+  "TLN",
+  "NRG",
+  "PEG",
+  "DUK",
+  "ETR",
+  "OKLO"
+ ],
+ "chain_fit_confidence": "high"
+}

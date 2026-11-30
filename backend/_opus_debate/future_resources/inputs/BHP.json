@@ -1,0 +1,56 @@
+{
+  "symbol": "BHP",
+  "sector": "Basic Materials",
+  "signal_type": "future_resources",
+  "company": "BHP Group Limited",
+  "metrics_str": "=== FUNDAMENTALS (screener scan, latest fiscal year unless noted) ===\nSector: Basic Materials\nRevenue growth: +0.6% YoY\nReturns / leverage: Net debt 1\n\n=== TTM / LATEST QUARTER (FMP, as of 2026-06-30 — USE THESE OVER THE FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\nTTM FCF 21.27B | TTM diluted EPS 7.44 | latest-Q EPS YoY -39%\n\n=== LIVE CORRECTIONS (override the scan's net-debt and insider fields above) ===\nNet debt/cash (recomputed from the balance sheet, 2026-06-30): NET DEBT 8.52B (borrowings 24.56B + capitalized leases 2.56B, minus cash 18.60B; ex-lease net debt ≈ 5.96B — filings often quote the ex-lease figure; STATE which definition your SoP uses) — this is a LIABILITY; in any Sum-of-Parts SUBTRACT it from enterprise value, NEVER add it back as 'net cash'; use this, not the scan's net_debt above\nInsider (open-market only): 0 buys (0sh) vs 1 sells (6,774sh) — this is the REAL conviction signal, NOT the grant-inflated buy_ratio above\n\n=== ANALYST PRICE TARGETS (FMP, as-of dated — an anchor to BEAT or FADE, not to defer to) ===\nStreet targets: consensus 53.67 | median 48.50 | high 95.00 | low 31.00\nBreadth: last month: 0 PTs | last quarter: 0 PTs | last year: 2 PTs avg 71.50\n[THIN CONSENSUS: only 0 price target(s) printed last quarter — this is NOT a street-wide view; weigh individual PTs below accordingly]\nNewest individual targets (dated — judge freshness yourself):\n  2026-04-27 Argus Research: 95.00 (stock was 79.42)\n  2026-03-09 Bob Brackett: 48.00 (stock was 72.89)\n  2024-10-04 Christopher LaFemina: 68.00 (stock was 60.89)\n  2024-09-19 John Eade: 60.00 (stock was 55.00)\n  2024-06-05 Paul Young: 49.00 (stock was 58.62)\nNewest PT is 197 day(s) old — STALE (>120d): the 'consensus' above predates current fundamentals; verify before citing\n\n=== SEGMENT REVENUE (FMP, 2026-06-30 - build a TRUE segment Sum-of-Parts: value each segment by its peer multiple, then sum) ===\nCopper: 29.03B (49%) | Iron Ore: 23.88B (41%) | Coal: 5.59B (10%) | Group and unallocated items/eliminations: 256M (0%)",
+  "dossier": "",
+  "chains": [
+    "copper_electrification"
+  ],
+  "business_model": "producer",
+  "physical_anchor": "Copper concentrate and cathode from Escondida, Olympic Dam, Spence and Copper South Australia, alongside iron ore and coal",
+  "commodity_revenue_share": 0.3,
+  "chain_regime": {
+    "copper_electrification": "NEUTRAL"
+  },
+  "resource_metrics": {
+    "chain": "copper_electrification",
+    "torque_metrics": true,
+    "commodity_beta_2y": 0.54,
+    "beta_benchmark": "HGUSD",
+    "beta_is_proxy": false,
+    "ndebt_ebitda": 0.67,
+    "commodity_revenue_share": 0.3,
+    "as_of": "2026-11-10",
+    "ebitda_margin_ttm": 0.485,
+    "ebitda_margin_band": {
+      "band": "high(>45%)",
+      "pct": null,
+      "basis": "fixed_bands",
+      "n_cohort": 5
+    },
+    "fcf_torque_10pct": 0.062,
+    "torque_note": "SYMMETRIC: fcf_torque_10pct is the +/-10% commodity move's % EBITDA swing (read the downside too). beta_is_proxy=False (proxy ETF regression where the spot is off-FMP)."
+  },
+  "gates": {
+    "ttm_fcf": 21265901000,
+    "ttm_ocf": 40548871000,
+    "ttm_capex": -19282970000,
+    "ttm_ebitda": 53430657100,
+    "ttm_revenue": 110173683000,
+    "rev_yoy": 0.0064,
+    "cash_sti": 18598000000,
+    "balance_date": "2026-06-30",
+    "balance_sheet_stale": false,
+    "monthly_burn": 0.0,
+    "runway_months": null,
+    "growth_capex_fcf_negative": false,
+    "pass_cash": true,
+    "pass_profit": true,
+    "adv_usd": 267237361.0,
+    "royalty_hint": false,
+    "funded_solvency": "strong",
+    "net_funded_debt_ebitda": 0.6656740028123205
+  }
+}

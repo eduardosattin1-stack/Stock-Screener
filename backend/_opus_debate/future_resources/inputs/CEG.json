@@ -1,0 +1,56 @@
+{
+  "symbol": "CEG",
+  "sector": "Utilities",
+  "signal_type": "future_resources",
+  "company": "Constellation Energy Corporation",
+  "metrics_str": "=== FUNDAMENTALS (screener scan, latest fiscal year unless noted) ===\nSector: Utilities\nValuation: Price 249.95 | Fair Value 0.0 | Margin of Safety 0% | P/FCF 60.9x\nRevenue growth: +8.3% YoY | 3-yr CAGR +1.5%\nMargins: Gross 18.4% (expanding) | Net 9.1% | FCF 5.0%\nEPS / guidance delivery: 7.4 latest | -37.8% YoY | 3-yr CAGR +0.0% | beat 5/7 qtrs (71%)\nFCF growth: +0.0% YoY | 3-yr CAGR +0.0%\nReturns / leverage: ROE 11.2% | ROIC 2.9% | Net debt 5.24B\nForward / signals: Consensus fwd EPS growth +9.4% | Margin 1.12sigma vs hist. peak | Insider buy ratio 5.00\nPer-method margin-of-safety (where models agree = higher-confidence): DCF -100% | EPV -100% | Graham -100% | OwnerErn -93% | IV15 -100%\nQuality / scores: Bull score 2 | Catalyst score 0.6 | Piotroski 4/9 | Altman-Z (solvency) 1.5 | Days to next earnings 2\nAnalyst consensus target: 341.85 (+37% upside)\nPositioning / smart money: Smart-money score 36/100 | Institutional flow 51/100 | Analyst-target velocity -2% (vs yr-ago avg PT)\nTechnical posture (timing context, not thesis): price -10% vs 200d SMA | 14% up the 52-wk range\nMulti-year trajectory (fiscal yr - revenue / net income / EPS):\n  2021: rev 19.65B, NI -205M, EPS -0.6276\n  2022: rev 24.44B, NI -160M, EPS -0.4878\n  2023: rev 24.92B, NI 1.62B, EPS 5.01\n  2024: rev 23.57B, NI 3.75B, EPS 11.89\n  2025: rev 25.53B, NI 2.32B, EPS 7.4\n  CAGRs: bvps_5y +7.7%\n\n=== TTM / LATEST QUARTER (FMP, as of 2026-09-30 — USE THESE OVER THE FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\nTTM FCF 1.34B | TTM diluted EPS 12.51 | latest-Q EPS YoY +75%\n\n=== LIVE CORRECTIONS (override the scan's net-debt and insider fields above) ===\nNet debt/cash (recomputed from the balance sheet, 2026-09-30): NET DEBT 22.38B (borrowings 23.39B + capitalized leases 0M, minus cash 1.01B; ex-lease net debt ≈ 22.38B — filings often quote the ex-lease figure; STATE which definition your SoP uses) — this is a LIABILITY; in any Sum-of-Parts SUBTRACT it from enterprise value, NEVER add it back as 'net cash'; use this, not the scan's net_debt above\nInsider (open-market only): 1 buys (1,500sh) vs 0 sells (0sh) — this is the REAL conviction signal, NOT the grant-inflated buy_ratio above\n\n=== ANALYST PRICE TARGETS (FMP, as-of dated — an anchor to BEAT or FADE, not to defer to) ===\nStreet targets: consensus 340.31 | median 343.00 | high 380.00 | low 290.00\nBreadth: last month: 7 PTs avg 339.00 | last quarter: 11 PTs avg 344.64 | last year: 29 PTs avg 358.76\nNewest individual targets (dated — judge freshness yourself):\n  2026-11-10 Paul Fremont: 290.00 (stock was 276.09)\n  2026-10-28 Mark Jarvi: 343.00 (stock was 258.43)\n  2026-10-27 Barclays: 345.00 (stock was 252.48)\n  2026-10-22 HSBC: 335.00 (stock was 270.74)\n  2026-10-21 David Arcaro: 378.00 (stock was 267.45)\nNewest PT is 0 day(s) old\n\n=== SEGMENT REVENUE (FMP, 2025-12-31 - build a TRUE segment Sum-of-Parts: value each segment by its peer multiple, then sum) ===\nConstellation Mid Atlantic: 6.49B (29%) | Constellation Midwest: 5.80B (26%) | Constellation Other Regions: 5.58B (25%) | Constellation New York: 2.39B (11%) | Constellation ERCOT: 1.90B (9%)",
+  "dossier": "",
+  "chains": [
+    "power_for_ai"
+  ],
+  "business_model": "producer",
+  "physical_anchor": "Largest US nuclear fleet delivering firm carbon-free generation; datacenter PPAs and Crane Clean Energy Center restart",
+  "commodity_revenue_share": 0.8,
+  "chain_regime": {
+    "power_for_ai": "TAILWIND"
+  },
+  "resource_metrics": {
+    "chain": "power_for_ai",
+    "torque_metrics": true,
+    "commodity_beta_2y": 0.06,
+    "beta_benchmark": "NGUSD",
+    "beta_is_proxy": false,
+    "ndebt_ebitda": 2.58,
+    "commodity_revenue_share": 0.8,
+    "as_of": "2026-11-10",
+    "ebitda_margin_ttm": 0.2553,
+    "ebitda_margin_band": {
+      "band": "mid(25-45%)",
+      "pct": null,
+      "basis": "fixed_bands",
+      "n_cohort": 3
+    },
+    "fcf_torque_10pct": 0.313,
+    "torque_note": "SYMMETRIC: fcf_torque_10pct is the +/-10% commodity move's % EBITDA swing (read the downside too). beta_is_proxy=False (proxy ETF regression where the spot is off-FMP)."
+  },
+  "gates": {
+    "ttm_fcf": 309000000,
+    "ttm_ocf": 4206000000,
+    "ttm_capex": -3897000000,
+    "ttm_ebitda": 7983000000,
+    "ttm_revenue": 31270000000,
+    "rev_yoy": 0.2598,
+    "cash_sti": 1077000000,
+    "balance_date": "2026-06-30",
+    "balance_sheet_stale": false,
+    "monthly_burn": 0.0,
+    "runway_months": null,
+    "growth_capex_fcf_negative": false,
+    "pass_cash": true,
+    "pass_profit": true,
+    "adv_usd": 681446045.0,
+    "royalty_hint": false,
+    "funded_solvency": "moderate",
+    "net_funded_debt_ebitda": 2.581212121212121
+  }
+}

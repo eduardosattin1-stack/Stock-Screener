@@ -1,0 +1,22 @@
+{
+ "symbol": "RMV.L",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "MOAT ALERT is a screen artifact, not a primary-source fact: FY2025 reported accounts show operating profit GBP287.9m on revenue GBP425.1m (67.7% margin) against invested capital of ~GBP87m (ROIC >200%, FY23 255% / FY24 217% / FY25 236%); balance sheet at 30-Jun-2026 is net cash GBP29.0m with zero borrowings. 'Earns below cost of capital' is false; returns are not on a falling trend over FY24-FY25.",
+  "Pricing power is still visible but its earnings conversion is weakening: H1 2026 revenue GBP225.8m (+6.7% vs H1 2025 GBP211.7m) but operating profit only GBP148.2m (+1.9% vs GBP145.4m); operating margin compressed from 68.7% to 65.6% as AI spend lands. This supports the bear's 'growth slowing / 3-5% profit growth' point and is the real erosion signal - margin, not returns.",
+  "Share count check: H1 2026 weighted average 753.4m (FY2025 772.4m, FY2024 790.2m). The bear's ~34p/share on GBP245m FCF implies ~720m shares, i.e. a further ~4-5% buyback; on today's 753m it is ~32.5p, x11.5 = ~374p before deductions - bear_px of ~360p after litigation/debt deductions stays within rounding, so no level is moved.",
+  "UNVERIFIED (no primary source reached this run): the GBP1.5bn CAT opt-out claim and its 2-3 Nov 2026 certification hearing; the July 2026 revenue-guidance cut to 6-8%. These are binary/soft overhangs dated within the holding window and should be treated as the live disqualifier risk, not as confirmed facts."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Rightmove plc FY2025 annual accounts (period end 2025-12-31), via FMP statements: revenue GBP425.129m, operating profit GBP287.874m, net income GBP217.067m, weighted shares 772.4m; ROIC 2.36x",
+  "Rightmove plc H1 2026 interim results (period end 2026-06-30), via FMP statements: revenue GBP225.848m, operating profit GBP148.168m, net income GBP111.213m, weighted shares 753.4m",
+  "Rightmove plc balance sheet 2026-06-30, via FMP: cash GBP34.3m, total debt GBP5.4m (leases only), net cash GBP29.0m, equity GBP73.0m",
+  "LSE quote 2026-10-05 (FMP): 443.5p, 52-week range 391.4p-706.2p"
+ ],
+ "carried_from_book": "regime"
+}

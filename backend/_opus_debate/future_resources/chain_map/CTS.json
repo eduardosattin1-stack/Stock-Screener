@@ -1,0 +1,19 @@
+{
+ "symbol": "CTS",
+ "physical_anchor": "Manufactures piezoelectric sensors, actuators and electronic connectivity components used in industrial automation, automotive and aerospace/defense systems.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Sensor/actuator component toll-taker feeding motion-control and automation systems -- diversified across auto/industrial/medical/defense, so only partially a pure automation play.",
+ "true_competitors": [
+  "TEL",
+  "SENS",
+  "ALLE",
+  "ROP",
+  "AME",
+  "ST"
+ ],
+ "chain_fit_confidence": "medium"
+}

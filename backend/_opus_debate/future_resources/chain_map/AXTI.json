@@ -1,0 +1,21 @@
+{
+ "symbol": "AXTI",
+ "physical_anchor": "Produces indium phosphide, gallium arsenide and germanium wafer substrates; gallium and germanium are China export-controlled inputs, and AXT's output is made in China",
+ "chains": [
+  "rare_earth_strategic"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.5,
+ "value_chain_position": "Compound semiconductor substrate layer, downstream of gallium/germanium refining; sells wafers to photonics, RF and LED makers",
+ "true_competitors": [
+  "Sumitomo Electric 5802.T",
+  "Freiberger",
+  "JX Advanced Metals 5016.T",
+  "Umicore UMI.BR",
+  "Coherent COHR",
+  "IQE.L",
+  "Vital Materials",
+  "Wafer Technology"
+ ],
+ "chain_fit_confidence": "medium"
+}

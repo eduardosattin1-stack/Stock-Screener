@@ -1,0 +1,19 @@
+{
+ "symbol": "IPGP",
+ "physical_anchor": "High-power fiber lasers for industrial cutting and welding; also used in robotic welding cells and some atom-trapping labs",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Industrial machine tooling layer: fiber lasers sold into factory automation",
+ "true_competitors": [
+  "COHR",
+  "LASR",
+  "TRUMPF",
+  "HAN-S",
+  "LITE",
+  "NOVT"
+ ],
+ "chain_fit_confidence": "medium"
+}

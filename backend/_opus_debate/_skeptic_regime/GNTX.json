@@ -1,0 +1,21 @@
+{
+  "symbol": "GNTX",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Q3-2026 10-Q (filed 2026-11-06) verifies revenue $647.7M, gross profit $216.3M (33.4% GM), diluted EPS $0.43; trailing-4Q GAAP EPS 0.42+0.46+0.54+0.43 = $1.85; zero funded debt; cash $136.4M + investments $242.9M = ~$379M on ~210.6M diluted weighted shares = ~$1.80/share net cash, matching the record.",
+    "Footnote: the dossier's ~206M share count is a period-end/post-buyback figure; the Q3 diluted weighted average is 210.6M. Net cash/share is ~$1.80 either way - arithmetic intact.",
+    "Footnote: one secondary outlet (Motley Fool 2026-10-28) printed the FY2026 revenue guide as $2.5B; the company/press-release figure is ~$2.65B (narrowed from $2.65-2.75B) and is consistent with $1.975B YTD revenue plus a ~$650M Q4. The record uses the correct figure.",
+    "Bear attack that did not kill: (a) STALE-ANCHOR - no, base $24.50 is ~12.3x the trailing $1.85 plus net cash, anchored on current (depressed) earnings, not a peak quarter; (b) NUMBER TRUTH - verified above; (c) THESIS WEAKNESS - EPS flat three years and gross margin precious-metal exposed is real, but it is visible and priced (stock at its 52-week low $19.49, ~9.5x FCF, Q3 alone produced ~$100M FCF); the circuit-board award is margin-dilutive but additive to gross profit dollars; (d) HIDDEN DISQUALIFIER - post-miss plaintiff-firm 'investigations' (Levi & Korsinsky, SBS, SueWallSt, 2026-10-23..30) are solicitations with no filed complaint alleging misstatement; 10-Q carried no restatement. The real risk is earnings stagnation and a SOFT_EXTENDED catalyst, which caps upside timing, not a kill."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Gentex Q3-2026 Form 10-Q, filed 2026-11-06 (SEC CIK 0000355811, via FMP statements): revenue $647,709,651; gross profit $216,330,677; diluted EPS $0.43; diluted wtd shares 210,616,000; total debt $0; cash $136.4M, ST inv $9.2M, LT inv $233.6M.",
+    "Gentex prior 10-Q/10-K filings (2025-11-07, 2026-02-24, 2026-05-06, 2026-08-04): diluted EPS Q4-25 $0.42, Q1-26 $0.46, Q2-26 $0.54 - trailing $1.85 confirmed.",
+    "Gentex Q3-2026 earnings release/call 2026-10-23: FY2026 revenue guide narrowed to ~$2.65B from $2.65-2.75B; gross margin 33.4% vs 34.4% on precious-metal costs.",
+    "FMP quote 2026-11-09 close: $19.50, 52-week range $19.49-$26.48, market cap $4.11B."
+  ]
+}

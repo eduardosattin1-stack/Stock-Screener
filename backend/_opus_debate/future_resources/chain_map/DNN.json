@@ -1,0 +1,21 @@
+{
+ "symbol": "DNN",
+ "physical_anchor": "Develops the Wheeler River Phoenix in-situ recovery uranium project (Athabasca Basin) and holds a stake in McClean Lake mill",
+ "chains": [
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 1.0,
+ "value_chain_position": "Mining and ISR layer, pre-production developer of high-grade Athabasca uranium",
+ "true_competitors": [
+  "NXE",
+  "UEC",
+  "CCJ",
+  "EFR.TO",
+  "PDN.AX",
+  "URG",
+  "UUUU",
+  "BMN.AX"
+ ],
+ "chain_fit_confidence": "high"
+}

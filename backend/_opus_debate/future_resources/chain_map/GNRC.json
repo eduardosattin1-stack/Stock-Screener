@@ -1,0 +1,19 @@
+{
+ "symbol": "GNRC",
+ "physical_anchor": "Standby and prime-power diesel and gas generator sets, including datacenter backup gensets, plus residential standby units",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "Backup and behind-the-meter generation equipment; datacenter genset is a growing but minority segment",
+ "true_competitors": [
+  "CAT",
+  "CMI",
+  "RR.L",
+  "Kohler (private)",
+  "ATCO-A.ST",
+  "WRTSY"
+ ],
+ "chain_fit_confidence": "medium"
+}

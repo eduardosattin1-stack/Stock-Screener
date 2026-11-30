@@ -1,0 +1,19 @@
+{
+  "symbol": "SQZ.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Verified against FMP structured filings: 30 Jun 2026 balance sheet shows cash $324.5m vs total debt $295.2m (net cash $29.2m), recognised deferred tax asset $106.6m, goodwill $50.4m, equity $621.9m; share capital consistent with ~393.6m shares (market cap GBP 988.6m at 251.2p). Bear inputs (net DTA $106.6m, 30 Jun net cash $29m) match.",
+    "Not independently verified this run (web-search budget exhausted, FMP has no SQZ.L press releases): the 19 Oct 2026 trading update figures (net debt $73m at 30 Sep, 2026 guidance 'just below 40,000 boe/d', Triton restart ~end-Nov, cash-flow guidance $450-475m held). They are adverse to the thesis and already embedded in the bear case and base case, so they do not move the levels.",
+    "Strongest residual attack is catalyst-layer, not a kill: the 65,000 boe/d exit rate and the 2027 cash-flow step-up are conditional on a non-operated Triton restart (Dana) after a third overrun in three years; at 251.2p the base case (275p) is only ~9.5% above price, below the book's 20% entry bar, so the seat should be read as hold/wait-for-229p rather than buy-here."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement SQZ.L, period Q2 2026 (dated 2026-06-30): cash $324,451k, total debt $295,210k, netDebt -$29,241k, taxAssets $106,557k, goodwill $50,448k, total equity $621,885k",
+    "FMP quote SQZ.L (2026-11-02 close): 251.2p, prev close 259.6p, 52-wk range 127.6-302.4p, market cap GBP 988.6m",
+    "Serica Energy trading and operations update, 19 Oct 2026 (per forensic dossier dated 2026-11-02; not re-fetched this run): Q3 ~22,100 boe/d, 2026 guidance just below 40,000 boe/d, Triton restart ~end-Nov, net debt $73m at 30 Sep, cash-flow guidance $450-475m held"
+  ]
+}

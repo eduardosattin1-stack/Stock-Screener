@@ -1,0 +1,21 @@
+{
+  "symbol": "LISP.SW",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Primary IR releases verify the record's load-bearing facts: H1 2026 (2026-07-21) organic +4.3% = +11.8% price / -7.5% volume-mix, EBIT CHF 260.2M at 11.2% (vs 11.0%, not 10.9%), FCF CHF 61.1M; 2026 organic guide cut 4-6% -> 0-2% on 2026-09-29 with the 20-40bp EBIT-margin guide kept and the 6-8% target restated 'for 2028 onward'; CEO Lechner leaving and Vice-Chairman Weisskopf interim CEO from 2026-10-19, successor expected Q2 2027.",
+    "Framing fixes, no number moves: the company says Lechner 'will leave', not that he was removed. The release does not give Weisskopf's age, so the '71' figure is not primary-sourced. The September release also says positive volume growth is expected in 2027, cocoa costs are easing, 2027 guidance comes in Q1 2027 and 2026 net sales are due 2027-01-19. That is a dated but soft recovery path, which matches the SOFT_EXTENDED catalyst label.",
+    "Thesis weakness, short of a kill: base fair value CHF 8,700 is only about 4.6% above the CHF 8,320 price, against about 19% downside to the CHF 6,700 bear value. The headline cheapness in the screener is a unit error (registered-share figures against the certificate price), so there is no real value edge. The seat is a fairly priced quality compounder held at a premium multiple through a deferred growth target and a CEO change. The thesis survives only as a hold, not as a value entry.",
+    "Not independently verified because FMP MCP calls returned 'Method not found', the web-search budget was exhausted and Quartr needs a subscription: net debt of CHF 1.44B including leases, EPS per certificate of about CHF 316, and the 2025 buyback and dividend amounts. The CHF 971.0M FY2025 EBIT is confirmed on the IR page; the bear EV/EBIT cross-check uses about CHF 960M, which is immaterial."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-07-21 Lindt & Spruengli media release 'reports solid half-year results and confirms full-year guidance': sales CHF 2.33B, organic +4.3% (price +11.8%, vol/mix -7.5%), EBIT CHF 260.2M / 11.2%, FCF CHF 61.1M - lindt-spruengli.com/media/press-releases-news/",
+    "2026-09-29 Lindt & Spruengli media release 'adjusts sales growth guidance for 2026': organic growth 0-2% (from 4-6%), EBIT margin +20-40bp confirmed, 6-8% target for 2028 onward, 2027 guidance in Q1 2027 - lindt-spruengli.com/media/press-releases-news/",
+    "2026-10-19 Lindt & Spruengli media release 'announces leadership changes': Group CEO Adalbert Lechner to leave; Vice-Chairman Dieter Weisskopf interim CEO with immediate effect; successor expected Q2 2027; CEO Germany Michal Spiller leaving - lindt-spruengli.com/media/press-releases-news/",
+    "lindt-spruengli.com/investors (accessed 2026-10-26): FY2025 organic growth 12.4%, EBIT CHF 971.0M"
+  ]
+}

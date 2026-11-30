@@ -1,0 +1,22 @@
+{
+  "chain": "power_for_ai",
+  "state": "TAILWIND",
+  "spot": 2.94,
+  "spot_citation": "NGUSD natural gas front-month (chain FUEL COST, not a product price) $2.94/MMBtu — FMP commodities-quote, 2026-07-11; 50d avg $3.09, 200d avg $3.48",
+  "vs_incentive_pct": null,
+  "incentive_citation": null,
+  "one_liner": "Queue-bound AI load meets record capacity prices and cheap gas: PJM cleared at its $329/MW-day cap, hyperscaler PPAs run gigawatt-scale, NG $2.94 keeps spark spreads wide.",
+  "tripwires_breached": [],
+  "dials": {
+    "fuel_cost_ngusd": "$2.94/MMBtu, below 50d ($3.09) and 200d ($3.48) averages; 52wk range $2.48-$7.83 [FMP commodities-quote NGUSD, 2026-07-11]",
+    "futures_curve": "NOT directly observable this run — FMP serves only the continuous front-month for NGUSD; no cited term-structure source fetched, so curve shape is left unstated [FMP data-reality note, 2026-07-11]",
+    "inventories": "US working gas 2,983 Bcf as of 2026-07-03, +185 Bcf (+6.6%) above the 5-yr average of 2,798 Bcf; ample fuel supply [EIA Weekly Natural Gas Storage Report, released 2026-07-09]",
+    "cot_positioning": "SERVED on this FMP plan tier (Premium+). NG non-commercials net SHORT -165,307 contracts (273,556L/438,863S) as of 2026-07-07, vs -170,803 on 06-30 — specs bearish gas, consistent with soft fuel prices [FMP COT-report NG / CFTC]",
+    "capacity_pricing": "PJM 2026/27 BRA cleared AT the $329.17/MW-day price cap, +22% y/y (announced 2025-07-22) [Utility Dive]; 2028/29 BRA closed 2026-07-07, results post 2026-07-14 (PENDING — next checkpoint), collar ~$325 cap / $175 floor [PJM Inside Lines / ESAI]",
+    "ppa_signing_pace": "Every major hyperscaler has >=1 nuclear PPA; 13 announced projects >9.8 GW nuclear committed as of May 2026 (Meta up to 6.6 GW TerraPower/Oklo/Vistra/Constellation; Microsoft 835 MW TMI restart 20-yr PPA; Google 500 MW Kairos + 1.2 GW Clearway; TotalEnergies-Google 1 GW solar TX) [smrintel.com nuclear-deal tracker, 2026-05; enkiai.com 2026]",
+    "demand_vs_interconnection_queue": "US interconnection backlog ~2,600 GW, median ~5 yrs to COD [LBNL Queued Up / enkiai 2026]; ERCOT 198 GW large-load interconnection requests in Q1-2026 [Ascend Analytics 2026]; PJM summer peak forecast ~154 GW (2025) to ~210 GW (2036) on datacenter load [PJM 2026 load forecast via press]; US DC IT load ~80 GW (2025) to ~150 GW (2028) projections [Bloom Energy 2026 Power Report / S&P Global 2025-10]",
+    "tripwire_pause_check": "NO chain-level PPA-appetite pause: one hyperscaler cancelled ~200 MW of EARLY-STAGE US leases + hyperscalers paused India leasing on trade uncertainty — tactical/regional, while gigawatt-scale US power PPAs kept signing through H1-2026 [PFI/pfie.com 2026; DCD 2026]; 30-50% of 2026 planned DC capacity may slip to 2028+ on power constraints (scarcity confirms, not refutes, the tailwind) [Ropes & Gray 2026]"
+  },
+  "dated_instance_md": "| 2026-07-11 | power_for_ai | TAILWIND | NG $2.94/MMBtu (FMP NGUSD 2026-07-11); EIA storage +6.6% vs 5-yr avg (wk 2026-07-03); PJM 26/27 BRA cleared at $329.17/MW-day cap, +22% (Utility Dive 2025-07-22; 28/29 results 2026-07-14); ~2,600 GW queue, ~5-yr waits (LBNL/enkiai 2026); >9.8 GW hyperscaler nuclear PPAs (smrintel 2026-05); COT NG specs net short -165k (CFTC via FMP 2026-07-07) | Queue-bound demand + firming gigawatt PPAs + cheap fuel = wide spark spreads; no PPA pause, no gas spike; no cited incentive price so vs_incentive omitted |",
+  "as_of": "2026-07-11"
+}

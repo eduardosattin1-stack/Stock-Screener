@@ -1,0 +1,20 @@
+{
+ "symbol": "TLN",
+ "physical_anchor": "Susquehanna nuclear plant plus gas/coal fleet selling firm power with a hyperscaler PPA",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Nuclear-levered IPP monetizing datacenter PPAs and PJM capacity",
+ "true_competitors": [
+  "CEG",
+  "VST",
+  "NRG",
+  "PEG",
+  "D",
+  "ETR",
+  "CWEN"
+ ],
+ "chain_fit_confidence": "high"
+}

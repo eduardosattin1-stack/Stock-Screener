@@ -1,0 +1,19 @@
+{
+ "symbol": "BTQ",
+ "physical_anchor": "Develops photonic quantum-computing hardware and quantum random-number-generator devices alongside post-quantum cryptography software.",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0,
+ "value_chain_position": "Pre-revenue quantum hardware/security developer building photonic quantum processors and quantum-safe cryptographic systems - spans the qubit-hardware and error-correction/software-stack layers.",
+ "true_competitors": [
+  "IonQ (IONQ)",
+  "Rigetti Computing (RGTI)",
+  "D-Wave Quantum (QBTS)",
+  "Quantinuum (private)",
+  "Xanadu (private)",
+  "PsiQuantum (private)"
+ ],
+ "chain_fit_confidence": "medium"
+}

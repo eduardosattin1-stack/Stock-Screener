@@ -1,0 +1,21 @@
+{
+  "symbol": "DNR.MI",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat: returns sit at or below cost of capital and are not rising. Return on invested capital was 10.9% in 2023, 7.2% in 2024 and 7.7% in 2025 (FMP key-metrics, FY filings). Free cash flow to equity was -70.7m EUR in FY2025. Net cash of 72m EUR at 31 Dec 2025 became net debt of 35.8m EUR including leases at 30 Jun 2026, as inventory rose from 264.9m to 369.5m EUR, and that is before the ~52m EUR BW Water payment on 1 Jul 2026. No primary source shows durable pricing power or rising returns: pool-chemical gains were price pass-through on low-single-digit volumes, and cash-conversion guidance slipped from recovery 'from second half-year' (6 May 2026) to 'gradual improvement' (30 Jul 2026). The cheapness looks priced (a sub-cost-of-capital, cash-absorbing compounder with a Snam overhang: 16.6% free after lock-up around late Dec 2026), not an edge.",
+  "corrections": [
+    "Net debt at 30 Jun 2026 is 35.8m EUR including leases on the FMP balance sheet (debt 175.1m less cash 139.3m), not ~30m. Measured against cash plus short-term investments (144.8m) it is 30.3m, so the record's figure holds on that definition. Minor, and the base FV does not move.",
+    "The deterministic gross-margin erosion flag is partly a data artifact. FMP's FY2025 cost-of-revenue line (619.3m vs 375.8m in FY2024) reclassifies 'other expenses' into COGS, while operating income was stable (115.6m vs 116.6m). The erosion verdict therefore rests on ROIC and cash conversion, not on the gross-margin series.",
+    "The screen's FY2025 EPS of 1.61 uses 51.2m shares. On 198.9m shares it is about 0.41 EUR (net income 82.3m), which confirms the bear's share-count correction.",
+    "The 9M-2026 results (due around 3-6 Nov 2026) were not yet available in FMP. The working-capital recovery is still unverified."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement Q2 2026 (period end 2026-06-30): total debt 175.1m EUR, cash 139.3m, short-term investments 5.5m, net debt 35.8m, inventory 369.5m (vs 264.9m at 2025-12-31, when net debt was -72.0m).",
+    "FMP key-metrics FY2023/FY2024/FY2025 (annual filings): ROIC 10.9% / 7.2% / 7.7%; FY2025 free cash flow to equity -70.7m EUR; cash conversion cycle 224 / 236 / 177 days.",
+    "FMP income-statement FY2025 (period end 2025-12-31): net income 82.3m EUR on a mis-stated 51.2m weighted shares (FY2024: 198.9m shares, EPS 0.42); operating income 115.6m vs 116.6m in FY2024.",
+    "FMP quote 2026-11-03: 5.56 EUR, 52-week range 5.26-8.57, 50-day average 6.14, 200-day average 6.53; FMP news search for DNR.MI returned no dated company disclosure."
+  ]
+}

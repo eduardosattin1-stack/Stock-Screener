@@ -1,0 +1,21 @@
+{
+ "symbol": "HUBB",
+ "physical_anchor": "Utility T&D components (insulators, connectors, switches, grid automation) and electrical products for datacenters and the grid",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Grid equipment layer: utility transmission/distribution hardware and electrical products",
+ "true_competitors": [
+  "ETN",
+  "PWR",
+  "VRT",
+  "ABBN.SW",
+  "POWL",
+  "AYI",
+  "NVT",
+  "SU.PA"
+ ],
+ "chain_fit_confidence": "medium"
+}

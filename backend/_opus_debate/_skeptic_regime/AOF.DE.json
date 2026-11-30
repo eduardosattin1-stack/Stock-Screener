@@ -1,0 +1,21 @@
+{
+  "symbol": "AOF.DE",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. The record's levels (bear 61, base 105 vs EUR 88) are already built on the de-duplicated half-year data, not the screener's corrupted EUR 6.11 TTM EPS / EUR 267.52 FV, so there is no stale-anchor or doubled-TTM error left in the typed levels.",
+    "Verified: TTM EPS EUR 3.22 (H1-26 1.54 + H2-25 1.68); TTM FCF EUR 68.6M (H1-26 36.7M + H2-25 31.9M); net cash EUR 114.2M (cash+ST inv 119.7M less 5.5M leases) = EUR 7.18/sh on 15,906,272 shares; zero financial debt, no preferred stack, zero goodwill.",
+    "Residual weakness (not a kill): base EUR 105 implies ~30x TTM ex-cash EPS for an 11-12% grower; with catalyst_status SOFT_EXTENDED and the 9M-2026 statement (scheduled 2026-10-23) not retrievable this session (FMP holds only H1-26; web-search budget exhausted), the thesis rests on one half-year of re-acceleration and an unverified latest print. Treat upside as modest and catalyst-less, not mispricing edge.",
+    "H2-2025 FMP row carries negative SG&A sub-lines (vendor mapping artefact); operating income EUR 37.1M and net income EUR 26.6M are internally consistent, so EPS is unaffected."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income-statement (half-year rows filed as Q2/Q4), AOF.DE: H1-2026 (2026-06-30) revenue EUR 103.2M, EBIT 36.2M, NI 24.6M, EPS 1.54; H2-2025 (2025-12-31) revenue 97.2M, EBIT 37.1M, NI 26.6M, EPS 1.68 - retrieved 2026-11-10",
+    "FMP balance-sheet 2026-06-30: cash 89.7M + ST investments 30.0M, lease liabilities 5.5M, no financial debt, goodwill 0, common shares 15,906,272 - retrieved 2026-11-10",
+    "FMP cash-flow: H1-2026 FCF 36.7M (dividends paid 36.3M, no buyback); H2-2025 FCF 31.9M - retrieved 2026-11-10",
+    "FMP quote 2026-11-09 close: EUR 88.00, 52w range 65.00-124.00, mkt cap EUR 1.40B (XETRA) - retrieved 2026-11-10"
+  ]
+}

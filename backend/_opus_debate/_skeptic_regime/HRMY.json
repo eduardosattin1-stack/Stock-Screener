@@ -1,0 +1,20 @@
+{
+  "symbol": "HRMY",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Net cash verifies against the Q3 2026 10-Q balance sheet (2026-09-30): cash $647.1M + short-term investments $124.0M + long-term investments $280.5M - debt $149.1M = $902.5M. That is about $15.4 a share on the basic count implied by the market cap (about 58.7M shares), against the record's $15.12 (diluted). The gap is footnote-level and does not move a level.",
+    "The strongest finding is on the catalyst layer, not a kill. The value turns on one binary legal event: the AET/Sandoz preliminary-injunction ruling expected by 2027-02-14, with the 30-month stay ending February 2027. The record already prices it as a two-branch weighted value ($22 loss branch, $37 base) with only about 5% upside from $35.11. Treat it as a soft, binary catalyst and not as hard edge. It is not a disqualifier the record hid.",
+    "Rising operating costs are confirmed and keep the winning branch capped: Q3 diluted EPS was $0.81 against a $1.00 consensus and $0.87 a year earlier, while revenue was $268.9M (+12%). The 2026 WAKIX guidance of $1.0-1.04B was reiterated on 2026-11-04. No news from 2026-11-05 to 2026-11-25 changes the litigation or the guidance."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Harmony Q3 2026 10-Q balance sheet (period 2026-09-30, filed 2026-11-04, CIK 0001802665): cash 647.1M, ST investments 124.0M, LT investments 280.5M, total debt 149.1M",
+    "Harmony Q3 2026 results press release (GlobeNewswire, 2026-11-04): WAKIX net revenue $269M, 400 net patient adds, FY2026 guidance $1.0-1.04B reiterated",
+    "Q3 2026 EPS $0.81 vs $1.00 consensus and $0.87 a year earlier (Zacks, 2026-11-04); FMP quote $35.11, market cap $2.06B (2026-11-25)",
+    "Q1 2026 earnings call (2026-05-07) and Q3 2026 earnings call (2026-11-04): AET's amorphous-form defence, the new '920 suit, and the 30-month stay ending February 2027"
+  ]
+}

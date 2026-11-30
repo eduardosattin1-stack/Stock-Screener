@@ -1,0 +1,17 @@
+{
+ "symbol": "QNC",
+ "physical_anchor": "designs quantum random-number-generator (QRNG) semiconductor chips for post-quantum cryptography hardware",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "quantum networking & sensing - QRNG chip developer for hardware-based post-quantum security, pre-revenue",
+ "true_competitors": [
+  "ARQQ",
+  "QBTS",
+  "IONQ",
+  "RGTI"
+ ],
+ "chain_fit_confidence": "medium"
+}

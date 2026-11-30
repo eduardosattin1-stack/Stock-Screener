@@ -1,0 +1,20 @@
+{
+ "symbol": "STN",
+ "physical_anchor": "Engineering design for utilities, transmission and substation projects; design services, not equipment",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.12,
+ "value_chain_position": "Grid EPC/design consultancy; power and energy is a minority of a diversified water, buildings and transport mix",
+ "true_competitors": [
+  "JEC",
+  "ACM",
+  "TTEK",
+  "WSP.TO",
+  "PWR",
+  "FLR",
+  "KBR"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,16 @@
+{
+  "symbol": "EFOR",
+  "verdict": "REFUTED",
+  "kill_fact": "The moat alert is confirmed, not answered: there is no primary-source evidence of pricing power or rising returns. FMP filings data shows ROIC falling four years in a row: 9.5% (FY2022), 8.5% (FY2023), 7.2% (FY2024), 4.9% (FY2025). That is below any plausible cost of capital for a levered IT-services firm (about 9%). Gross margin is slipping even with the Quinnox offshore mix added: 28.3% in Q3 2026 (10-Q filed 2026-10-30) vs 29.4% in Q3 2025. Trailing GAAP operating income is $181.6M (Q4-25 to Q3-26) on about $3.3B of invested capital, which is roughly 4% after tax. Management dodged the analyst question on bill rates. Over 2026 the value-destroying spread has widened, not closed, and debt is now funding it. Net debt is $1,312.5M at 2026-09-30, up from about $1.0B at FY2025, and the $500M 2031 refinancing was withdrawn on 2026-11-18 'as a result of market conditions'. The $38.50 base value needs a multiple re-rating that falling returns do not support.",
+  "corrections": "No load-bearing number moved. The record's figures check against the Q3 2026 10-Q: net debt $1,312.5M (incl. $64M of leases), goodwill plus intangibles $2,858.6M vs equity $1,844.0M, Q3 GAAP EPS $0.56 vs $0.87, revenue $1,031.4M vs $1,011.4M, diluted shares 41.1M. Footnote: the record's ROIC of 7.7% is generous; FMP's FY2025 ROIC is 4.9%, which strengthens the moat kill but does not change the valuation levels.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-10-30 Everforth 10-Q, Q3 2026 (FMP statements): revenue $1,031.4M, gross profit $291.6M (28.3%), operating income $56.6M vs $67.9M in Q3 2025, diluted EPS $0.56 vs $0.87, net debt $1,312.5M, goodwill+intangibles $2,858.6M vs equity $1,844.0M",
+    "FY2022-FY2025 10-K key metrics (FMP): ROIC 9.5% / 8.5% / 7.2% / 4.9%; revenue flat at about $4.0B since 2021",
+    "2026-11-18 Business Wire (company release): Everforth withdrew its proposed $500M senior notes due 2031, meant to refinance the 4.625% May-2028 notes, 'as a result of market conditions'",
+    "2026-10-28 Everforth Q3 2026 results release: adjusted EBITDA $106.3M (10.3%) vs 11.1% in Q3 2025; free cash flow $46.5M"
+  ]
+}

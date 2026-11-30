@@ -1,0 +1,22 @@
+{
+ "symbol": "NOVT",
+ "physical_anchor": "Makes precision photonics (lasers, scanners), machine-vision components, motion-control and surgical-imaging subsystems sold to OEMs",
+ "chains": [
+  "robotics_automation",
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.1,
+ "value_chain_position": "Component toll-taker: photonics, vision and precision motion subsystems feeding medical-robotics, industrial-automation and quantum/lab OEMs",
+ "true_competitors": [
+  "COHR",
+  "IPGP",
+  "LITE",
+  "CGNX",
+  "MKSI",
+  "TDY",
+  "ROK",
+  "6645.T"
+ ],
+ "chain_fit_confidence": "high"
+}

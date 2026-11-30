@@ -1,0 +1,19 @@
+{
+  "symbol": "BOUV.OL",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Minor: the NOK 66.7M 'borrowings' line in the 2026-09-30 balance sheet is likely the current portion of lease liabilities (Bouvet carries no bank debt), so net debt incl. leases of NOK 94M is right but 'net cash ex-leases NOK 144M' may understate net cash by ~NOK 67M (~NOK 0.65/share). Does not move any valuation level.",
+    "Not independently verified against the company's own Q3 2026 report PDF (bouvet.no) in this pass; verification used FMP's reported quarterly statements, which match the record to the NOK million."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP reported income statement Q3 2026 (period ending 2026-09-30): revenue NOK 865.4M vs 870.5M Q3 2025; operating income NOK 80.5M vs 91.6M (-12%); diluted EPS 0.58 vs 0.68 - matches bear_thesis.",
+    "FMP reported income statements Q4 2025-Q3 2026: diluted EPS 0.69+0.93+0.90+0.58 = NOK 3.10 TTM; diluted shares ~103.4M - matches record.",
+    "FMP reported balance sheet 2026-09-30: cash NOK 210.6M, short-term debt NOK 66.7M, lease liabilities NOK 237.9M, net debt NOK 94.1M, equity NOK 334.4M - matches sop_bear; no preferred stock, no long-term debt, no dilution or covenant signal.",
+    "FMP live quote 2026-11-09/10: NOK 49.10, market cap NOK 5.03B, 52-wk range 42.15-65.20; FMP stock-news search returned no litigation/regulatory/profit-warning items."
+  ]
+}

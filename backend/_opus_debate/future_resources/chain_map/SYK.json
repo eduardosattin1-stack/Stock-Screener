@@ -1,0 +1,19 @@
+{
+ "symbol": "SYK",
+ "physical_anchor": "Mako orthopedic surgical robot and Mako-linked implants/capital systems",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.12,
+ "value_chain_position": "Surgical robotics layer: sells Mako robot platform plus implants pulled through it",
+ "true_competitors": [
+  "ISRG",
+  "ZBH",
+  "SNN",
+  "MDT",
+  "JNJ",
+  "GMED"
+ ],
+ "chain_fit_confidence": "medium"
+}

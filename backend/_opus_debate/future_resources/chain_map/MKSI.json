@@ -1,0 +1,20 @@
+{
+ "symbol": "MKSI",
+ "physical_anchor": "Lasers, photonics and vacuum/instrumentation subsystems (Newport/Spectra-Physics) sold into quantum labs, though dominated by semiconductor-equipment revenue",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.03,
+ "value_chain_position": "Photonics and vacuum/control toll-taker; quantum is a small slice behind semi-capex exposure",
+ "true_competitors": [
+  "COHR",
+  "LRCX",
+  "AMAT",
+  "AEIS",
+  "IPGP",
+  "NOVT",
+  "TRUMF"
+ ],
+ "chain_fit_confidence": "medium"
+}

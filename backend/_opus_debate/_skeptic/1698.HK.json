@@ -1,0 +1,21 @@
+{
+ "symbol": "1698.HK",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "No load-bearing number moved. Q3 2026 (filed 2026-11-17) verifies: revenue RMB 8.941bn, profit to shareholders RMB 2.154bn, total debt RMB 22.096bn, minority interest RMB 2.839bn, cash + short-term investments RMB 35.41bn (plus ~RMB 16.1bn long-term deposits = the RMB 51.49bn cash-and-deposits figure), diluted 1.58bn ADS = 3.16bn shares. Trailing four quarters of profit = 1.90 + 2.08 + 2.47 + 2.15 = RMB 8.60bn. CNY/HKD 1.1762 on 2026-11-30 matches the 1.1767 used. Bear arithmetic recomputes to HK$29.7.",
+  "Footnote: the unrecognised PRC withholding-tax liability (~RMB 1.7-1.8bn, FY2022-FY2025 annual reports) is not separately deducted in sop_bear; the 15% onshore-access-and-tax haircut on net cash (~RMB 4.4bn) already exceeds it, so no level change.",
+  "Thesis weakness, not a kill: the 2026-11-30 +7.9% move to HK$41.96 came with no company announcement (FMP news shows only analyst/technical pieces 2026-11-25..27), leaving the price only ~8% below the HK$45.6 base value; organic growth is roughly flat once Ximalaya is stripped out and live-streaming fell 15.7%. The margin of safety is thin, but nothing found breaks the cash-machine/net-cash/buyback arithmetic."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "2026-11-17 TME Q3 2026 results release (PRNewswire, NYSE: TME / HKEX: 1698): revenue RMB 8.94bn, +5.6% y/y",
+  "2026-11-17 FMP balance sheet Q3 2026 (filed 2026-11-17): total debt RMB 22.096bn, cash+STI RMB 35.407bn, long-term investments RMB 38.526bn, minority interest RMB 2.839bn",
+  "2026-11-17 FMP income statements Q4-2025..Q3-2026: net income RMB 1.902 / 2.078 / 2.471 / 2.154bn; Q3 diluted weighted shares 1.580bn ADS",
+  "2026-11-30 FMP quotes: 1698.HK HK$41.96 (+7.87%), TME US$10.10, CNY/HKD 1.1762"
+ ],
+ "carried_from_book": "regime"
+}

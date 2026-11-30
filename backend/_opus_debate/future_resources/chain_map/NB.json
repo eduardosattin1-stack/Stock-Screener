@@ -1,0 +1,20 @@
+{
+ "symbol": "NB",
+ "physical_anchor": "Elk Creek (Nebraska) niobium-scandium-titanium project with rare-earth by-product potential, pre-construction",
+ "chains": [
+  "rare_earth_strategic"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 1.0,
+ "value_chain_position": "Mining developer (permit/financing stage) for niobium, scandium and titanium critical minerals; ex-China supply",
+ "true_competitors": [
+  "MP",
+  "USAR",
+  "UUUU",
+  "LYC.AX",
+  "ARU.AX",
+  "TMC",
+  "CBBPF"
+ ],
+ "chain_fit_confidence": "medium"
+}

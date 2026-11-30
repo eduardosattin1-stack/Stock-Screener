@@ -1,0 +1,21 @@
+{
+ "symbol": "AA",
+ "physical_anchor": "Smelts primary aluminum and refines bauxite into alumina",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.85,
+ "value_chain_position": "Majors and mid-tier producers: sells alumina and primary aluminum ingot, a grid-cable and electrification metal",
+ "true_competitors": [
+  "CENX",
+  "KALU",
+  "NHYKY",
+  "RIO",
+  "BHP",
+  "AWCMY",
+  "S32.AX",
+  "ARNC"
+ ],
+ "chain_fit_confidence": "medium"
+}

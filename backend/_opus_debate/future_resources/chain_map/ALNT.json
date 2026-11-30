@@ -1,0 +1,21 @@
+{
+ "symbol": "ALNT",
+ "physical_anchor": "Brushless motors, servo drives and motion-control assemblies sold into robotics, industrial automation and power equipment",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.35,
+ "value_chain_position": "Actuator/motion-control toll-taker in robotics layer",
+ "true_competitors": [
+  "RRX",
+  "MOOG",
+  "PH",
+  "ROK",
+  "Nidec",
+  "Maxon",
+  "Harmonic Drive",
+  "Regal Rexnord"
+ ],
+ "chain_fit_confidence": "medium"
+}

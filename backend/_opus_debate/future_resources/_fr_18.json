@@ -1,0 +1,310 @@
+{
+ "ALNT": {
+  "physical_anchor": "Brushless motors, servo drives and motion-control assemblies sold into robotics, industrial automation and power equipment",
+  "chains": [
+   "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.35,
+  "value_chain_position": "Actuator/motion-control toll-taker in robotics layer",
+  "true_competitors": [
+   "RRX",
+   "MOOG",
+   "PH",
+   "ROK",
+   "Nidec",
+   "Maxon",
+   "Harmonic Drive",
+   "Regal Rexnord"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "ALTO": {
+  "physical_anchor": "Fuel ethanol and specialty alcohols; no strategic-metal exposure",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Biofuel/specialty chemical producer; not in rare-earth chain",
+  "true_competitors": [
+   "GPRE",
+   "REX",
+   "DAR",
+   "VLO",
+   "ADM"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AMBA": {
+  "physical_anchor": "Edge AI vision SoCs for cameras and automotive; chips, not robots or sensors for a chain asset",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.1,
+  "value_chain_position": "Fabless semiconductor; generic hardware",
+  "true_competitors": [
+   "MBLY",
+   "QCOM",
+   "NVDA",
+   "LSCC",
+   "Hailo",
+   "Horizon Robotics"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AMBQ": {
+  "physical_anchor": "Ultra-low-power MCUs for wearables; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Fabless low-power semiconductor",
+  "true_competitors": [
+   "NXPI",
+   "STM",
+   "SLAB",
+   "QCOM",
+   "Nordic"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AMPL": {
+  "physical_anchor": "No physical chain asset; product analytics software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Software application",
+  "true_competitors": [
+   "MIXPANEL",
+   "DDOG",
+   "ASAN",
+   "PEGA"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AMPX": {
+  "physical_anchor": "Silicon-anode lithium-ion cells for drones, robots and aviation",
+  "chains": [
+   "robotics_automation"
+  ],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.6,
+  "value_chain_position": "Battery cell maker feeding unmanned and robotic platforms",
+  "true_competitors": [
+   "SES",
+   "ENVX",
+   "QS",
+   "Sila",
+   "Group14",
+   "Panasonic",
+   "Samsung SDI"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "AMRC": {
+  "physical_anchor": "Grid-connected battery storage, solar and on-site generation projects and energy-efficiency EPC",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.45,
+  "value_chain_position": "Grid EPC and owned-asset developer",
+  "true_competitors": [
+   "PWR",
+   "MTZ",
+   "FLNC",
+   "EME",
+   "FIX",
+   "NRG"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "ANGO": {
+  "physical_anchor": "Vascular access and oncology devices; not robotic surgery",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Medical devices",
+  "true_competitors": [
+   "TFX",
+   "BSX",
+   "ICUI",
+   "MDT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ANT": {
+  "physical_anchor": "No physical chain asset; AI model developer",
+  "chains": [],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "AI software/model lab",
+  "true_competitors": [
+   "OPENAI",
+   "GOOGL",
+   "MSFT",
+   "META"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AORT": {
+  "physical_anchor": "Aortic stent grafts and tissue implants; not robotic",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Cardiac implants",
+  "true_competitors": [
+   "EW",
+   "ABT",
+   "MDT",
+   "LIVN"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AOSL": {
+  "physical_anchor": "Power MOSFETs and power ICs used in server and PC power delivery; component supplier, not firm electrons",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.1,
+  "value_chain_position": "Discrete power semiconductors",
+  "true_competitors": [
+   "ON",
+   "VSH",
+   "NXPI",
+   "MPWR",
+   "Infineon",
+   "Navitas"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "APD": {
+  "physical_anchor": "Industrial gases and hydrogen; no rare-earth role",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Industrial gases",
+  "true_competitors": [
+   "LIN",
+   "Air Liquide",
+   "BKR",
+   "ASH"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "APPN": {
+  "physical_anchor": "No physical chain asset; low-code software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise software",
+  "true_competitors": [
+   "PEGA",
+   "NOW",
+   "CRM",
+   "MSFT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "APPS": {
+  "physical_anchor": "No physical chain asset; mobile ad software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Ad tech software",
+  "true_competitors": [
+   "APP",
+   "UNITY",
+   "MGNI",
+   "TTD"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ARQQ": {
+  "physical_anchor": "Software-only quantum-safe encryption; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Cryptography software",
+  "true_competitors": [
+   "IBM",
+   "QUBT",
+   "SEALSQ",
+   "PQShield"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ASAN": {
+  "physical_anchor": "No physical chain asset; work-management software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Collaboration software",
+  "true_competitors": [
+   "MNDY",
+   "SMAR",
+   "TEAM",
+   "NOW"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ASH": {
+  "physical_anchor": "Cellulose ethers and specialty additives; no strategic metal",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Specialty chemicals",
+  "true_competitors": [
+   "DD",
+   "CE",
+   "HUN",
+   "Dow"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ASIX": {
+  "physical_anchor": "Nylon 6, ammonium sulfate and caprolactam; commodity chemicals",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Commodity chemicals",
+  "true_competitors": [
+   "LXU",
+   "CE",
+   "Ube",
+   "BASF"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ASPI": {
+  "physical_anchor": "Enriched isotopes (Mo-100, Si-28) and HALEU enrichment via laser-based QLE process",
+  "chains": [
+   "uranium_fuel_cycle",
+   "quantum"
+  ],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.35,
+  "value_chain_position": "Pre-scale isotope enrichment developer, conversion/enrichment layer",
+  "true_competitors": [
+   "LEU",
+   "CCJ",
+   "Urenco",
+   "Orano",
+   "Silex",
+   "Rosatom",
+   "GLE",
+   "Nusano"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "ASPN": {
+  "physical_anchor": "Aerogel thermal barriers for EV battery packs; not a strategic metal",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Specialty insulation materials",
+  "true_competitors": [
+   "CE",
+   "Armacell",
+   "Svenska Aerogel",
+   "LGES"
+  ],
+  "chain_fit_confidence": "low"
+ }
+}

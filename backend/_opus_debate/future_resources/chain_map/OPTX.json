@@ -1,0 +1,21 @@
+{
+ "symbol": "OPTX",
+ "physical_anchor": "Precision molded, diamond-turned and replicated optics and photonic assemblies for defense, space and medical customers",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Photonics and lasers layer: small-cap optical component toll-taker; quantum exposure is a minor share of sales",
+ "true_competitors": [
+  "COHR",
+  "LITE",
+  "IIVI",
+  "LASR",
+  "MKSI",
+  "Jenoptik",
+  "Excelitas",
+  "Edmund Optics"
+ ],
+ "chain_fit_confidence": "medium"
+}

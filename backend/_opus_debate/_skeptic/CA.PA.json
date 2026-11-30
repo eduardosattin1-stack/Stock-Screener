@@ -1,0 +1,19 @@
+{
+  "symbol": "CA.PA",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal-moat screen not overturned: no primary-source evidence of pricing power or rising returns. Returns on invested capital fell from about 5.5% (FY2021) to 5.1% (FY2024) to 4.3% (FY2025), below any plausible cost of capital. Gross margin is flat at about 19.1% (FY2025 gross profit EUR 16.02bn on EUR 84.02bn revenue) because EUR 1.2bn a year of cost savings is reinvested in price to 'narrow the price gap' with discounters. That is the opposite of pricing power. Then on 2026-10-20, eight months into the 2030 plan and three months after confirming every target, Carrefour cut 2026 guidance: margin gain 0-15bps (from +25bps), adjusted EPS 'stable to slightly higher' (from high single-digit growth), net free cash flow 'slight decline' (from growth), and France capex trimmed to EUR 1.6bn. The cash-yield anchor behind the EUR 17.5 base rests on cash that is being protected by capex cuts and about EUR 1.4bn of receivables factoring, not by a widening franchise. The cheapness is a structural low-return discount, not mispricing.",
+  "corrections": [
+    "Bear thesis overstates the earnings collapse: FY2025 reported EPS of 0.47 includes EUR -658m from discontinued operations (Italy exit). Continuing net income was EUR 1.043bn (about EUR 1.53 per share on 682.9m shares), roughly flat on FY2024's EUR 1.065bn. The trend is stagnation, not a collapse. This is footnote-level and does not rescue the moat.",
+    "Live price is now EUR 14.23 (FMP quote, 2026-11-16) against EUR 13.775 at the 2026-10-26 debate."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-10-20 Carrefour Q3 2026 sales press release (regulated disclosure via webdisclosure.com/press-release/prcarrefour-sales-q3-2026-QP3gX4TpgM8): 2026 operating-margin gain cut to 0-15bps from +25bps, adjusted EPS cut to 'stable to slightly higher' from high single-digit growth, net free cash flow cut to 'slight decline' from slight growth, capex cut to EUR 1.6bn from EUR 1.7bn with less investment in France; cause given as social and security disruption in France.",
+    "FY2025 annual accounts (FMP statements, period ending 2025-12-31): revenue EUR 84.02bn, gross profit EUR 16.02bn (19.1%), recurring operating income EUR 2.158bn, net income EUR 319m including EUR -658m discontinued operations, continuing net income EUR 1.043bn, weighted shares 682.9m.",
+    "FMP key metrics, FY2021-FY2025 annual filings: return on invested capital 5.5% / 5.1% / 3.1% / 5.1% / 4.3%; capex at 0.65x depreciation in FY2025 (down from 0.79x in FY2024), which shows under-investment propping up free cash flow.",
+    "2026-02-17 full-year 2025 results call (transcript in the dossier): management frames France as 'narrowing the price gap with the market', and about EUR 1.4bn of receivables is factored. Both are reasons cash yield should not be read as franchise strength."
+  ]
+}

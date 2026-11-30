@@ -1,0 +1,182 @@
+{
+ "PH": {
+  "physical_anchor": "Hydraulic, pneumatic and electromechanical motion-control components, filtration and engineered materials sold into factories, aerospace and power/datacenter cooling.",
+  "chains": ["robotics_automation", "power_for_ai"],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.15,
+  "value_chain_position": "Motion & control layer: actuators, valves, hydraulics, fluid connectors and thermal/filtration kit sold to OEMs (toll-taker, diversified).",
+  "true_competitors": ["ETN", "ROK", "EMR", "DOV", "ITW", "IR", "SMC", "BOSCH-REXROTH"],
+  "chain_fit_confidence": "medium"
+ },
+ "PHG": {
+  "physical_anchor": "Medical imaging systems, patient monitors and respiratory devices; no robotic platform of note.",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Healthcare diagnostic imaging and monitoring hardware; not a surgical-robotics or automation layer.",
+  "true_competitors": ["GEHC", "SIEGY", "MDT", "BSX", "ABT", "CNMD", "ZBH"],
+  "chain_fit_confidence": "low"
+ },
+ "PLAB": {
+  "physical_anchor": "Photomasks used to pattern semiconductor and flat-panel wafers; generic fab consumable, no quantum-specific hardware.",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Semiconductor lithography photomask supplier; broad semis supply chain, not a quantum layer.",
+  "true_competitors": ["TOPPAN", "DNP", "HOYA", "AMAT", "ASML", "KLAC", "ENTG"],
+  "chain_fit_confidence": "low"
+ },
+ "PLOW": {
+  "physical_anchor": "Snowplows and municipal truck-mounted work-truck attachments; no chain-relevant physical product.",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Vehicle upfit attachments (snow and ice control, work-truck equipment); consumer/municipal cyclical.",
+  "true_competitors": ["ALG", "WNC", "HY", "OSK", "TEX", "MTW", "AGCO"],
+  "chain_fit_confidence": "low"
+ },
+ "PLPC": {
+  "physical_anchor": "Overhead and underground power-line hardware (cable anchors, dead-ends, splice and fiber closures) sold to utilities and telecoms.",
+  "chains": ["power_for_ai"],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.2,
+  "value_chain_position": "Grid hardware layer: transmission and distribution line hardware and enclosures sold to utilities; steel/aluminum cost-driven.",
+  "true_competitors": ["HUBB", "MYRG", "ATKR", "POWL", "AZZ", "PWR", "MTZ", "ETN"],
+  "chain_fit_confidence": "medium"
+ },
+ "PLTR": {
+  "physical_anchor": "None; enterprise and government analytics software platform with no physical product.",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Data-analytics software; not a quantum hardware or error-correction layer.",
+  "true_competitors": ["SNOW", "DDOG", "MDB", "NOW", "CRM", "AI", "ORCL", "MSFT"],
+  "chain_fit_confidence": "low"
+ },
+ "PLUS": {
+  "physical_anchor": "None; IT hardware reseller and financing services, no manufactured automation product.",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "IT solutions reseller and leasing; not a robotics layer.",
+  "true_competitors": ["CDW", "INSG", "SCSC", "CNXN", "SHI", "INX", "PCCW"],
+  "chain_fit_confidence": "low"
+ },
+ "PLXS": {
+  "physical_anchor": "Contract electronics manufacturing (PCB assembly, box build) for aerospace, medical and industrial customers; no quantum or robotic platform of its own.",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "EMS contract manufacturer, assembling other firms' electronics; generic hardware.",
+  "true_competitors": ["JBL", "FLEX", "BHE", "SANM", "CLS", "KN", "TTMI"],
+  "chain_fit_confidence": "low"
+ },
+ "PNR": {
+  "physical_anchor": "Water pumps, filtration and pool equipment; thermal management for datacenter cooling is a small adjacency.",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Water treatment and flow equipment for residential/industrial; not a power-for-AI or automation layer.",
+  "true_competitors": ["XYL", "WTS", "FBIN", "WMS", "AOS", "ITT", "FLS", "GRFS"],
+  "chain_fit_confidence": "low"
+ },
+ "PODD": {
+  "physical_anchor": "Tubeless wearable insulin pump (Omnipod) with automated insulin delivery; a medical device, not a surgical robot or factory automation.",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Diabetes drug-delivery devices; outside the robotics chain.",
+  "true_competitors": ["DXCM", "TNDM", "MDT", "ABT", "BBNX", "SENS", "ROG"],
+  "chain_fit_confidence": "low"
+ },
+ "POWI": {
+  "physical_anchor": "High-voltage power-conversion ICs (GaN, SiC gate drivers) for chargers, appliances and industrial; no quantum hardware.",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Analog/power semiconductors; generic semis, not a quantum layer.",
+  "true_competitors": ["ON", "MPWR", "NVTS", "AOSL", "VICR", "STM", "IFNNY", "TXN"],
+  "chain_fit_confidence": "low"
+ },
+ "POWL": {
+  "physical_anchor": "Custom-engineered medium-voltage switchgear, power control rooms and bus duct for utilities, oil and gas, and datacenter-adjacent industrial load.",
+  "chains": ["power_for_ai"],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.35,
+  "value_chain_position": "Grid equipment layer: switchgear and e-houses sold to utilities and industrial/datacenter projects; copper/steel input cost.",
+  "true_competitors": ["ETN", "GEV", "HUBB", "AZZ", "ABBN", "SU", "SIEGY", "VRT"],
+  "chain_fit_confidence": "high"
+ },
+ "PPG": {
+  "physical_anchor": "Paints, coatings and sealants for autos, aerospace and construction; no rare-earth or strategic-metal processing.",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Specialty chemicals/coatings; a chemical company caught by the filter.",
+  "true_competitors": ["SHW", "AXTA", "RPM", "HUN", "AKZA", "NPSNY", "KWR"],
+  "chain_fit_confidence": "low"
+ },
+ "PRIM": {
+  "physical_anchor": "Builds utility power-delivery lines, substations, pipelines and renewable/gas power plants as EPC contractor.",
+  "chains": ["power_for_ai"],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.3,
+  "value_chain_position": "Grid EPC and interconnection: utility transmission/distribution and power-plant construction services.",
+  "true_competitors": ["PWR", "MTZ", "MYRG", "EME", "FIX", "DY", "ACA", "AGX"],
+  "chain_fit_confidence": "medium"
+ },
+ "PSIX": {
+  "physical_anchor": "Engineered natural-gas and diesel engines and power systems used as datacenter backup and prime power gensets.",
+  "chains": ["power_for_ai"],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.4,
+  "value_chain_position": "Generation-equipment layer: heavy-duty engines and gensets sold to OEMs and datacenter backup power channels.",
+  "true_competitors": ["CAT", "CMI", "GNRC", "WRT", "RR", "MTU", "KOHLER", "BE"],
+  "chain_fit_confidence": "medium"
+ },
+ "PTC": {
+  "physical_anchor": "None; CAD/PLM and IoT software (Creo, Windchill) with no physical hardware.",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Engineering design software; a digital-twin keyword hit, not a physical robotics layer.",
+  "true_competitors": ["ADSK", "DASTY", "ANSS", "SNPS", "BSY", "CDNS", "SIEGY"],
+  "chain_fit_confidence": "low"
+ },
+ "PUBM": {
+  "physical_anchor": "None; programmatic advertising supply-side software.",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Ad-tech platform; no chain relevance.",
+  "true_competitors": ["MGNI", "TTD", "DV", "IAS", "APPS", "CRTO"],
+  "chain_fit_confidence": "low"
+ },
+ "PWR": {
+  "physical_anchor": "Builds and maintains transmission lines, substations, interconnections and generation for utilities and datacenter campuses, with its own transformer and equipment manufacturing arms.",
+  "chains": ["power_for_ai"],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.45,
+  "value_chain_position": "Grid EPC and interconnection leader: utility T&D, renewable and datacenter power build-outs.",
+  "true_competitors": ["MTZ", "EME", "PRIM", "MYRG", "FIX", "J", "ACM", "FLR"],
+  "chain_fit_confidence": "high"
+ },
+ "Q": {
+  "physical_anchor": "Semiconductor materials (CMP pads and slurries, photoresists) and interconnect/thermal materials; not quantum-specific.",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Semiconductor materials supplier spun from DuPont; generic semis supply chain.",
+  "true_competitors": ["ENTG", "CCMP", "ASH", "SHECF", "JSR", "TOKYOOHKA", "AMAT"],
+  "chain_fit_confidence": "low"
+ },
+ "QCOM": {
+  "physical_anchor": "Mobile, automotive and edge SoCs and modems plus licensing; no quantum hardware.",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Fabless wireless/edge chip designer; generic semiconductor name.",
+  "true_competitors": ["AVGO", "MRVL", "MTK", "AAPL", "NVDA", "AMD", "ARM", "INTC"],
+  "chain_fit_confidence": "low"
+ }
+}

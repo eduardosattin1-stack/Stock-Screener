@@ -1,0 +1,20 @@
+{
+ "symbol": "STRL",
+ "physical_anchor": "Builds heavy site-development and e-infrastructure for datacenter, warehouse and power-related sites",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Grid EPC and interconnection layer: site prep and civil work for datacenter campuses",
+ "true_competitors": [
+  "PWR",
+  "EME",
+  "FIX",
+  "MTZ",
+  "IESC",
+  "PRIM",
+  "DY"
+ ],
+ "chain_fit_confidence": "medium"
+}

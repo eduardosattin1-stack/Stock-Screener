@@ -1,0 +1,19 @@
+{
+ "symbol": "EU",
+ "physical_anchor": "Operates in-situ recovery (ISR) uranium wellfields in Texas and South Dakota, physically pumping and processing U3O8 (yellowcake) for shipment to conversion plants.",
+ "chains": [
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 1.0,
+ "value_chain_position": "Mining & ISR production layer — a restart-stage US uranium producer selling U3O8 into utility term contracts.",
+ "true_competitors": [
+  "UEC",
+  "UUUU",
+  "DNN",
+  "NXE",
+  "PEN",
+  "WSTRF"
+ ],
+ "chain_fit_confidence": "high"
+}

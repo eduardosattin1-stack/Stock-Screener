@@ -1,0 +1,16 @@
+{
+ "symbol": "FIS",
+ "verdict": "REFUTED",
+ "kill_fact": "Moat alert not cleared. No primary source shows durable pricing power or rising returns, and the filed statements point the other way. In the first full quarter after the roughly $12bn debt-funded Total Issuing deal (Q2-2026 10-Q, filed 2026-08-04), revenue rose 29% ($3,377m vs $2,616m) while GAAP operating income fell 9.5% ($507m vs $560m). Gross margin compressed 160bp (34.8% vs 36.4%), D&A rose to $666m from $482m and interest expense to $200m from $110m. Q1-2026 operating income was $527m on $3,295m of revenue, so the deal has not lifted operating returns. ROIC sits at about 3-5%, below the cost of capital, under roughly $34.6bn of goodwill and intangibles. Tangible book is about -$18.5bn and net debt is $20.4bn (3.5x), with $5.7bn maturing within a year into a >5% 10-year yield. The retention, win-rate and contracted-revenue claims are management call colour, not filed data. Since 2026-09-22 no primary-source event has changed this: the news flow is client-win and product press releases only. The tape keeps falling ($33.16 on 2026-10-05, 52-week low $32.10, 50-day avg $39.91, 200-day avg $46.78).",
+ "corrections": "(1) The screen's 'gross-margin stable' and the record's STABLE moat_trend are contradicted by the 10-Qs: gross margin 34.8% Q2-2026 vs 36.4% Q2-2025, and 33.6% Q1-2026. (2) Live price is $33.16 (2026-10-05) vs the $35.25 valuation anchor. That is a price move, not a level correction. Load-bearing inputs verify against the 2026-06-30 10-Q (net debt $20.43bn, diluted shares 517m), and the $27.50/$47/$64 SOP levels reconcile on the record's own inputs, so no valuation level moves. The kill is on moat/terminal returns, not on numbers.",
+ "correction_severity": "material",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FIS Form 10-Q for the quarter ended 2026-06-30, filed 2026-08-04 (CIK 0001136893), via FMP: revenue $3,377m, gross profit $1,174m, operating income $507m, D&A $666m, interest expense $200m, diluted shares 517m.",
+  "FIS Form 10-Q for the quarter ended 2025-06-30, filed 2025-08-05: revenue $2,616m, gross profit $952m, operating income $560m, D&A $482m, interest expense $110m.",
+  "FIS Form 10-Q for the quarter ended 2026-03-31, filed 2026-05-08: revenue $3,295m, operating income $527m, plus about $1.75bn of non-operating gain (Worldpay stake sale) inflating TTM EPS and ROIC.",
+  "FMP quote 2026-10-05: price $33.155, 52-week range $32.10-$69.14, 50-day avg $39.91, 200-day avg $46.78. FIS news 2026-09-20 to 2026-10-05 has no filed or regulatory event, only product and client press releases."
+ ]
+}

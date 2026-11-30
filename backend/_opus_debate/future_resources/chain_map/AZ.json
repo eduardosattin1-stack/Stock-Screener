@@ -1,0 +1,19 @@
+{
+ "symbol": "AZ",
+ "physical_anchor": "AI-vision smart shopping carts (Cust2Mate) with onboard sensors and scales",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Retail-automation hardware, pre-scale smart carts leased to grocers",
+ "true_competitors": [
+  "CART",
+  "SYM",
+  "ZBRA",
+  "NCR",
+  "DE",
+  "SOUN"
+ ],
+ "chain_fit_confidence": "medium"
+}

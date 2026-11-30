@@ -1,0 +1,25 @@
+{
+  "symbol": "HBR.L",
+  "verdict": "REFUTED",
+  "kill_fact": "The record's equity bridge omits Harbour's perpetual subordinated hybrid notes (about $2.04B, carried in IFRS equity, so outside the $5.1B net-debt figure but senior to ordinary shareholders). The sop_bear subtracts net debt ex-leases $5.1B, leases $0.86B and after-tax decommissioning $1.2B but no hybrid, and the record mentions hybrids nowhere. Deducting $2.04B / ~1.49B shares at the record's implied ~1.335 USD/GBP removes ~103p per share from every level: base 310p -> ~207p, below the 269p live price, so the claimed cheapness disappears.",
+  "corrections": [
+    "Hybrid stack: FMP balance sheet at 2026-06-30 shows total equity $6.645B vs shareholders' equity $4.601B, i.e. $2.044B of equity that is not ordinary-shareholder capital (it was zero/absent in the FMP 2025-12-31 snapshot, a data-mapping artefact). This matches the Wintershall Dea legacy perpetual hybrids Harbour carries: the EUR 900m 6.117% perpetual subordinated notes priced 2025-04-29 (Wintershall Dea Finance 2 B.V., refinancing the EUR 650m 2021 tranche) plus the remaining 2021 EUR 850m tranche, about EUR 1.75B ~= $2.05B. Hybrids sit outside reported net debt (IFRS equity) but rank ahead of the common.",
+    "Arithmetic on the record's own bear schedule: $10.6B + $0.4B - $5.1B - $0.86B - $1.2B - $2.04B hybrids = ~$1.80B equity / 1.49B shares (FMP market cap GBP 4.007B / 269p) = $1.21 / 1.335 = ~90-92p, vs record 195p. The same ~103p deduction carried through base (310p -> 207p) and bull (420p -> 317p), since the record contains no hybrid line anywhere.",
+    "Share count, price and net debt otherwise verify: live 269p (2026-11-10), ~1.49B shares after >9% buybacks; net debt $5.1B ex-leases at end-September per the 2026-11-05 trading update; leases $0.855B at 2026-06-30 (FMP). These are not the problem.",
+    "Bear thesis on commodity gearing stands independently: the FY26 FCF raises to ~$2.6B are mostly price (CFO, 2026-08-06), and Q4 tax of ~$1.8B slows deleveraging. With the hybrids included the equity is more geared to a Brent/TTF normalisation than the record assumes."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 207,
+  "corrections_typed": [
+    {"field": "bear_px", "from": 195.0, "to": 92.0, "basis": "Record sop_bear omits ~$2.04B perpetual hybrids (FMP BS 2026-06-30: total equity $6.645B - shareholders $4.601B; HBR RNS 2025-04-30 EUR 900m hybrid pricing): ($3.84B - $2.04B) / 1.49B sh / 1.335 = ~92p"},
+    {"field": "base_fv_px", "from": 310.0, "to": 207.0, "basis": "Same hybrid omission carried through the equity bridge: $2.04B / 1.49B sh (FMP mcap GBP 4.007B / 269p, 2026-11-10) / 1.335 USD-GBP = ~103p deduction; 310 - 103 = 207p"},
+    {"field": "bull_px", "from": 420.0, "to": 317.0, "basis": "Same ~103p per-share hybrid deduction (FMP BS 2026-06-30 $2.044B non-shareholder equity = Wintershall Dea legacy perpetual hybrids); 420 - 103 = 317p"}
+  ],
+  "evidence": [
+    "FMP balance sheet HBR.L period end 2026-06-30: totalEquity $6.645B, totalStockholdersEquity $4.601B (=> $2.044B non-common equity), totalDebt $7.668B incl. leases $0.855B, cash $1.643B",
+    "Harbour Energy RNS 2025-04-30 'Pricing of Hybrid Notes Offering': EUR 900m perpetual guaranteed subordinated resettable notes at 6.117% via Wintershall Dea Finance 2 B.V., tender for the EUR 650m 2021 perpetual notes (harbourenergy.com)",
+    "Harbour Energy 2026 half-year results 2026-08-06: period-end net debt $5.4B, leverage 0.7x; FY26 FCF upgrade mostly oil and gas price per CFO (harbourenergy.com; forensic dossier)",
+    "FMP quote HBR.L 2026-11-10: 269p, market cap GBP 4.007B (=> ~1.49B shares); trading update 2026-11-05: net debt $5.1B end-September, Q4 tax ~$1.8B"
+  ]
+}

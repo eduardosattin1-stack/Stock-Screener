@@ -1,0 +1,21 @@
+{
+ "symbol": "ORA",
+ "physical_anchor": "Geothermal power plants (binary-cycle), recovered-energy generation and battery storage, with datacenter geothermal PPAs",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.6,
+ "value_chain_position": "Firm clean generation: owner-operator of geothermal IPP assets plus ORC equipment sales, selling firm electrons to utilities and datacenters",
+ "true_competitors": [
+  "CEG",
+  "VST",
+  "TLN",
+  "BEP",
+  "CWEN",
+  "NRG",
+  "Fervo",
+  "Calpine"
+ ],
+ "chain_fit_confidence": "medium"
+}

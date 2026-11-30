@@ -1,0 +1,29 @@
+{
+ "symbol": "LRN",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "Bear case uses ~$33M stock pay; FY27 guidance (Q1 FY27 call, 2026-10-20) is $15-19M after forfeitures. Holding the record's own operating-profit scenario and its ~5.95x blended segment multiple, ~$16M less stock pay lifts operating profit to ~$406M and the bear level from $60.9 to ~$63.2.",
+  "The bear cites a 'thin street consensus target of $76.50, below the price' dated 2026-09-09. That is stale: Zacks (2026-11-19) reports an average analyst target ~46% above the price, and LRN was added to Zacks Rank #1 on 2026-11-12 on upward estimate revisions. This is not load-bearing for valuation, but the 'street is below the price' point no longer holds.",
+  "Diluted share count: the record uses 42.4M. Market cap $3,409M / $81.08 implies ~42.0M shares outstanding, and Q1 FY27 basic weighted shares were 41.48M. Footnote only (under 1%).",
+  "Verified as stated: Q1 FY27 revenue $639.4M (+3%); enrollment 241k vs 248k; gross margin 37.7% vs 39.0%; SG&A $156.8M vs $173.1M; stock pay a -$7.4M forfeiture benefit; cash + marketable securities $884.2M; $420M convert maturing Sep-2027, principal payable in cash; leases $200.6M (87.8 current + 112.8 non-current); Lone Star loss ~3k students; GenEd enrollment down ~6%; career-learning growth 'slowed pretty dramatically' (analyst wording)."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [
+  {
+   "field": "bear_px",
+   "from": 60.9,
+   "to": 63.2,
+   "basis": "Q1 FY27 call 2026-10-20: FY27 SBC guided $15-19M (not ~$33M). Record scenario op profit $390M + ~$16M = ~$406M x ~5.95x blended (record's $2.32B/$390M) = ~$2.42B + $263.6M net cash = ~$2.68B / 42.4M sh = ~$63.2"
+  }
+ ],
+ "evidence": [
+  "Stride 10-Q for the quarter ended 2026-09-30 (filed 2026-10-21, via FMP statements): revenue $639.4M; gross profit $241.1M (37.7%); SG&A $156.8M; operating income $84.3M; convertible $418.4M current; leases $200.6M; cash + ST investments $789.2M (management cites $884.2M including marketable securities)",
+  "Stride Q1 FY27 earnings call 2026-10-20 (FMP transcript): enrollment 241k vs 248k; FY27 guidance revenue $2.53-2.61B, adj. operating income $505-513M, SBC $15-19M, gross margin down 100-200bp; Q2 adj. OI $135-145M; $311M buyback authorization through Oct-2027; positive in-year enrollment since count date; capital-allocation committee formed",
+  "FMP quote 2026-11-30: LRN $81.08, market cap $3.41B, 52-week range $60.61-$103.67",
+  "Zacks 2026-11-19 (secondary): average analyst price target implies ~46.4% upside; added to Zacks Rank #1 on 2026-11-12"
+ ],
+ "carried_from_book": "regime"
+}

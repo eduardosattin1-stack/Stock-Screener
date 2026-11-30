@@ -1,0 +1,17 @@
+{
+ "symbol": "BCRX",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": "No load-bearing number moved. The bear schedule's inputs verify against the Q3 2026 10-Q balance sheet and the 2026-11-04 results release: cash and investments $375.0M, total debt incl. leases $828.2M (net obligations $453.2M), equity -$397.4M, diluted weighted shares 267.62M, ORLADEYO Q3 $174.8M, 2026 ORLADEYO guide $625-645M maintained, non-GAAP opex guide $415-425M. Bear arithmetic re-checked: $1.53B + $0.15B - $0.453B = $1.227B / 267.6M = $4.58 (record $4.57, rounding). Residual weaknesses that remain un-killed but are real: (1) the ORLADEYO bear multiple (5.5x segment profit) is applied to a single-product franchise facing an Intellia one-time therapy and MFN pricing - terminal-value risk is priced in the bear, not in the base; (2) Q3 GAAP operating profit ($53.3M) fell sharply from Q2 ($98.5M, which carried one-off licensing revenue) - the base must be anchored on the Q3-style run-rate, not H1; (3) leverage ($817M borrowings incl. royalty financing, $21M quarterly interest) leaves equity thin if navenibart fails. No new disqualifier found: no press release after 2026-11-13, no litigation/dilution/covenant event in the FMP feed. Catalyst status SOFT_EXTENDED is correct - there is no hard dated catalyst.",
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "BCRX 10-Q balance sheet 2026-09-30 (filed 2026-11-04, via FMP): cash+ST investments $374.998M, total debt $828.199M incl. leases $10.907M, total equity -$397.384M",
+  "BCRX 10-Q income statement Q3 2026 (filed 2026-11-04, via FMP): revenue $180.3M, operating income $53.3M, interest expense $21.2M, diluted weighted shares 267.621M; Q2 2026 operating income $98.5M",
+  "BioCryst press release 2026-11-04 'BioCryst Reports Third Quarter 2026 Financial Results' (GlobeNewswire): ORLADEYO $174.8M, FY2026 ORLADEYO guide $625-645M maintained, non-GAAP opex guide $415-425M",
+  "BioCryst press release feed (GlobeNewswire via FMP), latest item 2026-11-13: no subsequent financing, dilution, litigation or guidance change"
+ ],
+ "carried_from_book": "regime"
+}

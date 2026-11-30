@@ -1,0 +1,21 @@
+{
+ "symbol": "OUST",
+ "physical_anchor": "Digital lidar sensors (OS and Digital Lidar series) for industrial robots, AMRs, drones and smart infrastructure",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Machine vision and sensing layer: sells 3D lidar perception hardware into robotics, industrial and automotive deployments",
+ "true_competitors": [
+  "LAZR",
+  "MVIS",
+  "AEVA",
+  "HSAI",
+  "INVZ",
+  "Hesai",
+  "SICK",
+  "Velodyne"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,19 @@
+{
+  "symbol": "LOPE",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Net cash of about $1.9/share only holds after deducting $114.0M of operating-lease liabilities from $162.1M cash + investments (Q3-2026 10-Q, 2026-09-30); there are zero borrowings. On a cash-less-debt basis it is about $6.3/share. The difference is about $4/share and does not change the bear level materially.",
+    "Bear claim checked against FMP TTM cash flow to 2026-09-30: buybacks of $378.4M against free cash flow of $264.8M. Buybacks do exceed FCF, and cash + investments fell $274.5M -> $162.1M in one quarter (Q2 -> Q3 2026)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Q3-2026 10-Q balance sheet (filed 2026-11-04): cash $58.8M + short-term investments $103.4M = $162.1M; no borrowings; lease liabilities $114.0M",
+    "Q3-2026 income statement (filed 2026-11-04): revenue $267.3M, GAAP diluted EPS $1.67, selling and marketing $65.5M; TTM GAAP diluted EPS about $9.36 (3.14+2.80+1.75+1.67)",
+    "FMP TTM cash flow to 2026-09-30: operating cash flow $302.1M, capex $37.3M, FCF $264.8M, repurchases $378.4M",
+    "FMP quote 2026-11-27: $115.29, market cap $2.94B (EV about $2.78B, about 10.5x TTM FCF, versus the record's base of $130, about 12.5x)"
+  ]
+}

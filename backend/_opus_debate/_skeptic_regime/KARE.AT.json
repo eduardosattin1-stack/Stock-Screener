@@ -1,0 +1,22 @@
+{
+  "symbol": "KARE.AT",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Load-bearing balance-sheet figures verify against the 2026-06-30 statements (FMP): cash EUR 330.4M + short-term investments EUR 391.0M + long-term investments EUR 235.7M = EUR 957.1M financial assets; total debt EUR 1.38M (leases only); total liabilities EUR 226.4M; 2.76M shares. Net financial assets after ALL liabilities = EUR 730.7M = EUR 265/share vs the record's EUR 261 floor (1.5% gap, footnote only; record's 117M float = 221M payables - 33M receivables - 71M inventory reconciles).",
+    "Bear SoP arithmetic reproduces: 450 + 588 = EUR 1,038M / 2.76M = EUR 376. Bear's EUR 90M after-tax operating profit is conservative vs TTM operating income EUR 150.5M (Q3-25 37.9 + Q4-25 30.6 + Q1-26 36.5 + Q2-26 45.6) at a ~21.5% effective tax rate (~EUR 118M).",
+    "Not a stale anchor: no spin/divestiture; but the latest statements in FMP are Q2-2026 (2026-06-30). Q3-2026 figures were not available to verify, so the run-rate rests on a 5-month-old print.",
+    "Unverified, thesis-level (not numeric) risks the bull case must carry: (1) EUR 141.2M of the equity is AOCI on a marked-to-market long-term securities book of undisclosed composition - a market drawdown hits the 'cash' leg directly; (2) EU Tobacco Excise Directive revision (Commission proposal, July 2025) would sharply raise minimum excise on cigarettes/RYO, squeezing value-segment makers like Karelia - pending, not enacted as far as could be verified this run; (3) no catalyst forces release of the cash (family control, ~35-40% payout, no buyback/special dividend in the record) - catalyst_status SOFT_EXTENDED is correctly labelled, not a hard catalyst dressed up; (4) quote printed on 4 shares on 2026-11-25 - price signal and exit liquidity are extremely thin.",
+    "No litigation, covenant, dilution (share count flat at 2.76M across 4 quarters) or regulatory action found in FMP news (search returned no items). Web search unavailable this run (session budget exhausted), so filings beyond FMP's structured statements were not checked."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement KARE.AT Q2-2026 (period end 2026-06-30): cash 330,448k; ST investments 390,963k; LT investments 235,692k; total liabilities 226,384k; total debt 1,376k; AOCI 141,173k.",
+    "FMP income-statement KARE.AT quarterly Q3-2025..Q2-2026: operating income 37.874M / 30.573M / 36.522M / 45.560M; weighted shares 2.76M; Q2-2026 EPS 15.57.",
+    "FMP quote KARE.AT 2026-11-25: price EUR 428, volume 4, 52w range 334-463, market cap EUR 1.181B.",
+    "FMP search-stock-news KARE.AT (queried 2026-11-25): no news items returned - no dated disqualifier or catalyst on record."
+  ]
+}

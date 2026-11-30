@@ -1,0 +1,20 @@
+{
+ "symbol": "WRN",
+ "physical_anchor": "Owns the Casino copper-gold-molybdenum-silver porphyry deposit in Yukon, a permitting-stage future mine",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.7,
+ "value_chain_position": "Developer at the permitting/feasibility layer of copper; will sell copper concentrate",
+ "true_competitors": [
+  "TECK",
+  "HBM",
+  "ERO",
+  "SCCO",
+  "FCX",
+  "NGEX",
+  "TGB"
+ ],
+ "chain_fit_confidence": "high"
+}

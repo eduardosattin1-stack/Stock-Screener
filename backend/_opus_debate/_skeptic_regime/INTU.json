@@ -1,0 +1,20 @@
+{
+  "symbol": "INTU",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Cash-flow quality: FY26 operating cash flow includes a +$1,279M deferred-income-tax swing (FY25 was -$435M), per the FY26 10-K cash flow statement. The $8.62B FCF is therefore inflated by a non-recurring tax-timing item of about $1.28B. Normalized FCF is about $7.3B, and after $2,056M share-based pay owner FCF is about $5.3B, not the record's ~$6.6B. At $337.60 x 267.2M shares (~$90B market cap), that is about 17x normalized owner FCF, not 13.5-14x. The 'cheap on cash flow' framing is weaker than the record states. This does not move the SOP levels, which are built on sales multiples.",
+    "Bear SOP arithmetic verified against the FY26 10-K. Revenue is $21,448M with a 60/40 GBS/Consumer split, so GBS is about $12.87B (x3.6 = $46.3B) and Consumer about $8.58B (x1.6 = $13.7B). Cover-page shares were 267.236M as of 2026-08-31. Cash and investments are $7.2B against debt of $1,249M ST + $6,420M LT, so net debt is about $0.47B ex-leases and about $1.2B with leases. ($60.0B - $1.2B) / 267.2M = $220. bear_px is correct.",
+    "The FY26 10-K legal note (Note 13) still carries the FTC free-filing matter (in progress since 2019). It does not quantify any accrual, and the securities class actions that the record dates to Aug-Sep 2026 are not individually itemised in the 10-K text reviewed. Neither is a hidden disqualifier at present. The FMP MCP returned 'Method not found', so post-10-K news (Oct 2026) was not independently verified."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Intuit FY2026 Form 10-K, filed 2026-09-09 (sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm): cash flow statement, deferred income taxes +$1,279M FY26 vs -$435M FY25; SBC $2,056M; revenue $21,448M; GBS 60% / Consumer 40%",
+    "Same 10-K, cover page: 267,236K shares outstanding as of 2026-08-31; MD&A liquidity: cash+investments $7,200M, ST debt $1,249M, LT debt $6,420M at 2026-07-31",
+    "Same 10-K, Note 13 Legal Proceedings: FTC/state free-filing matters ongoing since 2019; no quantified accrual",
+    "Intuit Form 8-K (Items 2.02/8.01/9.01), filed 2026-08-25: FY26 results and FY27 guidance reset"
+  ]
+}

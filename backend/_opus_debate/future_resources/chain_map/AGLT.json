@@ -1,0 +1,19 @@
+{
+ "symbol": "AGLT",
+ "physical_anchor": "Digit bipedal humanoid robots for warehouse tote handling",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Humanoid developer layer; sells/leases mobile manipulation robots to logistics operators",
+ "true_competitors": [
+  "TSLA",
+  "FIGURE",
+  "APPTRONIK",
+  "UBTECH",
+  "1X",
+  "SYM"
+ ],
+ "chain_fit_confidence": "high"
+}

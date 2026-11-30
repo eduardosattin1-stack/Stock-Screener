@@ -1,0 +1,20 @@
+{
+ "symbol": "EME",
+ "physical_anchor": "Builds and installs electrical and mechanical systems (power distribution, HVAC, cooling) in datacenters and industrial sites",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Grid EPC and interconnection layer; electrical and mechanical contractor to datacenters",
+ "true_competitors": [
+  "FIX",
+  "PWR",
+  "MTZ",
+  "STRL",
+  "IESC",
+  "APG",
+  "DY"
+ ],
+ "chain_fit_confidence": "medium"
+}

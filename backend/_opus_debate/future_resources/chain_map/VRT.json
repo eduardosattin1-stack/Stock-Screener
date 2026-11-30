@@ -1,0 +1,21 @@
+{
+ "symbol": "VRT",
+ "physical_anchor": "Builds datacenter power distribution, UPS, switchgear and liquid/air cooling systems",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.75,
+ "value_chain_position": "Grid-to-chip critical power and thermal equipment for AI datacenters; toll-taker on each build",
+ "true_competitors": [
+  "ETN",
+  "SBGSY",
+  "ABBNY",
+  "GEV",
+  "HUBB",
+  "NVT",
+  "MTZ",
+  "ATS"
+ ],
+ "chain_fit_confidence": "high"
+}

@@ -1,0 +1,22 @@
+{
+ "symbol": "DOFG.OL",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "Adverse case may double-count leases: the IFRS Q3 2026 balance sheet shows total debt $1,637M including $159M of IFRS 16 leases and cash $400M, so IFRS net debt is $1,237M INCLUDING leases. The $1,347M management-basis figure sits $110M above that (half of DOFCON), which is consistent with it already including leases; if so, the sop_bear deduction of $1,506M overstates net debt by $159M and the adverse case is about NOK 82 rather than NOK 76 ((1,906+159)/247.78 x 9.867). Not verified against the management-reporting note, so the record's conservative figure is left in place and no typed correction is applied.",
+  "Bear cash-conversion facts verify: TTM to 2026-09-30 operating cash flow $555M, capex $421M, free cash flow $134.7M against dividends paid $353.6M; the gap is bridged by vessel-sale proceeds (other investing inflow $161M).",
+  "Live price NOK 127.5 (2026-11-25) vs record NOK 127.1; USD/NOK 9.867 vs 9.858 in the record - immaterial.",
+  "Petrobras pipe-lay contracts: guided on 2026-11-12 to be signed within one to three weeks; no signing announcement found in FMP news/press releases as of 2026-11-25 (web search unavailable this run). Treat as approved-but-unsigned, i.e. the catalyst is soft, consistent with SOFT_EXTENDED."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP balance sheet Q3 2026 (period end 2026-09-30, USD): cash $400M, short-term debt $113M, long-term debt $1,365M, lease liabilities $159M, total debt $1,637M, net debt $1,237M, equity $2,132M",
+  "FMP TTM cash flow to 2026-09-30: OCF $555.3M, capex -$420.6M, FCF $134.7M, dividends paid -$353.6M, other investing +$161.3M",
+  "FMP quote DOFG.OL 2026-11-25: NOK 127.5, market cap NOK 31.40B (implies ~246.3M shares, consistent with 247.78M diluted); USDNOK 9.867",
+  "DOF Q3 2026 results call 2026-11-12 (via dossier): Petrobras contracts approved, signing expected 'within a week or two or three'; 2026 EBITDA guide trimmed ~$10M; utilisation 86%"
+ ],
+ "note": "Bear attacked, thesis survives: load-bearing bear inputs (net debt, leases, share count, FCF vs dividend gap) verify; no litigation, covenant, dilution or regulatory disqualifier found. Upside to base is thin (~6%) and the dividend outruns FCF - a valuation weakness, not a kill fact."
+}

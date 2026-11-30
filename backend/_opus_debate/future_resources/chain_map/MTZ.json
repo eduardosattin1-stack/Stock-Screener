@@ -1,0 +1,21 @@
+{
+ "symbol": "MTZ",
+ "physical_anchor": "Builds power transmission and distribution lines, substations, pipelines, and renewable and gas generation sites",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.35,
+ "value_chain_position": "Grid EPC and interconnection layer: construction contractor for power delivery, clean-energy and pipeline infrastructure",
+ "true_competitors": [
+  "PWR",
+  "MYRG",
+  "EME",
+  "FIX",
+  "DY",
+  "PRIM",
+  "ACM",
+  "STN"
+ ],
+ "chain_fit_confidence": "high"
+}

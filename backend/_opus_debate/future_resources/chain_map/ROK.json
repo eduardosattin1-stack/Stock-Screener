@@ -1,0 +1,21 @@
+{
+ "symbol": "ROK",
+ "physical_anchor": "Makes PLCs, drives, motion control and industrial controls that run factory automation lines",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Factory automation and motion control; sells control hardware, software and services into plants",
+ "true_competitors": [
+  "SIE.DE",
+  "ABBN.SW",
+  "6954.T",
+  "SU.PA",
+  "EMR",
+  "6861.T",
+  "ATS",
+  "OMRNY"
+ ],
+ "chain_fit_confidence": "high"
+}

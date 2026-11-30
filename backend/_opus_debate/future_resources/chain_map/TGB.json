@@ -1,0 +1,21 @@
+{
+ "symbol": "TGB",
+ "physical_anchor": "Copper (and by-product molybdenum) concentrate from an open-pit mine",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Mid-tier copper producer selling concentrate; expansion-stage growth",
+ "true_competitors": [
+  "HBM",
+  "ERO",
+  "CS.TO",
+  "LUN.TO",
+  "SCCO",
+  "FCX",
+  "TECK",
+  "SFR.AX"
+ ],
+ "chain_fit_confidence": "medium"
+}

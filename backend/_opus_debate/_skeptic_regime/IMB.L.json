@@ -1,0 +1,28 @@
+{
+  "symbol": "IMB.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Share count in the adverse case is too high. FMP quote 2026-11-16: market cap 22.225bn GBP at 2,977p implies about 747m shares outstanding today (FY2025 weighted average was 824.8m, so the buyback is retiring about 8% a year). The 1.5bn GBP FY2027 programme at about 2,900-3,000p retires about 50-52m more, so September 2027 is about 695m, not 720m. On the record's own adverse equity of about 16.3bn GBP that is about 2,345p, not 2,265p (rounded 2,250p). The adverse case moves up about 4%; the thesis arithmetic and the poor risk/reward at 2,977p are intact.",
+    "Footnote: reported diluted EPS of 2.99 GBP is FY2024 (year to 30 Sep 2024), not 2021, per the FMP annual income statement; FY2025 is 2.49 as stated. Does not move any level.",
+    "Net debt checks: FMP balance sheet shows net debt including leases of 8.56bn GBP at 30 Sep 2025 and 10.74bn at 31 Mar 2026 (seasonal), matching the record's 10.5-10.9bn March range; the 9.8bn September 2027 projection (returns exceed FCF by about 0.5bn a year) is consistent and not stale.",
+    "Catalyst timing: FY2026 results are due 17 Nov 2026 (tomorrow). The 2027 outlook is a binary-ish event one day out; the record marks catalyst_status FIRED on the 8 Oct pre-close update, which only reaffirmed guidance. Nothing found that disqualifies (RJR litigation settled and sunk; no covenant, dilution or regulatory action surfaced)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 3100,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 2250,
+      "to": 2345,
+      "basis": "FMP quote 2026-11-16 mkt cap 22.225bn / 2,977p = ~747m shares; less ~52m retired by the 1.5bn FY2027 buyback = ~695m at Sep 2027; record's adverse equity 16.3bn / 0.695bn = ~2,345p"
+    }
+  ],
+  "evidence": [
+    "FMP quote IMB.L 2026-11-16: price 2,977p, market cap 22.225bn GBP, 52-week range 2,408-3,632p",
+    "FMP balance sheet IMB.L 31 Mar 2026 (H1 FY2026): total debt 11.23bn incl 0.40bn leases, cash 0.50bn, net debt 10.74bn GBP; minority interest 0.57bn",
+    "FMP balance sheet IMB.L 30 Sep 2025 (FY2025): net debt 8.56bn GBP",
+    "FMP income statement IMB.L FY2025 (to 30 Sep 2025): revenue 32.17bn, reported operating income 3.49bn, diluted EPS 2.49, weighted diluted shares 830.6m; FY2024 diluted EPS 2.99"
+  ]
+}

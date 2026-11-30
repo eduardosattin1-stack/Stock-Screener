@@ -1,0 +1,21 @@
+{
+ "symbol": "LTBR",
+ "physical_anchor": "Develops Lightbridge metallic uranium-zirconium nuclear fuel rods for existing and small reactors; pre-revenue, fuel design and licensing",
+ "chains": [
+  "uranium_fuel_cycle",
+  "power_for_ai"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.5,
+ "value_chain_position": "Fuel fabrication and services layer: advanced fuel design licensing (Framatome JV)",
+ "true_competitors": [
+  "BWXT",
+  "LEU",
+  "CCJ",
+  "FRAMATOME",
+  "WEC",
+  "GEV",
+  "OKLO"
+ ],
+ "chain_fit_confidence": "medium"
+}

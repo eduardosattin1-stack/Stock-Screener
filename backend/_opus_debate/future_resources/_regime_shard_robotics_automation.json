@@ -1,0 +1,48 @@
+{
+  "chain": "robotics_automation",
+  "state": "TAILWIND",
+  "spot": null,
+  "spot_citation": null,
+  "vs_incentive_pct": null,
+  "incentive_citation": null,
+  "one_liner": "Industrial capex up-cycle (ISM 53.3, new orders 56.0, 6th month expanding; Japan machine tools +37% YoY) plus first dated humanoid production starts Q2 2026; flat NA robot orders the only soft dial.",
+  "tripwires_breached": [
+    "industrial_capex_humanoid_cycle: TAILWIND condition fired — ISM new orders in a 6-month expansion streak (56.0, Jun-2026) + dated humanoid production starts (Optimus V3 Fremont summer-2026; Optimus/Figure 02/Apollo pilot shipments Q2-2026); moves skeleton NEUTRAL -> TAILWIND"
+  ],
+  "dials": {
+    "ism_manufacturing_pmi": {
+      "value": 53.3,
+      "detail": "June 2026 headline PMI, expansion; slower than May",
+      "source": "ISM Manufacturing PMI Report June 2026, released 2026-07-01 (via PR Newswire/Morningstar)"
+    },
+    "ism_new_orders": {
+      "value": 56.0,
+      "detail": "6th consecutive month of expansion after four months in contraction; May was 56.8",
+      "source": "ISM Manufacturing PMI Report June 2026, released 2026-07-01"
+    },
+    "japan_machine_tool_orders_yoy_pct": {
+      "value": 37.4,
+      "detail": "May 2026, JPY 176,883M; April was a 4-yr-high +45.1%; Jan-May 2026 +32.2% YoY (JPY 851,593M); MoM -6.4%",
+      "source": "JMTBA May 2026 release via Trading Economics (tradingeconomics.com/japan/machine-tool-orders)"
+    },
+    "na_robot_orders_q1_2026": {
+      "units": 9055,
+      "units_yoy_pct": -0.1,
+      "value_usd_m": 543,
+      "value_yoy_pct": -6.4,
+      "detail": "Flat overall; automotive OEM -35.1% units / -48.2% revenue YoY masks non-auto broadening; cobots 18.1% of units",
+      "source": "A3 (Association for Advancing Automation) Q1 2026 report, 2026-05-11 (automate.org / BusinessWire)"
+    },
+    "humanoid_program_datelines": {
+      "value": "Tesla Optimus V3 low-volume production start at Fremont summer 2026 (published weekly-rate ramp: dozens/wk Jun -> ~1,000/wk target Sep); Optimus, Figure 02, and Apptronik Apollo all shipping units to industrial pilot customers in Q2 2026; Musk cautions initial output 'agonizingly slow'",
+      "source": "RivCut manufacturing news (humanoid factories 2026), Tesery (Optimus 3 timeline), eWeek (Optimus launch timeline), July 2026"
+    },
+    "proxy_etf_botz": {
+      "value": 36.91,
+      "detail": "Below 50dma 38.68, at 200dma 37.02; labeled factor-exposure read only, NOT a spot (Do-NOT #8)",
+      "source": "FMP batch-quote, 2026-07-11"
+    }
+  },
+  "dated_instance_md": "| 2026-07-11 | robotics_automation | TAILWIND | ISM PMI 53.3 / new orders 56.0, 6th mo expanding (ISM, 2026-07-01); Japan machine-tool orders +37.4% YoY May-26 (JMTBA via Trading Economics); NA robot orders Q1-26 flat, -0.1% units / -6.4% rev (A3, 2026-05-11); Optimus V3 low-vol production Fremont summer-26 + Figure 02/Apollo pilot shipments Q2-26 (RivCut/Tesery/eWeek) | Capex orders in a six-month expansion streak plus the first dated humanoid production starts turn the cycle supportive; flat NA robot orders (auto-OEM drag) tempers but does not offset it |",
+  "as_of": "2026-07-11"
+}

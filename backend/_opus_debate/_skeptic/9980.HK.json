@@ -1,0 +1,23 @@
+{
+ "symbol": "9980.HK",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "No load-bearing number moved. Verified against FMP quarterly statements for the 30 Sep 2026 report: Q3 2026 revenue CNY 6.152bn vs 6.118bn (+0.6%), net profit CNY 1.278bn vs 1.386bn (-7.8%), operating profit CNY 1.690bn vs 1.592bn (+6.1%); net cash CNY 14.04bn (cash+ST investments 20.71bn less debt 6.67bn); 733.8m shares of share capital. Net cash per share about CNY 19.1 = HKD 22.6 matches downside_floor_px.",
+  "Footnote: the bear's 'net profit fell about 8%' overstates core damage - the drop is the absence of a CNY 0.18bn non-operating gain from Q3 2025; operating profit rose. But operating profit was held up by lower operating expenses (CNY 1.12bn vs 1.18bn) on flat sales, so the core growth stall is real and the bear case (flat 2027 earnings, HKD 82) remains a live, unrefuted scenario.",
+  "Footnote: nine-month revenue sums to CNY 18.57bn from the three reported quarters (dossier says 18.60bn) - immaterial.",
+  "FMP's H-line marketCap (HKD 88.8bn = ~895m shares at HKD 99.2) is inconsistent with the 733.8m-share balance sheet; per-share values in the record correctly use ~727-734m. Flag only, no level change.",
+  "No hidden disqualifier (litigation, covenant, dilution beyond the already-adjusted H listing and bonus issue, regulatory action) found. Debt is short-term bills against 3x cash. Stock is down 56% from its 52-week high (HKD 227.7) and below its 200-day average (135.9), so the stall is already substantially priced."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP income-statement (quarter), 9980.HK, periods 2026-09-30 and 2025-09-30: revenue 6,152,216,511 vs 6,117,583,068 CNY; net income 1,277,816,478 vs 1,385,775,334; operating income 1,690,201,382 vs 1,592,472,491; non-operating income 0 vs 180,297,509.",
+  "FMP balance-sheet-statement (quarter), 9980.HK, 2026-09-30: cash and ST investments 20,706,698,907; total debt 6,670,299,853 (net debt -7.47bn excl. ST investments); deferred revenue 5,087,557,427 + 92,487,246 non-current; common stock 733,817,085; treasury stock -1,038,500,994.",
+  "FMP quote 2026-11-03: 9980.HK HKD 99.2 (52w range 87.6-227.69, 200d avg 135.95); 605499.SS CNY 110.4.",
+  "FMP income-statement Q4 2025-Q3 2026: TTM net income CNY 4.79bn (0.654+1.257+1.603+1.278), ~CNY 6.6/share on 727m weighted shares - bear's CNY 6.5 flat-EPS anchor is consistent."
+ ],
+ "carried_from_book": "regime"
+}

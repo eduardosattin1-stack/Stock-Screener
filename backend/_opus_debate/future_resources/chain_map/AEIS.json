@@ -1,0 +1,18 @@
+{
+ "symbol": "AEIS",
+ "physical_anchor": "Manufactures precision RF/DC power-conversion and delivery hardware embedded in semiconductor-fab tools and AI-server/data-center power racks",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.1,
+ "value_chain_position": "Power-electronics toll-taker — its growing Data Center Computing segment sells power-delivery subsystems into hyperscale AI-server racks, the datacenter-power-equipment layer",
+ "true_competitors": [
+  "VICR",
+  "MPWR",
+  "POWI",
+  "FLEX",
+  "2308.TW"
+ ],
+ "chain_fit_confidence": "medium"
+}

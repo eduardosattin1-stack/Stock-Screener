@@ -1,0 +1,21 @@
+{
+  "symbol": "9022.T",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Net-debt definition is the swing input, not an error: FMP 30-Sep-2026 balance sheet shows totalDebt 4,278.7 bn yen and cash+ST investments 1,028.4 bn (narrow net debt 3,250 bn), while other non-current liabilities jumped from 183.0 bn (30-Jun) to 669.5 bn (30-Sep) as ~486 bn of long-term debt was reclassified. The record treats that 486 bn as debt-like (net debt 3,737 bn), which is the prudent reading and consistent with the 30-Jun total-debt figure of 4,807 bn; on the narrow basis every level would sit ~510 yen/share higher. No level moved.",
+    "Margin squeeze verified: Jul-Sep 2026 cost of revenue 238.7 bn vs 222.2 bn a year earlier (+7.5%) on revenue +3.2% (520.3 vs 503.9 bn); operating profit 228.0 vs 232.8 bn. The bear's cost-outrunning-fares premise is real, but the raised FY guide (OP 757 bn, EPS 513) already anchors the base, so the fair value is not built on the Expo-peak year.",
+    "Share count verified: weighted shares 949.5 mn in the Sep-2026 quarter vs 972.5 mn a year earlier; the record's 949 mn divisor is correct.",
+    "No hidden disqualifier found in the licensed news feed since 1-Oct-2026 (no litigation, regulatory action or dilution items). The maglev (~10 trn yen, opening no earlier than 2036) is carried at zero in the bear case and is the structural reason the stock deserves only a mid-single-digit-percent discount to fair value; the record already prices this by setting entry at 3,950 yen rather than buying at 4,552."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 4800,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet 9022.T quarter ending 2026-09-30: totalDebt 4,278,726 mn yen, cash+ST investments 1,028,377 mn, otherNonCurrentLiabilities 669,494 mn (vs 182,983 mn at 2026-06-30, totalDebt 4,807,256 mn), long-term investments 2,638,627 mn, minority interest 72,109 mn",
+    "FMP income statement 9022.T Q2 FY2027 (Jul-Sep 2026): revenue 520,275 mn yen, cost of revenue 238,708 mn, operating income 228,019 mn, weighted shares 949,477,000; vs Q2 FY2026 (Jul-Sep 2025) revenue 503,919 mn, cost of revenue 222,150 mn, operating income 232,826 mn",
+    "FMP quote 9022.T 2026-11-16: price 4,552 yen, 52-week range 3,202-4,830, 50-day average 3,871",
+    "JR Central half-year results and revised FY3/2027 forecast, 28 Oct 2026 (as reported by Kabutan 28 Oct 2026, per forensic dossier): FY OP raised to 757 bn yen, net income 487 bn, EPS 513, dividend 34 yen"
+  ]
+}

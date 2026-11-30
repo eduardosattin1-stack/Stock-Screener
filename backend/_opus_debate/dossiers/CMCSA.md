@@ -1,74 +1,68 @@
-# Comcast (CMCSA) — a deep dive on management and the setup
-*Debate run 2026-11-09. Transcripts: Q3 2025 (2025-10-30) through Q3 2026 (2026-10-22). Live price $24.51 (Nasdaq, USD, 2026-11-09).*
+# Comcast (CMCSA) - a deep dive on management and the setup (event-driven review)
 
-**The short version:** Comcast is a cash machine whose core business, home broadband, is slowly shrinking under attack from fixed wireless (home internet sold by mobile carriers) and fiber overbuilders. Management has been unusually candid about that, and it is spending heavily — price cuts, a five-year price guarantee, free mobile lines — to stop the bleeding. The content side (parks, studios, Peacock, Sky) is in better shape and is being split off into a separate public company by the middle of 2027. The numbers corroborate the candor but not yet the turnaround: free cash flow is real (about $17.1B over the trailing twelve months to 2026-09-30), but connectivity profit is still falling every quarter.
+*Prepared 30 November 2026. Live price $26.08 (Nasdaq close, 27 November 2026; 50-day average $23.04, 200-day average $25.62; twelve-month range $20.48 to $32.86). This review judges a corporate event, not business quality: is the event real, dated and binding, can the sponsor be trusted to deliver it, and what actually holds the share price up if it slips or fails.*
 
-## 1. NARRATIVE ARC
+**The short version.** The spin-off our watch board logged for Comcast has already happened. Versant, the cable-networks company (USA, CNBC, MSNBC, E!, Syfy, Oxygen, Golf Channel), was distributed to Comcast holders after the close on 2 January 2026 (one Versant share for every 25 Comcast shares, record date 16 December 2025) and began regular trading on Nasdaq as VSNT on 5 January 2026. That edge is spent. What is live is a far larger separation announced on 29 June 2026: a tax-free spin-off of NBCUniversal together with Sky into an independent public company, leaving Comcast with domestic broadband, wireless, video and business services. The sponsor is credible and the plan is on track per the 22 October 2026 third-quarter release, but there is still no fixed date: no public registration statement (Form 10), no record date, no distribution ratio and no published split of roughly $80 billion of net debt. The only anchor is management's "about 12 months" / mid-2027 guidance, conditional on final board approval, tax opinions and regulatory approvals.
 
-- **Q3 2025 (2025-10-30):** the story was "a deliberate investment phase." Mike Cavanagh said broadband would end up as a market of "2 multi-gig symmetrical providers," conceded "most of our footprint will eventually be overbuilt," and guided that the decline in Connectivity & Platforms EBITDA (earnings before interest, taxes, depreciation and amortization — a cash-profit proxy) would "build slightly over the next several quarters." Leadership change: Steve Croney named head of connectivity.
-- **Q4 2025 (2026-01-29):** the theme became execution of "the most significant go-to-market shift in our company's history" — four national speed tiers, a five-year price guarantee, a 12-month free mobile line. Management promised that "a meaningful portion" of free lines would convert to paid in the second half of 2026 and that connectivity profit would improve in the back half. The Versant cable-network spin was completed.
-- **Q1 2026 (2026-04-23):** the high-water mark of the story — broadband net losses "improved by more than 100,000 year-over-year, the first year-over-year improvement since the fourth quarter of 2020," record wireless adds, record Olympic/Super Bowl advertising.
-- **Q2 2026 (2026-07-23):** the narrative pivoted to structure. Three weeks earlier the company had announced the separation of NBCUniversal and Sky into a standalone company, targeted in "approximately 1 year," and the return of Michael Angelakis as the future Comcast chief executive. Peacock reached profitability.
-- **Q3 2026 (2026-10-22):** tone turned defensive on connectivity. Management described fixed wireless as "aggressive," fiber pricing as having "pockets of irrational pricing," flagged an unusually large wave of two-year promotional roll-offs, and announced "the most significant operating and cost transformation in our company's history" with a roughly $1B fourth-quarter restructuring charge (reported 2026-10-22). Connectivity revenue fell about 2.6% and connectivity EBITDA about 4.4% year over year. Parks: Orlando softness guided to persist "at least next quarter and in the first half of next year."
+## 1. Narrative arc - the event, not the franchise
 
-The arc runs from "invest, then grow" to "split the company and cut costs." The growth promise for connectivity has been pushed out; the value-creation promise has shifted toward the separation.
+- **November 2024:** Comcast announced the Versant spin of most of its cable networks, guided to complete "within approximately one year".
+- **2 January 2026:** Versant separation completed, roughly 13.5 months after announcement - a modest slip against guidance, but delivered. Versant opened near $45 and fell about 14% on its first day, a classic spin-off sell-off by holders who did not want a shrinking cable-network stock.
+- **29 June 2026:** Comcast announced it will split into two public companies. NBCUniversal and Sky (theme parks, Universal studios, NBC and Telemundo, Peacock, Bravo, and Sky's European business) become one company under co-CEO Mike Cavanagh; Comcast keeps connectivity under former CFO Michael Angelakis. Comcast expects to keep up to a 19.9% stake in NBCUniversal for up to a year and monetise it "in a tax-efficient manner over time", and promises a "strong investment grade balance sheet" for each side.
+- **Third quarter 2026 (from 1 July):** share buybacks suspended, to stay paused through the separation.
+- **22 October 2026:** third-quarter release says the separation "remains on track"; $22 million of spin transaction costs booked. No timing beyond prior guidance.
 
-## 2. CLAIMS vs FINANCIALS (forensic)
+The story has moved from "a diversified media-and-cable conglomerate" to "two focused companies", a reversal of the strategy Comcast pursued since buying NBCUniversal. The arc is one of deliberate simplification under pressure from a shrinking broadband base.
 
-| Management claim | What the numbers say | Verdict |
+## 2. Claims versus the numbers (forensic)
+
+| Management claim | What the filed numbers show (third quarter 2026) | Read |
 |---|---|---|
-| Connectivity decline will "build slightly," then improve in the second half of 2026 (Q3 2025, Q4 2025 calls) | Connectivity EBITDA fell ~3.7% in Q3 2025, ~5.8% in Q2 2026, ~4.4% in Q3 2026 — it did build, and the Q3 2026 narrowing is the first sign of the promised improvement, but it is still falling | Partly delivered |
-| Broadband losses turning (Q1 2026: first year-over-year improvement since Q4 2020) | The Q1 improvement did not become a trend; Q3 2026 was hurt by promotional roll-offs and aggressive competitor pricing | Not yet corroborated |
-| Free lines will convert to paid in the second half of 2026 (Q4 2025) | Q2 2026: "positive early traction"; no conversion percentage has ever been disclosed | Unverified — a recurring non-number |
-| Peacock will approach profitability (Q1 2026) | Peacock reached profitability in Q2 2026 and stayed profitable in Q3 2026 | Delivered |
-| Cash generation is durable | Revenue flat for three years (3-year CAGR +0.6%; 2025 revenue $123.7B vs $123.7B in 2024); free cash flow $17.1B trailing twelve months, up ~25% in fiscal 2025 | Corroborated |
-| Earnings growth | Fiscal 2025 EPS $5.39 (+30%) is flattered by one-offs and by the post-Versant comparison; trailing twelve-month diluted EPS is $3.16, and consensus forward EPS growth is only ~1% | The headline EPS growth overstates the earning power |
+| Separation on track | $22M of transaction costs booked; no Form 10 or record date public | Process is moving, but nothing yet binding or dated |
+| Business stable pro forma | Revenue $29.3B, down 6.1% reported, up 0.5% pro forma for Versant and the German Sky sale; adjusted EBITDA (operating cash profit) $9.1B, down 5.8% reported, up 0.8% pro forma | Holds on a pro forma basis; no growth |
+| Broadband losses will narrow | Lost 144,000 domestic residential broadband customers; residential connectivity EBITDA down 5.8% to $6.11B | Not yet - losses remain material against fibre overbuild and fixed-wireless pricing |
+| Wireless is the offset | Added 368,000 lines to 10.6M (up about 18% year on year) | Real, but too small to offset broadband yet |
+| Peacock turning profitable | Peacock adjusted EBITDA $261M on $1.8B revenue, second profitable quarter; Media EBITDA $769M vs $247M a year ago | Genuine improvement - this strengthens the NBCUniversal half |
+| Parks a growth engine | Theme parks EBITDA $780M, down 17.1% | Weaker than the story; Epic Universe comparisons and costs bite |
+| Cash returns protected | Free cash flow $4.21B, down 14.8%; $1.2B of dividends paid; buybacks paused | Dividend covered; the largest buyer of the stock (the company) is switched off |
 
-Net debt is about $79.8B (borrowings $87.4B less cash $7.6B at 2026-09-30, excluding leases), roughly 2.3-2.5 times EBITDA on our estimate — manageable, but it limits buybacks, which press coverage on 2026-11-08 described as on hold.
+Balance sheet (my arithmetic from the release): total debt about $87.4B, cash $7.6B, net debt about $79.8B. At $26.08 the equity is worth about $92.4B, so debt is nearly equal to market value.
 
-## 3. TONE & CONFIDENCE TRAJECTORY
+## 3. Tone and confidence trajectory
 
-**Declining on connectivity, rising on content.** Q3 2025: "intensely competitive environment, which we do not expect to change anytime soon" — candid but confident. Q1 2026: "early signs that the strategic pivot ... is underway" — the most offensive language of the run. Q3 2026: "near-term financial pressure," "pockets of irrational pricing," and a shift to cost and efficiency language ("structurally improve our cost base"). Guidance specificity has fallen: in Q4 2025 the chief financial officer said "I will stop short of giving a full EBITDA guide," and no connectivity framework has been offered since. On content, the tone is steadily more confident (Peacock profitable, The Odyssey, NBA ratings).
+Stable on execution, defensive on the core business. Management speaks confidently about the separation and about Peacock, but the broadband discussion has turned defensive: at the Goldman Sachs Communacopia conference on 9 September 2026 the remarks that broadband would keep shedding customers, even if at a slower rate, sent the stock down sharply (from $26.33 on 8 September to $21.76 by 30 September). A restructuring charge of more than $1 billion is flagged for the fourth quarter.
 
-## 4. GUIDANCE CREDIBILITY
+## 4. Guidance credibility (on corporate events)
 
-Management gives directional rather than numerical guidance, which makes it hard to catch them out — and that is itself the point. Directional calls on the trough (the decline would "build") were accurate; calls on the recovery (broadband turning, back-half improvement) have been only partly delivered. Peacock guidance was met. The screener's 7-of-7 quarterly earnings-per-share beats reflects low consensus bars and cost control more than operating momentum. **Reliability: Medium.**
+Medium-high. Comcast delivered the Versant spin about six weeks behind its "approximately one year" guide - a credible sponsor whose deadlines run slightly late. Applied to "mid-2027", a realistic expectation is completion between mid- and late-2027. A tax-free spin needs tax opinions and regulatory approvals in a politicised environment; slippage, not cancellation, is the main timing risk.
 
-## 5. ANALYST PRESSURE POINTS
+## 5. Analyst pressure points
 
-- The free-line conversion rate: asked repeatedly (Q1 2026, Q2 2026), never quantified.
-- Post-separation leverage, dividend policy and exchange ratio: asked in Q2 2026; answer was "nothing to add." The dividend split between the two companies is the largest unanswered question for the yield-holder base.
-- Orlando parks softness and Epic Universe capacity: management now guides softness into the first half of 2027.
-- Promotional roll-offs in the legacy base (Q3 2026): management admits it is "a pain point."
+- How the roughly $80 billion of net debt is split, and whether the connectivity company can hold an investment-grade rating while broadband shrinks.
+- Whether the dividend is cut or re-based at either company after the split.
+- Whether NBCUniversal becomes a takeover target once separate (press speculation started immediately after the announcement).
+- The overhang from Comcast's retained 19.9% stake, which will be sold over the following year.
 
-## 6. RED FLAGS / GREEN FLAGS
+## 6. Red flags / green flags
 
-**Red flags**
-- Q3 2026: a new round of the "most significant" transformation, with a ~$1B charge, one year after the last "most significant" go-to-market shift — the fixes keep getting bigger.
-- Q3 2026: competitive language escalated ("irrational pricing"); peer Charter reported wider internet losses on 2026-11-06, so the pressure is industry-wide, not easing.
-- Q2/Q3 2026: no capital-return framework for the two companies; buybacks reported paused.
-- Insiders: 3 open-market sales (about 70,700 shares) and zero open-market buys.
+- **Red flag:** no binding date or terms - the event carries no contractual payout and no fixed distribution date.
+- **Red flag:** buybacks (about 4.5% of market value a year over the prior twelve months) paused until the spin.
+- **Red flag:** broadband customer losses of 144,000 in the third quarter, with fibre and fixed-wireless competition intensifying; free cash flow down 15%.
+- **Red flag:** debt close to 96% of market value; leverage of each half is the single biggest unknown.
+- **Green flag:** Versant delivered - the sponsor can execute a spin.
+- **Green flag:** Peacock is now profitable and studios EBITDA rose 18.6%, which should help the standalone NBCUniversal valuation.
+- **Green flag:** the dividend (about $0.33 a quarter, a yield near 5%) is well covered by free cash flow.
 
-**Green flags**
-- Q2-Q3 2026: Peacock profitable two quarters running.
-- Q3 2026: connectivity EBITDA decline narrowed to ~4.4% from ~5.8% in Q2.
-- Business services generates "nearly $6 billion annually in EBITDA" with enterprise growth.
-- Wireless: record line additions through 2026; over 10 million lines.
-- The separation creates two cleaner stories and a potential sum-of-the-parts (valuing each business line separately) unlock.
+## 7. Hidden signals
 
-## 7. HIDDEN SIGNALS
+- The announcement move faded: the stock closed 4.5% higher on 29 June after opening up 18%, and drifted to a $20.66 low on 9 October. The market is not paying ahead for the separation; it is pricing the broadband decline.
+- Appointing a former CFO (Angelakis) to run the remaining connectivity company signals a cash-return, balance-sheet-led strategy for that stub.
+- The retained 19.9% stake creates a scheduled seller of NBCUniversal shares after the spin.
 
-- "Satellite is not yet a material factor" (Q3 2026) is the first time management has named satellite as a future competitor — a widening of the threat set.
-- The language moved from "return to growth" to "position the business for return to growth over the long term" — a quiet extension of the timeline.
-- Leadership churn: Croney (connectivity, 2026), Cavanagh co-CEO (2026), Angelakis returning as Comcast CEO (2027), a new NBCUniversal chief financial officer (Chris Halpin). The new voices emphasise cost and agility rather than growth.
-- The proposed ITV acquisition for Sky signals the media company will be acquisitive, adding execution risk on the content side.
+## 8. Capital-allocation verdict (for the director)
 
-## 8. CAPITAL-ALLOCATION VERDICT (for the director)
+Trajectory: PIVOTING. The event is real and the sponsor credible, but it is not yet dated or binding, and the board's original catalyst (Versant) has already fired. The single most important thing to weigh: the Form 10 with the debt split and each company's dividend policy - until it is public, the "event-resolved value" is our estimate, not a term sheet. On moat, the connectivity business has a narrow and eroding moat (local scale and network, being overbuilt by fibre and fixed wireless), and broadband overbuild is a material, not terminal, secular threat; NBCUniversal's intellectual property and parks are a narrower but real advantage. The cheapness is part fear-print (conglomerate discount, buybacks paused) and part a structurally shrinking broadband base.
 
-**Trajectory: PIVOTING.** The company is turning from a conglomerate defending cable into two separate companies, with an aggressive cost program on the connectivity side.
+**What backstops the price if the event slips or disappoints:** no deal price, no cash backstop and no break fee. The floor is the market's own trough - $20.48 to $20.66 printed in early October 2026 - which equals roughly 4.2 times annualised third-quarter operating cash profit ($9.1B x 4) on the current net debt and under 7 times trailing earnings, plus a roughly 5% dividend. That is a soft floor, not a contractual one.
 
-**The single most important thing to weigh:** the cash is real (about $4.80 of free cash flow per share against a $24.51 price), but the cash comes from a connectivity business whose profit is still falling about 4% a year. The investment works if that decline flattens; it is a slow value trap if it does not. The fourth-quarter 2026 results (late January 2027) are the next clean read.
-
-**Moat:** scale-cost and network (a sunk, capital-efficient hybrid fiber-coax network) plus switching costs from bundling broadband with mobile. It is real but narrow, and the evidence says it is eroding: return on invested capital is only 6.8%, connectivity revenue and profit are falling, and management itself expects most of its footprint to be overbuilt. **Secular threat:** fixed-wireless and fiber overbuild (cord-cutting/broadband overbuild) is a material, not terminal, threat — the business still earns large cash margins and can defend share with price, and the content half is not exposed in the same way. The cheapness is partly a fear-print and partly a fair price for a shrinking core; at roughly 5 times free cash flow, the market is pricing more decline than the latest numbers show, but the burden of proof sits with management.
-
-CREDIBILITY_SCORE: 3 | TRAJECTORY: PIVOTING | MOAT: NARROW | MOAT_TREND: ERODING | SECULAR_THREAT: material
+CREDIBILITY_SCORE: 4 | TRAJECTORY: PIVOTING | MOAT: NARROW | MOAT_TREND: ERODING | SECULAR_THREAT: material

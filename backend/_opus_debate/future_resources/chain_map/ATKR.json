@@ -1,0 +1,18 @@
+{
+ "symbol": "ATKR",
+ "physical_anchor": "Manufactures electrical conduit, armored cable, and safety/infrastructure products used to wire buildings and grid/utility installations.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.1,
+ "value_chain_position": "Grid/building electrical-infrastructure products layer — conduit and cable that carry current in datacenter, industrial, and utility buildouts, though most volume is generic construction demand rather than AI-datacenter-specific.",
+ "true_competitors": [
+  "ETN",
+  "HUBB",
+  "NVT",
+  "LR.PA",
+  "ABB"
+ ],
+ "chain_fit_confidence": "medium"
+}

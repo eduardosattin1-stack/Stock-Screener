@@ -1,0 +1,29 @@
+{
+  "symbol": "NRC.OL",
+  "verdict": "REFUTED",
+  "kill_fact": "The NOK 12.50 base fair value cannot be defended against the dissenting models on primary-source numbers. At 172.6m shares it implies equity of about NOK 2.16bn plus about NOK 0.8bn net debt, so EV is about NOK 2.96bn. That is roughly 18x trailing EBIT of NOK 163m (Q4-25 40 + Q1-26 -29 + Q2-26 61 + Q3-26 91) and about 8x trailing EBITDA, for a contractor earning about 5% after-tax on capital (NOPAT about NOK 127m on about NOK 2.5bn of equity plus net debt), below any plausible cost of capital. The 5 Nov 2026 Q3 report also confirms the bear's own trigger: order backlog fell to NOK 7,880m from 8,535m a year earlier (-7.7% y/y; down from 8,926m at 30 June), below the NOK 8.5bn line. Revenue was flat at about NOK 1.8bn, so nine-month revenue is about NOK 4.64bn and the roughly NOK 7.5bn 2026 revenue guide is out of reach. Operating cash flow was again negative (NOK -27m). The Q3 EBIT beat (NOK 91m, about 5% margin) is one quarter of improvement, not proof of durable pricing power, and a shrinking backlog undercuts it. The models' -100% readings are partly an FMP cost-of-revenue mapping artefact (gross profit 1,711m in Q2-25 against 61m in Q2-26), but correcting that still leaves returns below the cost of capital, so the analyst number does not beat them. Repriced on the record's own multiple method: 7.0x a generous NOK 365m EBITDA run-rate = EV NOK 2.56bn, less about NOK 0.83bn net debt = NOK 1.73bn equity, about NOK 10.0 per share, only about 10% above the NOK 9.08 price.",
+  "corrections": [
+    "base_fv_px 12.5 -> 10.0. On the record's multiple method, 7.0x run-rate EBITDA of about NOK 365m (TTM about 353m including the Q3-26 uplift) less about NOK 0.83bn net debt (Q2-26 781m plus a negative Q3 operating cash flow), on 172.6m shares.",
+    "Backlog is NOK 7,880m at Q3 2026 (5 Nov 2026 release), not the roughly NOK 8.9bn the record anchors on. The bear confirmation trigger (backlog below NOK 8.5bn) has fired.",
+    "The live price is NOK 9.08 (FMP quote, 2026-11-10), not 9.86.",
+    "The 2026 revenue guide of about NOK 7.5bn is unreachable: nine-month revenue is about NOK 4.64bn. The company maintained only the EBIT-margin-above-3% guide.",
+    "The moat-erosion screen holds: returns stay below the cost of capital (about 5% after-tax return on capital on TTM EBIT, with roughly NOK 1.79bn goodwill against NOK 1.70bn equity). There is no primary-source evidence of durable pricing power, and one strong quarter is not a trend."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 10.0,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 12.5,
+      "to": 10.0,
+      "basis": "Q3-26 release 2026-11-05 (EBIT 91m, backlog 7,880m vs 8,535m) + FMP Q2-26 balance sheet (net debt 781m, 172.6m shares): 7.0x ~365m EBITDA = 2.56bn EV - ~0.83bn net debt = 1.73bn / 172.6m = NOK 10.0"
+    }
+  ],
+  "evidence": [
+    "2026-11-05 NRC Group ASA Q3 2026 release (Inderes release mirror, 'capital markets update and third quarter 2026 presentation'): revenue NOK 1.8bn flat y/y; EBIT NOK 91m (65m); order intake 1,238m; backlog NOK 7,880m (8,535m); operating cash flow NOK -27m; maintains 2026 EBIT margin above 3.0%",
+    "2026-06-30 FMP quarterly balance sheet (company Q2 2026 report): goodwill NOK 1,787m vs equity NOK 1,698m; borrowings 626m + leases 233m - cash 78m = net debt NOK 781m",
+    "FMP quarterly income statements Q4-25 to Q2-26: EBIT 40m / -29m / 61m (TTM with Q3 = NOK 163m); weighted shares 172.6m; cost-of-revenue mapping is inconsistent across quarters (data artefact behind the -100% model readings)",
+    "2026-11-10 FMP quote NRC.OL: NOK 9.08, market cap NOK 1.57bn"
+  ]
+}

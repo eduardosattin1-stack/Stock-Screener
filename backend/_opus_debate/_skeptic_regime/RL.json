@@ -1,0 +1,20 @@
+{
+  "symbol": "RL",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Bear arithmetic re-checked against the latest 10-Q (quarter ended 2026-09-26, filed 2026-11-05): ex-lease net cash = cash+ST investments $1,821.8M - long-term debt $1,240.0M = $581.8M, about $9.7/share on ~60M shares, matching the record's 'roughly $10 per share'; lease liabilities $1,742.1M correctly left inside earnings. $19.50 x 15.9 = $310 + $10 = $320 adverse case holds; no level moves.",
+    "No stale anchor: Q2 FY27 is already in the numbers (GAAP diluted EPS $4.87; TTM GAAP diluted EPS $17.42 = 4.87+4.28+2.45+5.82), so ~23x trailing at ~$399 is accurate. Insider tape verifies: 21 open-market sales and 0 purchases over the last four reported quarters (record says 20 - footnote-level).",
+    "Thesis weakness, not a kill: base case $440 is only ~10% above the live $398.77 vs ~20% downside to $320; stock is within ~5% of its $421.60 52-week high after the post-print move, so the quality is largely priced. No litigation, covenant, dilution (diluted shares falling ~62.4M to 60.9M y/y) or regulatory disqualifier found."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "RL 10-Q for quarter ended 2026-09-26 (filed 2026-11-05, via FMP statements): revenue $2,193.3M, diluted EPS $4.87, diluted shares 60.9M; cash+STI $1,821.8M, LT debt $1,240.0M, lease liabilities $1,742.1M.",
+    "RL 10-Qs filed 2026-08-06 (Q1 FY27 diluted EPS $4.28), 2026-05-21 10-K period Q4 FY26 (diluted EPS $2.45), 2026-02-05 (Q3 FY26 diluted EPS $5.82) - TTM GAAP diluted EPS $17.42.",
+    "FMP insider-trade statistics (Form 4 aggregates) 2025-Q4 through 2026-Q3: 1+16+2+2 = 21 open-market sales, 0 purchases.",
+    "FMP live quote 2026-11-10: $398.77, market cap $23.74B, 52-week range $317.23-$421.60."
+  ]
+}

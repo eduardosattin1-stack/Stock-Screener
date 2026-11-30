@@ -1,0 +1,19 @@
+{
+ "symbol": "SERV",
+ "physical_anchor": "Sidewalk delivery robots (autonomous last-mile units) it builds and deploys",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Warehouse/last-mile robotics: deploys autonomous delivery robots, pre-FCF developer",
+ "true_competitors": [
+  "STKS",
+  "RR",
+  "TSLA",
+  "SYM",
+  "AMZN",
+  "KSCP"
+ ],
+ "chain_fit_confidence": "medium"
+}

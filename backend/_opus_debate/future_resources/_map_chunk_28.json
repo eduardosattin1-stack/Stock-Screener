@@ -1,0 +1,593 @@
+[
+ {
+  "symbol": "OEC",
+  "name": "Orion S.A.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 177624244,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 39045420,
+   "ttm_ocf": 160914303,
+   "ttm_capex": -121868883,
+   "ttm_ebitda": 189100000,
+   "ttm_revenue": 1844900000,
+   "rev_yoy": 0.0086,
+   "cash_sti": 71300000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2579009.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "OFIX",
+  "name": "Orthofix Medical Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 265346298,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -43667090,
+   "ttm_ocf": 5010293,
+   "ttm_capex": -48677383,
+   "ttm_ebitda": 95343000,
+   "ttm_revenue": 835414000,
+   "rev_yoy": 0.0212,
+   "cash_sti": 86322000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 3638924.0,
+   "runway_months": 23.7,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 3308271.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "OKLO",
+  "name": "Oklo Inc.",
+  "sector": "Utilities",
+  "industry": "Independent Power Producers",
+  "mcap": 3749560186,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -452194000,
+   "ttm_ocf": -144370000,
+   "ttm_capex": -307824000,
+   "ttm_ebitda": -165065000,
+   "ttm_revenue": 3071000,
+   "rev_yoy": null,
+   "cash_sti": 2501829000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 37682833.0,
+   "runway_months": 66.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 172944902.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "OPTX",
+  "name": "Syntec Optics Holdings, Inc.",
+  "sector": "Technology",
+  "industry": "Hardware, Equipment & Parts",
+  "mcap": 247922649,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation",
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -1923575,
+   "ttm_ocf": 1478457,
+   "ttm_capex": -3402032,
+   "ttm_ebitda": 1814472,
+   "ttm_revenue": 30835046,
+   "rev_yoy": 0.1052,
+   "cash_sti": 14357869,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 160298.0,
+   "runway_months": 89.6,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4475688.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ORA",
+  "name": "Ormat Technologies, Inc.",
+  "sector": "Utilities",
+  "industry": "Renewable Utilities",
+  "mcap": 5166251244,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -235592000,
+   "ttm_ocf": 333957000,
+   "ttm_capex": -569549000,
+   "ttm_ebitda": 521757000,
+   "ttm_revenue": 1213832000,
+   "rev_yoy": 0.2855,
+   "cash_sti": 347968000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 19632667.0,
+   "runway_months": 17.7,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 58557576,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.771951538080439
+  }
+ },
+ {
+  "symbol": "ORCL",
+  "name": "Oracle Corporation",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 331129767400,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -28720000000,
+   "ttm_ocf": 46940000000,
+   "ttm_capex": -75660000000,
+   "ttm_ebitda": 37719000000,
+   "ttm_revenue": 71776000000,
+   "rev_yoy": 0.2162,
+   "cash_sti": 37077000000,
+   "balance_date": "2026-08-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2393333333.0,
+   "runway_months": 15.5,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2183173729.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.89132940773281
+  }
+ },
+ {
+  "symbol": "ORN",
+  "name": "Orion Group Holdings, Inc.",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "mcap": 272823568,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -38377000,
+   "ttm_ocf": 3084000,
+   "ttm_capex": -41461000,
+   "ttm_ebitda": 39956000,
+   "ttm_revenue": 927554000,
+   "rev_yoy": 0.1096,
+   "cash_sti": 5671000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 3198083.0,
+   "runway_months": 1.8,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 3003195.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "OUST",
+  "name": "Ouster, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 1824199253,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -97446000,
+   "ttm_ocf": -64814000,
+   "ttm_capex": -32632000,
+   "ttm_ebitda": -30707000,
+   "ttm_revenue": 224707000,
+   "rev_yoy": 0.6366,
+   "cash_sti": 419796000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 8120500.0,
+   "runway_months": 51.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 62215829.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "PACB",
+  "name": "Pacific Biosciences of California, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 515190776,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -188086000,
+   "ttm_ocf": -181639000,
+   "ttm_capex": -6447000,
+   "ttm_ebitda": -113118000,
+   "ttm_revenue": 161394000,
+   "rev_yoy": 0.0441,
+   "cash_sti": 199418000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 15673833.0,
+   "runway_months": 12.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 15772680.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "PAR",
+  "name": "PAR Technology Corporation",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 920495850,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -6210000,
+   "ttm_ocf": -369000,
+   "ttm_capex": -5841000,
+   "ttm_ebitda": -1758000,
+   "ttm_revenue": 514592000,
+   "rev_yoy": 0.1683,
+   "cash_sti": 95059000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 517500.0,
+   "runway_months": 183.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 26648202.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "PAYP",
+  "name": "PayPay Corporation",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 8680974991,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 238269056000,
+   "ttm_ocf": 257444969000,
+   "ttm_capex": -19175913000,
+   "ttm_ebitda": 140083904000,
+   "ttm_revenue": 420874232000,
+   "rev_yoy": 0.2847,
+   "cash_sti": 569388000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4971391.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "PD",
+  "name": "PagerDuty, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 1198624476,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 126625000,
+   "ttm_ocf": 131442000,
+   "ttm_capex": -4817000,
+   "ttm_ebitda": 56876000,
+   "ttm_revenue": 494733000,
+   "rev_yoy": 0.023,
+   "cash_sti": 470043000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 14653428.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.637872272086508
+  }
+ },
+ {
+  "symbol": "PENG",
+  "name": "Penguin Solutions, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 2263269398,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -166868720,
+   "ttm_ocf": -155324617,
+   "ttm_capex": -11544103,
+   "ttm_ebitda": 203517000,
+   "ttm_revenue": 1731468000,
+   "rev_yoy": 0.265,
+   "cash_sti": 647208000,
+   "balance_date": "2026-08-28",
+   "balance_sheet_stale": false,
+   "monthly_burn": 13905727.0,
+   "runway_months": 46.5,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 85052168.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "PGY",
+  "name": "Pagaya Technologies Ltd.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 1178908378,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 233741000,
+   "ttm_ocf": 246734000,
+   "ttm_capex": -12993000,
+   "ttm_ebitda": 193996000,
+   "ttm_revenue": 1347821000,
+   "rev_yoy": 0.1084,
+   "cash_sti": 305560000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 15524518.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.7362844634873325
+  }
+ },
+ {
+  "symbol": "PICS",
+  "name": "PicS N.V.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 634978951,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 8600913139,
+   "ttm_ocf": 8925955529,
+   "ttm_capex": -325042389,
+   "ttm_ebitda": 4412479527,
+   "ttm_revenue": 15549079000,
+   "rev_yoy": 0.7906,
+   "cash_sti": 15548521000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 3722339.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "PLSE",
+  "name": "Pulse Biosciences, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 3526669755,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -63702000,
+   "ttm_ocf": -63332000,
+   "ttm_capex": -370000,
+   "ttm_ebitda": -83262000,
+   "ttm_revenue": 1494000,
+   "rev_yoy": 16.3721,
+   "cash_sti": 189194000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5308500.0,
+   "runway_months": 35.6,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 9963578.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "POET",
+  "name": "POET Technologies Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 472605695,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -60699284,
+   "ttm_ocf": -44914418,
+   "ttm_capex": -15743616,
+   "ttm_ebitda": -89890012,
+   "ttm_revenue": 2440603,
+   "rev_yoy": 2.2,
+   "cash_sti": 774372772,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5054836.0,
+   "runway_months": 153.2,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 38914317.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "PONY",
+  "name": "Pony AI Inc. American Depositary Shares",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 1449163276,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -393151999,
+   "ttm_ocf": -207141407,
+   "ttm_capex": -186010592,
+   "ttm_ebitda": -103360315,
+   "ttm_revenue": 144414929,
+   "rev_yoy": 0.6787,
+   "cash_sti": 1080883384,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 32762667.0,
+   "runway_months": 33.0,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 11043952.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "PRCT",
+  "name": "PROCEPT BioRobotics Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 1450485585,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -126115000,
+   "ttm_ocf": -114817000,
+   "ttm_capex": -11298000,
+   "ttm_ebitda": -103251000,
+   "ttm_revenue": 352304000,
+   "rev_yoy": 0.1747,
+   "cash_sti": 218369000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 10509583.0,
+   "runway_months": 20.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 25434672.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "PRGS",
+  "name": "Progress Software Corporation",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 1709767786,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 319146000,
+   "ttm_ocf": 328272000,
+   "ttm_capex": -9126000,
+   "ttm_ebitda": 307864000,
+   "ttm_revenue": 999935000,
+   "rev_yoy": 0.0636,
+   "cash_sti": 113653000,
+   "balance_date": "2026-08-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 10990456.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.327623885856817
+  }
+ }
+]

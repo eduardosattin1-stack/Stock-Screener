@@ -1,0 +1,20 @@
+{
+ "symbol": "DNLM.L",
+ "verdict": "CONFIRMED",
+ "kill_fact": "No thesis kill. The record's levels (bear 577p / base 902p / bull 1,121p) already carry the prior full-lease-liability correction (GBP 268.5m deducted against post-IFRS16 operating profit), and that input re-verifies against the FY2026 balance sheet. The remaining weakness is not a number error but thin edge: at 799p (2026-10-12) the discount to base is only ~11%, below the 20% REFLATION entry floor, with FY27 PBT guided flat, gross margin aided by a reversible FX tailwind, decelerating share gains (7.9% for three disclosures) and a softer start to FY27. That is a sizing/entry question for the Director, not a broken thesis.",
+ "corrections": [
+  "Net debt ex-leases is GBP 93.0m (borrowings 115.4m - cash 22.4m), not 95m: ~1p/share, footnote-level, not applied to the levels.",
+  "Price has moved to 799p (2026-10-12, FMP) from the 793p in risk_reward; discount to base 902p is ~11.4%, still below the 20% entry floor (~752p clears it).",
+  "Lease deduction (GBP 268.5m = 57.1m current + 211.4m non-current) re-verified; no further adjustment needed to bear/base/bull."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP balance-sheet-statement DNLM.L FY2026 (period ended 2026-06-30): cash GBP 22.4m, long-term debt GBP 115.4m, lease obligations GBP 268.5m (57.1m current + 211.4m non-current), total equity GBP 148.5m",
+  "FMP quote DNLM.L 2026-10-12: 799p, 52-week range 707p-1,174p, 50d avg 829.5p, 200d avg 852.5p, market cap GBP 1.61bn",
+  "FMP income-statement DNLM.L FY2026 vs FY2025 (as verified in prior skeptic pass 2026-10-05): revenue GBP 1,825.5m vs 1,771.0m, net income GBP 155.5m vs 156.3m, diluted EPS ~77p both years, diluted shares 202.4m"
+ ],
+ "carried_from_book": "regime"
+}

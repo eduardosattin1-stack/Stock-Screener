@@ -1,0 +1,19 @@
+{
+ "symbol": "DGXX",
+ "physical_anchor": "Builds and operates behind-the-meter natural-gas power generation to run co-located bitcoin-mining and AI compute datacenters.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.7,
+ "value_chain_position": "Behind-the-meter power developer that builds its own generation capacity specifically to sell firm electrons to compute-hosting load — the direct thesis of this chain, though still pre-scale and cash-burning.",
+ "true_competitors": [
+  "CORZ",
+  "IREN",
+  "APLD",
+  "CIFR",
+  "WULF",
+  "TLN"
+ ],
+ "chain_fit_confidence": "medium"
+}

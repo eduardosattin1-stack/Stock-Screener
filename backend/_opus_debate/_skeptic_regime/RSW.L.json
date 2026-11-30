@@ -1,0 +1,16 @@
+{
+  "symbol": "RSW.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No load-bearing number moved. The FY26 (30 Jun 2026) balance sheet confirms cash plus short-term deposits of GBP 291.0m against total debt including leases of GBP 13.5m, so net cash is about GBP 277m, or about GBP 226m after the roughly GBP 51m special dividend. That matches the record's ~GBP 0.23bn. The weighted share count of 72.76m matches the record's 72.8m. Statutory FY26 operating profit was GBP 133.9m, against GBP 153m adjusted, and EPS was 164p. Main residual risk (thesis, not numbers): the 5,300p base implies an EV of about GBP 3.63bn, or about 23.7x peak-cycle adjusted EBIT and about 27x statutory EBIT. That base sits on FY26 plus a record Q1 FY27 (+47% revenue) that management itself calls cyclical. If the semiconductor encoder cycle turns, the base is a peak-anchored figure, not an earnings power you can rely on. That is a sizing and entry-price issue that the record's own adverse case (3,130p) already prices in. It does not invalidate the record.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement RSW.L FY ending 2026-06-30: cash GBP 148.1m + short-term investments GBP 142.9m = GBP 291.0m; total debt GBP 13.5m (incl. GBP 7.2m leases); equity GBP 984.7m",
+    "FMP income-statement RSW.L FY2026 (to 2026-06-30): revenue GBP 815.8m (FY25 GBP 713.0m), statutory operating income GBP 133.9m, net income GBP 119.0m, EPS 164p, weighted shares 72,757,446",
+    "Renishaw FY2026 results call, 23 Sep 2026 (via the repo dossier dossiers/RSW.L.md). CFO on record that results were 'boosted by positive cyclical trends that will reverse at some point'; the order book is not disclosed",
+    "Renishaw Q1 FY2027 trading statement, 22 Oct 2026 (via the dossier): revenue GBP 251.8m, +47% (Position Measurement +85% at constant currency). FMP quote 2026-11-10: 4,880p, 52-week range 3,280-6,030p, 50-day average 5,360p"
+  ]
+}

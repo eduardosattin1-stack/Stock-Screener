@@ -1,0 +1,58 @@
+{
+  "symbol": "SXI",
+  "sector": "Industrials",
+  "signal_type": "future_resources",
+  "company": "Standex International Corporation",
+  "metrics_str": "=== FUNDAMENTALS (screener scan, latest fiscal year unless noted) ===\nSector: Industrials\nValuation: Price 275.78 | Fair Value 229.43 | Margin of Safety -17% | P/FCF 51.4x\nRevenue growth: +12.8% YoY | 3-yr CAGR +6.4%\nMargins: Gross 41.7% (expanding) | Net 11.7% | FCF 7.3%\nEPS / guidance delivery: 8.68 latest | +87.1% YoY | 3-yr CAGR -9.1% | beat 6/7 qtrs (86%)\nFCF growth: +56.9% YoY | 3-yr CAGR -0.9%\nReturns / leverage: ROE 13.7% | ROIC 10.4% | Net debt 375M\nForward / signals: Consensus fwd EPS growth +19.1% | Margin 1.67sigma vs hist. peak | Insider buy ratio 0.00\nValuation models (stock page): DCF fair value 40.5 | Buffett fair value 229.4\nPer-method margin-of-safety (where models agree = higher-confidence): DCF -100% | EPV -100% | Graham -100% | OwnerErn -100% | IV15 -100%\nQuality / scores: Bull score 2 | Catalyst score 0.75 | Piotroski 6/9 | Altman-Z (solvency) 4.7 | Days to next earnings 52\nAnalyst consensus target: 350.00 (+27% upside)\nPositioning / smart money: Smart-money score 56/100 | Institutional flow 55/100\nTechnical posture (timing context, not thesis): price +2% vs 200d SMA | 47% up the 52-wk range\nMulti-year trajectory (fiscal yr - revenue / net income / EPS):\n  2022: rev 735M, NI 61M, EPS 5.06\n  2023: rev 741M, NI 139M, EPS 11.57\n  2024: rev 721M, NI 73M, EPS 6.14\n  2025: rev 790M, NI 56M, EPS 4.64\n  2026: rev 892M, NI 105M, EPS 8.68\n  CAGRs: bvps_5y +11.0%, eps_5y +14.4%\n\n=== TTM / LATEST QUARTER (FMP, as of 2026-06-30 — USE THESE OVER THE FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\nTTM FCF 50M | TTM diluted EPS 8.68 | latest-Q EPS YoY +38%\n\n=== LIVE CORRECTIONS (override the scan's net-debt and insider fields above) ===\nNet debt/cash (recomputed from the balance sheet, 2026-06-30): NET DEBT 375M (borrowings 518M + capitalized leases 36M, minus cash 179M; ex-lease net debt ≈ 339M — filings often quote the ex-lease figure; STATE which definition your SoP uses) — this is a LIABILITY; in any Sum-of-Parts SUBTRACT it from enterprise value, NEVER add it back as 'net cash'; use this, not the scan's net_debt above\nInsider (open-market only): 0 buys (0sh) vs 5 sells (16,741sh) — this is the REAL conviction signal, NOT the grant-inflated buy_ratio above\n\n=== ANALYST PRICE TARGETS (FMP, as-of dated — an anchor to BEAT or FADE, not to defer to) ===\nStreet targets: consensus 350.00 | median 350.00 | high 350.00 | low 350.00\nBreadth: last month: 0 PTs | last quarter: 1 PTs avg 350.00 | last year: 6 PTs avg 298.17\n[THIN CONSENSUS: only 1 price target(s) printed last quarter — this is NOT a street-wide view; weigh individual PTs below accordingly]\nNewest individual targets (dated — judge freshness yourself):\n  2026-08-04 Michael Shilsky: 350.00 (stock was 322.41)\n  2026-04-20 D.A. Davidson: 323.00 (stock was 278.40)\n  2026-02-03 Roth Capital: 286.00 (stock was 246.74)\n  2026-02-02 D.A. Davidson: 298.00 (stock was 241.15)\n  2025-11-04 D.A. Davidson: 272.00 (stock was 230.61)\nNewest PT is 34 day(s) old\n\n=== SEGMENT REVENUE (FMP, 2025-06-30 - build a TRUE segment Sum-of-Parts: value each segment by its peer multiple, then sum) ===\nElectronics Products Group: 400M (51%) | Engraving Group: 128M (16%) | Engineering Technologies Group: 103M (13%) | Specialty Solutions Group: 87M (11%) | Scientific Group: 72M (9%)",
+  "dossier": "",
+  "chains": [
+    "power_for_ai",
+    "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "physical_anchor": "Manufactures electromagnetic components - custom magnetics, reed switches and specialty relays - sold into grid, industrial-automation and aerospace equipment via its Electronics segment",
+  "commodity_revenue_share": 0.0,
+  "chain_regime": {
+    "power_for_ai": "NEUTRAL",
+    "robotics_automation": "NEUTRAL"
+  },
+  "resource_metrics": {
+    "chain": "power_for_ai",
+    "torque_metrics": true,
+    "commodity_beta_2y": -0.02,
+    "beta_benchmark": "NGUSD",
+    "beta_is_proxy": false,
+    "ndebt_ebitda": 1.61,
+    "commodity_revenue_share": 0.0,
+    "as_of": "2026-09-08",
+    "ebitda_margin_ttm": 0.2605,
+    "ebitda_margin_band": {
+      "band": "mid(25-45%)",
+      "pct": null,
+      "basis": "fixed_bands",
+      "n_cohort": 2
+    },
+    "fcf_torque_10pct": 0.0,
+    "torque_note": "SYMMETRIC: fcf_torque_10pct is the +/-10% commodity move's % EBITDA swing (read the downside too). beta_is_proxy=False (proxy ETF regression where the spot is off-FMP)."
+  },
+  "gates": {
+    "ttm_fcf": 50199000,
+    "ttm_ocf": 89482000,
+    "ttm_capex": -39283000,
+    "ttm_ebitda": 232305000,
+    "ttm_revenue": 891597000,
+    "rev_yoy": 0.1285,
+    "cash_sti": 178734000,
+    "balance_date": "2026-06-30",
+    "balance_sheet_stale": false,
+    "monthly_burn": 0.0,
+    "runway_months": null,
+    "growth_capex_fcf_negative": false,
+    "pass_cash": true,
+    "pass_profit": true,
+    "adv_usd": 46322215.0,
+    "royalty_hint": false,
+    "funded_solvency": "strong",
+    "net_funded_debt_ebitda": 1.6143862594434042
+  }
+}

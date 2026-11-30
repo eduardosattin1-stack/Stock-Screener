@@ -1,0 +1,21 @@
+{
+ "symbol": "PNOR.OL",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "Minor: live price is NOK 11.92 (FMP quote 2026-11-30), not 11.94; immaterial.",
+  "Unverified, flagged for the Director: the 30 Sep 2026 balance sheet carries USD 40.1M of other non-current liabilities (most likely decommissioning/abandonment provisions) that neither the bear SOP (USD 116M reserves + USD 65M net current assets - USD 30M overhead - USD 45M legal) nor the stated parts deduct explicitly. If the USD 9/bbl reserve value is NOT already net of abandonment, the adverse case falls toward roughly NOK 4.5. Not carried into corrections_typed because the nature of the line could not be read from the primary report in this run.",
+  "No Q3 2026 transcript and no press release since the 20 Nov 2026 interim report in FMP; the Hemla trial start (scheduled 23 Nov 2026) and the Aje sale status could not be independently confirmed (web-search budget exhausted). The legal binary remains the dominant risk and is dated (first ruling ~March 2027), ahead of the next cargo (~May 2027)."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP balance sheet, Q3 2026 (period end 2026-09-30): cash USD 72.9M, total debt 0, current assets USD 89.3M vs current liabilities USD 24.1M (net current assets ~USD 65.2M, verifies the record), other non-current liabilities USD 40.1M, minority interest USD 20.3M, equity attributable USD 146.8M.",
+  "FMP cash-flow statement, Q3 2026: operating cash flow -USD 11.0M, capex -USD 1.1M, free cash flow -USD 12.1M (verifies record), other financing outflows -USD 10.4M (consistent with minority dividends out of the operating vehicle).",
+  "FMP quote 2026-11-30: NOK 11.92, market cap NOK 1,697M (~142.4M shares), 52-week range NOK 9.65-18.58; base fair value NOK 14.4 implies ~NOK 2.05bn (~USD 208M at 9.84), consistent with reserves at a normal deck plus net current assets less a legal charge.",
+  "FMP press-release search for PNOR.OL, 2026-11-30: no releases returned (no Aje sale, no new distribution, no trial outcome announced)."
+ ],
+ "carried_from_book": "regime"
+}

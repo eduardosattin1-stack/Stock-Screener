@@ -1,0 +1,16 @@
+{
+  "symbol": "BRBR",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": "Bear-side load-bearing figures verify against the 10-Q filed 2026-08-04: net debt $1,084.9M (debt $1,135.3M less cash $50.4M), Q3 FY26 weighted shares 116.4M (market cap $1.119B at $9.62 implies ~116.3M), gross margin Q1/Q2/Q3 FY26 29.9%/27.0%/28.6%, GAAP EBITDA $83.4M/$70.9M/$70.6M, 9M FY26 FCF -7.3-13.0+77.2 = $56.9M, Q4 FY25 working-capital release $98.3M, buybacks $207M (Q4 FY25) and $96.9M (Q1 FY26) funded partly by $175M of net borrowing. Minor fixes: (1) leverage on TTM GAAP EBITDA ($107.0+83.4+70.9+70.6 = $331.9M) is ~3.3x, not ~3.5x; but that TTM still contains the peak Q4 FY25 quarter ($107M) - ex that quarter the 3-quarter run-rate annualizes to ~$300M and Q4 FY26 consensus EPS $0.23 vs $0.48 implies a further step down, so any base fair value anchored on TTM earnings/FCF is stale-high (the 4.6x P/FCF screen is flattered by the Q4 FY25 working-capital release). (2) The securities action is a real pending suit (Shareholders Foundation update 2026-10-29) plus Rosen fiduciary-duty investigations (Oct 2026) - an overhang, not a quantified liability. No disqualifier found that breaks the thesis: no preferred stack, no dilution, catalyst (FY26 results + first FY27 outlook) is a confirmed hard date 2026-11-18 but its outcome is binary - the double-digit price increase with elasticity >1 makes the FY27 EBITDA guide the whole trade, and with ~3.3x leverage a ~20% EBITDA miss roughly halves equity value. Thesis survives as a leveraged option on the guide, not as verified cheapness.",
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "BellRing 10-Q for quarter ended 2026-06-30 (filed 2026-08-04, via FMP statements): total debt $1,135.3M, cash $50.4M, net debt $1,084.9M; Q3 revenue $570.4M, gross profit $163.3M, EBITDA $70.6M, FCF $77.2M; weighted shares 116.4M",
+    "BellRing 10-Q filings 2026-02-03 and 2026-05-05 and 10-K data filed 2025-11-18 (FMP statements): Q1/Q2 FY26 FCF -$7.3M/-$13.0M; Q4 FY25 EBITDA $107.0M with $98.3M working-capital inflow; buybacks $207.0M (Q4 FY25) and $96.9M (Q1 FY26) alongside $75M/$100M net debt issuance",
+    "BellRing press release 2026-10-27 (GlobeNewswire): Q4 / FY2026 results and FY2027 outlook to be released 2026-11-18, 7:00 a.m. ET",
+    "Shareholders Foundation release 2026-10-29 (PRNewswire) on the pending BRBR investor lawsuit; Rosen Law Firm fiduciary-duty investigation notices 2026-10-02 to 2026-10-07"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "symbol": "FLS",
+ "physical_anchor": "Manufactures pumps, valves and mechanical seals for flow control in power generation (including nuclear-plant cooling/feedwater), oil & gas, chemical and water plants.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.03,
+ "value_chain_position": "Flow-control equipment supplier into power-generation plants (a real but partial slice of a broadly diversified industrial-pump book spanning oil & gas and chemicals too).",
+ "true_competitors": [
+  "KSB.DE",
+  "SUN.SW",
+  "WEIR.L",
+  "ITT",
+  "XYL",
+  "6361.T"
+ ],
+ "chain_fit_confidence": "medium"
+}

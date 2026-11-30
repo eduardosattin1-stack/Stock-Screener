@@ -1,0 +1,21 @@
+{
+ "symbol": "2020.HK",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "Bear-case net cash of nil is harsher than the balance sheet supports: at 2026-06-30 cash plus short-term investments were RMB44.06B against total debt RMB32.99B (incl. RMB4.25B leases) = RMB11.07B, and RMB41.59B of long-term investments include the long-term deposits the company counts toward its RMB39.1B net-cash figure, plus H2 free cash flow is not credited. Netting only the ~RMB11.3B Puma payment leaves the adverse case conservative, not wrong; no level moved.",
+  "Stake marks re-checked at 2026-11-16 prices: Puma market value EUR3.82B x 29.06% = EUR1.11B (vs EUR1.51B paid, ~26% below cost) - matches the record. Amer Sports market value US$17.33B; the bear's HK$9.40/share after a 45% holdco discount implies a ~35% stake, consistent with the post-dilution holding.",
+  "The Q3 2026 retail-sales declines (ANTA brand mid-single-digit down, FILA low-single-digit down) are sourced from press readings of the 2026-10-21 operating update, not the IR release itself; FMP carries no transcript or news for this listing, so these could not be checked against the primary text. They do not drive the valuation levels."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP balance sheet 2020.HK, period ending 2026-06-30 (CNY): cash+ST investments 44.06B, total debt 32.99B, long-term investments 41.59B, net debt per FMP 15.76B ex ST investments",
+  "FMP income statement 2020.HK FY2025 (CNY): revenue 80.22B, operating income 19.09B, net income 13.59B vs FY2024 15.60B (Amer one-off gains reversing) - corroborates the record's warning not to capitalise trailing EPS",
+  "FMP quotes 2026-11-16: 2020.HK HK$80.65 (mkt cap HK$223.4B); PUM.DE EUR25.94 (mkt cap EUR3.82B); AS US$29.79 (mkt cap US$17.33B)",
+  "ANTA 2026 interim results, 2026-08-26 (company IR, as cited in dossier): H1 revenue RMB43.5B +12.9%, operating margin 27.0%, underlying profit ex RMB1.55B Amer dilution gain RMB7.94B"
+ ],
+ "carried_from_book": "regime"
+}

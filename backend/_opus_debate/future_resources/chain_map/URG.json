@@ -1,0 +1,19 @@
+{
+ "symbol": "URG",
+ "physical_anchor": "Operates the Lost Creek in-situ-recovery uranium mine in Wyoming, producing U3O8.",
+ "chains": [
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 1.0,
+ "value_chain_position": "Mining & ISR production layer — small US ISR uranium producer selling into utility term contracts.",
+ "true_competitors": [
+  "UEC",
+  "UUUU",
+  "DNN",
+  "CCJ",
+  "NXE",
+  "EU"
+ ],
+ "chain_fit_confidence": "high"
+}

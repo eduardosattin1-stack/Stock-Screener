@@ -1,0 +1,297 @@
+{
+ "RYAM": {
+  "physical_anchor": "Cellulose specialties and high-purity pulp; no rare-earth/strategic metal output",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Chemical cellulose producer, not a separation/refining layer",
+  "true_competitors": [
+   "CE",
+   "ECVT",
+   "MERC",
+   "SUZ",
+   "CLW",
+   "MATV"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "S": {
+  "physical_anchor": "None; endpoint security software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Cybersecurity software",
+  "true_competitors": [
+   "CRWD",
+   "PANW",
+   "FTNT",
+   "ZS",
+   "CHKP"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SABR": {
+  "physical_anchor": "None; travel distribution software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Travel GDS software",
+  "true_competitors": [
+   "AMDX",
+   "TRIP",
+   "BKNG",
+   "EXPE"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SAIL": {
+  "physical_anchor": "None; identity-security software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Identity software",
+  "true_competitors": [
+   "OKTA",
+   "CYBR",
+   "PING",
+   "MSFT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SCL": {
+  "physical_anchor": "Surfactants and polymers; commodity chemicals not strategic metals",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Specialty chemicals producer",
+  "true_competitors": [
+   "CE",
+   "HUN",
+   "ASH",
+   "INGR",
+   "IFF",
+   "KRA"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SDGR": {
+  "physical_anchor": "None; molecular simulation software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Drug-discovery software",
+  "true_competitors": [
+   "CERT",
+   "RXRX",
+   "ABSI",
+   "SNPS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SECZ": {
+  "physical_anchor": "None; tokenized securities platform",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Fintech platform",
+  "true_competitors": [
+   "COIN",
+   "HOOD",
+   "GLXY",
+   "BLK"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SENS": {
+  "physical_anchor": "Implantable glucose monitor; not robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Medical device",
+  "true_competitors": [
+   "DXCM",
+   "PODD",
+   "ABT",
+   "TNDM"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SERV": {
+  "physical_anchor": "Sidewalk delivery robots (autonomous last-mile units) it builds and deploys",
+  "chains": [
+   "robotics_automation"
+  ],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Warehouse/last-mile robotics: deploys autonomous delivery robots, pre-FCF developer",
+  "true_competitors": [
+   "STKS",
+   "RR",
+   "TSLA",
+   "SYM",
+   "AMZN",
+   "KSCP"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "SGHT": {
+  "physical_anchor": "Glaucoma and dry-eye devices; not robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Medical device",
+  "true_competitors": [
+   "GMED",
+   "GKOS",
+   "STAA",
+   "ATRC"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SGML": {
+  "physical_anchor": "Lithium spodumene concentrate; lithium not a taxonomy chain",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Lithium miner",
+  "true_competitors": [
+   "ALB",
+   "PLS.AX",
+   "LAC",
+   "PMET",
+   "SQM",
+   "ALTM"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SIBN": {
+  "physical_anchor": "Sacroiliac joint fusion implants; not robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Orthopedic implants",
+  "true_competitors": [
+   "GMED",
+   "ATEC",
+   "GMED",
+   "ZBH"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SIMO": {
+  "physical_anchor": "NAND flash controllers; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Memory controller semis",
+  "true_competitors": [
+   "MRVL",
+   "PHISON",
+   "MCHP",
+   "MU"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SKE": {
+  "physical_anchor": "Gold/silver mine (Eskay Creek) development; no copper or strategic metal",
+  "chains": [],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Precious-metals developer",
+  "true_competitors": [
+   "AGI",
+   "OR",
+   "EQX",
+   "NGD",
+   "SSRM"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SLAB": {
+  "physical_anchor": "Wireless IoT microcontrollers; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "IoT semis",
+  "true_competitors": [
+   "NXPI",
+   "STM",
+   "TXN",
+   "NVTS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SMCI": {
+  "physical_anchor": "AI servers; generic hardware, no quantum anchor",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Server OEM",
+  "true_competitors": [
+   "DELL",
+   "HPE",
+   "NVDA",
+   "LNVGY"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SMR": {
+  "physical_anchor": "NuScale small modular reactor modules (VOYGR) for datacenter and utility firm power",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "SMR developer: licensed reactor design, pre-revenue, awaiting NRC/COL and first-project FID",
+  "true_competitors": [
+   "OKLO",
+   "NNE",
+   "BWXT",
+   "CEG",
+   "GEV",
+   "TLN"
+  ],
+  "chain_fit_confidence": "high"
+ },
+ "SMRT": {
+  "physical_anchor": "Smart-home locks and sensors; not factory/robotics",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Proptech IoT",
+  "true_competitors": [
+   "RPD",
+   "ALLE",
+   "ADT",
+   "RELY"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SNOW": {
+  "physical_anchor": "None; cloud data software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Data cloud software",
+  "true_competitors": [
+   "MDB",
+   "DDOG",
+   "ORCL",
+   "DBX"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SNPS": {
+  "physical_anchor": "None; EDA software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "EDA software",
+  "true_competitors": [
+   "CDNS",
+   "ANSS",
+   "KEYS"
+  ],
+  "chain_fit_confidence": "low"
+ }
+}

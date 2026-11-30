@@ -1,0 +1,21 @@
+{
+ "symbol": "TMQ",
+ "physical_anchor": "Holds 50% of Ambler Metals, developing the Arctic copper-zinc-lead-gold-silver VMS project in Alaska",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 1.0,
+ "value_chain_position": "Pre-revenue permit/feasibility-stage copper developer (access-road and permitting datelines)",
+ "true_competitors": [
+  "HBM",
+  "ERO",
+  "FCX",
+  "SCCO",
+  "NGEX.TO",
+  "FM.TO",
+  "CS.TO",
+  "TGB"
+ ],
+ "chain_fit_confidence": "medium"
+}

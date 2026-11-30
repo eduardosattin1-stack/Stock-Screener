@@ -1,0 +1,27 @@
+{
+ "symbol": "ZEAL.CO",
+ "verdict": "REFUTED",
+ "kill_fact": "No primary-source evidence of durable pricing power or rising returns exists to clear the deterministic terminal-erosion flag: Zealand has no recurring business (Q3 2026 revenue DKK 4m, Q1 2026 DKK 34m; the DKK 4.49bn Q2 2026 line is a one-off Roche milestone), operating cash flow is negative (Q3 2026 OCF -DKK 173m, TTM FCF about -DKK 1.5bn), so returns stay below the cost of capital until launches years away. The base fair value of DKK 300 rests on petrelintide taking share, but the lead drug missed management's own 15-20% weight-loss bar (about 10.7% at 42 weeks; up to 9.2% at 28 weeks in diabetics) while Lilly's amylin program runs about a year ahead. At DKK 239.80 the levels give about +25% to base against about -44% to the adverse case, so the cheapness is a cash floor that the company is spending down, not a value edge.",
+ "corrections": [
+  "Net cash plus receivables is closer to DKK 15.0bn than DKK 15.3bn after the buyback finished: at 2026-09-30, cash and securities were DKK 13.509bn plus DKK 4.193bn receivables less DKK 2.202bn total liabilities, which gives DKK 15.50bn. About DKK 0.5bn of the roughly DKK 1.3bn buyback was still to be paid after Q3 (DKK 757m was repurchased in Q3) and finished on 2026-10-05. That leaves about DKK 15.0bn over about 66.3m shares outstanding (market cap DKK 15.906bn / DKK 239.80). The adverse case moves from about DKK 135 to about DKK 130 a share: (15.0 - 10.6) / 66.3 = DKK 66, plus DKK 38 for petrelintide and DKK 24 for survodutide = DKK 128, rounded to DKK 130.",
+  "The moat-screen inputs ('gross margin expanding', 'returns falling') are artifacts of revenue made of milestones (DKK 4m of Q3 revenue with zero cost of revenue). The flag is not a measure of an operating franchise, but no primary source shows durable pricing power to rebut it either."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [
+  {
+   "field": "bear_px",
+   "from": 135.0,
+   "to": 130.0,
+   "basis": "FMP Q3 2026 balance sheet (2026-09-30): DKK 13.509bn cash and securities + DKK 4.193bn receivables - DKK 2.202bn liabilities = DKK 15.50bn; less about DKK 0.5bn of buyback paid after the quarter (Q3 cash flow shows DKK 757m of a roughly DKK 1.3bn programme) = DKK 15.0bn; over 66.3m shares (market cap / price, 2026-11-16) and after DKK 10.6bn of burn = DKK 66 a share, + DKK 38 + DKK 24 = about DKK 130"
+  }
+ ],
+ "evidence": [
+  "FMP income statement, Q3 2026 (period ended 2026-09-30): revenue DKK 4m, operating income -DKK 54m; Q1 2026 revenue DKK 34m; Q2 2026 revenue DKK 4.491bn (one-off Roche milestone)",
+  "FMP balance sheet, 2026-09-30: cash and short-term investments DKK 13.509bn, other receivables DKK 4.192bn, total debt DKK 0.484bn, total liabilities DKK 2.202bn",
+  "FMP cash flow, Q3 2026: operating cash flow -DKK 173m, FCF -DKK 185m, common stock repurchased DKK 757m",
+  "FMP quote, 2026-11-16: DKK 239.80, market cap DKK 15.906bn (implies about 66.3m shares), 52-week range DKK 220.6-556; petrelintide ZUPREME-1/2 figures per the Q3 2026 call (2026-11-12) cited in the forensic dossier"
+ ],
+ "carried_from_book": "regime"
+}

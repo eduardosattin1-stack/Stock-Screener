@@ -1,0 +1,18 @@
+{
+ "symbol": "RCAT",
+ "physical_anchor": "Small tactical unmanned aerial systems (Teal 2 / Black Widow drones) and associated ground-control hardware built for U.S. defense and public-safety customers.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Physical-AI hardware developer — designs and manufactures autonomous small drones (a mobile-robotics form factor) for defense/DoD programs; pre-FCF, revenue-ramping via named contract awards and program-of-record milestones.",
+ "true_competitors": [
+  "AVAV",
+  "KTOS",
+  "ONDS",
+  "DPRO",
+  "UMAC"
+ ],
+ "chain_fit_confidence": "medium"
+}

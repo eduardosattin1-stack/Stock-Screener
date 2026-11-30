@@ -1,0 +1,18 @@
+{
+ "symbol": "ALMU",
+ "physical_anchor": "Fabricates III-V compound-semiconductor (InP/GaAs) chips and wafer-bonded photonic devices used in advanced imaging, optical-interconnect and quantum-sensing hardware",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Photonics/qubit-hardware-layer component maker supplying compound-semiconductor chips into quantum and advanced-imaging programs",
+ "true_competitors": [
+  "IQE.L",
+  "SWKS",
+  "COHR",
+  "IONQ",
+  "Vescent Photonics (private)"
+ ],
+ "chain_fit_confidence": "medium"
+}

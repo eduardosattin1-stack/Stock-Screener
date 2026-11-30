@@ -1,0 +1,19 @@
+{
+  "symbol": "POST",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is not disproven: the FY2026 10-K (filed 2026-11-19) shows return on invested capital of about 5.2% (FY23 4.9%, FY24 5.4%, FY25 5.2%, FY26 5.2%), flat and below any reasonable cost of capital for a 5.4x net-debt/EBITDA balance sheet, on an invested-capital base of $10.9B that is 59% goodwill and intangibles. Revenue is shrinking ($8.16B to $8.12B), cereal declines about 2.5% a year, and the pet relaunch missed its own target (share still lost in Q4, 2026-11-20 call). The expanding gross margin comes from cost-out and plant closures, not from pricing power; management itself calls FY27 pricing back-half weighted and untested. No primary source shows durable pricing power or rising returns, so the default moat-erosion verdict stands. The leverage then turns a modest de-rating into a large equity loss (each 1x EBITDA multiple is about $33 a share).",
+  "corrections": [
+    "Load-bearing balance-sheet figures verify against the FY2026 10-K (period 2026-09-30, filed 2026-11-19): net debt $7.621B including $315.9M of leases, total debt $7.951B, cash $329.7M, short-term debt $573.5M. No numeric correction needed.",
+    "ROIC on FMP's 10-K-based calculation is 5.2% rather than the record's 4.8%; footnote only, same conclusion (below cost of capital, not rising)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Post Holdings FY2026 Form 10-K balance sheet, 2026-09-30 (filed 2026-11-19): total debt $7,950.6M, cash $329.7M, net debt $7,620.9M, leases $315.9M, short-term debt $573.5M, goodwill + intangibles $7,572.4M of $12,907.2M total assets.",
+    "Post Holdings 10-K-derived key metrics FY2022-FY2026: ROIC 3.3% / 4.9% / 5.4% / 5.2% / 5.2%; net debt/EBITDA 5.36x at FY2026; invested capital $10.92B.",
+    "Post Holdings fiscal Q4 2026 earnings call, 2026-11-20: FY27 adjusted EBITDA guided at $1.45-1.50B, back-half weighted; pet stabilization 'a bit more challenging than we anticipated'; more than 50% of capital to debt reduction.",
+    "Post Holdings fiscal Q3 2026 earnings call, 2026-08-07: shift to a deleveraging posture after the 10-year refinancing rate rose 50 basis points."
+  ]
+}

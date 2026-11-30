@@ -1,0 +1,21 @@
+{
+ "symbol": "EOSE",
+ "physical_anchor": "Manufactures zinc-based long-duration battery storage systems for utilities, C&I and datacenter-adjacent firming",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.6,
+ "value_chain_position": "Grid equipment layer: long-duration energy storage hardware, pre-FCF and ramping manufacturing",
+ "true_competitors": [
+  "FLNC",
+  "STEM",
+  "ESS Tech",
+  "Fluence",
+  "Form Energy",
+  "Invinity",
+  "CATL",
+  "TSLA"
+ ],
+ "chain_fit_confidence": "medium"
+}

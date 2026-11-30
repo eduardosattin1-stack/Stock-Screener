@@ -1,0 +1,21 @@
+{
+  "symbol": "BKT.MC",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Moat-alert (earns_below_cost_of_capital, returns falling) is a screener artifact: the 2.1% ROIC / negative FCF come from industrial formulas applied to a deposit-funded bank. Primary source (Q3 2026 call, 2026-10-22) shows ROTE 20.4% for 9M 2026, up ~1pp y/y (19.4% Q3 2025), vs a ~10-11.5% cost of equity; management guides ROTE >20% 'for longer'. Returns are rising and well above cost of capital, so the terminal-erosion screen does not hold.",
+    "Not a kill but worth noting for the Director: capital headroom for extra distributions is thinner than the 13.2% CET1 suggests - Plenium/Access Capital alternative-investment deal (~25bp, closes Q4 2026) plus a ~40bp rise in the minimum requirement from phase 2 of the Spanish countercyclical buffer (announced 2026-10-22); management explicitly ruled out a special dividend at FY2026.",
+    "Hidden-disqualifier check: EU Court of Justice cyber-fraud refund ruling raised on the call; management expects no specific impact (case-by-case application). Other provisions fell to 8bp; no covenant/dilution/regulatory action found. Share count stable at ~898.7M (FMP FY2025 weighted avg; market cap EUR 12.67B at EUR 14.095).",
+    "Cheapness is not edge: at ~2.1x TBV / ~10.5x earnings the stock is fairly priced for a ~20% ROTE bank and the record's own upside (~16% to EUR 16.4) sits below the 20% entry bar - the record already says so; the 7.6% post-results drop was a fee-mix miss (Q3 AM+brokerage +11% vs AUM +15%, transactional fees flat), with fee guidance kept at low double digits."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Bankinter Q3 2026 earnings call, 2026-10-22 (FMP transcript): 9M net profit EUR 901M +11%, ROTE 20.4% (+1pp y/y), NII Q3 EUR 602M sixth consecutive quarterly rise, CET1 13.18%, cost-to-income 34.8%, NPL 1.84%, guidance ROTE >20% for longer",
+    "Same call, 2026-10-22: Plenium/Access Capital transaction ~25bp CET1 impact next quarter; ~40bp higher minimum requirement from Spanish countercyclical buffer phase 2; no special dividend by year-end; CJEU cyber-fraud ruling not expected to have specific impact",
+    "FMP balance sheet Q3 2026 (period 2026-09-30): total equity EUR 6.92B, intangibles EUR 0.46B -> tangible equity ~EUR 6.46B (~EUR 7.2/share before AT1; record's ~EUR 6.8 TBV/share consistent after AT1 deduction)",
+    "FMP income statement FY2025 (2025-12-31): net income EUR 1.09B (2022 0.56B, 2023 0.84B, 2024 0.95B), EPS 1.20, weighted shares 898.7M - earnings rising, no dilution"
+  ]
+}

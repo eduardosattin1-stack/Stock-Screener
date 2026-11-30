@@ -1,0 +1,19 @@
+{
+  "symbol": "AGX",
+  "verdict": "REFUTED",
+  "kill_fact": "The cheapness is not real edge. On the record's own numbers the base fair value ($310) is only about 2% above the live price ($302.61 on FMP, 2026-11-10), against about $123 (41%) of downside to the adverse case ($180), so there is no margin of safety to underwrite. The screen cheapness (price to free cash flow under 10x) comes from customer prepayments, not earnings power: the 10-Q for the quarter ended 2026-07-31 shows $627.0M of deferred revenue against $1,028.4M of cash and investments, so the surplus is about $401M after prepayments (roughly $29 a share). Backlog fell from $3.0B to $2.5B with no large power award since 2025-12, and the only catalyst is a soft 7-15 month award window (SOFT_EXTENDED) that depends on outside developers. FMP press releases from 2026-09-01 to 2026-11-10 show only the Q2 FY27 results (2026-09-02) and the dividend increase (2026-09-09), with no new award. A seat with near-zero upside to base value, earnings near a peak, and a soft catalyst does not clear the value bar.",
+  "corrections": [
+    "The load-bearing numbers in the bear case check out against the filings: cash and short-term investments $1,028.4M, deferred revenue $627.0M, zero debt, equity $506.8M (10-Q for the quarter ended 2026-07-31). About 14.03M shares (market cap $4.246B / $302.61).",
+    "Live price is $302.61 (FMP quote, 2026-11-10), against $303.14 on the record. This is footnote-level only and leaves the record's levels unchanged."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Argan 10-Q, quarter ended 2026-07-31 (filed 2026-09-02, via FMP balance sheet): cash $364.5M + short-term investments $664.0M = $1,028.4M; deferred revenue $627.0M; total debt $0; equity $506.8M",
+    "Business Wire 2026-09-02, 'Argan, Inc. Reports Second Quarter Fiscal 2027 Results': revenue $384.0M against $237.7M a year earlier",
+    "Business Wire 2026-09-09: quarterly dividend raised 40% to $0.70. FMP press-release search 2026-09-01 to 2026-11-10 shows no power-plant award",
+    "FMP quote 2026-11-10: $302.61, market cap $4.246B, 50-day average $370.09, 200-day average $518.83, 52-week range $252.88 to $805.75"
+  ]
+}

@@ -1,57 +1,85 @@
-# Forensic Dossier — Alliance Resource Partners (ARLP)
+# Alliance Resource Partners (ARLP) - a deep dive on management and the setup
 
-*Coal mining and royalty master limited partnership (MLP). Five consecutive quarterly calls reviewed, from the first quarter of 2025 through the first quarter of 2026, cross-checked against the screener's hard financials.*
+Calls reviewed: Q3 2025 (2025-10-27), Q4 2025 (2026-02-02), Q1 2026 (2026-04-27), Q2 2026 (July 2026) and Q3 2026 (2026-10-26). Price used: $23.15 (Nasdaq, USD, live quote 2026-11-30), near the bottom of its 52-week range of $22.57-$29.45.
 
 ## 1. NARRATIVE ARC
 
-The story management tells has tilted, quarter by quarter, from "weather a soft coal market" to "ride a once-in-a-decade demand revival for coal-fired power." In early 2025 the tone was defensive and cost-focused: higher-priced contracts from the 2022 energy crisis were rolling off, volumes were soft, and the message was that "a material improvement in full year cost" would "roughly offset lower realized pricing" (first quarter 2025). By mid-2025 the language turned offensive. Chief Executive Joe Craft called the second-quarter-2025 setup "the most encouraging outlook we've seen for the domestic market since the beginning of 2023," and the order book started filling fast — the 2026 committed-and-priced position jumped from 61% (first quarter) to 80% (second quarter) to 93%-plus (fourth quarter). The new growth engine introduced over these calls is electricity demand from data centers and the artificial-intelligence build-out, plus a more coal-friendly regulatory posture (the administration's two-year relief on the federal mercury rule, and Craft's repeated claim that "all six of the EPA rules" would be revised). A second, quieter growth leg is the oil-and-gas royalty business, which set record volumes through 2025 and into 2026 and now carries an outsized share of profit.
+The story over these five calls is a coal producer that stopped talking about falling prices and started talking about falling costs, while quietly building a second leg in oil and gas mineral royalties.
 
-Two threads were quietly dropped or downgraded. First, the "energy-transition" investments Craft once touted (the electric-motor venture Infinitum, the EV-charging name Francis Energy, a battery-materials stake) were narrowed — Craft said in early 2025 "we've narrowed our focus," and one battery investment was written down by $25 million in the second quarter of 2025. Second, the Appalachian Mettiki mine went from a routine operation to a closure: the company issued layoff notices in January 2026 and booked a $37.8 million impairment in the first quarter of 2026 after its single key customer would not commit to buy.
+- **Q3 and Q4 2025:** the message was defensive. Prices were "normalizing as higher-priced legacy coal contracts entered into during the 2022 energy crisis continue to roll off." Average coal price slid from roughly $63/ton in 2023 to $57.57 in Q4 2025. Management leaned on years of mine investment ("beginning to pay off") and on the demand story: higher natural-gas prices, data-center load and a coal fleet in the PJM grid region (the mid-Atlantic power market) expected to run harder.
+- **Q4 2025 (2026-02-02):** the first real setback. A key customer of the Mettiki mine (Maryland) said it could not commit to any further tons. Mettiki needed at least 1 million tons a year from that customer, so the company issued layoff notices and set the mine to run out its contracts by March 2026.
+- **Q1 2026 (2026-04-27):** the weakest quarter. A $37.8M non-cash write-down at Mettiki, an extended longwall move (relocating the main cutting machine) at the Hamilton mine, weather delays on the rivers, and distribution coverage of exactly 1.0x - the payout was only just earned.
+- **Q2 2026:** the turn. Cost per ton fell 6.6% sequentially to $38.68, Appalachia cost fell 25.7% sequentially, and the company announced a $206M purchase of third-party stakes in the AllDale III and IV mineral funds, raising its oil and gas exposure. Committed and priced 2027 tonnage was 29.4 million tons.
+- **Q3 2026 (2026-10-26):** the best quarter in two years. Coal sales of 9.3 million tons (+7.4% year over year), cost per ton $35.64 (-13.1%), a margin per ton of $18.29 versus $16.19 the prior quarter, record oil and gas royalty revenue of $59.8M, free cash flow of $199M and distribution coverage of 1.76x. Mettiki is being reopened. Management also changed its headline earnings measure to exclude the outside owners' share of AllDale and Cavalier.
+
+The growth driver that was introduced and kept: mineral royalties. The driver that was dropped: any expectation of coal price recovery. Management now frames coal as a cost-and-volume business at roughly $54-55/ton.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 
-| Management claim | The hard numbers | Verdict |
+| Claim (quarter) | What the numbers show | Verdict |
 |---|---|---|
-| "Most encouraging domestic outlook since 2023"; demand from data centers/AI lifting coal | Revenue fell about 10% year over year to $2.19B in fiscal 2025; trailing-twelve-month revenue still declining | Story is richer than the trajectory. Demand talk is forward-looking; the realized top line is still shrinking. |
-| Costs improving to offset lower price | Segment cost per ton did fall through 2025 (to ~$40/ton in Q4 2025), but Q1 2026 Illinois Basin cost rose ~1-3% on an extended longwall move | Partly verified. Real cost progress in 2025, but lumpy and reversing early 2026. |
-| Strong free cash flow / financial strength | Trailing-twelve-month free cash flow $339M; price-to-free-cash-flow ~8x; net debt ~$437M (a liability, not net cash) | Verified but softening. Annual EPS fell from $4.81 (2023) to $2.42 (2025); trailing EPS now $1.91. |
-| Distribution is well-covered | Coverage ran 1.29x-1.37x in late 2025 but dropped to 1.0x in Q1 2026; the payout was already cut from $0.70 to $0.60/quarter in 2025 | Diverges from the "financial strength" framing. Coverage is now at break-even and the cut already happened. |
-| Royalty segment is a high-margin growth engine | Royalty revenue grew double digits with record oil-and-gas volumes; the June 2026 AllDale deal lifts ARLP's stake from ~5% to ~61% | Verified — the genuine bright spot, and where capital is going. |
+| Mine investments will lower costs (Q3 2025 onward) | Cost per ton: $40.24 (Q4 2025) -> $38.68 (Q2 2026) -> $35.64 (Q3 2026); 2026 guide $37.50-38.50 | Matches |
+| 2026 volumes 33.75-35.25M tons, more than 93% priced (Q4 2025) | Guide raised to 34.5-35.5M at Q3 2026; Q3 shipped 9.3M tons | Matches, slight beat |
+| Coal price will hold at the guided level after legacy roll-off | Price $57.57 (Q4 2025) -> $56.40 -> $54.87 -> $53.93 (Q3 2026); guide tightened to $54.25-54.75 from $54-56 | Matches the guide, but price is still drifting lower |
+| Royalty segment is a growth engine | Oil and gas royalty revenue $41.3M (Q1) -> $46.5M (Q2) -> $59.8M (Q3), mostly bought (AllDale) rather than organic | Partly - growth is largely acquired |
+| Earnings power is recovering | Annual net income fell from $630M (2023) to $361M (2024) and $311M (2025); revenue -10.4% in 2025; TTM diluted EPS $2.40 is flat with 2025's $2.42, but the latest quarter is +46% year over year | Recovering from a low base; not yet above 2025 |
+| Strong balance sheet | Net debt $595M (borrowings $669M + leases $11M - cash $85M) at 2026-09-30, up from $479M at 2026-06-30 after the $206M AllDale purchase; net leverage 0.78x adjusted EBITDA | Matches - modest debt |
+| Payout is safe | Coverage 1.0x (Q1), 1.39x (Q2), 1.76x (Q3); TTM free cash flow about $400M against about $309M of annual distributions | Matches now; Q1 showed how thin it can get |
 
-The cleanest divergence: management's market narrative is the most bullish it has been in years exactly as the income statement posts its weakest print of the cycle (Q1 2026 net income of $9.1 million, or $0.07 per unit, versus $74 million a year earlier). Some of that drop is non-cash (the Mettiki impairment and a Bitcoin mark-down), but coverage falling to 1.0x is cash-real.
+The story is about as good as the numbers, no richer. The one place it runs ahead is "growth": most of the royalty jump was bought with debt, and the Q3 earnings figure includes a $16.5M Bitcoin mark-up and a $6.3M accounting gain on AllDale.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
 
-Trajectory: **Rising on demand, hedged on execution.** First quarter 2025 was measured ("generally in line with our expectations"). Confidence built through 2025 — "the most encouraging outlook... since 2023" (Q2 2025), and by Q3 2025 Craft asserted utilities "need every coal plant open to meet the demand for data centers." The conviction on the demand backdrop is genuine and specific (contracted-tonnage figures, multi-year contracts pricing above the top of guidance). But the operational language stayed defensive and granular — longwall moves, geology at Tunnel Ridge, the Mettiki shutdown, weather-delayed river shipments in Q1 2026. So the trajectory is two-track: rising confidence about coal's place in the power stack, paired with steady, almost apologetic explanations for why this quarter's volumes or costs slipped.
+Rating: **Rising** since Q1 2026.
+- Q4 2025: cautious. Mettiki was the main topic; management said greater clarity "is not expected until later this year."
+- Q1 2026: defensive but steady. Weather, the longwall move, the write-down; guidance held.
+- Q2 2026: more confident. "We feel really good about our future." The CEO pointed to the Defense Production Act grants for coal-plant upgrades (6 of the 13 plants are customers) and expected 1-1.3 million tons more volume in 2027.
+- Q3 2026: confident but disciplined. "An outstanding third quarter." Asked about raising the distribution, the CEO said they would "more than likely be keeping our powder dry" and want coverage of 1.5x or more for more than one quarter first.
+
+The language moved from defense (contract roll-off, a write-down) to offense (acquisitions, reopening Mettiki), but capital-return language stayed conservative, which adds credibility.
 
 ## 4. GUIDANCE CREDIBILITY
 
-Reliability: **Medium.** Management hit its volume and cost guidance through 2025 and tightened ranges credibly; the contracting cadence they promised (filling the 2026 book) materialized quarter by quarter, which is a real mark in their favor. Against that, the screener shows an earnings-beat rate of only 3 of 7 quarters (43%) and a three-year EPS decline of about 18% a year — they guide operations well but have not protected the bottom line through the price down-cycle. The Mettiki closure also followed quarters of "challenging conditions" commentary that, in hindsight, was an under-flagged structural problem rather than a passing one.
+Guidance is given annually and updated each quarter. Through 2026 the coal volume, price and cost ranges were kept in Q1 and Q2 and then tightened in a favorable direction in Q3 (volume midpoint up, cost at the low end of the original $37-39 range). The oil and gas volume guide was raised about 5% in Q1. The screener's 43% earnings-beat rate (3 of 7 quarters) reflects analyst-estimate noise from non-cash items (Bitcoin, impairments, equity-investment marks) more than missed operating guidance. No sandbagging pattern is visible; misses came from events (Mettiki's customer, weather) that were disclosed promptly. **Reliability: High** on operating guidance; earnings per unit is noisy by construction.
 
 ## 5. ANALYST PRESSURE POINTS
 
-Analysts pressed three areas repeatedly. First, capital return — an investor asked directly about buybacks and a distribution increase (Q1 2026); Craft declined, saying coverage must first return to 1.2x-1.4x. Second, the Bitcoin holdings (now ~618 coins) drew repeated "why hold this?" questions; the answer is a conviction bet on the price, not an operating rationale, and it injects earnings volatility. Third, the durability of the demand story — analysts probed whether higher pricing is a new normal; management says yes but concedes it is "totally dependent on energy demand and... what gas prices do." The topic that turned into bad news was Appalachian operations (Tunnel Ridge geology, then the Mettiki customer default and closure) — flagged as transient for several quarters before becoming a write-down.
+- **Recurring income from investments:** analysts keep asking how much of the equity-method income (Davis power plant, the NGP fund) is real. Management steers them to $3-4M per quarter of cash distributions, well below the $12.8M reported in Q3 - a polite admission that reported income overstates cash.
+- **Capital allocation:** debt paydown versus a higher distribution versus buybacks. The answer each time is "minerals first," with no buyback commitment.
+- **2027 demand:** utilities' coal burn and the data-center story. Answers are qualitative; the hard evidence is contracted tonnage (29.4M tons at Q2; about 31.7M tons at Q3 per a 2026-11-26 report summarizing the release).
+- **Not addressed:** how long the Illinois Basin customer base keeps its coal plants open beyond the 2030s, and what the reclamation (mine clean-up) liabilities look like.
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-🔴 Distribution coverage fell to 1.0x in Q1 2026, after the payout was already cut from $0.70 to $0.60; further pressure is plausible.
-🔴 The Mettiki closure and $37.8 million impairment confirm single-customer concentration risk in Appalachia.
-🔴 Insider conviction is negative on the open market: zero open-market buys versus four sells (100,000 units) — the opposite of a value-buyer signal.
-🔴 Related-party governance: in the June 2026 AllDale royalty acquisition, Craft-affiliated parties bought $100 million of the same interests alongside ARLP's $206 million — recurring conflicts in an insider-controlled MLP.
-🔴 Bitcoin on the balance sheet adds non-operating earnings swings (a $11.6 million mark-down hit Q1 2026).
-🟢 The oil-and-gas royalty leg is genuinely growing — record volumes and the AllDale deal materially scale the highest-margin, lowest-capital business.
-🟢 The 2026 order book is over 95% committed and priced, giving real near-term revenue visibility.
-🟢 Costs fell meaningfully through 2025 (segment cost to ~$40/ton in Q4 2025).
-🟢 Leverage is modest for the sector (net debt about 0.7x EBITDA; solvency score 2.9, the best among coal peers).
+Red flags:
+- Coal price is still sliding each quarter ($57.57 in Q4 2025 to $53.93 in Q3 2026), partly mix, partly the end of 2022-era contracts.
+- Earnings quality: Q3 2026 net income includes a $16.5M Bitcoin gain and a $6.3M re-measurement gain; Q4 2025 included a $17.5M power-plant mark-up. Management holds 673 Bitcoin, which is not a coal or minerals asset.
+- Related-party structure in the AllDale deal (Q2 2026): Craft-related parties bought $100M of AllDale III alongside ARLP. A committee of independent directors approved it and ARLP bought none of the Craft interests, but it ties the chairman's private money to the partnership's acquisitions.
+- Open-market insider activity is net selling: 4 sales of 100,000 units against 2 small purchases of 3,069 units.
+- Customer-concentration risk is real: Mettiki shows one plant's outages can idle a mine (Q4 2025).
+- The headline earnings measure was redefined in Q3 2026 (attributable to ARLP); prior periods were restated, so comparisons hold, but watch it.
+
+Green flags:
+- Cost per ton down 13.1% year over year in Q3 2026; margin per ton widened to $18.29.
+- Distribution coverage 1.76x, a three-year high; net leverage 0.78x.
+- Contract book: more than 95% of 2026 committed and priced by Q1; 2027 book growing.
+- Hamilton longwall back in production; Mettiki reopening at minimal capital cost.
+- A record oil and gas royalty base, now with about a 61% economic interest in the AllDale funds.
 
 ## 7. HIDDEN SIGNALS
 
-The most telling shift is where capital is flowing: away from the energy-transition venture bets Craft once championed and into oil-and-gas mineral royalties (the AllDale deal) plus opportunistic ideas like supplying coal to utility-owned plants and "data center infrastructure." Read plainly, management is hedging the coal franchise's terminal value by buying a cash-royalty stream that does not depend on mining its own coal. A second signal is the careful framing around capital return — the refusal to raise the distribution or buy back units until coverage recovers tells you management privately rates the cash-flow outlook as tighter than the demand rhetoric suggests. Third, the persistent Bitcoin advocacy (citing the CLARITY Act and a Fed nominee's comments) is a leadership idiosyncrasy that, while small, signals a board comfortable with non-core speculation.
+- The switch to "adjusted EBITDA attributable to ARLP" (Q3 2026) signals that the outside-owner share of the royalty segment is now large enough to matter; it is the honest presentation.
+- "Keeping our powder dry" and a "1.5x or greater" coverage target suggest the distribution stays at $0.60 per quarter into 2027 and spare cash goes to minerals and debt.
+- The CEO now sounds like a minerals allocator as much as a coal operator. The 18-month, $150M term loan at Alliance Minerals is meant to be paid down from mineral cash flow, but the CFO also said there is "additional debt capacity" for larger deals - leverage could rise again.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-Classification: **PIVOTING.** This is a well-run, low-leverage coal MLP that is quietly redirecting capital toward a royalty stream because management itself appears to doubt that thermal coal's terminal value will hold. The single most important thing to weigh before sizing: the bull case rests almost entirely on a third-party, non-binding demand driver — that data-center and artificial-intelligence load will halt or reverse coal-plant retirements. That is a real tailwind today, but it is not contracted to ARLP, it is shared across the entire coal cohort (sector beta, not single-name edge), and it sits on top of a base that the broad energy outlook (IEA, World Bank, IEEFA) still expects to shrink over the long run. Pay for the cash and the royalty optionality, not for a coal-demand renaissance.
+Trajectory: **Strengthening** from a Q1 2026 low. The coal business is lower-cost than a year ago and the payout is well covered.
 
-Economic moat: a **cost-and-logistics scale advantage** in the Illinois Basin (low-cost mines, on-river transport, long-term utility relationships) — a real but narrow moat, and the evidence says it is eroding: return on capital is still healthy (~18%) but earnings power has fallen hard (EPS from $4.81 to $1.91 trailing), gross margin is contracting, and the company is closing mines. The secular threat is the energy transition — electrification and renewables structurally cap long-run thermal-coal demand. AI-power demand softens the slope but does not change the direction. This is a cyclically cheap stock on a structurally shrinking base: closer to a value trap than a fear-print mispricing, which caps how much the cheapness should be credited.
+The single most important thing to weigh: this is a high-cash-yield, long-dated but ultimately finite thermal-coal stream. At $23.15 the market pays about 7.8x trailing free cash flow and a roughly 10.4% distribution yield. The price is cheap against the cash flow but not obviously cheap against what the cash flow is worth when the end-state is a shrinking US coal fleet.
 
-CREDIBILITY_SCORE: 3 | TRAJECTORY: PIVOTING | MOAT: ERODING | MOAT_TREND: ERODING | SECULAR_THREAT: material
+Moat: a **narrow** scale-and-cost moat. ARLP runs some of the lowest-cost underground mines in the Illinois Basin, has rail and barge logistics and multi-year utility contracts, and earns the best returns in its peer group (ROIC about 18%, return on equity about 24.5%). Returns are well below their 2022-23 peak, but that was a price spike, not a loss of position; costs are falling and volumes rising, so the trend is stable rather than eroding.
+
+Secular threat: **material, not terminal on the investment horizon.** The energy transition will shrink US thermal-coal burn eventually, but data-center demand, federal support for keeping coal plants running and contracts through 2027 extend the runway. The growing minerals arm diversifies part of the terminal value. The cheapness is mostly a permanent-discount-for-coal print (a fear and structure discount, including the partnership tax form, a K-1) rather than a collapsing base, but it is not mispriced by a wide margin either.
+
+CREDIBILITY_SCORE: 4 | TRAJECTORY: STRENGTHENING | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: material

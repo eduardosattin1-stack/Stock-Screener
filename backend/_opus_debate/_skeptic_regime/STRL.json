@@ -1,0 +1,20 @@
+{
+  "symbol": "STRL",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Q3-2026 10-Q figures in the bear case verify: cash $216.9M, revolver debt $95.3M, minority interest $47.0M, receivables $1.226B, customer billings ahead of work $917.4M, Q3 operating cash flow $99.1M vs $214.9M attributable net income, Q3 free cash flow $53.3M, diluted shares 31.07M.",
+    "Footnote: reported net cash of ~$51M counts $70.5M of operating leases as debt; ex-leases it is ~$121M. The bear SoP gives no cash credit at all, so the $191 bear level is, if anything, slightly conservative.",
+    "Attack summary (no kill): (a) stale anchor - the fair value rests on peak-year 2026 earnings (Q3 EBITDA $335M, TTM ~$893M, up ~95%); this is the real risk but it is disclosed and priced at ~12.5x the ~$21.8 2026 adjusted EPS guide, and the bear case already models flat 2027 EBITDA at 6.5-7x. (b) numbers verify. (c) moat - contractor economics with returns well above cost of capital; the cash-conversion slide (FCF $158M -> $146M -> $112M -> $53M) is driven by a -$181M working-capital swing in Q3 and is the item to watch, not yet a break. (d) no litigation, covenant, dilution or regulatory action found in filings or news through 2026-11-27; the Texas/Georgia grid-connection pause and moratorium risk are policy risks already in the bear case, not a hidden disqualifier."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Sterling Infrastructure Form 10-Q for Q3-2026 (period 2026-09-30, filed 2026-10-29): cash $216.9M, long-term debt $95.1M, minority interest $47.0M, deferred revenue $917.4M, accounts receivable $1.226B; operating cash flow $99.1M, capex $45.8M, buybacks $72.0M, debt repaid $193.9M; Q3 revenue $1.564B, net income attributable $214.9M, diluted shares 31.071M (via FMP statements).",
+    "Sterling Infrastructure Form 10-Q for Q2-2026 (filed 2026-08-04): cash $464.5M, total debt $336.8M, Q2 free cash flow $112.4M - confirms the net-cash compression from Q2 to Q3 (via FMP statements).",
+    "FMP quote 2026-11-27 close $272.25, 52-week range $236.00-$1,005.68, 200-day average $543.25, market cap $8.30B.",
+    "Q3-2026 earnings release and call (2026-10-28/29): 2026 adjusted EPS guide raised to ~$21.70-21.96; signed backlog $4.14B vs $4.30B at Q2 (0.9x signed book-to-burn) - management pre-flagged the award lull on the 2026-08-04 call."
+  ]
+}

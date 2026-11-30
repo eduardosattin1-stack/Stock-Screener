@@ -1,0 +1,19 @@
+{
+  "symbol": "TW.L",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is confirmed, and there is no primary-source proof of pricing power. H1 2026 (to 30 Jun 2026) gross margin was 15.1% (GBP 253.9m gross profit on GBP 1,683.0m revenue), down from 17.1% in H1 2025 (GBP 282.5m on 1,654.6m). That is the fifth period of compression in a row, from 25.9% in 2022. Underlying selling prices fell about 1.5-2% while build costs inflated. Trailing net income of about GBP 249m on GBP 4.12bn equity gives an ROE of about 6%, against a UK cost of equity near 11.5%. The business earns below its cost of capital and returns are still falling. The dividend was cut twice in 2026 and reset to 4% of NAV. The base fair value of 92p is only about 9% above the 84.18p price, while the bear case of 66p is 22% below it. The value case rests on tangible book (about 117-120p) as an anchor. Book is not a floor for a sub-cost-of-capital housebuilder: it was not one in 2008, and the land bank has not yet been impaired.",
+  "corrections": [
+    "Balance-sheet numbers check out: net cash GBP 128.8m at 30 Jun 2026 (cash 254.8m, total debt 126.0m including 39.8m of leases) and equity GBP 4,123.8m. The share count implied by market cap is about 3.45bn, not the 3.52bn weighted average, which puts tangible NAV per share at about 119p rather than 117p. That is footnote-level and does not move the record's valuation levels.",
+    "The 5.1% rally on 2026-11-02 (80.12p to 84.18p) has no primary-source catalyst in the FMP news or press-release feeds. catalyst_status FIRED does not point to any new hard event."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement, TW.L H1 2026 (period ended 2026-06-30): revenue GBP 1,683.0m, gross profit 253.9m (15.1%), operating income 122.1m, net income 86.7m; H1 2025: revenue 1,654.6m, gross profit 282.5m (17.1%)",
+    "FMP balance sheet, TW.L at 2026-06-30: cash GBP 254.8m, total debt 126.0m, net debt -128.8m, inventory (land + WIP) 5,233.4m, total equity 4,123.8m",
+    "FMP quote 2026-11-02: TW.L 84.18p, 52-week range 72.16-116.93p, market cap GBP 2.906bn",
+    "Taylor Wimpey H1 2026 results call, 31 Jul 2026 (per dossier transcript): underlying selling prices about 1.5-2% lower year on year, operating costs guided up about 7%, payout reset to 4% of NAV, management says the downturn has been 'more prolonged than anticipated'"
+  ]
+}

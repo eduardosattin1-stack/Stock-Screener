@@ -1,0 +1,21 @@
+{
+ "symbol": "PRCT",
+ "physical_anchor": "Hydros robotic waterjet ablation system (Aquablation) for BPH surgery, sold as a capital robot plus disposable handpieces",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Surgical robotics layer: urology robotic platform with razor-and-blade recurring consumables",
+ "true_competitors": [
+  "ISRG",
+  "GMED",
+  "TMDX",
+  "MDT",
+  "SYK",
+  "JNJ",
+  "Asensus",
+  "Zimmer Biomet"
+ ],
+ "chain_fit_confidence": "high"
+}

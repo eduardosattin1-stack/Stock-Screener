@@ -1,0 +1,18 @@
+{
+ "symbol": "FN",
+ "physical_anchor": "Precision contract manufacturer of optical transceivers, laser diodes and photonic/electro-mechanical packaging for datacom, telecom and specialty-optics customers.",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.02,
+ "value_chain_position": "Photonics & lasers layer toll-taker (precision optical packaging) — genuine capability, but the bulk of revenue is telecom/datacom optics, not quantum-program-specific work.",
+ "true_competitors": [
+  "JBL",
+  "2317.TW",
+  "CLS",
+  "COHR",
+  "LITE"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,21 @@
+{
+  "symbol": "1605.T",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Net debt 1,102.1bn yen (borrowings 1,318.3bn less cash 216.2bn, no leases), H1-2026 net income 263.1bn (Q1 109.4bn + Q2 153.7bn), ~1.162bn shares and equity attributable 5,102.6bn (book ~4,390 yen/share, so 3,514 yen = ~0.80x book and the 2,850 yen bear = ~0.65x book) all reconcile to the 2026-06-30 quarterly statements.",
+    "Footnote: the Q1-2026 FMP diluted weighted share count (1,265.6m vs 1,163.0m basic) is a data anomaly; Q2 diluted equals basic (1,161.7m), so no dilution overhang is evidenced.",
+    "Unverified against a primary source: the Australian 20% domestic gas reservation / foreign-producer tax risk rests on management commentary (2026-08-07) only; it is a policy proposal, not enacted, and is correctly carried as a bear haircut rather than a disqualifier.",
+    "Thesis weakness, not a kill: ROIC ~5.2% / ROE ~8.7% at a cyclical peak means the sub-book discount is partly structural; the upside to book needs ~500bn yen profit to persist into 2027, which the pricing lag supports only through H1-2027. Q3-2026 results not yet filed as of 2026-11-09, so the 510bn yen forecast is not yet re-confirmed."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "INPEX consolidated balance sheet 2026-06-30 (Q2 FY2026, via FMP statements): total debt 1,318,323m yen, cash 216,190m yen, net debt 1,102,133m yen, equity attributable to owners 5,102,570m yen, no lease obligations.",
+    "INPEX quarterly income statements FY2026 Q1 (2026-03-31) and Q2 (2026-06-30) (via FMP): net income 109,414m + 153,733m = 263.1bn yen H1 record; Q2 weighted shares 1,161.7m basic = diluted.",
+    "FMP quote 1605.T, 2026-11-09 close: 3,514 yen, market cap 4,083.9bn yen (implies ~1.162bn shares), 52-week range 2,951-4,955 yen.",
+    "FMP stock news / press releases search 2026-11-09: no new company disclosure returned; no litigation, covenant, dilution or regulatory action found."
+  ]
+}

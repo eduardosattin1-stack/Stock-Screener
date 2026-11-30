@@ -1,0 +1,16 @@
+{
+  "symbol": "ODF.OL",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "None numeric. Load-bearing figures verify against FMP's reported quarterly statements: 3Q26 (to 2026-09-30) net income USD 40.4M, EPS USD 0.51; TTM EPS USD 2.04 (0.48+0.40+0.65+0.51); equity USD 1,043.5M on 79.2M shares = USD 13.18/share (about NOK 127 at 9.64); total debt USD 1,144.8M incl. USD 386.1M leases; cash USD 165.9M; net debt USD 978.9M (up from USD 908.7M at 2026-06-30); market cap NOK 9.47B / NOK 119.60 = 79.2M shares, so the share count matches. No stale anchor: the record is built on post-3Q26 numbers, not the 2Q26 peak quarter. Base FV NOK 140 is about 1.1x book and about 7.1x TTM EPS that is guided lower again into 4Q26. That is a modest multiple for a cyclical with ROE ~17%, but it sits right at the 52-week high (NOK 140.4), so upside to base depends on rates not rolling over in 2027. The bear level of NOK 100 matches the 52-week low (NOK 100.2). Caveats, not kills: lease liabilities rose about USD 112M in one quarter as chartered newbuilds arrived (a real fixed obligation); the 4Q26 'somewhat lower' guidance and the Hormuz-normalisation risk are cyclical headwinds the record already prices in its bear case. The 4Q guidance wording was not independently re-fetched this run (web search budget exhausted; FMP has no news or transcript for this listing). No litigation, covenant, dilution or regulatory disqualifier surfaced in the data checked.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet, quarter ended 2026-09-30 (ODF.OL, USD): equity 1,043.5M; total debt 1,144.8M incl. capital leases 386.1M; cash 165.9M; net debt 978.9M (2026-06-30: 908.7M)",
+    "FMP income statement, quarters 4Q25-3Q26 (ODF.OL, USD): EPS 0.48 / 0.40 / 0.65 / 0.51 = TTM 2.04; 3Q26 net income 40.4M on revenue 328.5M; weighted shares 79.2M",
+    "FMP quote 2026-11-16 (ODF.OL): price NOK 119.60, market cap NOK 9.47B, 52-week range NOK 100.2-140.4",
+    "Odfjell 3Q26 results release 2026-11-04 (via the dossier dated 2026-11-16, which cites Inderes and Baird Maritime): 4Q26 underlying net result guided 'somewhat lower' than 3Q26; TCE/day USD 27,892 vs 29,486 in 2Q26"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "symbol": "RITM",
+  "verdict": "REFUTED",
+  "kill_fact": "Returns run below the cost of capital, so the discount to book is priced, not edge. Common book per share fell from $12.66 at 2025-12-31 ((8,430.5M equity - 1,390.8M preferred)/555.9M sh, 10-K filed 2026-02-19) to $12.51 at 2026-09-30 ((8,620.1M - 1,632.9M)/558.4M, 10-Q filed 2026-11-02). With $0.75 of dividends paid, the economic return on book was ~4.7% over nine months (~6.3% annualized), and trailing GAAP EPS of $0.63 (Q4-25 $0.09 + Q1-26 $0.12 + Q2-26 $0.04 + Q3-26 $0.38) is ~5% of book. Both sit well below a ~10-11% cost of equity (the stock's own ~11% dividend yield). A justified price-to-book of ROE/COE is about 0.6-0.65x (~$7.50-8.10), at or below today's 0.72x ($9.00). The record's $10.75 base (0.86x book) needs the non-GAAP EAD (~$2.20/yr, ~17% of book) to be the true earning power, but EAD has not turned into book growth: book is flat or down while the full dividend is paid. No primary source shows durable pricing power or rising returns. Servicing fees are contractual, but the return on equity is what the moat screen measures, and it is below cost of capital. Moat-erosion default holds.",
+  "corrections": [
+    "Load-bearing balance-sheet figures check out against the 2026-09-30 10-Q (FMP, filed 2026-11-02): total debt $42.24B (up from $39.58B at 2025-12-31 and $40.23B at 2026-06-30), short-term debt $18.83B (up from $3.95B at year-end 2025, a big shift toward short-term funding), common book ~$12.51 per share, 558.4M shares, live price $9.00 (FMP quote 2026-11-30).",
+    "The preferred stack grew from $1.39B (2025-12-31) to $1.63B (2026-09-30). That claim ranks ahead of common holders and is funded outside the common share count, so 'no equity raised' understates the dilution of the common claim on the balance sheet.",
+    "Q3 2026 GAAP EPS of $0.38 is one quarter after $0.04 and $0.12. One mark-driven quarter is not evidence of rising returns."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "RITM 10-Q Q3 2026 balance sheet (period 2026-09-30, filed 2026-11-02, via FMP): stockholders' equity $8,620.1M, preferred $1,632.9M, total debt $42,243.5M, short-term debt $18,830.4M, common shares 558.4M",
+    "RITM 10-K FY2025 balance sheet (period 2025-12-31, filed 2026-02-19, via FMP): stockholders' equity $8,430.5M, preferred $1,390.8M, total debt $39,576.0M, short-term debt $3,952.8M",
+    "RITM quarterly income statements via FMP (10-Q/10-K filed 2026-02-19, 2026-05-04, 2026-08-04, 2026-11-02): diluted GAAP EPS $0.09 (Q4-25), $0.12 (Q1-26), $0.04 (Q2-26), $0.38 (Q3-26); TTM $0.63 against a $1.00 annual dividend",
+    "Rithm Capital Q3 2026 results press release, Business Wire 2026-10-23; FMP quote 2026-11-30: price $9.00, 52-week range $8.04-$12.15"
+  ]
+}

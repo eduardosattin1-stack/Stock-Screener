@@ -2,16 +2,21 @@
  "symbol": "DECK",
  "verdict": "CONFIRMED",
  "kill_fact": null,
- "corrections": "No load-bearing number moved. Verified against the FQ2 FY27 10-Q (filed 2026-10-29): net cash $0.67B (cash $1,209.7M less $539.5M lease liabilities, zero funded debt) and period-end shares about 133.7M (common stock $1.337M at $0.01 par) match the record's $0.67B and about 133.5M. Revenue $1,480.6M vs $1,430.8M = +3.5% y/y, as the bear states. TTM operating income is about $1.32B (389.5 + 155.3 + 156.7 + 614.4), so the bear's -20% to about $1.05B and the $72 bear price recompute correctly (1.05B x 8.5 + 0.67B over 133.7M = about $71.8). At $83.39 the EV of about $10.5B is already about 7.9x TTM operating income, near the bear multiple: much of the de-rating is priced in. Unverified here: the size of the one-off tariff refunds that flatter TTM earnings (the bear's own adjustment, about $0.29/share) - if larger, the base anchor is modestly high, but not enough to break the thesis. No litigation, covenant, dilution or regulatory disqualifier found; buybacks are shrinking the share count (diluted 148.6M to 135.3M y/y). Catalyst is SOFT_EXTENDED (no hard dated event), so the thesis rests on valuation, not a catalyst.",
+ "corrections": [
+  "Share count: FMP market cap $11,604.8M / $86.94 = about 133.5M shares outstanding (Q2 FY27 basic weighted 135.0M, diluted 135.3M); the bear schedule uses 134.0M. Bear level moves from $67.2 to about $67.5, immaterial - no typed correction.",
+  "Net cash of $670M is lease-inclusive (cash $1,209.7M less $539.5M operating-lease liabilities, zero funded debt) per the 2026-09-30 10-Q balance sheet - conservative, verified, not a correction.",
+  "Strongest bear point (not a kill): HOKA growth decel to +7% with conceded sub-$120 share loss and a falling segment margin is a moat-erosion risk, but the brand still grows, sells mostly at full price, and group carries net cash with share count down ~8-10% y/y; at ~11.5x recurring EBIT ex-tariff-refund the base $110 does not require a terminal-growth assumption.",
+  "Tariff-refund flattering of FY27 guidance (~$88M) is already stripped out of the record's recurring operating-profit anchor ($1,226M) - no stale-anchor issue."
+ ],
  "correction_severity": "minor",
- "kill_scope": "thesis",
+ "kill_scope": "moat",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "2026-10-29 Deckers 10-Q, quarter ended 2026-09-30 (via FMP statements): revenue $1,480.6M (FQ2 FY26 $1,430.8M), operating income $389.5M, cash $1,209.7M, lease liabilities $539.5M, no long-term debt, common stock $1.337M at $0.01 par",
-  "2026-10-22 Deckers Brands press release (Business Wire): FQ2 FY2027 results and an updated full-year FY2027 outlook",
-  "2026-02-03 / 2026-05-22 / 2026-07-30 Deckers 10-Q/10-K filings (via FMP): quarterly operating income $614.4M / $156.7M / $155.3M, giving TTM of about $1.32B",
-  "2026-11-16 FMP quote: DECK $83.39, market cap $11.13B, 52-week range $77.20-$122.29"
+  "DECK 10-Q for quarter ended 2026-09-30 (filed 2026-10-29, via FMP statements): cash $1,209.7M, no short- or long-term debt, lease liabilities $539.5M (net cash $670.2M); equity $2,321.5M.",
+  "DECK 10-Q Q2 FY27 income statement (filed 2026-10-29, via FMP): revenue $1,480.6M (matches the $1.48B cited miss), operating income $389.5M, diluted EPS $2.31, diluted shares 135.3M vs 138.6M in Q1 FY27 (filed 2026-07-30).",
+  "FMP quote 2026-11-30: DECK $86.94, market cap $11,604.8M (implied ~133.5M shares), 52-week range $77.20-$122.29.",
+  "FMP news 2026-10-20..2026-11-27: no litigation, regulatory action, covenant, dilutive issuance or guidance change after the Q2 FY27 release; coverage confirms FY27 revenue guide $5.70-5.725B and that the EPS raise includes tariff refunds."
  ],
  "carried_from_book": "regime"
 }

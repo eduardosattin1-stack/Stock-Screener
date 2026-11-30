@@ -1,0 +1,20 @@
+{
+ "symbol": "QUBT",
+ "physical_anchor": "Operates a thin-film lithium niobate photonic-chip foundry and sells photonic quantum/optical processing devices",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.8,
+ "value_chain_position": "Photonics and lasers layer: TFLN chips, entangled photon sources, reservoir computers; tiny revenue, mostly R&D",
+ "true_competitors": [
+  "IONQ",
+  "PSIQ",
+  "COHR",
+  "LITE",
+  "Xanadu",
+  "QuiX Quantum",
+  "HYMC"
+ ],
+ "chain_fit_confidence": "medium"
+}

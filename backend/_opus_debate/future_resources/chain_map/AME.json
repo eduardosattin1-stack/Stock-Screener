@@ -1,0 +1,20 @@
+{
+ "symbol": "AME",
+ "physical_anchor": "Makes precision electronic instruments, sensors, power-quality/monitoring gear and motion-control components used in factory automation and power systems",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.12,
+ "value_chain_position": "Machine sensing and motion-control layer; sells instruments and electromechanical components",
+ "true_competitors": [
+  "ROP",
+  "KEYS",
+  "FTV",
+  "TDY",
+  "ROK",
+  "HUBB",
+  "ITW"
+ ],
+ "chain_fit_confidence": "medium"
+}

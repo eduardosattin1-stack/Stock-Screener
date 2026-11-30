@@ -1,0 +1,22 @@
+{
+  "symbol": "VICR",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number breaks. Q3 2026 10-Q (filed 2026-10-26) verifies revenue $197.1M, net income $63.3M, diluted EPS $1.33 on 47.6M diluted shares, cash $513.1M vs total debt incl. leases $7.2M (net cash ~$506M), effective tax 19.6% (first clean tax quarter).",
+    "Q3 2026 call (2026-10-20) verifies: royalties $66.6M with a 'fraction' non-recurring; CFO names $43M (Q4, no new deals) as 'the baseline amount'; legal expense $16.1M, guided ~20% of royalties; Fab 1 'getting closer to full capacity utilization'; Fab 2 first equipment Q2 2027; Q4 product revenue guided +10% (implies ~$570M annualised product run-rate, i.e. Fab 1 capped at roughly half the $1B claimed Feb 2026).",
+    "Unanswered risk the bear understates: asked directly about renewal of the 2-year licences now approaching expiry (Craig-Hallum, Q3 2026 call), management did not answer; the $43M/qtr baseline is therefore not contractually durable beyond the current terms.",
+    "Caution, not a typed change: a Fab-1-capped 2027 on verified Q3 run-rates (product ~$570M at ~52% product GM, non-legal opex ~$186M, royalties ~$150M at 80% net of legal, ~20% tax, 47.6M shares) yields roughly $4.2/share, below the ~$5 the dossier uses; any base built on $5 x ~24 leans on Fab 2 contributing in H2 2027.",
+    "Price $125.55 (2026-11-24 close) sits above the $120 base: no margin of safety for a value-lane name; the de-rating from ~$309 is sector-wide, no company-specific adverse event found in news 2026-10-15..2026-11-25."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Vicor Form 10-Q Q3 2026 (filed 2026-10-26, via FMP statements): revenue $197.114M, diluted EPS $1.33, diluted shares 47.609M, cash $513.137M, total debt $7.16M",
+    "Vicor Q3 2026 earnings call (2026-10-20): CFO 'think about 43 million... as the baseline amount'; 'a fraction of this increase... was non recurring'; legal ~20% of royalty revenue; CEO 'getting closer to getting to full capacity utilization of Fab 1', Fab 2 equipment Q2 2027",
+    "Vicor Form 10-Q Q2 2026 (filed 2026-07-29): Q2 tax benefit $10.9M (negative provision) confirms prior-quarter EPS flattering",
+    "Nasdaq quote 2026-11-24 close $125.55 (FMP), 52w range $84.37-$382.65"
+  ]
+}

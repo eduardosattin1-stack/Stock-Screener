@@ -1,0 +1,19 @@
+{
+ "symbol": "VPG",
+ "physical_anchor": "manufactures precision foil resistors, strain gauges and load cells — physical force/torque and weight-sensing components",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "component layer — precision sensing elements sold into test-and-measurement, weighing, aerospace and factory-automation force/torque sensing",
+ "true_competitors": [
+  "TE Connectivity (TEL)",
+  "Amphenol (APH)",
+  "Sensata Technologies (ST)",
+  "CTS Corp (CTS)",
+  "Littelfuse (LFUS)",
+  "Honeywell Sensing (HON)"
+ ],
+ "chain_fit_confidence": "medium"
+}

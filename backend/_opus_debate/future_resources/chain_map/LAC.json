@@ -1,0 +1,19 @@
+{
+ "symbol": "LAC",
+ "physical_anchor": "Developing and constructing the Thacker Pass open-pit lithium clay mine and processing plant in Nevada to produce battery-grade lithium carbonate.",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 1.0,
+ "value_chain_position": "Electrification-metals developer — pre-production lithium mine/refinery (DOE-loan and GM-backed), lane-B via construction/FID milestones; rides the electrification-demand chain though the commodity is lithium, not copper.",
+ "true_competitors": [
+  "ALB",
+  "SQM",
+  "PLL",
+  "SLI",
+  "Ganfeng Lithium (1772.HK)",
+  "LAR"
+ ],
+ "chain_fit_confidence": "medium"
+}

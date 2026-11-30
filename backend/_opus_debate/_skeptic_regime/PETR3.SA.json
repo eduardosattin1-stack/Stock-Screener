@@ -1,0 +1,20 @@
+{
+  "symbol": "PETR3.SA",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Share count: FMP market cap R$596.88bn / R$46.31 implies ~12.889bn shares vs the record's 12.874bn; effect on the R$34 bear level is under R$0.05 - footnote only.",
+    "The R$151.8bn pre-tax decommissioning provision (inside FMP otherNonCurrentLiabilities R$260.0bn at 2026-09-30) is excluded from the bear-case net debt; including even an after-tax share would push the adverse case below R$34. The record discloses it, so the bear level is if anything generous, not wrong.",
+    "The R$15.6bn extraordinary dividend (~R$1.21/share, approved 2026-11-23) will come off the share price at ex-date; upside to fair value should be read net of it."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet Q3-2026 (period end 2026-09-30): borrowings R$132.6bn (ST 6.85 + LT 125.77), leases R$229.3bn, cash+ST investments R$62.5bn -> net debt incl. leases R$299.4bn, matching the record.",
+    "FMP quote 2026-11-25: price R$46.31, market cap R$596.88bn, 52-week range R$30.99-66.49, 50-day avg R$56.63 (stock already down sharply from the oil-spike level).",
+    "Reuters 2026-11-23: Petrobras board approves extraordinary dividends of ~US$2.6bn; MarketBeat/Zacks 2026-11-24: 2027-2031 plan of US$122bn capex (up from US$109bn), dividends back-weighted.",
+    "Petrobras 3Q26 earnings call 2026-11-11 (per dossier): management defends discretionary fuel pricing vs import parity and raised support-vessel lease cost guidance."
+  ]
+}

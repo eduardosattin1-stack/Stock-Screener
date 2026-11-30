@@ -1,0 +1,20 @@
+{
+  "symbol": "DY",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Share count: Q3 FY27 weighted diluted shares are 30.21M (10-Q filed 2026-11-24) and basic shares outstanding were 29,821,320 at 2026-11-20 (buyback release 2026-11-24); the record's 30.3M is marginally high. Bear SoP moves from ~$137.7 to ~$138.1 per share, so the $138 level is unchanged.",
+    "The 2026-11-24 'SueWallSt investigation' notice is a routine plaintiff-firm solicitation after the 18% one-day drop, not a filed suit, regulatory action or accounting issue; it does not count as a hidden disqualifier, but watch for a filed securities class action tied to the receivables and bad-debt disclosures.",
+    "Cash-conversion bear is real and verified: 9M FY27 FCF = -$94.9M + $34.2M - $37.4M = -$98.1M; Q3 receivables build $272.9M; Q3 buybacks $100.5M. This is a known seasonal pattern (Q4 FY26 operating cash flow was about $419M), so the Q4 cash release is the swing fact. It does not break the thesis at an EV of about $8.25B (mkt cap $5.40B + net debt $2.85B), roughly 7.5x FY27 adjusted EBITDA of about $1.10B."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet, Q3 FY27 (period 2026-10-31, filed 2026-11-24): cash $202.8M, long-term debt $2,771.1M + short-term $47.6M + capital leases $238.0M; total debt $3,056.7M; net debt $2,854.0M. Matches the record's $2,854M.",
+    "FMP cash flow statements, Q1-Q3 FY27 (filed 2026-05-28 / 2026-08-27 / 2026-11-24): FCF -$94.9M / +$34.2M / -$37.4M; Q3 AR change -$272.9M; Q3 repurchases $100.5M; SBC $10.6M / $10.3M / $9.7M.",
+    "Dycom press release 2026-11-24 (GlobeNewswire): Q3 revenue $2.056B (+41.6%, +11.2% organic), adjusted EBITDA $311.7M, backlog $12.911B; new $200M buyback; 29,821,320 shares outstanding at 2026-11-20.",
+    "FMP quote 2026-11-24: close $179.01 (-18.0% on the day), 52-week high $566.47, market cap $5.40B; FMP income statement Q3 FY27 weighted diluted shares 30,209,124."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "symbol": "WBD.MI",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "Balance sheet verified against the H1-2026 results release (2026-07-29): gross debt about EUR 3.33B and cash EUR 2.36B, so statutory net debt is about EUR 963M, as the bear says. The company's adjusted net cash figure is EUR 110M. The half-year figures also confirm the bear's collection point: financial expenses rose, including interest waived to speed up collection. This is real balance-sheet pressure but does not break the arithmetic behind the EUR 2.45 base case.",
+  "The RFI dispute is overstated. On 2026-09-09 Webuild denied asking the government for EUR 22B. It said EUR 13B is contractual obligations already accrued and the rest is an estimate for work still to come, and that RFI had restarted paying overdue invoices after receiving funds from the Ministry of Economy. A decree gives RFI EUR 2.8B (EUR 1.8B for 2026, EUR 1.0B for 2027). The 2026 standalone guidance (revenue above EUR 13.6B, EBITDA above EUR 1.2B, year-end net cash above EUR 300M) was confirmed on 2026-09-09 and again on 2026-09-23. The 'liquidity tension' leg is weaker than the bear states, though RFI's public rebuttal and the stuck receivables remain open.",
+  "Governance framing corrected: the Corporate and Finance General Manager's exit taking effect on 2026-09-30 had been announced in advance (May 2026) as an agreed handover. It was not a surprise in September. The plan delay to after the Trevi offer (closing 2026-11-20) is confirmed. The Trevi price was raised to EUR 5.165 on 2026-10-05, taking Webuild's stake to 18.91%, and management says the offer is fully funded. The incremental cost is small next to a roughly EUR 1.9B market cap.",
+  "No rating action, provision on Italian rail contracts, or new statutory filing after 2026-10-12 was found that would move the levels. The FMP connector was unavailable this run, so the price and Q3 numbers were not refreshed. The 9-month results, normally in early November, are the next test of the bear's 'net debt keeps rising' trigger."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "2026-07-29 Webuild H1-2026 results release: statutory gross debt about EUR 3.33B, cash about EUR 2.36B, adjusted net cash EUR 110M, higher financial expenses including interest waived on receivables",
+  "2026-09-09 Webuild statement (Teleborsa/Borsa Italiana): 'nessuna richiesta di 22 miliardi'; RFI resumed paying overdue invoices after MEF funding; 2026 guidance confirmed (revenue > EUR 13.6B, EBITDA > EUR 1.2B, net cash > EUR 300M)",
+  "2026-09-23 Webuild release (Borsa Italiana): Business Plan postponed until the Trevi offer ends (acceptance period 2026-09-28 to 2026-11-20); 2026 standalone targets unchanged",
+  "2026-10-05 Webuild release (Borsa Italiana/Teleborsa): bought 13.9% of Trevi at EUR 5.165, taking the stake to 18.91%; offer price aligned to EUR 5.165"
+ ]
+}

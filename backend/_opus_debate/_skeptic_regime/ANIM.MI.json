@@ -1,0 +1,21 @@
+{
+  "symbol": "ANIM.MI",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Load-bearing bear inputs verify against the reported accounts to 2026-06-30: borrowings EUR 819.5M vs cash plus short-term investments EUR 726.3M gives net debt about EUR 93M (EUR 0.29 a share on 325.3M shares); goodwill EUR 1,167.8M plus intangibles EUR 328.4M = EUR 1,496M, 76% of equity EUR 1,967M; Q2 2026 net profit EUR 97.4M vs Q1 EUR 61.4M (+59%). Note that FMP's own netDebt field (EUR 229M) leaves out the EUR 136M of short-term investments; the record's EUR 0.29 is the right figure.",
+    "Trailing four-quarter net profit (Q3 2025 to Q2 2026) is EUR 270.9M, about EUR 0.83 a share, so the EUR 6.61 price is about 8x trailing earnings. The EUR 7.8 base implies about 9.4x, and the EUR 5.0 bear implies 7x on a stressed EUR 0.72. The arithmetic holds and no level moves.",
+    "Not verified: Q3/nine-month 2026 results. FMP holds no quarter after 2026-06-30, and this run's web-search budget was used up. A weak Q3 (performance fees not repeating) is the main unchecked risk to the EUR 0.83 run-rate. The '89.95% just under the 90% sell-out line' ownership claim comes from a secondary source (Wikipedia citing shareholder notices); it is not verified against a Consob filing.",
+    "The bear thesis's macro line ('S&P 500 fell about 8% from its October 2026 high') is not verified here. It is context only and does not bear on the numbers."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Anima Holding Q2 2026 income statement (period to 2026-06-30, FMP statements): revenue EUR 411.2M, net income EUR 97.4M, EPS 0.30, 325.26M weighted shares; Q1 2026 net income EUR 61.4M; Q4 2025 EUR 66.7M; Q3 2025 EUR 45.4M",
+    "Anima Holding balance sheet 2026-06-30 (FMP statements): long-term debt EUR 819.5M, cash and short-term investments EUR 726.3M, goodwill EUR 1,167.8M, intangibles EUR 328.4M, long-term investments EUR 679.1M, total equity EUR 1,968.1M",
+    "Borsa Italiana quote 2026-11-25 (FMP): EUR 6.61, market cap EUR 2.15bn, 52-week range EUR 5.935-7.67, 50-day average EUR 7.10",
+    "Ownership: Banco BPM 89.95% after the 2024-11-06 tender (shareholder notices dated 2025-09-09, as cited in the forensic dossier; secondary source, not a Consob primary filing)"
+  ]
+}

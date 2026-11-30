@@ -1,0 +1,19 @@
+{
+  "symbol": "KWS.DE",
+  "verdict": "REFUTED",
+  "kill_fact": "MOAT: no primary-source proof of durable pricing power or rising returns. FMP key metrics on the reported FY statements show group ROIC falling 10.0% (FY23/24) -> 7.4% (FY24/25) -> 6.7% (FY25/26, invested capital EUR 2.03B), below a reasonable ~8% cost of capital. Gross margin slipped from 63.1% (FY24/25: 1,057.4/1,676.6) to 61.2% (FY25/26: 995.8/1,626.8), and the sugarbeet EBITDA margin fell about 2.6 points (~44.6% -> ~42%) in the down-cycle. Price/mix held revenue, but it did not lift returns. The 'returns rising' flag in the deterministic screen does not match the filings: returns are falling. The cheapness (~13x clean EPS of 4.1-4.2, TTM diluted 3.95) is priced for a franchise earning below its cost of capital with flat clean earnings for two years. Moving to the EUR 78 base value needs a beet-acreage recovery in spring 2027 that has not happened yet (catalyst SOFT_EXTENDED).",
+  "corrections": [
+    "The deterministic moat screen says 'returns rising', but primary-statement ROIC is falling (10.0% -> 7.4% -> 6.7%). The erosion call stands and the screen's trend label is wrong in the thesis's favour.",
+    "The load-bearing numbers verify against FMP primary statements: FY25/26 revenue EUR 1,626.8M, EBITDA EUR 343.1M (including the EUR 29M licence gain), net income EUR 158.4M, 33.0M shares; Q1 FY26/27 (2026-09-30) net debt EUR 155.2M including EUR 51.0M leases (EUR 104.2M ex-leases). The bear's SoP net-debt input of ~EUR 0.15B matches. Nothing numeric moved."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP key-metrics, annual FY ending 2026-06-30 / 2025-06-30 / 2024-06-30: returnOnInvestedCapital 0.0671 / 0.0739 / 0.1000; investedCapital EUR 2.030B (FY25/26)",
+    "FMP income-statement, FY ending 2026-06-30: revenue EUR 1,626.8M, gross profit EUR 995.8M (61.2%), EBITDA EUR 343.1M, net income EUR 158.4M, EPS 4.80 on 33.0M shares; FY ending 2025-06-30: revenue EUR 1,676.6M, gross profit EUR 1,057.4M (63.1%)",
+    "FMP balance-sheet, Q1 FY26/27 dated 2026-09-30: total debt EUR 361.1M incl. EUR 51.0M leases, cash EUR 205.9M, net debt EUR 155.2M, equity EUR 1,685.6M",
+    "FMP quote 2026-11-25: XETRA EUR 62.80, 52-week range EUR 62.10-80.60, 50-day average EUR 68.42"
+  ]
+}

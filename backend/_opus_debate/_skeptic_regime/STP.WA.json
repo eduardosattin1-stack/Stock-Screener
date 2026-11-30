@@ -1,0 +1,19 @@
+{
+  "symbol": "STP.WA",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal moat erosion is unrebutted by any primary source: return on invested capital fell from 11.3% (FY2021-22) to 1.8% (2023), 0.4% (2024) and -1.5% (2025), and trailing net income attributable through Q3 2026 is still about -PLN 16m (Q4-25 -17.9m, Q1-26 -24.5m, Q2-26 -1.3m, Q3-26 +27.9m). The only profitable quarter is a zinc quarter. Per the company's own preliminary report (current report 17/2026, 2 Nov 2026), electrical steel stays 'difficult' under non-EU pressure and high EU costs. Its only pricing support is a PROVISIONAL EU safeguard (in force 25 Sep 2026, lapses 26 Feb 2027 unless made definitive), which is policy protection, not durable pricing power. Capex (PLN 184m in 9M-2026) still runs above depreciation (2025 capex/D&A 1.57x) while returns are below the cost of capital, so the net-cash cushion is shrinking: PLN 589m net cash at 30 Jun becomes PLN 544m at 30 Sep 2026 (PLN 684m cash and short-term investments less PLN 140m debt and leases), with Q3 free cash flow negative despite the profit. Cheapness against book (about 0.31x of PLN 3.61bn equity) is structural, not edge, while the business earns below the cost of capital and spends cash on reinvestment.",
+  "corrections": [
+    "Load-bearing balance-sheet figures verify: net cash PLN 544m at 30 Sep 2026 (about PLN 107 a share on 5,088,930 shares), TTM net loss about -PLN 16m, Q3 2026 operating profit PLN 40.5m as filed (PLN 36.0m preliminary). No numeric level correction.",
+    "No primary-source evidence found of a definitive EU safeguard decision or of buyback execution. The FMP news feed returned nothing for STP.WA, so the soft catalyst (SOFT_EXTENDED) is still unconfirmed."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet Q3 2026 (period end 2026-09-30): cash+ST investments PLN 683.9m, total debt PLN 139.6m (leases 118.4m), equity attributable PLN 3,605m, minorities PLN 112.5m; Q2 2026 net cash PLN 616.7m",
+    "FMP income statements Q4 2025-Q3 2026: net income attributable -17.9m / -24.5m / -1.3m / +27.9m (TTM about -15.9m); Q3 2026 gross margin 10.5%, operating income 40.5m",
+    "FMP key metrics FY2021-FY2025: ROIC 10.1% / 11.3% / 1.8% / 0.4% / -1.5%; FY2025 capex/depreciation 1.57x, FCF to equity -PLN 198m",
+    "Stalprodukt current report 17/2026 (2026-11-02, preliminary Q3 results, as cited in dossier): result driven by zinc, electrical-steel segment conditions remain difficult; EU provisional safeguard in force 2026-09-25 to 2027-02-26"
+  ]
+}

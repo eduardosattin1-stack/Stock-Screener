@@ -1,16 +1,19 @@
 {
   "symbol": "PDD",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "verdict": "CONFIRMED",
   "kill_fact": null,
-  "corrections": "Bear prose overstates the Q1 2026 earnings decline: Q1 2026 net income was RMB 12.55B vs RMB 14.74B in Q1 2025 = -15% y/y, not 'about -59%'; Q1 2026 operating income actually ROSE 22% y/y (RMB 19.57B vs 16.09B). Otherwise the load-bearing numbers verify against the 6-K filings: cash+ST investments RMB 456.4B, total liabilities RMB 215.6B, merchant payables RMB 109.9B, accrued RMB 76.9B, debt = RMB 4.8B leases only (2026-06-30); TTM operating income RMB 98.6B (Q3'25-Q2'26), so the base anchor is not a stale peak quarter. Bear SoP arithmetic ($43.4 + $18.4 ~= $62 per ADS at 6.65 CNY/USD, ~1.47B diluted ADS) reproduces. No hidden disqualifier found: Texas data-privacy settlement (2026-10-16) is behavioral, not a large monetary hit; Morgan Stanley downgrade to EW (2026-11-10) confirmed. Structural weakness stands but is priced: no buyback/dividend, cash trapped for minorities, catalyst remains SOFT_EXTENDED (Q3 print 2026-11-19 is a binary, not a hard catalyst). No valuation level moves.",
+  "corrections": [
+    "Footnote only: the net-cash anchor (RMB 420.8B = cash+short-term investments 537.5B - total debt incl. leases 4.8B - merchant payables 112.0B) verifies exactly against the 2026-09-30 balance sheet, but it ignores RMB 90.2B of other current liabilities (largely merchant deposits/accruals) on one side and RMB 115.7B of other non-current assets (largely long-term time deposits/investments) on the other; the two roughly offset, so the bear/floor arithmetic is intact.",
+    "Q3 2026 pre-tax income was helped far less by interest/investment income than Q2 (RMB 5.4B vs 13.5B in Q2 2026); operating profit of RMB 31.2B is the right anchor and the record uses operating profit, not net income."
+  ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "PDD 6-K Q2 2026 (filed 2026-08-25, via FMP): revenue RMB 112.36B, operating income RMB 27.76B, net income RMB 27.18B; cash+STI RMB 456.41B, total liabilities RMB 215.62B, payables RMB 109.92B, accrued RMB 76.88B, total debt RMB 4.84B (leases)",
-    "PDD 6-K Q1 2026 (filed 2026-05-28) vs Q1 2025 (filed 2025-05-27), via FMP: net income RMB 12.55B vs 14.74B (-15%), operating income RMB 19.57B vs 16.09B (+22%)",
-    "PDD press release (GlobeNewswire 2026-11-12): Q3 2026 results to be reported before US open 2026-11-19",
-    "Reuters 2026-10-16: Temu agrees to data-privacy restrictions to settle Texas lawsuit; FMP quote 2026-11-16: $78.23, 52w range $71.94-$131.57"
+    "PDD Q3 2026 balance sheet (period 2026-09-30, filed 2026-11-19, FMP statements): cash 207.7B + short-term investments 329.8B = RMB 537.5B; total debt RMB 4.78B; accounts payable RMB 112.0B; other current liabilities RMB 90.2B; other non-current assets RMB 115.7B.",
+    "PDD Q3 2026 income statement (filed 2026-11-19, FMP): revenue RMB 108.34B (flat y/y), operating income RMB 31.16B, selling & marketing RMB 25.30B, diluted weighted ADS-equivalent shares 1,474.25M - consistent with the record's RMB 431/ADS and RMB 285.5/ADS net cash per share.",
+    "Q3 2026 earnings coverage 2026-11-19/20 (Proactive Investors, Seeking Alpha): transaction services revenue -12% y/y (Temu under tariff/de minimis pressure), online marketing +12%; no new regulatory action, delisting, litigation or dilution event in Nov-2026 news flow.",
+    "FMP quote 2026-11-25: PDD $87.22, USD/CNY 6.664 - matches the record's live price and the ~6.66 conversion used in bear_px $64.7 and floor $42.8."
   ]
 }

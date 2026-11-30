@@ -1,0 +1,606 @@
+[
+ {
+  "symbol": "SOUN",
+  "name": "SoundHound AI, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 1196627250,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -121536000,
+   "ttm_ocf": -117872000,
+   "ttm_capex": -3664000,
+   "ttm_ebitda": -30270000,
+   "ttm_revenue": 223576000,
+   "rev_yoy": 0.5065,
+   "cash_sti": 207579000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 10128000.0,
+   "runway_months": 20.5,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 50398701.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SPT",
+  "name": "Sprout Social, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 637821969,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 52089000,
+   "ttm_ocf": 55340000,
+   "ttm_capex": -3251000,
+   "ttm_ebitda": -8748000,
+   "ttm_revenue": 491378000,
+   "rev_yoy": 0.1073,
+   "cash_sti": 103733000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 8615036.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SSYS",
+  "name": "Stratasys Ltd.",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 449221770,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -26220000,
+   "ttm_ocf": -7948000,
+   "ttm_capex": -18272000,
+   "ttm_ebitda": -23044000,
+   "ttm_revenue": 552943000,
+   "rev_yoy": -0.0152,
+   "cash_sti": 210719000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2185000.0,
+   "runway_months": 96.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 5573306.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ST",
+  "name": "Sensata Technologies Holding plc",
+  "sector": "Technology",
+  "industry": "Hardware, Equipment & Parts",
+  "mcap": 5238776380,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation",
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 641215000,
+   "ttm_ocf": 759329000,
+   "ttm_capex": -118113999,
+   "ttm_ebitda": 906455999,
+   "ttm_revenue": 3846899999,
+   "rev_yoy": 0.0398,
+   "cash_sti": 553400000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 52840734.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 2.87988269049031
+  }
+ },
+ {
+  "symbol": "STDN",
+  "name": "Standard Nuclear Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 1212135921,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": null,
+   "ttm_ocf": null,
+   "ttm_capex": null,
+   "ttm_ebitda": null,
+   "ttm_revenue": null,
+   "rev_yoy": null,
+   "cash_sti": 223143551,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": null,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 5411405.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "STNE",
+  "name": "StoneCo Ltd.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 1714243960,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 2385738309,
+   "ttm_ocf": 3081232032,
+   "ttm_capex": -695493722,
+   "ttm_ebitda": 6975971000,
+   "ttm_revenue": 14141134000,
+   "rev_yoy": 0.0457,
+   "cash_sti": 5833692000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 30326321.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1.486673579955633
+  }
+ },
+ {
+  "symbol": "SVCO",
+  "name": "Silvaco Group, Inc. Common Stock",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 215782502,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -26833000,
+   "ttm_ocf": -26774000,
+   "ttm_capex": -59000,
+   "ttm_ebitda": -17672000,
+   "ttm_revenue": 70107000,
+   "rev_yoy": 0.1187,
+   "cash_sti": 22014000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2236083.0,
+   "runway_months": 9.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 3586636.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SYNA",
+  "name": "Synaptics Incorporated",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 4639096945,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 64800000,
+   "ttm_ocf": 103700000,
+   "ttm_capex": -38900000,
+   "ttm_ebitda": 79900000,
+   "ttm_revenue": 1198700000,
+   "rev_yoy": 0.0808,
+   "cash_sti": 367700000,
+   "balance_date": "2026-09-26",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 248327636.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 9.423954193460947
+  }
+ },
+ {
+  "symbol": "TAC",
+  "name": "TransAlta Corporation",
+  "sector": "Utilities",
+  "industry": "Independent Power Producers",
+  "mcap": 4029662000,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": 336120540,
+   "ttm_ocf": 552116156,
+   "ttm_capex": -215995616,
+   "ttm_ebitda": 913523138,
+   "ttm_revenue": 2187971963,
+   "rev_yoy": -0.1192,
+   "cash_sti": 345000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 10159984.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 5.958152958152958
+  }
+ },
+ {
+  "symbol": "TE",
+  "name": "T1 Energy Inc",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 327655676,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -400856000,
+   "ttm_ocf": -132775000,
+   "ttm_capex": -268081000,
+   "ttm_ebitda": -89741000,
+   "ttm_revenue": 982919000,
+   "rev_yoy": 1.4592,
+   "cash_sti": 59523000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 33404667.0,
+   "runway_months": 1.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 27097547.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "TENB",
+  "name": "Tenable Holdings, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 4726896840,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 279651000,
+   "ttm_ocf": 289562000,
+   "ttm_capex": -9911000,
+   "ttm_ebitda": 110741000,
+   "ttm_revenue": 1067486000,
+   "rev_yoy": 0.0953,
+   "cash_sti": 495261000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 124901424.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 2.454877664049355
+  }
+ },
+ {
+  "symbol": "TEX",
+  "name": "Terex Corporation",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 6574276000,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 419000000,
+   "ttm_ocf": 543000000,
+   "ttm_capex": -124000000,
+   "ttm_ebitda": 528000000,
+   "ttm_revenue": 7487000000,
+   "rev_yoy": 0.401,
+   "cash_sti": 407000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 283299532.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 5.146726862302483
+  }
+ },
+ {
+  "symbol": "TFX",
+  "name": "Teleflex Incorporated",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 6621850648,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 387473000,
+   "ttm_ocf": 442562000,
+   "ttm_capex": -55089000,
+   "ttm_ebitda": 320463000,
+   "ttm_revenue": 2255361000,
+   "rev_yoy": -0.293,
+   "cash_sti": 430465000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 180771098.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.923853923853924
+  }
+ },
+ {
+  "symbol": "TGB",
+  "name": "Trekor Metals Limited",
+  "sector": "Basic Materials",
+  "industry": "Copper",
+  "mcap": 1995259639,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification"
+  ],
+  "gates": {
+   "ttm_fcf": 322884473,
+   "ttm_ocf": 466515467,
+   "ttm_capex": -143630994,
+   "ttm_ebitda": 318305654,
+   "ttm_revenue": 957612196,
+   "rev_yoy": 0.6042,
+   "cash_sti": 151751206,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 21488092.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.2027529104018946
+  }
+ },
+ {
+  "symbol": "TLN",
+  "name": "Talen Energy Corporation",
+  "sector": "Utilities",
+  "industry": "Independent Power Producers",
+  "mcap": 15125927572,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": 382000000,
+   "ttm_ocf": 770000000,
+   "ttm_capex": -388000000,
+   "ttm_ebitda": 732000000,
+   "ttm_revenue": 3952000000,
+   "rev_yoy": 0.7034,
+   "cash_sti": 335000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 327600437.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 7.074663402692779
+  }
+ },
+ {
+  "symbol": "TNDM",
+  "name": "Tandem Diabetes Care, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 1317706944,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -36296000,
+   "ttm_ocf": -14607000,
+   "ttm_capex": -21690000,
+   "ttm_ebitda": -17106000,
+   "ttm_revenue": 1075854000,
+   "rev_yoy": 0.0684,
+   "cash_sti": 443082000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 3024750.0,
+   "runway_months": 146.5,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 52004224.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "TTAN",
+  "name": "ServiceTitan, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 7397158802,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 116403000,
+   "ttm_ocf": 140785000,
+   "ttm_capex": -24382000,
+   "ttm_ebitda": -38363000,
+   "ttm_revenue": 1064730000,
+   "rev_yoy": 0.229,
+   "cash_sti": 479538000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 83325626.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "TWLO",
+  "name": "Twilio Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 27946507740,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 1110723000,
+   "ttm_ocf": 1186310000,
+   "ttm_capex": -75587000,
+   "ttm_ebitda": 420200000,
+   "ttm_revenue": 5831462000,
+   "rev_yoy": 0.191,
+   "cash_sti": 2891471000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 219400332.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1.1976822797517022
+  }
+ },
+ {
+  "symbol": "UAMY",
+  "name": "United States Antimony Corporation",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 325538166,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -68285650,
+   "ttm_ocf": -28191873,
+   "ttm_capex": -40093777,
+   "ttm_ebitda": -22248648,
+   "ttm_revenue": 37873736,
+   "rev_yoy": 0.1443,
+   "cash_sti": 34762891,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5690471.0,
+   "runway_months": 6.1,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 10025401.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "UCTT",
+  "name": "Ultra Clean Holdings, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 1730402537,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -164000000,
+   "ttm_ocf": -108600000,
+   "ttm_capex": -55400000,
+   "ttm_ebitda": 182800000,
+   "ttm_revenue": 2444300000,
+   "rev_yoy": 0.1581,
+   "cash_sti": 270900000,
+   "balance_date": "2026-09-25",
+   "balance_sheet_stale": false,
+   "monthly_burn": 13666667.0,
+   "runway_months": 19.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 57000014.0,
+   "royalty_hint": false
+  }
+ }
+]

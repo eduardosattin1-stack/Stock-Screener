@@ -1,0 +1,18 @@
+{
+  "symbol": "OKEA.OL",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat screen not cleared: OKEA is a price-taking, late-life Norwegian Continental Shelf producer with no pricing power and no primary-source evidence of durable or rising returns. Q3 2026 gross margin fell to 37.9% (120.8m/318.6m USD) from 47.7% in Q2 (149.2m/313.1m) even though production and unit cost improved, and the 78% marginal tax turned 107.2m of Q3 pre-tax profit into 29.4m net. Book equity is only 138m USD against about 1.0bn of decommissioning-type non-current liabilities, so returns depend on the oil price, not on a durable franchise. The 2026 earnings recovery came at a Q3 realised liquids price of about 95 USD/bbl that has since fallen as Brent dropped from about 115 to about 93 USD (record's own bear case), so the base fair value of 52 NOK is anchored on a peak-price quarter. The deterministic flags (eroding gross margin, returns below cost of capital through the cycle given recurring Statfjord write-downs of 94m in Q2 and 33m in Q3) stand unrebutted.",
+  "corrections": [
+    "Net cash: the 180m USD headline is the company's bond-only definition. Including leases (62.9m) and short-term debt (16.9m), FMP's Q3 2026 balance sheet shows cash plus short-term investments of 471.6m against total debt of 373.3m, so net cash is about 98m USD (about 9 NOK/share at 9.64 NOK/USD), consistent with the record's own inputs. Minor: does not move the record's levels.",
+    "Part of the Q3 jump in net cash was the one-off Mistral licence sale and tax-payment timing, not repeatable free cash flow (already acknowledged in the record)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP quarterly income statements (OKEA.OL, USD), Q3 2026 (period ending 2026-09-30): revenue 318.6m, gross profit 120.8m, pre-tax 107.2m, tax 77.7m, net income 29.4m; Q2 2026: revenue 313.1m, gross profit 149.2m, net income 14.0m; Q4 2025: net loss 17.7m.",
+    "FMP quarterly balance sheet (OKEA.OL), 2026-09-30: cash and short-term investments 471.6m, total debt 373.3m (long-term 293.5m, leases 62.9m, short-term 16.9m), total equity 138.3m, other non-current liabilities 973.5m; shares 103.91m.",
+    "FMP quote 2026-11-16: OKEA.OL 46.55 NOK, market cap 4.84bn NOK, 52-week range 19.58-50.70 (stock near its high while the record's bear case cites Brent falling from about 115 to about 93 USD since 26 Oct 2026)."
+  ]
+}

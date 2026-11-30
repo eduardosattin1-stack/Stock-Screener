@@ -1,0 +1,623 @@
+[
+ {
+  "symbol": "SKHY",
+  "name": "SK hynix Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 794895506942,
+  "lane": "a",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 123341740000000,
+   "ttm_ocf": 166793668000000,
+   "ttm_capex": -43451928000000,
+   "ttm_ebitda": 258692457147000,
+   "ttm_revenue": 269337169000000,
+   "rev_yoy": 2.2031,
+   "cash_sti": 76534320000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2385298298.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": 0.006166144152122287
+  }
+ },
+ {
+  "symbol": "SMTC",
+  "name": "Semtech Corporation",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 8068931376,
+  "lane": "a",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 192267000,
+   "ttm_ocf": 220225000,
+   "ttm_capex": -27958000,
+   "ttm_ebitda": 221450000,
+   "ttm_revenue": 1330265000,
+   "rev_yoy": 0.2958,
+   "cash_sti": 251400000,
+   "balance_date": "2026-10-25",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 580520885.0,
+   "royalty_hint": false,
+   "funded_solvency": "moderate",
+   "net_funded_debt_ebitda": 2.0129337268974976
+  }
+ },
+ {
+  "symbol": "SMWB",
+  "name": "Similarweb Ltd.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 708688045,
+  "lane": "a",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 16259000,
+   "ttm_ocf": 17613000,
+   "ttm_capex": -1354000,
+   "ttm_ebitda": 7004000,
+   "ttm_revenue": 306826000,
+   "rev_yoy": 0.114,
+   "cash_sti": 80235000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 5032660.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": -5.290833809251856
+  }
+ },
+ {
+  "symbol": "SNDK",
+  "name": "Sandisk Corporation",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 88731654250,
+  "lane": "a",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 17365000000,
+   "ttm_ocf": 17546000000,
+   "ttm_capex": -181000000,
+   "ttm_ebitda": 21831000000,
+   "ttm_revenue": 28971000000,
+   "rev_yoy": 2.7238,
+   "cash_sti": 5136000000,
+   "balance_date": "2026-10-02",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 7492102592.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": -0.6552932497233493
+  }
+ },
+ {
+  "symbol": "SNN",
+  "name": "Smith & Nephew plc",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 12932888399,
+  "lane": "a",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 1652000000,
+   "ttm_ocf": 2484000000,
+   "ttm_capex": -832000000,
+   "ttm_ebitda": 3127084155,
+   "ttm_revenue": 12244000000,
+   "rev_yoy": 0.114,
+   "cash_sti": 754000000,
+   "balance_date": "2026-06-27",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 35253403.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": 1.722123828639117
+  }
+ },
+ {
+  "symbol": "SOLS",
+  "name": "Solstice Advanced Materials Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 9861848037,
+  "lane": "a",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 430000000,
+   "ttm_ocf": 859000000,
+   "ttm_capex": -429000000,
+   "ttm_ebitda": 919000000,
+   "ttm_revenue": 4172000000,
+   "rev_yoy": 0.0944,
+   "cash_sti": 714000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 98845794.0,
+   "royalty_hint": false,
+   "funded_solvency": "moderate",
+   "net_funded_debt_ebitda": 2.072429906542056
+  }
+ },
+ {
+  "symbol": "SOLV",
+  "name": "Solventum Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 14983400040,
+  "lane": "a",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 2000000,
+   "ttm_ocf": 312000000,
+   "ttm_capex": -310000000,
+   "ttm_ebitda": 801000000,
+   "ttm_revenue": 8163000000,
+   "rev_yoy": -0.0284,
+   "cash_sti": 451000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 68158612.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": 1.6408859840232388
+  }
+ },
+ {
+  "symbol": "SPSC",
+  "name": "SPS Commerce, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 2853348952,
+  "lane": "a",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 202638000,
+   "ttm_ocf": 231535000,
+   "ttm_capex": -28897000,
+   "ttm_ebitda": 194302000,
+   "ttm_revenue": 780235000,
+   "rev_yoy": 0.0692,
+   "cash_sti": 183501000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 24695557.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": -0.823382127422278
+  }
+ },
+ {
+  "symbol": "SQM",
+  "name": "Sociedad Química y Minera de Chile S.A.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 13390701095,
+  "lane": "a",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 2495080650,
+   "ttm_ocf": 3196871688,
+   "ttm_capex": -701791038,
+   "ttm_ebitda": 3563994962,
+   "ttm_revenue": 7653470929,
+   "rev_yoy": 0.7691,
+   "cash_sti": 5045218431,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 31590744.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": 1.2207616670109902
+  }
+ },
+ {
+  "symbol": "SRAD",
+  "name": "Sportradar Group AG",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 3509986711,
+  "lane": "a",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 255484312,
+   "ttm_ocf": 472387087,
+   "ttm_capex": -216902775,
+   "ttm_ebitda": 556436834,
+   "ttm_revenue": 1464232669,
+   "rev_yoy": 0.1922,
+   "cash_sti": 190143000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 14404266.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": -0.7131603644028262
+  }
+ },
+ {
+  "symbol": "SSNC",
+  "name": "SS&C Technologies Holdings, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 18334428673,
+  "lane": "a",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 1759600000,
+   "ttm_ocf": 1871400000,
+   "ttm_capex": -111800000,
+   "ttm_ebitda": 2238100000,
+   "ttm_revenue": 6686300000,
+   "rev_yoy": 0.0875,
+   "cash_sti": 525400000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 213211572.0,
+   "royalty_hint": false,
+   "funded_solvency": "moderate",
+   "net_funded_debt_ebitda": 3.3436094756849473
+  }
+ },
+ {
+  "symbol": "STAA",
+  "name": "STAAR Surgical Company",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 1234462262,
+  "lane": "a",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 17847000,
+   "ttm_ocf": 21396000,
+   "ttm_capex": -3549000,
+   "ttm_ebitda": 17022000,
+   "ttm_revenue": 328269000,
+   "rev_yoy": 0.4236,
+   "cash_sti": 206414000,
+   "balance_date": "2026-10-02",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 10956714.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": -5.87275290800141
+  }
+ },
+ {
+  "symbol": "STM",
+  "name": "STMicroelectronics N.V.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 35448958857,
+  "lane": "a",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 404838890,
+   "ttm_ocf": 2730353445,
+   "ttm_capex": -2325514555,
+   "ttm_ebitda": 2773508105,
+   "ttm_revenue": 13665534136,
+   "rev_yoy": 0.1564,
+   "cash_sti": 5312000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 517859226.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": 0.36180338366391807
+  }
+ },
+ {
+  "symbol": "STN",
+  "name": "Stantec Inc.",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "mcap": 9493827940,
+  "lane": "a",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": 736902327,
+   "ttm_ocf": 820639553,
+   "ttm_capex": -83737224,
+   "ttm_ebitda": 1206277089,
+   "ttm_revenue": 7832619244,
+   "rev_yoy": 0.0491,
+   "cash_sti": 448100000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 43265030.0,
+   "royalty_hint": false,
+   "funded_solvency": "moderate",
+   "net_funded_debt_ebitda": 2.0450210893086376
+  }
+ },
+ {
+  "symbol": "STRL",
+  "name": "Sterling Infrastructure, Inc.",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "mcap": 7813224853,
+  "lane": "a",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": 469890000,
+   "ttm_ocf": 611737000,
+   "ttm_capex": -141847000,
+   "ttm_ebitda": 893455000,
+   "ttm_revenue": 4313394000,
+   "rev_yoy": 0.9314,
+   "cash_sti": 216937000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 145053134.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": -0.28759477192869454
+  }
+ },
+ {
+  "symbol": "STVN",
+  "name": "Stevanato Group S.p.A.",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 4187062572,
+  "lane": "a",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -78067,
+   "ttm_ocf": 255972484,
+   "ttm_capex": -256050550,
+   "ttm_ebitda": 306092425,
+   "ttm_revenue": 1242987793,
+   "rev_yoy": 0.062,
+   "cash_sti": 116036000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 6506.0,
+   "runway_months": 17836.6,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 5673633.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": 1.1448686355109485
+  }
+ },
+ {
+  "symbol": "STX",
+  "name": "Seagate Technology Holdings plc",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 110758591280,
+  "lane": "a",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 4157000000,
+   "ttm_ocf": 4832000000,
+   "ttm_capex": -675000000,
+   "ttm_ebitda": 5560000000,
+   "ttm_revenue": 13799000000,
+   "rev_yoy": 0.4437,
+   "cash_sti": 1258000000,
+   "balance_date": "2026-10-02",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 1679923470.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": 0.9157354273633344
+  }
+ },
+ {
+  "symbol": "SWKS",
+  "name": "Skyworks Solutions, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 19011481489,
+  "lane": "a",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -8700000,
+   "ttm_ocf": 311900000,
+   "ttm_capex": -320700000,
+   "ttm_ebitda": 695800000,
+   "ttm_revenue": 3959600000,
+   "rev_yoy": -0.0311,
+   "cash_sti": 2606100000,
+   "balance_date": "2026-10-02",
+   "balance_sheet_stale": false,
+   "monthly_burn": 733333.0,
+   "runway_months": 3553.8,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 327133278.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": -0.48600419874037787
+  }
+ },
+ {
+  "symbol": "SXI",
+  "name": "Standex International Corporation",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 2625415736,
+  "lane": "a",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 48882000,
+   "ttm_ocf": 88326000,
+   "ttm_capex": -39426000,
+   "ttm_ebitda": 244859000,
+   "ttm_revenue": 906741000,
+   "rev_yoy": 0.0832,
+   "cash_sti": 116840000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 27333914.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": 1.6143862594434042
+  }
+ },
+ {
+  "symbol": "SXT",
+  "name": "Sensient Technologies Corporation",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 5065272439,
+  "lane": "a",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -17513000,
+   "ttm_ocf": 119883000,
+   "ttm_capex": -137396000,
+   "ttm_ebitda": 316951000,
+   "ttm_revenue": 1747203000,
+   "rev_yoy": 0.0954,
+   "cash_sti": 42625000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1459417.0,
+   "runway_months": 29.2,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 46534457.0,
+   "royalty_hint": false,
+   "funded_solvency": "moderate",
+   "net_funded_debt_ebitda": 2.587013281870814
+  }
+ }
+]

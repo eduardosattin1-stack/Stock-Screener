@@ -1,0 +1,19 @@
+{
+ "symbol": "SYM",
+ "physical_anchor": "AI-enabled robotic warehouse storage-and-retrieval systems (autonomous bots, structure) for Walmart and others",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Warehouse robotics layer: sells full robotic automation systems and software",
+ "true_competitors": [
+  "OCDO.L",
+  "KION.DE",
+  "ZBRA",
+  "DAIFY",
+  "AMZN",
+  "GXO"
+ ],
+ "chain_fit_confidence": "high"
+}

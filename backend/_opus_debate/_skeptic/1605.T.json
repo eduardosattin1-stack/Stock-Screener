@@ -1,0 +1,20 @@
+{
+  "symbol": "1605.T",
+  "verdict": "REFUTED",
+  "kill_fact": "MOAT: no primary-source evidence of durable pricing power or structurally rising returns exists - INPEX is a pure commodity price-taker (Ichthys LNG priced off oil with a 4-6 month lag, company-quantified ~6.5bn yen profit per $1 Brent), and on the record's own FY2025 numbers it earned ROIC 4.9% on ~4,262bn yen of capital and ROE 8.3%, i.e. below a ~7-9% cost of capital for a Japanese E&P with ~63% effective tax and sovereign/host-tax exposure. The 2026 return uplift (9M net profit 407.6bn yen, FY forecast raised to 550bn yen in Nov-2026) is a Hormuz-closure war premium in the oil price, not franchise pricing power, and it is already reversing (Brent $115.81 on 2026-10-26 -> $92.34 on 2026-11-10, hitting 2027 via the lag). Into that sub-cost-of-capital base management is committing its largest-ever project (Abadi FID ~mid-2027, payback into the 2040s) while capital returns exceed post-development FCF and net debt keeps rising. The moat-erosion screen's default (earns_below_cost_of_capital=true) stands unrefuted.",
+  "corrections": [
+    "Net debt is 1,214.1bn yen at 2026-09-30 (cash 182.4bn vs total debt 1,396.5bn), not the 1,102bn yen at 2026-06-30 the record carries - up ~112bn yen in one quarter, reinforcing that the ~270bn yen dividend+buyback is part-funded from the balance sheet. The record's SOP is built from post-tax attributable profit x multiple (equity-level), so this does not mechanically move the bear/base levels, but it weakens the 'covered cash return' leg of risk_reward.",
+    "FY2026 net profit forecast was raised from 510bn to 550bn yen with Q3 results (mid-Nov 2026); 9M 2026 net profit 407.6bn yen (Q1 109.4 / Q2 153.7 / Q3 144.5). This is price-driven and does not change the moat finding; Q3 quarterly profit already fell vs Q2.",
+    "Live price has moved to 3,400 yen (2026-11-30 FMP quote) from the record's 3,502 yen; book value per share ~4,310 yen (equity 4,955.5bn yen / ~1,150m shares at 2026-09-30) - P/B ~0.79x, consistent with the record."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet 1605.T quarter ended 2026-09-30 (from INPEX Q3 FY2026 tanshin): cash 182,373m yen, total debt 1,396,477m yen, net debt 1,214,104m yen; equity attributable 4,955,504m yen (vs net debt 1,102,133m yen at 2026-06-30)",
+    "FMP income statements 1605.T Q1-Q3 2026 (INPEX quarterly filings): net income 109.4bn / 153.7bn / 144.5bn yen = 407.6bn 9M; Q3 effective tax ~50% (153.2bn on 309.0bn pre-tax)",
+    "INPEX FY2025 results presentation 2026-02-12 (inpex.com/english/ir/library/upload/result20260212.pdf) and 1H2026 release 2026-08-07 (inpex.com/english/news/upload/20260807_b.pdf): FY2025 net 394bn yen, oil/LNG-lag sensitivity, Ichthys concentration; forecast raised 330 -> 510bn yen on price",
+    "Reuters via OE Digital, 'Inpex Raises Profit Forecast on Strong Ichthys LNG Production' (Nov-2026): FY2026 net profit forecast raised 7.8% to 550bn yen on higher oil/gas prices and weak yen - price-driven, not pricing power"
+  ]
+}

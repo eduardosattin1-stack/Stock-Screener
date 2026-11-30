@@ -1,0 +1,22 @@
+{
+  "symbol": "SLVM",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Bear load-bearing figures verify against the Q3 2026 10-Q / call (2026-11-06): net debt $907M (total debt $1,000M less $93M cash), ~40.0M weighted shares, TTM FCF -$38M (Q4'25 +38, Q1'26 -59, Q2'26 -23, Q3'26 +6 per the cash-flow statement; company-defined Q3 FCF $16M), Q3 adj. EBITDA $128M with +$38M from no outages, ~$50M 2026-vs-2025 input/freight cost step carried into 2027 against ~$15M identified lean savings, Europe transferred with ~EUR 50M working capital + ~EUR 35M net cash for a 20% distribution right.",
+    "Not a kill but a sharpening of the bear: the dividend (~$72M/yr) is not covered by free cash flow - net debt issuance was +$177M over the last four quarters (45+67+35+30), so the 'strong balance sheet' language is being funded by borrowing while buybacks stay paused.",
+    "CFO walked back the sell-side 2027 bridge on the call: of the ~$65M of 2026 one-offs, only ~$25M (the extended Eastover outage) is expected NOT to recur; ~$20M of outside converting cost persists into 2027 until the new Sumter sheeter starts mid/Q3-2027, and North American volume is guided flat (not the ~$20M recovery). Any base case that assumes the full one-off reversal or a ~$525-550M analyst-style 2027 EBITDA overstates the recovery; base $41 (~8% upside) leaves little room for that.",
+    "Q4 2026 carries the ~50-day Eastover outage plus another ~$6M sequential input-cost headwind, so the next print is structurally weak; the Q3 margin (20%) is not a run-rate.",
+    "The bear 'adjusted net debt $947M' is an analyst construct (reported net debt $907M at 2026-09-30); Europe sits in discontinued ops/held-for-sale, so whether the EUR 35M net cash handed over is already outside the $93M cash line could not be verified from the statements - treat the $40M adjustment as an assumption, not a filed figure."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Sylvamo 10-Q Q3 2026 (filed 2026-11-06, via FMP statements): total debt $1,000M, cash $93M, net debt $907M; Q3 net income -$199M incl. -$284M discontinued (Europe); weighted shares 40.0M; Q3 OCF $64M, capex $58M, debt issuance +$30M, dividends $18M.",
+    "Sylvamo Q3 2026 earnings call (2026-11-06): adj. EBITDA $128M (20% margin), outage +$38M vs Q2; input/transport -$6M Q3 and another -$6M Q4, 'costs are up approximately $50 million' 2026 vs 2025 carried into 2027; ~$15M annualised lean savings identified; only ~$25M of ~$65M one-offs not to repeat; NA 2027 volume flat; poison pill lapses 2026-11-09.",
+    "Sylvamo / Midas Atlantic press releases (Business Wire, 2026-11-06): put option for Europe (Saillat, Nymolla), close expected end Q1 2027; Sylvamo transfers ~EUR 50M working capital and ~EUR 35M net cash for a 20% right to future distributions, no equity or voting.",
+    "Sylvamo cash-flow statements Q4 2025-Q3 2026 (10-K filed 2026-02-20; 10-Qs 2026-05-08, 2026-08-07, 2026-11-06): FCF +38/-59/-23/+6 = -$38M TTM; net debt issuance +45/+67/+35/+30 = +$177M while paying ~$18M/quarter dividends; quote $37.95 (FMP, 2026-11-30)."
+  ]
+}

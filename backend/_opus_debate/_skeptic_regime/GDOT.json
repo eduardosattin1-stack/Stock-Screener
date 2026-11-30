@@ -1,0 +1,18 @@
+{
+  "symbol": "GDOT",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Stale entry price: the thesis underwrites from $13.24, but GDOT traded $13.22-$13.59 (last ~$13.59) as of July 2, 2026. The spread to the conservative $14.23 target has compressed from ~7.5% to ~4.7%, and downside to the $11.80 break floor widened to ~-13% (to $10.50 ~-23%). Risk/reward to the conservative target is now ~0.36-to-1 (0.64 up vs 1.79 down), not the stated ~1.5-to-1 - the arb only pencils if the stock-leg optionality above $14.23 is given weight. The stock is drifting toward terms; the cheap entry is partially gone.",
+    "Timeline has already slipped once: the November 24, 2025 announcement guided to a Q2-2026 close; the June 23, 2026 vote-results 8-K guides to Q3 2026. The bear's slip-toward-outside-date concern is not hypothetical - it has a demonstrated precedent inside this same deal.",
+    "Floor framing: the $8.11 cash leg is a contractual payout ONLY IF the deal closes - it is not a deal-break backstop. If the deal breaks, the operative floor is the estimated standalone value ($10.50-$11.80 band), which is an estimate, not a contractual number; the $40M reverse fee (~$0.70/share) applies only to a buyer-caused failure, not a regulatory denial. The bear thesis frames this correctly; any reading of $8.11 as a break floor would be wrong."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "evidence": [
+    "SEC 8-K Ex-99.1 (filed ~2026-06-23/24, accession 000114036126026125): Green Dot and CommerceOne special meetings held June 23, 2026; >99% of GDOT shares voted in favor (~72% of outstanding), 100% of CommerceOne shares voted in favor; close expected Q3 2026 subject to Federal Reserve Board, Alabama State Banking Department, and Utah Department of Financial Institutions approval - catalyst is live, dated, binding, and NOT yet fired as of early July 2026. https://www.sec.gov/Archives/edgar/data/0001386278/000114036126026125/ef20076604_ex99-1.htm",
+    "Green Dot IR / announcement press release (2025-11-24): per-share consideration confirmed at $8.11 cash + 0.2215 shares of the new publicly traded bank holding company; implied value $14.23 (conservative) to $19.18 (high); former GDOT holders ~72% of NewCo, CommerceOne ~28%; original close guidance was Q2 2026 (since slipped to Q3). https://ir.greendot.com/news-releases/news-release-details/green-dot-corp-announces-strategic-transactions-smith-ventures",
+    "SEC DEFM14A (FY2026, ny20062448x1): outside date November 23, 2026 with automatic 90-day extension in certain circumstances including pending regulatory approvals; $27M termination fee payable by Green Dot; $40M reverse fee payable by OpCo (Smith Ventures buyer) to Green Dot under specified failures. https://www.sec.gov/Archives/edgar/data/0001386278/000114036126020056/ny20062448x1_defm14a.htm",
+    "Market quote (2026-07-02): GDOT traded $13.22-$13.59, last $13.59; 52-week range $9.31-$15.41 - stock is between the break floor and the conservative deal value, i.e. the spread is narrowed but not closed, and it is not trading through terms."
+  ]
+}

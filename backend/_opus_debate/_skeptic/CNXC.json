@@ -1,0 +1,21 @@
+{
+ "symbol": "CNXC",
+ "verdict": "REFUTED",
+ "kill_fact": "Terminal moat erosion is confirmed, not refuted, by the latest filing: GAAP operating income fell from $148.3M (Q2 FY25, 10-Q filed 2025-07-03) to $95.4M (Q2 FY26, 10-Q filed 2026-07-02), down 36% year on year on revenue up only 1.9% ($2.417B to $2.462B). Gross margin slid from 35.1% to 33.4% over the same span. TTM ROIC is 5.9% (FMP key-metrics TTM), below even the 6.50% coupon on the 2029 refinancing notes and well below any equity-inclusive cost of capital. There is no primary-source evidence of durable pricing power or rising returns: iX Suite ARR is about 1% of revenue, management concedes AI deployment cuts revenue at first, and the margin recovery has been deferred four calls in a row. A $40 base value needs roughly $6.8B of enterprise value on about $1.37B of adjusted EBITDA, which assumes the margin recovery the record keeps failing to deliver. With 84% of EV in debt, the cheapness is leverage on a business that earns below its cost of capital. The PENDING_HARD catalyst is just tonight's Q3 FY26 print (after the close on 2026-09-29): a binary earnings event, not a hard catalyst.",
+ "corrections": [
+  "Load-bearing balance-sheet inputs check out against the 2026-05-31 10-Q: total debt $4.585B, cash $255.6M, net debt $4.329B, about 61.06M weighted shares; market cap about $1.55B at $25.40 (2026-09-29). No numeric level was moved.",
+  "The record's 6.9% ROIC is stale. FMP TTM ROIC is now 5.9% and ROCE 6.4%, so the below-cost-of-capital finding is stronger than the record states.",
+  "Downside floor: tangible asset value is -$2.70B (FMP TTM) and there is no net cash or asset-sale backstop, so the record's null downside_floor_px is correct and no structural floor exists."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Concentrix 10-Q for quarter ended 2026-05-31 (filed 2026-07-02, via FMP statements): revenue $2.462B, gross profit $823.3M (33.4%), operating income $95.4M, total debt $4.585B, cash $255.6M, goodwill plus intangibles $5.40B of $10.51B total assets",
+  "Concentrix 10-Q for quarter ended 2025-05-31 (filed 2025-07-03, via FMP statements): revenue $2.417B, gross profit $848.1M (35.1%), operating income $148.3M",
+  "FMP key-metrics TTM, pulled 2026-09-29: ROIC 5.9%, ROCE 6.4%, tangible asset value -$2.70B, EV $5.88B vs market cap $1.55B",
+  "Concentrix press release 2026-09-08 (GlobeNewsWire): Q3 FY26 results due after the close on 2026-09-29, so the pending catalyst is a scheduled earnings print"
+ ],
+ "carried_from_book": "regime"
+}

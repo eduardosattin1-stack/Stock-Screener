@@ -1,0 +1,21 @@
+{
+ "symbol": "NVT",
+ "physical_anchor": "Makes liquid cooling, enclosures, power distribution units and electrical connection and protection hardware for datacenters and utilities",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Grid and datacenter equipment layer: thermal management, power distribution and enclosures for AI datacenters",
+ "true_competitors": [
+  "VRT",
+  "ETN",
+  "HUBB",
+  "ABBN.SW",
+  "SU.PA",
+  "POWL",
+  "AYI",
+  "GEV"
+ ],
+ "chain_fit_confidence": "high"
+}

@@ -1,0 +1,21 @@
+{
+  "symbol": "SVRA",
+  "verdict": "REFUTED",
+  "kill_fact": "There is no live, dated, binding catalyst. The 22 November 2026 PDUFA date for MOLBREEVI passed unmet: on 20 November 2026 the FDA told Savara it would not act by that date, gave no revised action date and no reason (BioSpace and FiercePharma, 20 November 2026). EDGAR shows no Savara filing after the 16 November 2026 Schedule 13G and no 8-K since 8 June 2026, so nothing has been disclosed since. An event-driven line needs a dated forcing event; this is an open-ended wait, and the record itself labels it SOFT_EXTENDED. The only hard dates run AGAINST the holder, all verified in the 30 September 2026 10-Q (filed 9 November 2026): (1) RTW pays $75.0M only 'upon approval of MOLBREEVI by the FDA on or before March 31, 2027'; (2) the Hercules unrestricted-cash covenant applies from 1 April 2027 if market cap is below the previously reported threshold; (3) both post-approval Hercules tranches ($45M, then $30M) expire at the earlier of 120 days after approval or 30 June 2027. The record's numbers check out against the primary sources: cash and short-term investments $129.6M, 9-month operating cash burn $105.3M, about 254.2M weighted common plus pre-funded shares. The asymmetry does not survive at $4.66, though. Upside to the weighted value of $5.10 is +9%, against -74% to a $1.20 floor that is only an estimate (no acquirer, no deal-break price, no asset backstop; net cash of about $0.10-0.12 a share by March 2027). Upside to the clean-approval value of $6.90 is +48%, but that branch now also depends on the FDA acting within 121 days, which nobody controls. The undated timing, not the drug, is the disqualifier.",
+  "corrections": [
+    "The catalyst is not dated. Treat the 31 March 2027 RTW deadline as an adverse expiry, not a catalyst. No primary source gives a revised PDUFA date.",
+    "The company press release of 20 November 2026 is the only disclosure of the miss. It was not filed as an 8-K (the latest 8-K is dated 8 June 2026), so EDGAR carries no primary-source text for the miss.",
+    "The MHRA decision is company guidance only ('Q4 2026' under a 150-day accelerated review accepted 7 April 2026). It is not binding, and clock-stops can push it into 2027 without a refusal, so it is not a dated forcing event either.",
+    "The Hercules lenders hold a first-priority security interest in Savara's intellectual property, which converts to a negative pledge only while the RTW agreement stands and unrestricted cash stays at or above $50M (10-Q). In the refusal branch, cash falls toward roughly $55-60M by March 2027, so the secured lender's claim on the only asset weakens the $1.20 estimated floor further. Directionally this lowers the floor; it does not change the call."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "revised_floor_px": null,
+  "evidence": [
+    "SEC EDGAR, Savara 10-Q for the period ended 30 September 2026, filed 9 November 2026 (accession 0001193125-26-453535): RTW pays $75.0M 'upon approval of MOLBREEVI by the FDA on or before March 31, 2027'; Hercules post-approval tranches expire at the earlier of 120 days after approval or 30 June 2027; unrestricted-cash covenant applies from 1 April 2027 if market cap is below threshold; cash and short-term investments $129.6M; operating cash used $105.3M in 9 months; Q3 weighted shares 254,219,719",
+    "SEC EDGAR submissions index for CIK 0001160308, checked 30 November 2026: latest filings are the 16 November 2026 Schedule 13G and the 9 November 2026 10-Q; latest 8-K is 8 June 2026; nothing filed since the 20 November 2026 FDA miss",
+    "BioSpace, 20 November 2026, 'FDA will miss rare decision deadline for Savara candidate after three-month delay', reporting the company's disclosure: the FDA will not meet the 22 November 2026 PDUFA date and gave no revised date; Jefferies notes no colour on why",
+    "Savara and Business Wire, 7 April 2026: the MHRA accepted the MOLBREEVI marketing application under a 150-day accelerated review, with a decision guided to Q4 2026; company guidance, not a binding date"
+  ]
+}

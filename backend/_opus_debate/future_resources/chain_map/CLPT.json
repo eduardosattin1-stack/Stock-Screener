@@ -1,0 +1,19 @@
+{
+ "symbol": "CLPT",
+ "physical_anchor": "Manufactures MRI-compatible surgical navigation platforms, disposable trajectory guides and delivery catheters used in image-guided neurosurgery.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Surgical-robotics/navigation-hardware layer — sells capital equipment and per-procedure disposables into neurosurgical and biologics-delivery procedures.",
+ "true_competitors": [
+  "ISRG",
+  "STXS",
+  "MDT",
+  "SYK",
+  "NUVA",
+  "BRKR"
+ ],
+ "chain_fit_confidence": "high"
+}

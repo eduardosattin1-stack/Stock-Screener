@@ -1,0 +1,60 @@
+{
+  "symbol": "AME",
+  "sector": "Industrials",
+  "signal_type": "future_resources",
+  "company": "AMETEK, Inc.",
+  "metrics_str": "=== FUNDAMENTALS (screener scan, latest fiscal year unless noted) ===\nSector: Industrials\nValuation: Price 222.9 | Fair Value 200.89 | Margin of Safety -10% | P/FCF 30.8x\nRevenue growth: +6.6% YoY | 3-yr CAGR +6.4%\nMargins: Gross 36.4% (stable) | Net 20.0% | FCF 22.6%\nEPS / guidance delivery: 6.4 latest | +7.9% YoY | 3-yr CAGR +8.5% | beat 7/7 qtrs (100%)\nFCF growth: -1.8% YoY | 3-yr CAGR +18.3%\nReturns / leverage: ROE 14.6% | ROIC 10.6% | Net debt 1.89B\nForward / signals: Consensus fwd EPS growth +12.9% | Margin 1.28sigma vs hist. peak | Insider buy ratio 0.56\nValuation models (stock page): DCF fair value 99.1 | Buffett fair value 200.9\nPer-method margin-of-safety (where models agree = higher-confidence): DCF -100% | EPV -100% | Graham -52% | OwnerErn -100% | IV15 -100%\nQuality / scores: Bull score 3 | Catalyst score 0.5 | Piotroski 7/9 | Altman-Z (solvency) 4.4 | Days to next earnings 73\nAnalyst consensus target: 284.89 (+28% upside)\nPositioning / smart money: Smart-money score 62/100 | Institutional flow 50/100 | Analyst-target velocity +8% (vs yr-ago avg PT)\nTechnical posture (timing context, not thesis): price -5% vs 200d SMA | 43% up the 52-wk range\nMulti-year trajectory (fiscal yr - revenue / net income / EPS):\n  2021: rev 5.55B, NI 990M, EPS 4.25\n  2022: rev 6.15B, NI 1.16B, EPS 5.01\n  2023: rev 6.60B, NI 1.31B, EPS 5.67\n  2024: rev 6.94B, NI 1.38B, EPS 5.93\n  2025: rev 7.40B, NI 1.48B, EPS 6.4\n  CAGRs: bvps_5y +11.7%, eps_5y +10.8%\n\n=== TTM / LATEST QUARTER (FMP, as of 2026-09-30 — USE THESE OVER THE FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\nTTM FCF 1.93B | TTM diluted EPS 7.09 | latest-Q EPS YoY +16%\n\n=== LIVE CORRECTIONS (override the scan's net-debt and insider fields above) ===\nNet debt/cash (recomputed from the balance sheet, 2026-09-30): NET DEBT 6.30B (borrowings 6.67B + capitalized leases 297M, minus cash 666M; ex-lease net debt ≈ 6.00B — filings often quote the ex-lease figure; STATE which definition your SoP uses) — this is a LIABILITY; in any Sum-of-Parts SUBTRACT it from enterprise value, NEVER add it back as 'net cash'; use this, not the scan's net_debt above\nInsider (open-market only): 1 buys (4,000sh) vs 2 sells (7,138sh) — this is the REAL conviction signal, NOT the grant-inflated buy_ratio above\n\n=== ANALYST PRICE TARGETS (FMP, as-of dated — an anchor to BEAT or FADE, not to defer to) ===\nStreet targets: consensus 284.89 | median 285.00 | high 316.00 | low 255.00\nBreadth: last month: 1 PTs avg 308.00 | last quarter: 4 PTs avg 280.75 | last year: 29 PTs avg 259.76\nNewest individual targets (dated — judge freshness yourself):\n  2026-11-04 Jeffrey Reive: 308.00 (stock was 234.53)\n  2026-10-09 Christopher Snyder: 275.00 (stock was 248.82)\n  2026-10-07 Matt Summerville: 285.00 (stock was 247.91)\n  2026-09-08 Vertical Research: 255.00 (stock was 237.72)\n  2026-08-06 Truist Financial: 316.00 (stock was 255.23)\nNewest PT is 21 day(s) old\n\n=== SEGMENT REVENUE (FMP, 2025-12-31 - build a TRUE segment Sum-of-Parts: value each segment by its peer multiple, then sum) ===\nElectronic Instruments Group: 4.92B (66%) | Electromechanical Group: 2.48B (34%)",
+  "dossier": "",
+  "chains": [
+    "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "physical_anchor": "Makes precision electronic instruments, sensors, power-quality/monitoring gear and motion-control components used in factory automation and power systems",
+  "commodity_revenue_share": 0.12,
+  "chain_regime": {
+    "robotics_automation": "TAILWIND"
+  },
+  "resource_metrics": {
+    "chain": "robotics_automation",
+    "torque_metrics": false,
+    "commodity_beta_2y": 0.48,
+    "beta_benchmark": "BOTZ",
+    "beta_is_proxy": true,
+    "ndebt_ebitda": 0.72,
+    "commodity_revenue_share": 0.12,
+    "as_of": "2026-11-25",
+    "gm_trajectory": {
+      "direction": "expanding",
+      "gm_recent_to_old": [
+        0.3488,
+        0.3614,
+        0.3568,
+        0.3638
+      ],
+      "delta_3y": 0.015
+    },
+    "rev_yoy": 0.1434,
+    "fcf_margin": 0.2359,
+    "torque_note": "NON-COMMODITY chain (no spot to lever to): no torque metric. commodity_beta_2y is a PROXY factor-exposure read vs BOTZ, not a commodity torque."
+  },
+  "gates": {
+    "ttm_fcf": 1932402000,
+    "ttm_ocf": 2080121000,
+    "ttm_capex": -147719000,
+    "ttm_ebitda": 2412051000,
+    "ttm_revenue": 8191588000,
+    "rev_yoy": 0.1434,
+    "cash_sti": 666152000,
+    "balance_date": "2026-09-30",
+    "balance_sheet_stale": false,
+    "monthly_burn": 0.0,
+    "runway_months": null,
+    "growth_capex_fcf_negative": false,
+    "pass_cash": true,
+    "pass_profit": true,
+    "adv_usd": 290094780.0,
+    "royalty_hint": false,
+    "funded_solvency": "strong",
+    "net_funded_debt_ebitda": 0.7181031701883926
+  }
+}

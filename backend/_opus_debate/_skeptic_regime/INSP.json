@@ -1,0 +1,21 @@
+{
+  "symbol": "INSP",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No clean kill. The moat-erosion screen is half right: INSP does earn below its cost of capital (TTM GAAP operating income about $15.8M on about $827M of equity, and stock pay of $116.8M is larger than free cash flow of $97.9M, so owner earnings after dilution are close to zero). Returns are NOT rising: operating margin fell from +4.3% in Q3 2025 to -13.9% in Q3 2026. But pricing power is shown in the primary filings: gross margin was 86.0% in Q3 2026 against 85.8% in Q3 2025, held while revenue fell 7.9%. Per-procedure economics survived the coding shock, so the cheapness reads as a volume/coding problem, not a shrinking price base. The thesis survives only as a gross-profit-multiple story. It has no earnings support, and it rests on unproven volume recovery against Nyxoah Genio and the GLP-1 delay.",
+  "corrections": [
+    "The 'about $441M net cash' figure includes $142.4M of long-term investments ($328.0M cash and short-term investments + $142.4M long-term investments - $28.6M lease liabilities = $441.8M; 10-Q 2026-09-30). FMP's cash-only net cash is $162M. The level is correct, but $142M of it is not liquid within 12 months. Minor.",
+    "The 2027 facility payment uplift (+12% hospital, +15% surgery center) is a CMS PROPOSED rule from July 2026. This review did not verify the final CY2027 OPPS rule, so treat it as pending and not as a fired fact. The dedicated Category I code is approved, but it takes effect only on 2028-01-01, so there is no hard fix inside 12 months.",
+    "TTM reported EPS is not a run rate. The Q4 2025 tax benefit of $85.8M lifted it, and the last three quarters summed to a net loss of $35.4M (Q1 -$11.3M, Q2 +$0.3M, Q3 -$24.4M). Any earnings-based leg of the fair value must exclude it.",
+    "Moat screen correction: returns are falling, not rising (TTM operating income $15.8M against fiscal 2025's positive run rate). The durable element is gross margin and reimbursement, not returns on capital."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "10-Q Q3 2026 (filed 2026-11-02, via FMP statements): revenue $206.695M vs $224.501M in Q3 2025 (-7.9%); gross profit $177.858M (86.0%) vs $192.728M (85.8%); operating loss -$28.716M; net loss -$24.394M; diluted shares 28.93M",
+    "Balance sheet 2026-09-30 (10-Q filed 2026-11-02): cash and short-term investments $327.971M, long-term investments $142.425M, lease liabilities $28.611M, no debt; equity $826.9M",
+    "TTM cash flow to 2026-09-30 (FMP, from 10-Q/10-K): operating cash flow $134.97M, capex $37.08M, free cash flow $97.89M, stock pay $116.84M, buybacks $50.01M",
+    "Company press release 2026-11-02 (GlobeNewswire, Q3 2026 results) and AMA Category I CPT code for single-lead hypoglossal nerve stimulation, effective 2028-01-01 (reported 2026-10-05); NYSE quote 2026-11-16 $59.93, market cap $1.736B"
+  ]
+}

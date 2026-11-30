@@ -1,22 +1,21 @@
 {
-  "symbol": "ADBE",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
-  "kill_fact": null,
-  "corrections": [
-    "Owner cash flow is overstated in the adverse-case schedule: the parts sum to ~$9.3B (7.65 + 1.35 + 0.3), but the 10-Q filed 2026-09-22 gives TTM free cash flow $10.59B less stock-based pay $2.07B = ~$8.52B. The bear text's own 'nearer $9 billion' is also high.",
-    "Share count is stale: the schedule divides by ~397M, but Q3 FY26 weighted diluted was 395M and period-end shares implied by the current quote are ~389M after $9.3B of TTM buybacks. This partly offsets the cash-flow overstatement.",
-    "Re-derived adverse case: scale each part to $8.52B owner cash flow (creative ~$7.01B x 8.5 = $59.6B; CX ~$1.24B x 9 = $11.1B; print ~$0.3B) for EV ~$71.0B, less net debt $1.12B, over ~389M shares = ~$180. The record's current bear_px of $178 already reflects this, so no level moves.",
-    "Verified as stated: Q3 FY26 gross margin 88.1% vs 89.3% a year earlier (5,957/6,760 vs 5,346/5,988); net debt ~$1.12B (total debt incl. leases $6.76B less cash and ST investments $5.64B); 52-week low $190.12. Revenue still grew +12.9% y/y in Q3 (6.76B vs 5.99B), so the business is not melting.",
-    "The open risk is the new CEO's first FY27 guide in December (see bear_thesis) and continued net-new-ARR deceleration. That is a dated risk, not a disqualifier. No litigation, covenant, dilution or regulatory kill found in news from 2026-10-20 to 2026-11-16. Price fell from $255.23 (record) to $249.08 (2026-11-16)."
-  ],
-  "correction_severity": "minor",
-  "kill_scope": "thesis",
-  "revised_fv_px": null,
-  "corrections_typed": [],
-  "evidence": [
-    "ADBE 10-Q, Q3 FY26 (period ended 2026-08-28, filed 2026-09-22) via FMP: revenue $6.760B, gross profit $5.957B (88.1%); total debt $6.762B incl. leases; cash + ST investments $5.639B; weighted diluted shares 395M",
-    "ADBE TTM cash flow to 2026-08-28 (filed 2026-09-22) via FMP: operating cash flow $10.806B, capex $0.214B, FCF $10.592B, stock-based pay $2.071B, buybacks $9.295B",
-    "ADBE 10-Q, Q3 FY25 (period ended 2025-08-29, filed 2025-09-24) via FMP: revenue $5.988B, gross profit $5.346B (89.3%)",
-    "FMP quote 2026-11-16: price $249.08, market cap $96.94B (~389M shares), 52-week range $190.12-$362.71; Adobe MAX press releases 2026-11-10 (Business Wire) show no adverse corporate event"
-  ]
+ "symbol": "ADBE",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "Net debt $1.12B in the record is right only when short-term investments are counted (borrowings $1.597B + $4.766B + leases $0.399B = $6.762B, less cash $4.359B and ST investments $1.280B = $1.123B, Q3 FY26 10-Q, period 2026-08-28). FMP's headline netDebt of $2.40B leaves out the ST investments. This changes the bear SoP by about $3 per share at most. Footnote only.",
+  "Share count checks out: market cap $91.38B / $234.79 = about 389M shares (2026-11-30). TTM FCF $10.59B and SBC $2.07B confirm owner cash flow of about $8.5B. At the $310 base the multiple is about 14x owner FCF, against ROIC around 27%. The base value does not rest on a peak quarter or a pre-event anchor.",
+  "Known weak spots, already in the bear case and not new: the FY26 ARR target includes Semrush (closed 2026); Q3 net new ARR was down about 36% y/y; the non-GAAP operating margin fell about 230bp from freemium and AI compute. The catalyst is soft: the new CEO's first FY27 guide is due 2026-12-09, and a reset is the main live downside, which bear_px $178 already covers. No covenant, dilution or regulatory disqualifier was found that would break the thesis. The net share count is falling about 7-8% a year on $9.3B of TTM buybacks."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Adobe 10-Q Q3 FY2026 (period ended 2026-08-28, filed 2026-09-22): cash $4.359B, ST investments $1.280B, borrowings $1.597B current + $4.766B LT, leases $0.399B (via FMP balance-sheet-statement)",
+  "Adobe TTM to 2026-08-28 (filed 2026-09-22): operating cash flow $10.806B, capex $0.214B, FCF $10.592B, SBC $2.071B, buybacks $9.295B (via FMP cashflow-statements-ttm)",
+  "Nasdaq quote 2026-11-30: $234.79, market cap $91.38B, 52-week low $190.12 / high $362.71 (FMP quote)",
+  "Adobe Q3 FY2026 earnings call 2026-09-10: FY26 ARR growth target of 10.2% includes Semrush; CEO handover to Anil Chakravarthy effective 2026-12-01; Q4 FY26 results and FY27 guidance due 2026-12-09"
+ ],
+ "carried_from_book": "regime"
 }

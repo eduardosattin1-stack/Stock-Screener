@@ -1,0 +1,28 @@
+{
+  "symbol": "BAB.L",
+  "verdict": "REFUTED",
+  "kill_fact": "The 1146p base fair value rests on an unverified forward input (FY3/27 consensus underlying operating profit of about GBP 464m, incl. a Marine recovery to GBP 112m) capitalised at peer multiples struck on 22 Sep 2026, with no allowance for a recurring Type 31 charge. The only primary-verified earnings anchor is FY3/26: underlying operating profit GBP 433m (division split 199/108/96/31), statutory operating profit GBP 305m, FCF GBP 263m. The backlog fell 6% (GBP 10.4bn to 9.8bn) and Marine missed its promised 8% margin (6.5%), so the forward uplift is not something we can underwrite. Re-running the record's own schedule on verified FY26 divisional profit at the record's own multiples gives about 1050p, not 1146p. On the model dissent: EPV, Graham and IV15 at -100% are unit artifacts. They compare GBP-denominated per-share values (FY26 diluted EPS GBP 0.41, owner earnings GBP 0.417 per share) against a price quoted in pence, so those three are not evidence against the seat. DCF-FCFF (about 657p) and Owner Earnings (about 822p) are genuine cash anchors, and 1146p would need about 21x trailing FCF (GBP 263m against about GBP 5.6bn equity). The analyst number does not beat them. It has to be repriced down.",
+  "corrections": [
+    "base_fv_px 1146 -> 1050: the record's own SOP multiples (Nuclear 17x, Marine 9x, Land 9.5x, Aviation 11x) applied to verified FY3/26 underlying divisional operating profit (Nuclear 199 + Marine 108 + Land 96 + Aviation 31 = GBP 434m, ties to reported GBP 433m) instead of the unverified FY3/27 consensus GBP 464m. EV = 3383 + 972 + 912 + 341 = GBP 5,608m.",
+    "Deducted from EV: net debt incl. leases GBP 329m (audited FY26, prior skeptic correction kept), pension deficit-repair GBP 75m (record's own), and an expected-value Type 31 provision of GBP 50m. The bear schedule assumes GBP 100m; we weight it at 50% because there have been two charges in three years (GBP 90m in FY24, GBP 140m in FY26) and management says much of the GBP 140m is contingency rather than identified cost. Equity is GBP 5,154m over about 490m shares, which gives about 1,052p, rounded to 1050p.",
+    "Model dissent triage: EPV, Graham and IV15 (-100%) come from a GBP-vs-GBp unit mismatch and are not real dissent. DCF-FCFF (-28%) and Owner Earnings (-10%) are real dissent and stay unrefuted at the record's 1146p.",
+    "Live price is 915.8p (FMP quote, 12 Oct 2026), down about 7% from the 985.6p debate price. Peers have also traded off since the 22 Sep multiple anchor: BAE 1885p against its 50-day average of 2043p, QinetiQ 463p against 506p. So the 22 Sep peer multiples are, if anything, stale-high."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 1050,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 1146.0,
+      "to": 1050.0,
+      "basis": "Babcock FY3/26 results (22 Jun 2026): underlying op profit GBP 433m (Nuclear 199/Marine 108/Land 96/Aviation 31), statutory op profit GBP 305m (FMP income statement FY2026). Record's own multiples on those actuals give EV GBP 5,608m. Less net debt GBP 329m, pension GBP 75m and an expected-value Type 31 provision of GBP 50m: GBP 5,154m / 490m shares = ~1050p. This replaces the unverified FY27 consensus GBP 464m."
+    }
+  ],
+  "evidence": [
+    "Babcock FY2026 annual results (period ended 31 Mar 2026, published 22 Jun 2026), via FMP statements: revenue GBP 5,177.7m, statutory operating income GBP 305.1m, net income GBP 211.2m, diluted EPS GBP 0.41, operating cash flow GBP 413.5m, capex GBP 150.3m, FCF GBP 263.2m, buybacks GBP 155.3m, year-end cash GBP 739.9m.",
+    "Babcock FY2026 results statement, 22 Jun 2026: underlying operating profit GBP 433m (8.2% margin), Type 31 charge GBP 140m (after GBP 90m in FY2024), Marine margin 6.5% against the 8% medium-term promise of Nov 2024, contract backlog down from GBP 10.4bn to GBP 9.8bn, audited net debt incl. leases GBP 329.0m.",
+    "FMP owner-earnings FY2026 (period to 31 Mar 2026): owner earnings GBP 210.6m, GBP 0.417 per share. This shows the per-share models are in GBP while the quote is in GBp, which explains the -100% EPV/Graham/IV15 reads.",
+    "FMP quote, 12 Oct 2026: BAB.L 915.8p (prev close 913.2p, 52-week range 871.2-1527p, 50-day average 1042.9p, market cap GBP 4.51bn). Peers: BA.L 1885p (50-day average 2043p), QQ.L 463p (50-day average 506p), SRP.L 255.8p."
+  ]
+}

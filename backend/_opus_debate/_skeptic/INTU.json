@@ -1,0 +1,20 @@
+{
+ "symbol": "INTU",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "Footnote: the bear sum-of-the-parts uses fiscal-2027 GUIDED segment revenue (parts sum ~$23.4B) rather than fiscal-2026 reported revenue of $21.45B (Consumer $8.58B, Global Business Solutions $12.86B per the FY26 10-K filed 2026-09-09). It is a forward anchor resting on guidance that already assumes the TurboTax DIY softness, so the bear level is if anything slightly generous; the thesis arithmetic is intact.",
+  "Live quote 2026-10-05 is ~$281.8 (market cap $77.07B implies ~273.5M shares, matching the record). It sits ~25% below the $375 base and ~30% above the $216 bear level, so the asymmetry is still positive but no longer wide."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Intuit FY2026 10-K (period ended 2026-07-31, filed 2026-09-09) balance sheet: cash + short-term investments $7.20B, total debt incl. leases $8.42B, so lease-inclusive net debt is $1.22B, matching the record",
+  "Intuit FY2026 10-K cash flow: operating cash flow $8.838B, capex $0.221B, FCF $8.617B, deferred income tax $1.279B, stock-based compensation $2.056B. Owner FCF is about $5.28B, or about 14.6x the $77.1B market cap, matching the bear's 'about 14x owner basis'",
+  "Intuit FY2026 10-K income statement: revenue $21.448B, GAAP diluted EPS $16.46, diluted shares 277M; segments Consumer $8.584B / GBS $12.864B",
+  "FMP quote 2026-10-05: INTU $281.77, 52-week range $252.84 to $689.17, 50-day average $323.37. News flow Sept 1 to Oct 5, 2026 shows no new litigation, guidance cut or capital-structure event beyond the class actions already in the record"
+ ],
+ "carried_from_book": "regime"
+}

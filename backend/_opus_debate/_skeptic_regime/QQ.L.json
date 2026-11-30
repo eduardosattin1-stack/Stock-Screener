@@ -1,0 +1,22 @@
+{
+  "symbol": "QQ.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "MOAT ALERT is a data artifact, not terminal erosion. The 'earns below cost of capital' flag rests on the statutory ROIC of about 7% that still carries the FY25 US write-down. The FY26 statutory accounts (year to 2026-03-31) show operating profit of GBP 204.8m on equity of GBP 553m plus net debt of GBP 151m (about GBP 704m of capital), roughly 29% pre-tax and about 25% after tax at the 14.5% FY26 effective rate. That is well above the cost of capital. Management reported return on capital employed of 34% and guided 25%-30% (FY26 results call, 2026-05-21). Returns ROSE from a statutory operating loss of GBP 90.5m in FY25 to a profit of GBP 204.8m in FY26. They are not falling.",
+    "The 'gross margin expanding' screen input is unreliable. FMP's gross profit for FY25 equals revenue (GBP 1,931.6m), and its FY24 figure of GBP 268.7m is inconsistent with FY23 and FY26. The margin trend should not be used as evidence either way.",
+    "Durable position, primary source: the long-term partnering agreement (LTPA) with the MOD was extended to 2033, a GBP 1.7bn award within record orders of GBP 3.6bn. EMEA Services grew 3.5% and revenue per head rose 13% (FY26 call, 2026-05-21). This is a sovereign, single-source franchise, not a melting one. The bear's 'one lumpy contract' point is accurate: EMEA ex-LTPA orders were GBP 1.5bn, about 1.0x book-to-bill.",
+    "Footnote (minor): management quoted year-end net debt of GBP 159m (FY26 call). The FMP balance sheet shows GBP 151.1m including leases (GBP 410.3m debt less GBP 259.2m cash). The share count implied by the market cap is about 508.5m (GBP 2,763.7m at 543.5p) against the record's ~505m. Together these move the bear sum-of-the-parts by about 3p (about 419p instead of about 422p). The 380p bear point is anchored on 32p x 12, so it is unchanged.",
+    "Revenue stagnation verified: GBP 1,912.1m in FY24, GBP 1,931.6m in FY25 and GBP 1,922.6m in FY26. Statutory EPS was 20p against 31.5p underlying. These bear facts are true but already priced: the record's own base of 550p sits about at the 543.5p quote. This is a valuation-skew weakness, not a kill."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement FY ending 2026-03-31: revenue GBP 1,922.6m, operating income GBP 204.8m, net income GBP 107.5m, diluted EPS GBP 0.20; FY25 operating income -GBP 90.5m, net income -GBP 185.7m",
+    "FMP balance sheet 2026-03-31: total debt GBP 410.3m (incl. GBP 76.7m leases), cash GBP 259.2m, net debt GBP 151.1m, equity GBP 553.0m",
+    "QinetiQ FY26 preliminary results call 2026-05-21 (FMP transcript): operating profit GBP 218m, margin >11%, FCF GBP 159m (+41%), ROCE 34% with 25%-30% guided, LTPA GBP 1.7bn extended to 2033, net debt GBP 159m, leverage 0.5x, FY27 organic growth guide 3%-5%",
+    "FMP quote 2026-11-02/03: 543.5p, market cap GBP 2,763.7m, 52-week range 398.45p-576.5p"
+  ]
+}

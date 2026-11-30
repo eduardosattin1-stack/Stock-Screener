@@ -1,0 +1,20 @@
+{
+  "symbol": "2382.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source evidence of durable pricing power or of returns clearing the cost of capital, so the deterministic terminal-erosion alert stands. Filed FY2025 return on invested capital is 6.8% (FMP key-metrics FY2025), against 15.0% in FY2021. It has recovered off the 1.2% low of 2023 but remains below any plausible cost of capital of about 9-10%. Group gross margin has stalled at 19.82% (H1 2025), 19.60% (H2 2025) and 19.49% (H1 2026, filed 2026-08-26). The latest half is 33bp below the year-earlier half and well short of the 23.3% of 2021. Management has said it cannot reprice on a useful timescale: on 2024-08-20 it said orders are fixed about two months ahead and that the unit price follows the orders, not monthly repricing. About three-fifths of revenue (handset modules) earns roughly 6-11% gross margin, and the nearest module peer, Q Technology, is at a 6.6% gross margin. The claimed cheapness is a manufacturing multiple on below-cost-of-capital returns, not a discount on a franchise. The thesis fails the moat gate.",
+  "corrections": [
+    "The record and dossier cite trailing ROIC of 8.0%, but the filed FY2025 figure is 6.8% (FMP key-metrics, FY2025). Either way it is below cost of capital, and the corrected number weakens the bull case further.",
+    "The 2025 headline EPS of RMB 4.25 contains RMB 1.54bn of H2-2025 non-operating income (totalOtherIncomeExpensesNet), against RMB 0.39bn in H1 2025 and RMB 0.35bn in H1 2026. Core earnings are about RMB 3.1 per share, as the record's own bear case states. This is verified and needs no level change.",
+    "Live price verified at HKD 61.15 on 2026-11-25, with a 52-week range of HKD 51.50-87.60."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Sunny Optical interim results for the half to 2026-06-30 (reported 2026-08-26; FMP filed income statement): revenue RMB 21.60bn, gross profit RMB 4.21bn (19.49% gross margin, against 19.82% in H1 2025), operating profit RMB 1.82bn, other income RMB 0.35bn",
+    "Sunny Optical FY2025 annual results (reported 2026-03-30; FMP filed statements and key metrics): H2-2025 other income RMB 1.54bn, operating profit RMB 2.01bn, ROIC 6.8% for FY2025 (5.2% FY2024, 1.2% FY2023, 15.0% FY2021)",
+    "Sunny Optical H1-2024 results call, 2024-08-20 (company transcript): management said prices are set by the order about two months ahead, are not refreshed monthly, and that the company has no short-cycle repricing",
+    "FMP quote for 2382.HK on 2026-11-25: HKD 61.15, 52-week range HKD 51.50-87.60, 200-day average HKD 62.98"
+  ]
+}

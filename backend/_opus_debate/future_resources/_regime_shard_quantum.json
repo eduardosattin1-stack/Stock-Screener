@@ -1,0 +1,40 @@
+{
+  "chain": "quantum",
+  "state": "TAILWIND",
+  "spot": null,
+  "spot_citation": null,
+  "vs_incentive_pct": null,
+  "incentive_citation": null,
+  "one_liner": "Funding cycle cresting up: June-22 quantum EOs (QC-ADDS/DOE Genesis), ~$2B CHIPS awards incl. $100M LOIs to QBTS/RGTI, NQI reauth advancing, first peer-reviewed EC demo (Nature 06-10); much is priced.",
+  "tripwires_breached": [
+    "quantum_funding_ec_milestone (TAILWIND direction): BOTH flip-up conditions fired — funding renewal flow (Trump EOs 2026-06-22 establishing QC-ADDS + DOE Quantum Genesis, whitehouse.gov/energy.gov; ~$2B Commerce/CHIPS quantum funding May 2026 incl. $100M LOIs to D-Wave (8-K 2026-05-21) and Rigetti) AND a real error-correction demo (Microsoft+Quantinuum 800x logical-vs-physical error-rate reduction, peer-reviewed in Nature 2026-06-10)"
+  ],
+  "dials": {
+    "government_funding_cycle": {
+      "reading": "RENEWING/UP — not a trough",
+      "nqi_reauthorization": "S.3597 (NQI Reauthorization Act of 2026, Young/Cantwell) passed Senate Commerce Committee unanimously; House companion H.R.8462 advanced from House Science Committee markup 2026-04-29; extends framework through Dec 2034; NOT YET ENACTED — FY2026 appropriations levels flagged as uncertain by lawmakers [congress.gov S.3597/H.R.8462; quantumcomputingreport.com; science.house.gov, retrieved 2026-07-11]",
+      "executive_orders": "Two EOs signed 2026-06-22: 'Ushering in the Next Frontier of Quantum Innovation' establishes QC-ADDS (deliver a science-relevant fault-tolerant quantum computer to a DOE facility, 90/180-day agency datelines, advance-market-commitment plan from Commerce) + a cryptographic-defense order; DOE launched 'Quantum Genesis' initiative in response [whitehouse.gov 2026-06-22; energy.gov; fedscoop.com; thequantuminsider.com 2026-06-22]",
+      "chips_act_awards": "~$2B quantum funding announced by Dept. of Commerce under CHIPS and Science Act (May 2026); D-Wave signed LOI for up to $100M (8-K/press release 2026-05-21, sec.gov); Rigetti signed LOI for up to $100M over 3 years (8-K, sec.gov). LOIs are proposed awards, not yet definitive [sec.gov 8-Ks; prnewswire.com]",
+      "darpa_programs": "DARPA QBI: 11 companies advanced to Stage B on 2025-11-06 (incl. IonQ, IBM, Quantinuum, QuEra, Atom Computing, Xanadu) — yearlong R&D-plan stage underway [darpa.mil stage-b-selection; quantumcomputingreport.com]; IonQ awarded DARPA HARQ contract for quantum interconnects 2026-04-14 [govly.com]"
+    },
+    "error_correction_milestone_track": {
+      "reading": "ON TRACK / ACCELERATING — no milestone slip",
+      "peer_reviewed_demo": "Microsoft + Quantinuum 800-fold logical-vs-physical error-rate reduction on trapped-ion hardware, independently peer-reviewed and published in Nature 2026-06-10 — the first EC result to clear the peer-review bar [techtimes.com 2026-06-13; Nature]",
+      "logical_qubit_counts": "Multiple vendors now in the 90-100 logical-qubit range: Quantinuum 94 LQ (Mar 2026), QuEra 96 LQ from 448 physical qubits (as of Apr 2026) [entangledfuture.com QEC tracker, retrieved 2026-07-11]",
+      "counterpoint": "Rigetti's newest system at 99.9% fidelity is still ~1,000x too error-prone for commercial use per press analysis [fool.com 2026-07-10] — the milestone track is a funding/repricing tell, not commercial breakeven"
+    },
+    "enterprise_defense_contract_flow": {
+      "reading": "POSITIVE — awards and bookings flowing",
+      "evidence": "D-Wave bookings 'soaring' per Zacks 2026-07-10; D-Wave named IDC MarketScape Worldwide Quantum Computing 2026 Leader (one of two, doc #US54125526, June 2026) [businesswire.com 2026-07-07]; IonQ DARPA HARQ award (2026-04-14); QBI Stage B cohort carries defense-benchmarking money across 11 platforms [FMP search-stock-news 2026-06-20..07-11; darpa.mil]"
+    },
+    "proxy_factor_read_QTUM": {
+      "reading": "LABELED PROXY ETF FACTOR READ ONLY — NOT a spot price (Do-NOT #8)",
+      "value": "QTUM $154.46 close 2026-07-10, +25% above its 200dma ($123.34), year range $89.23-$170; pure-plays in a second drawdown of the year (IONQ $42.86 vs $84.64 year-high; QBTS -5.1% on 07-10) [FMP batch-quote, 2026-07-10 close]"
+    },
+    "cot_positioning": {
+      "reading": "N/A — quantum is a machine chain with no commodity/futures contract; COT does not apply (doc sec-2 assigns COT to the four commodity/power chains only)"
+    }
+  },
+  "dated_instance_md": "| 2026-07-11 | quantum | TAILWIND | no spot (machine chain); EOs 2026-06-22 QC-ADDS + DOE Quantum Genesis (whitehouse.gov/energy.gov); ~$2B CHIPS quantum May-2026 incl. $100M LOIs QBTS (8-K 05-21) + RGTI (8-K, sec.gov); NQI reauth S.3597 passed Senate Commerce cmte / H.R.8462 out of House Science 04-29 (congress.gov); DARPA QBI 11 teams Stage B (darpa.mil 2025-11-06); MSFT+Quantinuum 800x EC peer-reviewed Nature 2026-06-10; QTUM $154.46 proxy (FMP 07-10) | Funding renewal + first peer-reviewed EC demo both fired the tailwind trigger; caveats: NQI not yet enacted, CHIPS LOIs non-definitive, pure-play valuations stretched — tailwind is partly priced, sizing discipline stays on the name gates |",
+  "as_of": "2026-07-11"
+}

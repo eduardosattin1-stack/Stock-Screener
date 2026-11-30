@@ -1,0 +1,597 @@
+[
+ {
+  "symbol": "BLDP",
+  "name": "Ballard Power Systems Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 360436125,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -49741192,
+   "ttm_ocf": -42878360,
+   "ttm_capex": -6862832,
+   "ttm_ebitda": -55337529,
+   "ttm_revenue": 95592942,
+   "rev_yoy": 0.0592,
+   "cash_sti": 375898000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 4145099.0,
+   "runway_months": 90.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 5986920.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BLKB",
+  "name": "Blackbaud, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 2337103644,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 331972000,
+   "ttm_ocf": 342254000,
+   "ttm_capex": -10282000,
+   "ttm_ebitda": 326220000,
+   "ttm_revenue": 1159634000,
+   "rev_yoy": 0.0214,
+   "cash_sti": 35734000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 15129505.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.643408009359536
+  }
+ },
+ {
+  "symbol": "BLSH",
+  "name": "Bullish",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 2932879012,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 121110999,
+   "ttm_ocf": 131443000,
+   "ttm_capex": -10332000,
+   "ttm_ebitda": -1117835000,
+   "ttm_revenue": 116390274000,
+   "rev_yoy": -0.528,
+   "cash_sti": 414218000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 34561702.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BLZE",
+  "name": "Backblaze, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 457568000,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 20645000,
+   "ttm_ocf": 32102000,
+   "ttm_capex": -11457000,
+   "ttm_ebitda": 14393000,
+   "ttm_revenue": 165795000,
+   "rev_yoy": 0.1687,
+   "cash_sti": 230241000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 10919071.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BRAI",
+  "name": "Braiin Ltd",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 177246400,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": null,
+   "ttm_ocf": null,
+   "ttm_capex": null,
+   "ttm_ebitda": null,
+   "ttm_revenue": null,
+   "rev_yoy": null,
+   "cash_sti": null,
+   "balance_date": null,
+   "balance_sheet_stale": null,
+   "monthly_burn": null,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 4465584.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BRKR",
+  "name": "Bruker Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 9054887380,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 244700000,
+   "ttm_ocf": 341800000,
+   "ttm_capex": -97100000,
+   "ttm_ebitda": 123200000,
+   "ttm_revenue": 3513100000,
+   "rev_yoy": 0.0216,
+   "cash_sti": 167000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 84860828.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 5.080607862570202
+  }
+ },
+ {
+  "symbol": "BRUN",
+  "name": "Boost Run Inc. Class A Common Stock",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 340091793,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 64123000,
+   "ttm_ocf": 87988000,
+   "ttm_capex": -23865000,
+   "ttm_ebitda": 33005000,
+   "ttm_revenue": 89551000,
+   "rev_yoy": null,
+   "cash_sti": 157036000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 11943335.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BRZE",
+  "name": "Braze, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 5274860929,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 83585000,
+   "ttm_ocf": 92680000,
+   "ttm_capex": -9095000,
+   "ttm_ebitda": -86897000,
+   "ttm_revenue": 834241000,
+   "rev_yoy": 0.2744,
+   "cash_sti": 409869000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 135581162.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BSP",
+  "name": "Bending Spoons S.p.A.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 27225499627,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 524539000,
+   "ttm_ocf": 534014000,
+   "ttm_capex": -9475000,
+   "ttm_ebitda": 1067625000,
+   "ttm_revenue": 2396798000,
+   "rev_yoy": null,
+   "cash_sti": 1023069000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 460153832.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 7.389273150768041
+  }
+ },
+ {
+  "symbol": "BTDR",
+  "name": "Bitdeer Technologies Group",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 644389805,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -1986272380,
+   "ttm_ocf": -1098313706,
+   "ttm_capex": -887958674,
+   "ttm_ebitda": 179811000,
+   "ttm_revenue": 963295000,
+   "rev_yoy": 1.0741,
+   "cash_sti": 167496000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 165522698.0,
+   "runway_months": 1.0,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 49279103.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BULL",
+  "name": "Webull Corporation Class A Ordinary Shares",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 2009158125,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 0,
+   "ttm_ocf": 0,
+   "ttm_capex": 0,
+   "ttm_ebitda": 73211935,
+   "ttm_revenue": 742675347,
+   "rev_yoy": 0.4463,
+   "cash_sti": 815506954,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 50263045.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BVS",
+  "name": "Bioventus Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 698436840,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 84984999,
+   "ttm_ocf": 87433000,
+   "ttm_capex": -2448000,
+   "ttm_ebitda": 101743000,
+   "ttm_revenue": 585639000,
+   "rev_yoy": 0.0387,
+   "cash_sti": 30709000,
+   "balance_date": "2026-09-26",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4202308.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "BW",
+  "name": "Babcock & Wilcox Enterprises, Inc.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 555603728,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -156070000,
+   "ttm_ocf": -133258000,
+   "ttm_capex": -22812000,
+   "ttm_ebitda": 61740000,
+   "ttm_revenue": 985925000,
+   "rev_yoy": 0.941,
+   "cash_sti": 74659000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 13005833.0,
+   "runway_months": 5.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 12247623.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CAMT",
+  "name": "Camtek Ltd.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 4419736668,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 0,
+   "ttm_ocf": 0,
+   "ttm_capex": 0,
+   "ttm_ebitda": 132164750,
+   "ttm_revenue": 544320000,
+   "rev_yoy": 0.1218,
+   "cash_sti": 606521000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 51930005.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CARR",
+  "name": "Carrier Global Corporation",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 43133406060,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 2351000000,
+   "ttm_ocf": 2832000000,
+   "ttm_capex": -481000000,
+   "ttm_ebitda": 239000000,
+   "ttm_revenue": 22792000000,
+   "rev_yoy": 0.0333,
+   "cash_sti": 1354000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 479757852.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.5406259879860893
+  }
+ },
+ {
+  "symbol": "CBLL",
+  "name": "CeriBell, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 1162720169,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -58697000,
+   "ttm_ocf": -56012000,
+   "ttm_capex": -2685000,
+   "ttm_ebitda": -71258000,
+   "ttm_revenue": 108716000,
+   "rev_yoy": 0.3128,
+   "cash_sti": 117467000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 4891417.0,
+   "runway_months": 24.0,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 18410705.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CBRS",
+  "name": "Cerebras Systems Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 20111561298,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -1392387000,
+   "ttm_ocf": -264728000,
+   "ttm_capex": -1127659000,
+   "ttm_ebitda": -590038000,
+   "ttm_revenue": 755768000,
+   "rev_yoy": 0.7991,
+   "cash_sti": 7360778000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 116032250.0,
+   "runway_months": 63.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 872123050.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "CC",
+  "name": "The Chemours Company",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 1667759395,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 118000000,
+   "ttm_ocf": 356000000,
+   "ttm_capex": -238000000,
+   "ttm_ebitda": 6000000,
+   "ttm_revenue": 5842000000,
+   "rev_yoy": -0.0051,
+   "cash_sti": 698000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 55608382.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 29
+  }
+ },
+ {
+  "symbol": "CCC",
+  "name": "CCC Intelligent Solutions Holdings Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 4580569083,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 311375000,
+   "ttm_ocf": 378628000,
+   "ttm_capex": -67253000,
+   "ttm_ebitda": 364769000,
+   "ttm_revenue": 1139164000,
+   "rev_yoy": 0.1107,
+   "cash_sti": 202926000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 109337504.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.836092916983431
+  }
+ },
+ {
+  "symbol": "CCSI",
+  "name": "Consensus Cloud Solutions, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 727430493,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 109799000,
+   "ttm_ocf": 139913000,
+   "ttm_capex": -30114000,
+   "ttm_ebitda": 178726000,
+   "ttm_revenue": 357901000,
+   "rev_yoy": 0.0237,
+   "cash_sti": 106663000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4190066.0,
+   "royalty_hint": false
+  }
+ }
+]

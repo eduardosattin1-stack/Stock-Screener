@@ -1,0 +1,16 @@
+{
+  "symbol": "KGN.WA",
+  "verdict": "REFUTED",
+  "kill_fact": "Nothing in the primary data shows durable pricing power to overturn the moat-erosion screen. Heat tariffs are cost-plus and set by the regulator, so the company cannot push prices above allowed cost. Gross profit turned negative in the September 2026 quarter: revenue 454.0m zloty against cost of sales 472.0m, a gross profit of -15.9m against +11.1m a year earlier. Quarterly EBITDA fell to 13.2m from 49.2m, and twelve-month EBITDA slipped to 681.7m from about 718m. The value case also has no margin of safety. The stock is at 102.60 zloty (FMP quote, 30 Nov 2026, a 52-week high, up 6.3% on the day). That is about 25% above the record's own 82 zloty base fair value. PGE Energia Ciepla (58.06%) still pools the 1,342.5m zloty receivable that minority holders cannot reach. The extraordinary meeting on 16 Dec 2026 lists only governance and supervisory-board items: no dividend, buy-out or distribution.",
+  "corrections": "None numeric. The FMP September 2026 quarter checks out against the record's bear figures: EBITDA 13.2m, net loss 34.0m, gross profit -15.9m. The live price is 102.60 against the record's 103.20, which is immaterial.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement, quarter to 30 Sep 2026: revenue 454.0m, cost of revenue 472.0m, gross profit -15.854m, EBITDA 13.203m, net income -34.0m. Quarter to 30 Sep 2025: gross profit +11.092m, EBITDA 49.201m.",
+    "FMP quote, KGN.WA, 30 Nov 2026: price 102.60 PLN, a 52-week high of 103.8, 50-day average 82.53, against the record's base_fv_px of 82.0.",
+    "Company current reports 35/2026 (19 Nov 2026) and 36/2026 (25 Nov 2026), via the dossier: the 16 Dec 2026 extraordinary meeting covers governance and supervisory-board changes, with no dividend or buy-out item.",
+    "AGM of 11 Jun 2026, via the dossier: dividend of 2.58 PLN against the 6.71 PLN a pension fund requested. The fund cut its stake below 5% on 2 Jul 2026. Balance sheet at 30 Sep 2026: 1,342.5m of other receivables (group cash pool) against 29.6m of cash."
+  ]
+}

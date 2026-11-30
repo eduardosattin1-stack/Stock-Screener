@@ -1,0 +1,20 @@
+{
+  "symbol": "MONY.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Net debt: FMP's H1-2026 balance sheet (30 Jun 2026) shows borrowings GBP48.0m less cash GBP18.5m = GBP29.5m, against the record's GBP31.8m (the gap is likely leases/definition). Footnote only: it moves the bear/base equity value by under 0.5p a share.",
+    "The gross-margin contraction is overstated: the FY2024 to FY2025 drop (66% to 59%) comes with cost lines being reclassified. Cost of revenue rose GBP34m while the GBP14m R&D line and GBP31m of G&A disappeared, and EBITDA was in fact up (GBP139.0m to GBP140.7m) with operating income at GBP117.4m vs GBP113.3m. PPC inflation is real, but the 59% headline is not clean evidence of margin erosion.",
+    "Leverage rose: borrowings went from GBP15.9m (Dec 2025) to GBP48.0m (Jun 2026) while cash returns ran ahead of H1 operating cash flow. It is still under 0.4x EBITDA, so no covenant risk, but the buyback is partly debt-funded until H2 conversion is shown."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet, MONY.L Q2 FY2026 (period end 2026-06-30): cash GBP18.5m, long-term debt GBP48.0m, net debt GBP29.5m; Q4 FY2025 (2025-12-31): debt GBP17.8m, net cash GBP2.5m",
+    "FMP income statement, MONY.L FY2025 (2025-12-31): revenue GBP446.3m (+1.6% vs GBP439.2m), EBITDA GBP140.7m vs GBP139.0m, net income GBP81.2m vs GBP80.6m, weighted shares 530.2m vs 536.7m",
+    "FMP quote 2026-11-02: price 206.2p, market cap GBP1,055m (implies ~511.6m shares, matching the record's ~512m), 52-week range 139.7p-214p",
+    "H1 2026 interim results, 21 Jul 2026 (FCA NSM, as summarised in dossiers/MONY.L.md): revenue GBP227.1m (+1% reported), adj. EBITDA GBP75.5m, operating cash flow GBP36.2m (-17%), net debt GBP31.8m. WebSearch budget was exhausted, so there is no newer (Q3/October) trading statement check"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "symbol": "SKYW",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill. The bear's load-bearing conclusion survives primary verification: at $106.97 the stock sits on its ~$106 base-case FV (MoS ~-3%, consensus $108), the Q2 2026 print filed 2026-07-24 was diluted EPS $2.54 DOWN from $2.90 a year earlier (a miss), TTM FCF is only ~$315M (7.43% FCF yield) against 15.1% capex/revenue, and the shares have round-tripped from the $77.89 52w low to $107. The recovery re-rate is spent and there is no margin of safety at today's price.",
+  "corrections": "Bear overstates how weak returns are. It cites 'ROIC just 4% and ROE 7.7% -- below almost any reasonable cost of capital,' but FMP TTM metrics show ROIC 7.28% and ROE 15.0% (net income ~$410M TTM on ~$2.73B equity). Returns are structurally modest for a capex-heavy contractor but are NOT 4%/7.7% -- the 'far below cost of capital' framing is materially softer than presented, and 15% ROE is not a thin-return profile. Q2 2026 prior-year comp is $2.90 diluted (bear said $2.91 -- footnote). Net debt of ~$1.70B is the ex-lease figure; FMP netDebt/EBITDA 2.26x (~$2.21B) includes capitalized leases. Valuation anchors ($84 bear / $106 FV / heavy-capex thin-FCF story) are intact.",
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "evidence": [
+    "FMP income-statement Q2 2026 (filingDate 2026-07-24): revenue $1.103B, diluted EPS $2.54 vs Q2 2025 diluted EPS $2.90 -- YoY earnings decline confirms the 'recovery plateaued / catalyst fired' bear leg",
+    "FMP quote 2026-08-02: price $106.97, 52w low $77.89, 52w high $123.94, priceAvg200 $96.32, marketCap $4.24B -- round-trip to fair value with ~-3% MoS confirmed",
+    "FMP key-metrics-ttm 2026-08-02: ROIC 0.0728, ROE 0.150 (CORRECTS bear's 4%/7.7%), FCF yield 0.0743 (~$315M TTM), EV/EBITDA 6.59x (~$980M TTM EBITDA), capexToRevenue 0.151 -- thin-FCF/heavy-capex bear leg confirmed; return-quality leg overstated",
+    "FMP TTM: netDebtToEBITDA 2.26x -- consistent with the record's ex-lease $1.70B net-debt definition once capitalized leases are added back"
+  ]
+}

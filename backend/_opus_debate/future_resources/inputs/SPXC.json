@@ -1,0 +1,56 @@
+{
+  "symbol": "SPXC",
+  "sector": "Industrials",
+  "signal_type": "future_resources",
+  "company": "SPX Technologies, Inc.",
+  "metrics_str": "=== FUNDAMENTALS (screener scan, latest fiscal year unless noted) ===\nSector: Industrials\nValuation: Price 219.87 | Fair Value 135.29 | Margin of Safety -38% | P/FCF 44.2x\nRevenue growth: +14.2% YoY | 3-yr CAGR +15.7%\nMargins: Gross 36.7% (stable) | Net 10.8% | FCF 10.6%\nEPS / guidance delivery: 5.06 latest | +17.9% YoY | 3-yr CAGR +953.5% | beat 7/7 qtrs (100%)\nFCF growth: -2.7% YoY | 3-yr CAGR +0.0%\nReturns / leverage: ROE 14.3% | ROIC 6.7% | Net debt 138M\nForward / signals: Consensus fwd EPS growth +13.1% | Margin 1.75sigma vs hist. peak | Insider buy ratio 0.00\nValuation models (stock page): DCF fair value 63.3 | Buffett fair value 135.3\nPer-method margin-of-safety (where models agree = higher-confidence): DCF -100% | EPV -100% | Graham -100% | OwnerErn -100% | IV15 -100%\nQuality / scores: Bull score 3 | Catalyst score 0.5 | Piotroski 7/9 | Altman-Z (solvency) 5.3 | Days to next earnings 19\nAnalyst consensus target: 268.00 (+22% upside)\nPositioning / smart money: Smart-money score 51/100 | Institutional flow 50/100 | Analyst-target velocity +11% (vs yr-ago avg PT)\nTechnical posture (timing context, not thesis): price +4% vs 200d SMA | 62% up the 52-wk range\nMulti-year trajectory (fiscal yr - revenue / net income / EPS):\n  2021: rev 1.22B, NI 425M, EPS 9.15\n  2022: rev 1.46B, NI 200000, EPS 0.004327037493779884\n  2023: rev 1.74B, NI 90M, EPS 1.93\n  2024: rev 1.98B, NI 200M, EPS 4.29\n  2025: rev 2.27B, NI 246M, EPS 5.06\n  CAGRs: bvps_5y +18.1%, eps_5y -13.8%\n\n=== TTM / LATEST QUARTER (FMP, as of 2026-03-28 — USE THESE OVER THE FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\nTTM FCF 385M | TTM diluted EPS 5.25 | latest-Q EPS YoY +19%\n\n=== LIVE CORRECTIONS (override the scan's net-debt and insider fields above) ===\nNet debt/cash (recomputed from the balance sheet, 2026-03-28): NET DEBT 518M (borrowings 674M + capitalized leases 0M, minus cash 156M; ex-lease net debt ≈ 518M — filings often quote the ex-lease figure; STATE which definition your SoP uses) — this is a LIABILITY; in any Sum-of-Parts SUBTRACT it from enterprise value, NEVER add it back as 'net cash'; use this, not the scan's net_debt above\nInsider (open-market only): 0 buys (0sh) vs 14 sells (189,994sh) — this is the REAL conviction signal, NOT the grant-inflated buy_ratio above",
+  "dossier": "",
+  "chains": [
+    "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "physical_anchor": "Manufactures large power/distribution transformers (Waukesha) and industrial cooling towers/heat-transfer equipment used in power plants and datacenters.",
+  "commodity_revenue_share": 0.0,
+  "chain_regime": {
+    "power_for_ai": "NEUTRAL"
+  },
+  "resource_metrics": {
+    "chain": "power_for_ai",
+    "torque_metrics": true,
+    "commodity_beta_2y": -0.05,
+    "beta_benchmark": "NGUSD",
+    "beta_is_proxy": false,
+    "ndebt_ebitda": 1.02,
+    "commodity_revenue_share": 0.0,
+    "as_of": "2026-07-11",
+    "ebitda_margin_ttm": 0.216,
+    "ebitda_margin_band": {
+      "band": "q4_high_cost",
+      "pct": 0.0,
+      "basis": "cohort_percentile",
+      "n_cohort": 8
+    },
+    "fcf_torque_10pct": 0.0,
+    "torque_note": "SYMMETRIC: fcf_torque_10pct is the +/-10% commodity move's % EBITDA swing (read the downside too). beta_is_proxy=False (proxy ETF regression where the spot is off-FMP)."
+  },
+  "gates": {
+    "ttm_fcf": 385200000,
+    "ttm_ocf": 540300000,
+    "ttm_capex": -155100000,
+    "ttm_ebitda": 507499999,
+    "ttm_revenue": 2349300000,
+    "rev_yoy": 0.1739,
+    "cash_sti": 156500000,
+    "balance_date": "2026-03-28",
+    "balance_sheet_stale": false,
+    "monthly_burn": 0.0,
+    "runway_months": null,
+    "growth_capex_fcf_negative": false,
+    "pass_cash": true,
+    "pass_profit": true,
+    "adv_usd": 47473193.0,
+    "royalty_hint": false,
+    "funded_solvency": "strong",
+    "net_funded_debt_ebitda": 1.0197044355068068
+  }
+}

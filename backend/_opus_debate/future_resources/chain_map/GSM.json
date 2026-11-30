@@ -1,0 +1,19 @@
+{
+ "symbol": "GSM",
+ "physical_anchor": "Smelts and produces silicon metal and manganese-based ferroalloys at ex-China/ex-Russia facilities — critical-mineral inputs for aluminum, steel, chemicals and solar supply chains, benefiting from Section 232-style tariff protection.",
+ "chains": [
+  "rare_earth_strategic"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.85,
+ "value_chain_position": "Ex-China strategic-metals producer (mining/smelting layer) selling silicon metal and ferroalloys, repriced on trade-policy datelines like the rest of the strategic-metals chain.",
+ "true_competitors": [
+  "ELK.OL",
+  "WCH.DE",
+  "ERA.PA",
+  "S32.AX",
+  "OMH.AX",
+  "DOW"
+ ],
+ "chain_fit_confidence": "medium"
+}

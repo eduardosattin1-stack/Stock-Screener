@@ -1,0 +1,19 @@
+{
+ "symbol": "SMR",
+ "physical_anchor": "NuScale small modular reactor modules (VOYGR) for datacenter and utility firm power",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "SMR developer: licensed reactor design, pre-revenue, awaiting NRC/COL and first-project FID",
+ "true_competitors": [
+  "OKLO",
+  "NNE",
+  "BWXT",
+  "CEG",
+  "GEV",
+  "TLN"
+ ],
+ "chain_fit_confidence": "high"
+}

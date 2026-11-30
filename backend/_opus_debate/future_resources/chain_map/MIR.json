@@ -1,0 +1,20 @@
+{
+ "symbol": "MIR",
+ "physical_anchor": "Radiation detection and nuclear plant instrumentation (reactor monitoring, dosimetry) sold into nuclear operators and new-build programs",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.35,
+ "value_chain_position": "Instrumentation toll-taker to the nuclear fleet and SMR build-outs, plus medical and defense detection",
+ "true_competitors": [
+  "BWXT",
+  "TDY",
+  "AMETEK",
+  "FTV",
+  "CW",
+  "HEI",
+  "LDOS"
+ ],
+ "chain_fit_confidence": "medium"
+}

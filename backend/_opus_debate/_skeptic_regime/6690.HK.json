@@ -1,0 +1,20 @@
+{
+  "symbol": "6690.HK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. The bear inputs check out against FMP's 30 Sep 2026 statements: TTM EPS RMB 1.86 (Q4-25 0.23 + Q1-26 0.50 + Q2-26 0.62 + Q3-26 0.51), net debt RMB 32.8bn including leases (borrowings 72.85bn + leases 4.50bn - cash and short-term investments 44.58bn), Q3 operating cash flow RMB 1.12bn, Q3 free cash flow -RMB 1.98bn, and RMB 8.53bn of dividends paid in Q3.",
+    "Caveat, not a kill: the Q3 cash-conversion collapse (operating cash flow RMB 1.1bn vs 6.6bn a year earlier) is the weakest leg. If Q4 working capital does not reverse it, TTM FCF of about RMB 10bn overstates the run-rate. Base FV HK$23.50 is about 10.8x TTM EPS, which is not a stretched multiple, and the trailing figure already contains the depressed Q4-2025 (RMB 2.15bn net income). The thesis is a modest re-rating with thin upside (+11% to base), not a mispricing. Catalyst FIRED (Q3 print) means there is no un-fired hard catalyst left.",
+    "No hidden disqualifier was found in the statements (no preferred stack, share count about 9.23-9.36bn weighted and falling through buybacks, net debt about 1.1x EBITDA). The FMP stock-news feed returned nothing for this listing, so litigation and regulatory screening could not be confirmed from a primary source."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement, quarter ended 2026-09-30 (CNY): revenue 69.69bn vs 77.53bn Q3-2025 (-10.1%); net income 4.68bn vs 5.34bn; gross margin 27.1% vs 27.9%; diluted EPS 0.50",
+    "FMP balance sheet, 2026-09-30: cash+STI 44.58bn, short-term debt 54.15bn, long-term debt 18.69bn, leases 4.50bn, total debt 77.35bn; long-term investments 44.79bn; no preferred stock",
+    "FMP cash-flow statement, Q3-2026: operating cash flow 1.12bn, capex 3.10bn, FCF -1.98bn, dividends paid 8.53bn; Q2-2026 operating cash flow 8.29bn",
+    "FMP quote, 2026-11-10: HK$21.20, 52-week range HK$18.40-28.20, market cap HK$197.1bn"
+  ]
+}

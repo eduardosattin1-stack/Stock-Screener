@@ -1,0 +1,22 @@
+{
+ "symbol": "RRX",
+ "physical_anchor": "Makes electric motors, gearing, actuators, couplings and power-transmission components, plus generator/alternator and cooling-motor content sold into datacenters and automated machinery",
+ "chains": [
+  "robotics_automation",
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Motion control and actuator toll-taker (motors, drives, humanoid/robotic joint actuators) and datacenter power/cooling component supplier; cyclical industrial base",
+ "true_competitors": [
+  "ROK",
+  "EMR",
+  "AME",
+  "ATKR",
+  "NVT",
+  "HUBB",
+  "ABB",
+  "SIE.DE"
+ ],
+ "chain_fit_confidence": "medium"
+}

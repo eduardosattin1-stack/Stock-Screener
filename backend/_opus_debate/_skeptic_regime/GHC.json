@@ -1,0 +1,19 @@
+{
+  "symbol": "GHC",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is not rebutted by any primary source: per the FY2025 10-K (filed 2026-02-25), consolidated gross margin fell from 30.6% (FY2024: $1,466.4M / $4,790.9M) to 27.6% (FY2025: $1,357.5M / $4,911.6M), and operating return on invested capital is about 2.3% (operating income $251.8M on roughly $3.79B invested capital), far below any reasonable cost of capital. The Q3-2026 release (2026-10-29) shows no durable pricing power either: the +27% operating income rests on election-year TV advertising (+81%, gone in 2027), Kaplan supplemental education (test prep) operating income fell 35% on revenue down 7%, and healthcare grew revenue 23% over nine months with flat operating income. The record's own valuation leaves no margin of safety: $1,202.87 against a $1,180 base fair value. A business earning below its cost of capital, with no edge on price, does not clear the moat bar.",
+  "corrections": [
+    "No load-bearing number moved. Q3-2026 revenue of $1,326.0M and operating income of $85.5M match the 2026-10-29 Business Wire release. The live price of $1,202.87 matches the FMP quote on 2026-11-03.",
+    "The bear case understates how weak returns are: reported ROIC is about 2.3% in both FY2024 and FY2025, and 0.8-0.9% in 2021-2023. That is structural, not cyclical."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "GHC Form 10-K FY2025 (filed 2026-02-25, via FMP statements): revenue $4,911.6M, gross profit $1,357.5M (27.6% vs 30.6% FY2024), operating income $251.8M; FMP key-metrics ROIC 2.3%",
+    "GHC Q3-2026 earnings release + Form 10-Q (2026-10-29, Business Wire): revenue $1,326.0M (+4%), operating income $85.5M; TV operating income +81% (political ad cycle); Kaplan supplemental education operating income $9.7M vs $15.0M",
+    "GHC Form 10-K FY2024 (filed 2025-02-26): gross profit $1,466.4M on revenue $4,790.9M; ROIC 2.3%",
+    "FMP quote 2026-11-03: GHC $1,202.87, which is above the record's $1,180 base fair value"
+  ]
+}

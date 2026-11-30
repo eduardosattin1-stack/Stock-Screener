@@ -1,0 +1,16 @@
+{
+  "symbol": "AX",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "None load-bearing. Tangible book verifies: 2026-09-30 equity $3,288.8M less goodwill/intangibles $271.5M = $3,017M over ~56.7M shares (market cap $4.94B / $87.10) = ~$53.2/share, matching the record's $52.7-53.2 anchor; P/TBV ~1.64x, P/B ~1.50x. Q1 FY27 GAAP diluted EPS $2.25 (adjusted $2.34) vs $1.94 a year earlier; FY26 EPS $8.48 -> base $105 is ~12x a forward run-rate of ~$9 or ~2.0x TBV for a ~16% ROE lender, not a stale peak anchor. The September-quarter credit event (two syndicated cash-flow loans charged off, ~$67.5M net, reserve ~1.36% -> ~1.16%) is confined to a $459M book of $25.9B loans and is already in the bear case at $66 (1.25x TBV); no evidence found of further charge-offs, regulatory action, dilution or litigation since the 2026-10-29 print. Residual risk (unproven, not a kill): the reserve drawdown makes the January 2027 print the real test of whether this was a one-off.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-10-29 Axos Financial 10-Q / balance sheet for quarter ended 2026-09-30 (filed 2026-10-29, via FMP): total equity $3,288.8M, goodwill $271.5M, no preferred stock, total assets $30.84B",
+    "2026-10-29 Business Wire, Axos Financial Reports First Quarter Fiscal Year 2027 Results: net income $129.6M, diluted EPS $2.25 vs $1.94 (Q1 FY26)",
+    "2026-10-29 Axos Q1 FY2027 earnings call: two syndicated cash-flow loans charged off, syndicated cash-flow book $459M, low-to-mid-teens FY27 loan growth guidance with $2.8B pipeline",
+    "2026-11-25 FMP quote: AX $87.10, market cap $4.94B, 52-week range $80.18-$105.74"
+  ]
+}

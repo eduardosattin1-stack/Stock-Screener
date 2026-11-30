@@ -1,0 +1,19 @@
+{
+  "symbol": "NOD.OL",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat not proven durable: on FMP quarterly statements to 30 Sep 2026, trailing-12-month EBIT is about $61M (Q4-25 1.6 + Q1-26 10.4 + Q2-26 21.4 + Q3-26 27.5) against invested capital of about $613M (equity 728 + debt 149 - cash 264), an after-tax return of roughly 7-8%, still below a ~9-10% cost of capital for a cyclical fabless chip maker. Annual ROIC went 19.5% (2022) -> 0.4% (2023) -> -5.7% (2024) -> 2.8% (2025): the rise is a cyclical recovery off a trough, not evidence of pricing power. The pricing evidence points the other way: a cheaper nRF54LC10 aimed at low-cost Chinese Bluetooth competition, Dexcom (~10% of revenue) qualifying a Silicon Labs second source (26 May 2026), and inventory up 75% y/y to $234M against 32% revenue growth, with TTM free cash flow about -$6M. No primary source shows durable pricing power or returns above cost of capital, and the record's own base case (NOK 180) sits on the NOK 178.10 price, so there is no value-lane margin of safety to offset the erosion flag.",
+  "corrections": [
+    "The deterministic 'gross margin eroding' flag is largely a data artifact: FMP's quarterly gross-profit line swings between about 15% and 52% on cost classification (Q3-26 FMP 23.8%), while the company reports gross margin of 52.8% for Q3 2026. The erosion case rests on returns below cost of capital and pricing pressure, not on gross margin.",
+    "Load-bearing balance-sheet numbers verify: net cash $115.6M at 30 Sep 2026 (record says $116M), inventory $233.6M, cash $264.5M, Q3-26 net income $27.1M, diluted shares 201.3M."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement NOD.OL quarter ended 2026-09-30 (retrieved 2026-11-16): cash $264.5M, inventory $233.6M, total debt $148.9M, net debt -$115.6M, equity $728.0M",
+    "FMP income-statement NOD.OL quarters Q3-2025 to Q3-2026 (retrieved 2026-11-16): operating income 4.5 / 1.6 / 10.4 / 21.4 / 27.5 $M; Q3-26 net income $27.1M on 201.3M diluted shares",
+    "FMP key-metrics NOD.OL annual FY2021-FY2025 (retrieved 2026-11-16): ROIC 14.8% / 19.5% / 0.4% / -5.7% / 2.8%; FY2025 EV/EBITDA 36x, days inventory 176",
+    "FMP quote NOD.OL 2026-11-16: NOK 178.10, 52-week range NOK 123.70-211; record base_fv_px NOK 180 implies ~1% upside"
+  ]
+}

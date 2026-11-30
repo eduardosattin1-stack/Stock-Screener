@@ -1,0 +1,20 @@
+{
+  "symbol": "CTVA",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source proof of durable pricing power or rising returns. The deterministic moat screen flags returns below the cost of capital and falling, and the company's own 2026-11-11 Q3 release confirms price erosion, not just timing: pricing pressure 'concentrated in North America and Latin America' on acetochlor and 'molecules late in their lifecycle', FY2026 adjusted pro forma EBITDA guidance cut to $1.100-1.125B from the roughly $1.3B framed at Investor Day on 2026-09-15 (about 14% lower, eight weeks later). The implied Q4 is high-single-digit price declines on flat volume, and management says it has seen 'negative developments since then'. The stand-alone crop-protection company inherits about 5% combined ROIC on a goodwill-heavy base. New-product growth (+20% volume at stable price) is a partial offset, but nothing in the filings shows returns rising above the cost of capital. The 'one-season destock' recovery that the $12 base needs, back to $1.25-1.3B of EBITDA, is unproven until the Q4 print and the 2027 guide in Feb-2027.",
+  "corrections": [
+    "Live price is $8.915 (FMP quote 2026-11-16, -5.5% on the day, at a new 52-week low), below the record's $9.075. The record's levels are unaffected.",
+    "Two plaintiff-firm securities 'investigations' (2026-11-12 Glancy Prongay; 2026-11-13 Frank R. Cruz) followed the 24.3% drop. They are routine and not a disqualifier on their own, but they add a litigation overhang on top of the legacy PFAS liabilities that sit with EIDP.",
+    "The screener's fiscal-year figures (revenue $17.4B, P/FCF 2.3x, DCF $39, the $30.73 consensus target) are pre-spin, combined seed plus crop-protection numbers and must not anchor any valuation of New Corteva (seed spun off as Vylor 2026-10-01). The record's own $12/$6 schedule already uses the pro forma base."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-11-11 Corteva Q3 2026 results release (PRNewswire / Corteva IR): FY2026 guidance cut on weaker Brazil; pricing pressure on acetochlor and late-lifecycle molecules in NA and LatAm",
+    "2026-11-12 Q3 2026 earnings call: LatAm organic sales -31%; 'too much of the product we sold into the Brazil channel last year didn't go to ground'; 'continued to see negative developments since then'",
+    "2026-10-01 Corteva release: spin-off of the seed business as Vylor (VYLR) completed; CTVA is now a pure-play crop-protection company (pre-spin consolidated figures are stale anchors)",
+    "2026-11-16 FMP quote: CTVA $8.915, 52-week low, market cap about $5.95B"
+  ]
+}

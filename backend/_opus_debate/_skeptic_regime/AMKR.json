@@ -1,0 +1,19 @@
+{
+  "symbol": "AMKR",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source proof of durable pricing power or returns above cost of capital, so the deterministic moat-erosion flag stands. Per FMP's filing-derived data, ROIC was 14.96% in FY2021 and 14.79% in FY2022, then fell to 6.84% (FY2023), 6.23% (FY2024) and 5.98% (FY2025). The TTM figure to 2026-09-30 is only 7.64%, below a roughly 9-10% cost of capital even at the best margin quarter in the file (Q3-2026 gross margin 18.3%, operating margin 11.3%). Capex is 22.4% of TTM revenue and 2.37x depreciation, and management guides 2026 capex to over 30% of sales (2026-10-26 call). The Arizona commitment is about $12B across both phases, against a $7.88B market cap. TTM free cash flow is negative (FCF yield -2.0%) and total debt rose from $1.52B (2026-03-31) to $2.59B (2026-09-30). The customer advance payments and the $3B NVIDIA multi-year agreements (disclosed 2026-10-21) fund capacity. They are not evidence of contracted price floors, so they do not prove pricing power. A commodity OSAT is reinvesting more than its market value at sub-WACC returns, which is the terminal-erosion pattern, not mispriced cheapness. The stock is at $31.81 against a 52-week high of $96.68 (down 8.6% on 2026-11-24), which shows the market is repricing exactly this risk.",
+  "corrections": [
+    "Bear-case inputs verify against the 2026-09-30 10-Q (filed 2026-10-27). Total debt is $2.595B (including $127M of leases) and cash plus short-term investments are $2.376B, so net debt is $218M, matching the record. Diluted shares are 249.5M (record ~248M) and Q3 revenue is $1.991B. No numeric correction is needed.",
+    "The 'returns falling' description is multi-year, measured from the 2021-22 peak. TTM ROIC (7.6%) is up off the FY2025 trough (6.0%) but is still below the cost of capital, so the uptick does not rebut the moat flag."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "AMKR 10-Q for the quarter ended 2026-09-30 (filed 2026-10-27, via FMP balance sheet and income statement): total debt $2,594.6M vs $1,522.9M at 2026-03-31; cash plus short-term investments $2,376.2M; Q3 revenue $1,990.6M, gross profit $363.5M (18.3%), operating income $224.7M, diluted EPS $0.76, diluted shares 249.5M.",
+    "FMP key metrics from 10-K filings for FY2021-FY2025 and TTM to 2026-09-30: ROIC 14.96% / 14.79% / 6.84% / 6.23% / 5.98% / TTM 7.64%; TTM capex/revenue 22.4%, capex/depreciation 2.37x, FCF yield -1.98%.",
+    "Q3-2026 earnings call, 2026-10-26: capex 'over 30% of sales, while historically, it has been in the low to mid-teens'; customers 'providing advance payments tied to future capacity requirements' (capacity financing, not price).",
+    "FMP quote, 2026-11-24 close: $31.81 (down 8.6% on the day), market cap $7.88B, 52-week range $29.95-$96.68; 50-day average $43.50, 200-day average $56.14."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "symbol": "1208.HK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Balance sheet at 2026-06-30 verifies: cash US$3,130.9M, short-term debt US$2,562.2M, long-term (convertible) debt US$1,174.7M, leases US$131.0M, minority interest US$3,720.4M of US$9,449.8M total equity; FMP net debt US$737.2M includes leases, the filing's US$608.4M excludes them, as the record states.",
+    "Share count verifies: market cap HK$77.53B / HK$6.035 = 12.847B shares, matching the 12.846B used in sop_bear.",
+    "Stale-anchor check: H1-2026 profits were printed on copper above US$6/lb; copper is US$5.60/lb today (50-day average US$6.36). The record's own base fair value (HK$5.50) already sits below the HK$6.035 price, so the thesis does not depend on peak-quarter earnings - it says there is no upside to own here. That conclusion survives.",
+    "Hidden-disqualifier check: the US$800M convertible (conversion HK$10.21, maturity 2027-06-21) is a cash refinancing need, already in the bear arithmetic; the Brazil nickel EU decision (deadline moved to 2026-12-21) is binary but excluded from the valuation; catalyst correctly labelled SOFT_EXTENDED. No litigation, covenant or new dilution found beyond the June 2026 placement and the convertibles already counted."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 5.5,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP filed balance sheet 1208.HK period 2026-06-30 (H1-2026 interim): cash 3,130,865,923; total debt 3,868,100,000; minority interest 3,720,384,190; netDebt 737,234,077 (USD)",
+    "FMP quote 1208.HK 2026-11-30: price HK$6.035, market cap HK$77,528,162,805 (implies 12.847B shares), 52-week range HK$5.24-11.96",
+    "FMP commodity quote HGUSD 2026-11-30: copper US$5.598/lb, 50-day average US$6.36, year high US$6.93",
+    "MMG 2026 interim results announcement filed 2026-08-11 (per forensic dossier, read directly): net debt US$608.4M ex-leases; convertibles carried US$1,173.3M vs US$1,300M face, US$800M due 2027-06-21; 705.89M shares placed at HK$8.88 on 2026-06-18"
+  ]
+}

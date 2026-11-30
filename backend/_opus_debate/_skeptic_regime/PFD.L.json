@@ -1,0 +1,17 @@
+{
+  "symbol": "PFD.L",
+  "verdict": "REFUTED",
+  "kill_fact": "MOAT: the deterministic screen flags Premier as earning below its cost of capital, and no primary source shows durable pricing power with genuinely rising returns. The reported ROIC rise from about 6.9% (FY Mar-2024) to 8.1% (FY Mar-2026) comes from invested capital shrinking on a non-distributable pension-accounting swing. Pound returns fell about 9% in FY Mar-2026, and 7-8% is at or below a UK cost of capital with long gilts near multi-decade highs. Profit growth is coming from margin rather than volume: H2 FY26 revenue missed consensus by about 2% while earnings beat, gross margin is at a multi-year high, and the company sells to 4-5 concentrated grocers. There is also no valuation edge to offset this. Base fair value is 208p against a 202.8p price (about +2.6%), against a 165p adverse case (about -19%). Returns at or below cost of capital, plus a fully priced tape, give no seat.",
+  "corrections": [
+    "The GBP 330m 3.50% senior unsecured notes (XS2347091279) matured on 15 Oct 2026, per the company debt-investor page. The bond-call dossier describes the refinancing as 'deferred, bridge facility', which is now stale. The notes will have been repaid from the GBP 242m cash pile (31 Mar 2026) plus the GBP 367.5m RCF (SONIA+1.5%, matures May 2031). Group net debt is therefore broadly unchanged at about GBP 97m including leases, but the drawn debt now pays a floating rate of about SONIA+150bp instead of a 3.5% fixed coupon, and cash interest income is lost. The net interest headwind is modest, a few GBP m. It does not move the sum-of-the-parts equity bridge, so no level changes."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Premier Foods debt-investor page (premierfoods.co.uk/investors/debt-investors, read 2026-10-26): GBP 330m 3.50% senior unsecured notes mature 15 Oct 2026; RCF GBP 367.5m at SONIA+1.5% maturing May 2031; S&P/Fitch BB+ Stable. No new note issue is listed.",
+    "Premier Foods results centre (premierfoods.co.uk/investors/results-centre, read 2026-10-26): the latest primary disclosures are the Q1 Trading Update (16 Jul 2026), the Annual Report 2026 (2 Jun 2026) and the Preliminary Results (14 May 2026). There has been no newer trading statement; the half-year is due Nov 2026.",
+    "FY Mar-2026 Preliminary Results, 14 May 2026, as carried in the record's forensic dossier (not independently re-read here because the FMP MCP and web search were unavailable this run): trading profit GBP 200.4m (+6.7%); net debt about GBP 97m including leases (borrowings 328, leases 11, cash 242); ROIC about 8.1%, flattered by a pension-driven fall in invested capital; PP&E cash capex GBP 40.6m versus GBP 47.5m depreciation."
+  ]
+}

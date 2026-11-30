@@ -1,0 +1,21 @@
+{
+  "symbol": "EPAM",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "GROWTH ANCHOR MISLABELED: the debate's condition 'organic growth stays positive (guide is 4-6.5%)' uses the wrong line. 4.0-6.5% is REPORTED FY2026 revenue growth (includes ~1.5% FX + acquisitions); the true FY2026 ORGANIC constant-currency guide is only 2.5-5.0%, with Q1 2026 organic +3.7% and Q2 guided ~2.7% - one soft quarter from stall. Deceleration is worse than the framing implies, but this is already cited correctly in valley_of_death.",
+    "BEAR 'EARNINGS MELTING' DOES NOT EXTEND INTO 2026 (material): the -14% EPS decline verifies for FY2025 (NI $455M->$378M, GAAP diluted EPS $7.84->$6.72 confirmed), but reverses in the current guide. Q1 2026 GAAP net income rose to $82.5M from $73.5M (+12%) and GAAP diluted EPS +18.8% to $1.52; FY2026 GAAP diluted EPS is guided $8.29-$8.59 (+23-28% vs $6.72), partly buyback-driven. The 'quietly melting earning power' bear point is stale as a forward trend.",
+    "POST-DEBATE STRUCTURAL EVENT (material): S&P Dow Jones Indices announced 2026-05-27 that EPAM would be REMOVED from the S&P 500 and moved to the S&P SmallCap 600, effective before open 2026-06-02 (following a governance/special-meeting bylaw change). Forced large-cap passive selling drove the stock to a 52-wk low of $73.06 - essentially the debated ~$75 washout - before rebounding to ~$86. The moderator's 'wait for the wash-out' has largely happened, but the permanent loss of the large-cap passive bid is a new negative not in the debate's flow assumptions.",
+    "SHARE COUNT OVERSTATED (favorable to floor): SoP uses ~57M shares; actual diluted shares are 54.18M at 3/31/26 with FY2026 weighted-average guided to ~52.7M (buyback + $300M ASR). On the true count the bear SoP recomputes from ~$99 to ~$107 - the floor is firmer than debated, not weaker.",
+    "FCF ANCHOR SOFTER: Q1 2026 operating cash flow was negative (seasonal variable-comp timing) vs a positive prior-year Q1, trimming TTM FCF toward ~$475-500M from the ~$544M FY2025 figure. 'Roughly 8x FCF' is closer to ~9-9.5x on the ~$4.7B market cap (~7-8x EV net of cash) - still cheap, just less than stated.",
+    "NO HIDDEN DISQUALIFIER FOUND: net cash verifies (3/31/26 cash $1,037.0M vs $165.0M credit-agreement borrowings = ~$872M net cash; the debate's ~$749M is the conservative figure counting ~$123M operating leases as debt). Covenant-compliant; no material litigation - the plaintiff-firm 'investigations' circulating after the Feb-2026 guidance drop are unfiled solicitations, not regulatory action. Catalyst is honestly labeled SOFT_EXTENDED, not a hard event dressed up."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "evidence": [
+    "EPAM Q4/FY2025 results release, 2026-02-19 (investors.epam.com / PRNewswire 302692245): FY2025 revenue $5.457B +15.4%, GAAP diluted EPS $6.72 -14.3% vs $7.84, GAAP net income $377.7M (net margin 6.9%), Q4 organic cc +5.6%; Dec-31-2025 cash $1.296B, LT debt $25M; FY2025 buyback $660.6M, $776.5M remaining authorization.",
+    "EPAM Q1 2026 results release / Form 8-K exhibit99, 2026-05-07 (PRNewswire 302764876; SEC EDGAR CIK 0001352010): revenue $1.400B +7.6% (organic cc +3.7%), GAAP net income $82.5M (+12% YoY), GAAP diluted EPS $1.52 (+18.8%), GAAP gross margin ~27.8% (vs 30.1% Q4-25); 3/31/26 cash $1,036.96M, total debt $165.0M (net cash ~$872M), diluted shares 54.18M (FY26 wtd-avg ~52.7M); $324M repurchased incl $300M ASR; FY2026 guide reported revenue +4.0-6.5%, ORGANIC cc +2.5-5.0%, GAAP diluted EPS $8.29-$8.59, Q2 organic ~2.7% midpoint.",
+    "S&P Dow Jones Indices index change (announced 2026-05-27, effective before open 2026-06-02): EPAM removed from the S&P 500 (and S&P 500 Value / Software & Services group) and added to the S&P SmallCap 600 after a shareholder-approved special-meeting bylaw amendment; forced passive selling, loss of large-cap index bid (reported by MarketScreener / Simply Wall St / Yahoo Finance; not yet in a company filing).",
+    "IBKR live quote 2026-07-17: EPAM last $86.45, prior close $87.67, YTD -57.8%, 52-wk range $73.06-$222.18 - trades below the conservative sum-of-the-parts (~$99-107), consistent with the June index-removal washout having substantially occurred."
+  ]
+}

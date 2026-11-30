@@ -1,0 +1,20 @@
+{
+  "symbol": "PSSA3.SA",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Share count: FMP 3Q26 weighted average is 649.2m vs the ~640m used in the record (640m is market cap / price, the outstanding count net of treasury). Using 649m moves annualized 3Q26 recurring EPS from R$4.45 to ~R$4.39 and book per share from ~R$26.1 to ~R$25.7 - footnote-level, no level moves.",
+    "Thesis weakness (not a kill): at the 3Q26 run-rate the recurring ROAE of 17.6% sits only modestly above a Brazilian cost of equity in a ~15% Selic regime, so the 1.6x book multiple is earned only if ROAE returns to ~20%. On 9M26 (1Q reported R$1.13bn + 2Q recurring R$0.89bn + 3Q recurring R$0.71bn, ~R$3.6bn annualized, ~R$5.7/share) the stock is ~7.4x, so cheapness exists on the year but not on the latest quarter; the trajectory (three successive quarterly declines) is the risk, already reflected in bear_px R$30.",
+    "Pre-tax income R$873.4m vs R$1,197.1m (-27% y/y) and a R$26.9m tax charge (~3% rate) verified on FMP; reported R$839.0m profit overstates run-rate earnings, as the record already states. No catalyst is hard (SOFT_EXTENDED is correctly labeled)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Porto Seguro IR site (ri.portoseguro.com.br, read 2026-11-25): 3T26 recurring net income R$712.7m, recurring ROAE 17.6%; Seguro R$443.1m (ROAE 31.7%), Porto Saude R$84.0m (ROAE 13.7%), Porto Bank R$170.7m (ROAE 20.3%), Porto Servico R$51.6m (EBITDA margin 14.6%).",
+    "FMP quarterly income statement, quarter ended 2026-09-30 (read 2026-11-25): pre-tax R$873.4m vs R$1,197.1m 3Q25; tax R$26.9m; net income R$839.0m; weighted shares 649.2m.",
+    "FMP quarterly balance sheet 2026-09-30: shareholders' equity R$16.71bn (R$16.13bn at 2026-06-30); investments R$43.9bn; FMP 'net debt' R$22.48bn is bank/insurance funding (offset in other current liabilities), not holding leverage.",
+    "FMP quote 2026-11-25: R$41.93, 52-week range R$41.89-55.72, market cap R$26.85bn (~640m shares outstanding)."
+  ]
+}

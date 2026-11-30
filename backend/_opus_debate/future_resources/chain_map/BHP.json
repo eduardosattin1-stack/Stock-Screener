@@ -1,0 +1,20 @@
+{
+ "symbol": "BHP",
+ "physical_anchor": "Mines and concentrates copper at Escondida and Olympic Dam, plus iron ore and coal",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.25,
+ "value_chain_position": "Majors layer: diversified producer where copper is the growth leg beside iron ore",
+ "true_competitors": [
+  "RIO",
+  "FCX",
+  "SCCO",
+  "TECK",
+  "GLEN.L",
+  "AAL.L",
+  "VALE"
+ ],
+ "chain_fit_confidence": "high"
+}

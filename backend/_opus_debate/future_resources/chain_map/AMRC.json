@@ -1,0 +1,19 @@
+{
+ "symbol": "AMRC",
+ "physical_anchor": "Grid-connected battery storage, solar and on-site generation projects and energy-efficiency EPC",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.45,
+ "value_chain_position": "Grid EPC and owned-asset developer",
+ "true_competitors": [
+  "PWR",
+  "MTZ",
+  "FLNC",
+  "EME",
+  "FIX",
+  "NRG"
+ ],
+ "chain_fit_confidence": "medium"
+}

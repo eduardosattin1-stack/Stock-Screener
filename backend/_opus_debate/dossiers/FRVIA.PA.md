@@ -1,14 +1,15 @@
 # Forvia (FRVIA.PA) — a deep dive on management and the setup
 
-*Prepared 2026-11-10 (refresh of the 2026-10-12 deep dive). Price used: EUR 8.78 (Euronext Paris, FMP live quote 2026-11-10; 52-week range EUR 8.01-15.03). Transcripts read: full-year 2023 (2024-02-19), Q1 2024 sales (2024-04-18), H1 2024 (2024-07-28), H1 2025 (2025-07-28), H1 2026 (2026-07-31).*
+*Prepared 2026-11-25 (refresh of the 2026-11-10 deep dive). Price used: EUR 8.306 (Euronext Paris, FMP live quote 2026-11-25; 52-week range EUR 7.44-15.03). Transcripts read: full-year 2023 (2024-02-19), Q1 2024 sales (2024-04-18), H1 2024 (2024-07-28), H1 2025 (2025-07-28), H1 2026 (2026-07-31).*
 
-**Bottom line:** Forvia is a large French auto-parts supplier (seats, interiors, electronics, lighting, exhaust systems) that has spent three years paying down the debt it took on to buy the German supplier HELLA in 2022. The new management team (CEO Martin Fischer since March 2025) is credible on cost and cash, and the numbers back it: operating margin and cash flow have improved for three straight half-years. But the shareholders own a thin slice on top of a large debt pile — roughly EUR 5.7 billion of net debt against a market value of about EUR 1.7 billion — so small changes in what the business is worth swing the share price violently. The one division that is clearly going the wrong way is HELLA Lighting.
+**Bottom line:** Forvia is a large French auto-parts supplier (seats, interiors, electronics, lighting, exhaust systems) that has spent three years paying down the debt it took on to buy the German supplier HELLA in 2022. The new management team (CEO Martin Fischer since March 2025) is credible on cost and cash, and the numbers back it: operating margin and cash flow have improved for three straight half-years. But the shareholders own a thin slice on top of a large debt pile — roughly EUR 5.7 billion of net debt against a market value of about EUR 1.6 billion — so small changes in what the business is worth swing the share price violently. The one division that is clearly going the wrong way is HELLA Lighting.
 
-## Update since the last look (2026-10-12 to 2026-11-10)
+## Update since the last look (2026-11-10 to 2026-11-25)
 
-- **Q3 2026 sales (published 2026-11-02):** about EUR 5.08 billion, down 0.6% organically against global car production down about 1.6% - a modest outperformance. Europe grew 4.1% organically; China fell 17.2%. Seating, the largest division, fell 4.4%; Electronics rose 7.0%. Nine-month sales were down 1.5% organically. Full-year 2026 guidance (sales EUR 20-21 billion at constant currency) was confirmed, and management reiterated that the Interiors sale to Apollo funds will close in Q4 2026 with all regulatory approvals obtained (Ideal Investisseur, Teleborsa, Finimize, 2026-11-02). UBS kept a neutral rating, calling the quarter in line.
-- **What it means:** the quarter confirms the plan rather than changing it. The China decline (-17%) is the new soft spot to watch alongside Lighting, which a sales-only release does not break out at margin level. No net-debt or margin update was given; those arrive with full-year results in February 2027.
-- **Price:** EUR 8.78, essentially where it was a month ago (EUR 8.64), after a dip to a 52-week low of about EUR 8.01 in between.
+- **No new company results or announcements.** FMP news and press-release searches for 2026-11-08 to 2026-11-25 returned nothing, and web searches found no profit warning, guidance change, rating action or Interiors closing notice. The last company facts remain the Q3 2026 sales release (2026-11-02: organic -0.6% vs global production about -1.6%, guidance confirmed, Interiors closing reiterated for Q4 2026).
+- **Price action was a sector-wide slide, not company news.** The stock fell from EUR 8.65 (2026-11-10) to a close of EUR 7.49 on 2026-11-20 (a new 52-week low near EUR 7.44), then rebounded to EUR 8.31 by 2026-11-25. Press reports tie the weakness to the European auto-parts group (Jefferies cut its target to EUR 11.35 on 2026-11-06; an OPmobility forecast cut dragged Forvia and Valeo lower - that article's date could not be confirmed). A broker target cut is an opinion, not a company fact.
+- **Holder disclosure:** Goldman Sachs reported crossing the 5% voting-rights threshold (about 11.8 million shares); the year of that filing could not be confirmed, and a bank crossing a threshold is usually hedging or client flow, not a view.
+- **What it means:** nothing in the business case moved; the equity simply got cheaper alongside its peers, which is what a leveraged stub does in a weak tape.
 
 ## 1. NARRATIVE ARC
 
@@ -48,7 +49,7 @@ The arc is a classic shrink-to-fix: from a growth-and-ESG conglomerate story to 
 
 - Red: HELLA Lighting margin collapsed to 0.3% in H1 2026, with organic sales down 4.7%.
 - Red: net loss of EUR 2.09 billion in 2025; book value per share has shrunk about 19% a year over five years.
-- Red: Altman-Z (a bankruptcy-risk score) of 1.6, in the distress zone; equity is a small slice of a large capital structure.
+- Red: Altman-Z (a bankruptcy-risk score) of about 0.8 on the screener, deep in the distress zone; equity is a small slice of a large capital structure.
 - Red: Interiors sold at about 3.1x EBITDA (earnings before interest, tax, depreciation and amortisation) — a low price that crystallises a loss.
 - Red: growth is deferred to 2028; defense drones are a small, unproven adjacency.
 - Green: three consecutive half-years of better margin and cash; customer claims down 33% (H1 2026); North American plant problems fixed.
@@ -65,7 +66,7 @@ The arc is a classic shrink-to-fix: from a growth-and-ESG conglomerate story to 
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-**Trajectory: turning (pivoting).** The company is mid-way through a shrink-and-repair plan run by credible operators. The single most important thing to weigh: the equity is a leveraged stub. With about EUR 5.7 billion of net debt, a HELLA minority stake held by outside shareholders, and pensions sitting ahead of a EUR 1.7 billion market value, half a turn of EBITDA multiple moves fair value per share by roughly EUR 6 — more than half today's price. The upside is real if deleveraging continues, but so is the downside if European auto volumes or Lighting disappoint.
+**Trajectory: turning (pivoting).** The company is mid-way through a shrink-and-repair plan run by credible operators. The single most important thing to weigh: the equity is a leveraged stub. With about EUR 5.7 billion of net debt, a HELLA minority stake held by outside shareholders, and pensions sitting ahead of a EUR 1.6 billion market value, half a turn of EBITDA multiple moves fair value per share by roughly EUR 6 — more than half today's price. The upside is real if deleveraging continues, but so is the downside if European auto volumes or Lighting disappoint.
 
 **Moat:** narrow — scale and switching costs on multi-year vehicle programmes (a supplier is designed in for a car's whole life), but returns on capital of about 3.5% are below the cost of capital, so the moat is not earning a premium. **Secular threat:** material, not terminal — the move to electric vehicles shrinks the exhaust business, and Chinese suppliers and carmakers squeeze pricing in Lighting and electronics. The cheapness is part fear and part a genuinely leveraged, low-return base.
 

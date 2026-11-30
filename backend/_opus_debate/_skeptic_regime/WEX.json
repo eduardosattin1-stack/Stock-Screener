@@ -1,0 +1,19 @@
+{
+  "symbol": "WEX",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source proof of durable pricing power or structurally rising returns to overturn the deterministic ERODING moat screen. Filed returns sit below a ~9-10% cost of capital: GAAP ROIC 5.5% (FY22), 7.3% (FY23), 8.1% (FY24), 7.6% (FY25, 10-K filed 2026-02-13). Annual gross margin fell from 61.8% (FY23) and 60.5% (FY24) to 54.9% (FY25). The 2026 rebound (Q3-26 GM 63.2%, operating income $238.8M vs $183.6M, 10-Q filed 2026-10-29) comes from the fuel-price spike, not from pricing: management's own Q3-26 call puts organic growth at 4.4% against 12.8% reported, organic growth has run 4.2-5.4% for five quarters, below its 5-10% target, and the only disclosed pricing lever is a ~$15M Mobility action (~0.5% of revenue). With Brent off ~$113 -> $92 in November, the return uplift is cyclical and reversing. The record's own base case is only ~13% above the $181.79 price, so the claimed cheapness is a fuel-inflated earnings base, not an edge.",
+  "corrections": [
+    "Organic growth is 4.2-5.4% (Q1-26 was 5.4%), not 4.2-4.5% for five straight quarters; the bear framing still holds.",
+    "FMP's filed Q3-26 balance sheet shows total debt $5.32B (net $4.73B), including short-term/deposit-funded borrowings. The record's ~$3.9B corporate net debt is the company's leverage definition; it was left unchanged because the split could not be verified from the filing summary."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "WEX FY2025 10-K (filed 2026-02-13, via FMP): revenue $2,660.8M, gross profit $1,459.6M (54.9% GM vs 60.5% FY24 and 61.8% FY23); ROIC 7.6% (FY24 8.1%, FY23 7.3%, FY22 5.5%).",
+    "WEX Q3-2026 10-Q (filed 2026-10-29, via FMP): revenue $780.1M, gross profit $492.7M, operating income $238.8M, diluted EPS $3.88, weighted diluted shares 34.6M; total debt $5,321.1M, cash $593.2M.",
+    "WEX Q3-2026 earnings call (2026-10-29): revenue +12.8% reported vs +4.4% organic; FY26 guide assumes US fuel at $4.50/gal ($4.81 in Q4); CFO did not expect margin expansion to accelerate in 2027.",
+    "WEX Q2-2026 earnings call (2026-07-23): organic revenue +4.2% vs +14.2% reported; Mobility pricing actions worth ~$15M of revenue; leverage 2.9x."
+  ]
+}

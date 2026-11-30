@@ -1,0 +1,20 @@
+{
+ "symbol": "COHR",
+ "physical_anchor": "Makes lasers, optical components, and photonic modules used in quantum labs (trapped-ion/neutral-atom laser systems) alongside datacom transceivers and industrial lasers",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Photonics and lasers layer; toll-taker selling lasers/optics into quantum testbeds, very small share of a mostly datacom/industrial base",
+ "true_competitors": [
+  "LITE",
+  "IPGP",
+  "MKSI",
+  "NOVT",
+  "TRUMPF",
+  "HAMAMATSU.T",
+  "FN"
+ ],
+ "chain_fit_confidence": "medium"
+}

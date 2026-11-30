@@ -1,0 +1,27 @@
+{
+  "symbol": "DMLP",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "The bear case's $2.20/unit 'distributable cash at the 2025 trough run-rate' does not match the filings. Distributions paid in the 2025 trough quarters (WTI about $60-65) were $33.06M (Q3-2025) and $33.29M (Q4-2025) on about 47-48M units, or about $0.69-0.70 per quarter. Q1-2026 paid $36.47M, about $0.76 for the Q4-2025 quarter. That is a trough run-rate of about $2.76-2.85 a year, not $2.20. Taking the record's own 10% yield and about 5% depletion off the low end gives ($2.76 x 0.95) / 0.10 = about $26, not $22.",
+    "Facts that check out: no debt and zero capex. Q3-2026 operating cash flow was $42.9M against net income of $27.6M. Q3 distribution is $0.882297 per unit, payable 2026-11-12. About 49.1M units (market cap $1.35B at $27.51).",
+    "The thesis's own weakness stands and is not a numbers error. The catalyst (the oil spike) has FIRED and is reversing. The gap to the $31 base is about 13%, below the 20% REFLATION entry floor. Unit-funded Williston deals (closed 2026-11-02) keep diluting per-unit cash. So the seat is fair, not cheap. Downside is smaller than recorded, and so is the edge."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 31.0,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 22.0,
+      "to": 26.0,
+      "basis": "FMP cash-flow statements from the 10-Qs and 10-K: distributions paid $33.06M in Q3-2025 (10-Q filed 2025-11-06) and $33.29M in Q4-2025 (10-K filed 2026-02-24) on about 47-48M units = about $0.69/qtr, $2.76/yr at trough oil; less 5% depletion = $2.62 at the record's 10% yield = about $26."
+    }
+  ],
+  "evidence": [
+    "2026-11-05 Q3-2026 10-Q (via FMP statements): operating cash flow $42.948M, net income $27.583M, capex 0, cash $55.695M, distributions paid $64.574M",
+    "2026-02-24 10-K FY2025 and 2025-11-06 Q3-2025 10-Q (via FMP statements): distributions paid $33.29M and $33.06M in the trough quarters",
+    "2026-10-22 GlobeNewswire company release: Q3-2026 distribution $0.882297/unit, payable 2026-11-12",
+    "2026-11-02 GlobeNewswire company release: closed the unit-funded acquisition of about 4,300 net royalty acres in the Williston Basin"
+  ]
+}

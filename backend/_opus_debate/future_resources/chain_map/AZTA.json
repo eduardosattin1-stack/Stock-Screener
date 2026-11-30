@@ -1,0 +1,18 @@
+{
+ "symbol": "AZTA",
+ "physical_anchor": "Builds and operates automated cryogenic sample-storage and robotic retrieval systems for biobanking, alongside genomic sample-management lab services.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Warehouse/lab-automation layer — robotic sample storage-and-retrieval hardware plus genomics services; automation is real but a minority of a life-sciences-services-heavy revenue mix.",
+ "true_competitors": [
+  "BRKS",
+  "TMO",
+  "RVTY",
+  "QGEN",
+  "ILMN"
+ ],
+ "chain_fit_confidence": "medium"
+}

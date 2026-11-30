@@ -1,0 +1,21 @@
+{
+ "symbol": "INIO",
+ "physical_anchor": "Builds Jenbacher and Waukesha natural-gas engines and gensets for onsite and datacenter power",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.5,
+ "value_chain_position": "Distributed generation equipment (gas engines) plus lifecycle service; sells firm onsite power into datacenter queues",
+ "true_competitors": [
+  "CAT",
+  "CMI",
+  "WRT1V.HE",
+  "GEV",
+  "MTU",
+  "BW",
+  "SIEGY",
+  "MHVYF"
+ ],
+ "chain_fit_confidence": "high"
+}

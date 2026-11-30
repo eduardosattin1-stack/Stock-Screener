@@ -1,0 +1,596 @@
+[
+ {
+  "symbol": "ALNT",
+  "name": "Allient Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 1266168920,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 23104000,
+   "ttm_ocf": 35643000,
+   "ttm_capex": -12539000,
+   "ttm_ebitda": 86136000,
+   "ttm_revenue": 600438000,
+   "rev_yoy": 0.1262,
+   "cash_sti": 39646000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 9682108.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1.983451536643026
+  }
+ },
+ {
+  "symbol": "ALTO",
+  "name": "Alto Ingredients, Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 246674826,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 37259000,
+   "ttm_ocf": 55094000,
+   "ttm_capex": -17835000,
+   "ttm_ebitda": 67345000,
+   "ttm_revenue": 960228000,
+   "rev_yoy": 0.0411,
+   "cash_sti": 28927000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 3197290.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AMBA",
+  "name": "Ambarella, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 1962948980,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 9080000,
+   "ttm_ocf": 27326000,
+   "ttm_capex": -18246000,
+   "ttm_ebitda": -33628999,
+   "ttm_revenue": 424568000,
+   "rev_yoy": 0.1357,
+   "cash_sti": 282814000,
+   "balance_date": "2026-10-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 306037559.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AMBQ",
+  "name": "Ambiq Micro, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 1000957481,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -36930000,
+   "ttm_ocf": -29495000,
+   "ttm_capex": -7435000,
+   "ttm_ebitda": -29822000,
+   "ttm_revenue": 117843000,
+   "rev_yoy": 0.6342,
+   "cash_sti": 363452000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 3077500.0,
+   "runway_months": 118.1,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 20599973.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AMPL",
+  "name": "Amplitude, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 2164915123,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 31575000,
+   "ttm_ocf": 33940000,
+   "ttm_capex": -2365000,
+   "ttm_ebitda": -87177000,
+   "ttm_revenue": 396449000,
+   "rev_yoy": 0.2017,
+   "cash_sti": 140516000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 27344915.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AMPX",
+  "name": "Amprius Technologies, Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 838801466,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -61797000,
+   "ttm_ocf": -51461000,
+   "ttm_capex": -10336000,
+   "ttm_ebitda": -32600000,
+   "ttm_revenue": 126947000,
+   "rev_yoy": 1.1735,
+   "cash_sti": 60685000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5149750.0,
+   "runway_months": 11.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 30604534.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AMRC",
+  "name": "Ameresco, Inc.",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "mcap": 1127554491,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -598051000,
+   "ttm_ocf": -88160000,
+   "ttm_capex": -509891000,
+   "ttm_ebitda": 268361000,
+   "ttm_revenue": 2078265000,
+   "rev_yoy": 0.1032,
+   "cash_sti": 128471000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 49837583.0,
+   "runway_months": 2.6,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 9362260.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ANGO",
+  "name": "AngioDynamics, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 469748207,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 1444000,
+   "ttm_ocf": 3673000,
+   "ttm_capex": -2229000,
+   "ttm_ebitda": -9872000,
+   "ttm_revenue": 325378000,
+   "rev_yoy": 0.082,
+   "cash_sti": 33973000,
+   "balance_date": "2026-08-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 4767434.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ANT",
+  "name": "Anthropic PBC",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 1105364955244,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": null,
+   "ttm_ocf": null,
+   "ttm_capex": null,
+   "ttm_ebitda": -120319000000,
+   "ttm_revenue": 35282000000,
+   "rev_yoy": null,
+   "cash_sti": 131845000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": null,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 25525004920.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AORT",
+  "name": "Artivion, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 959694815,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -44379000,
+   "ttm_ocf": 14892000,
+   "ttm_capex": -59271000,
+   "ttm_ebitda": 42114000,
+   "ttm_revenue": 481876000,
+   "rev_yoy": 0.1401,
+   "cash_sti": 48399000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 3698250.0,
+   "runway_months": 13.1,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 12687504.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.1112494619688866
+  }
+ },
+ {
+  "symbol": "AOSL",
+  "name": "Alpha and Omega Semiconductor Limited",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 647212440,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -72153008,
+   "ttm_ocf": -20920008,
+   "ttm_capex": -51233000,
+   "ttm_ebitda": 15104000,
+   "ttm_revenue": 674182000,
+   "rev_yoy": -0.0324,
+   "cash_sti": 175215000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 6012751.0,
+   "runway_months": 29.1,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 12145225.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "APD",
+  "name": "Air Products and Chemicals, Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 68714806086,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 476800000,
+   "ttm_ocf": 4680700000,
+   "ttm_capex": -4203900000,
+   "ttm_ebitda": 772400000,
+   "ttm_revenue": 12990900000,
+   "rev_yoy": 0.0792,
+   "cash_sti": 1331700000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 253919065.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.834879161067172
+  }
+ },
+ {
+  "symbol": "APPN",
+  "name": "Appian Corporation",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 3911809662,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 38682000,
+   "ttm_ocf": 46646000,
+   "ttm_capex": -7964000,
+   "ttm_ebitda": 24706000,
+   "ttm_revenue": 842935000,
+   "rev_yoy": 0.2203,
+   "cash_sti": 88946000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 43922474.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.126506366530241
+  }
+ },
+ {
+  "symbol": "APPS",
+  "name": "Digital Turbine, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 738683700,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 26584000,
+   "ttm_ocf": 58211000,
+   "ttm_capex": -31627000,
+   "ttm_ebitda": 116072000,
+   "ttm_revenue": 648065000,
+   "rev_yoy": 0.2568,
+   "cash_sti": 51620000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 13300106.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 6.26222062413656
+  }
+ },
+ {
+  "symbol": "ARQQ",
+  "name": "Arqit Quantum Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 173153880,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -69002000,
+   "ttm_ocf": -65616000,
+   "ttm_capex": -3385999,
+   "ttm_ebitda": -66577000,
+   "ttm_revenue": 1327000,
+   "rev_yoy": null,
+   "cash_sti": 28860000,
+   "balance_date": "2026-03-31",
+   "balance_sheet_stale": true,
+   "monthly_burn": 5750167.0,
+   "runway_months": 5.0,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 4558702.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ASAN",
+  "name": "Asana, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 2154608754,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 117279000,
+   "ttm_ocf": 130052000,
+   "ttm_capex": -12773000,
+   "ttm_ebitda": -123828000,
+   "ttm_revenue": 828127000,
+   "rev_yoy": 0.0948,
+   "cash_sti": 339851000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 35525488.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ASH",
+  "name": "Ashland Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 3184928884,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 275000000,
+   "ttm_ocf": 363000000,
+   "ttm_capex": -88000000,
+   "ttm_ebitda": 325000000,
+   "ttm_revenue": 1863000000,
+   "rev_yoy": 0.0208,
+   "cash_sti": 480000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 88569213.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 2.893854748603352
+  }
+ },
+ {
+  "symbol": "ASIX",
+  "name": "AdvanSix Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 362995584,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 3869000,
+   "ttm_ocf": 106390000,
+   "ttm_capex": -102521000,
+   "ttm_ebitda": 46200000,
+   "ttm_revenue": 1616221000,
+   "rev_yoy": 0.0837,
+   "cash_sti": 22550000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 3819137.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ASPI",
+  "name": "ASP Isotopes Inc. Common Stock",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 169859529,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -100271266,
+   "ttm_ocf": -84300042,
+   "ttm_capex": -15971224,
+   "ttm_ebitda": -141323239,
+   "ttm_revenue": 31086524,
+   "rev_yoy": 2.7081,
+   "cash_sti": 201663000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 8355939.0,
+   "runway_months": 24.1,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 5292002.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ASPN",
+  "name": "Aspen Aerogels, Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 370752664,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 19947000,
+   "ttm_ocf": 30327000,
+   "ttm_capex": -10380000,
+   "ttm_ebitda": -80241000,
+   "ttm_revenue": 214250000,
+   "rev_yoy": -0.3928,
+   "cash_sti": 145991000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 5863000.0,
+   "royalty_hint": false
+  }
+ }
+]

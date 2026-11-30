@@ -1,0 +1,22 @@
+{
+ "symbol": "PETR3.SA",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "No load-bearing number broke. Net debt incl. leases R$312.2bn verifies exactly against the 30-Jun-2026 balance sheet: total debt R$365.9bn (incl. R$232.4bn lease obligations) less cash R$33.5bn less short-term investments R$20.2bn = R$312.2bn (FMP's headline netDebt of R$332.4bn nets cash only - the record's figure is the correct cash+STI definition).",
+  "Q2-2026 net income R$53.9bn and EPS R$4.19 verify; weighted share count is 12.874bn (Q2) vs 12.889bn (Q1), so the bear schedule's R$347bn equity / 12.874bn = ~R$26.95/sh - consistent with the record's already-revised bear_px R$26.4 within rounding; no typed correction needed.",
+  "Thesis-level caution (not a kill): at R$61.76 (5-Oct-2026 quote, +9.1% on the first-round election) the stock sits ~0.4% below base_fv R$62 with ~57% downside to bear - the seat carries no margin of safety, and Q2-2026 EBITDA (R$99.7bn vs R$59.5bn in Q1) is a Brent>$100 peak print, so any fair value annualising H1-2026 is a peak-cycle anchor. The 25-Oct runoff is a two-sided binary, not a hard catalyst. These are entry-discipline/sizing matters for the Director, not a broken fact.",
+  "Hidden-disqualifier sweep: Braskem debt restructuring (Petrobras is a major shareholder; reported 28-Sep-2026 as limiting funding) is an exposure to watch, not a disqualifier; no covenant, dilution, or regulatory-action event found in the 25-Sep to 5-Oct news window."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Petrobras Q2-2026 balance sheet (period 2026-06-30, via FMP statements): total debt R$365.92bn, lease obligations R$232.41bn, cash R$33.50bn, short-term investments R$20.17bn -> net debt incl. leases R$312.2bn",
+  "Petrobras Q2-2026 income statement (period 2026-06-30, via FMP): net income R$53.89bn, EBITDA R$99.65bn, EPS R$4.19, weighted shares 12.874bn; Q1-2026 EBITDA R$59.53bn",
+  "FMP quote PETR3.SA 2026-10-05: R$61.76, +9.08% day, 52-wk range R$30.96-R$61.81",
+  "Reuters 2026-10-02: Petrobras new ultra-deep oil discovery off Amapa (equatorial margin); Zacks 2026-09-28: Petrobras limiting potential Braskem funding amid Braskem debt talks"
+ ],
+ "carried_from_book": "regime"
+}

@@ -1,0 +1,22 @@
+{
+  "symbol": "RMV.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "MOAT SCREEN FLAG IS WRONG ON ITS OWN INPUTS: the deterministic 'earns_below_cost_of_capital=true / value-destroying' label does not survive the reported FY2025 statements. ROIC was about 236% in FY2025 (invested capital GBP 86.6m against operating profit GBP 287.9m), up from about 217% in FY2024; 'returns falling' only holds against the 2022-23 peak (about 249-255%). Revenue rose from GBP 364.3m (2023) to 389.9m (2024) to 425.1m (2025), 9.0% in 2025, with no cost of revenue, so growth is price/ARPA-led on a fixed cost base. That is pricing power still being exercised, not a melting moat. The erosion risk is real, but it is FORWARD-looking (AI intermediation, MyPorta/Zoopla, the Newman claim) and is not yet visible in returns.",
+    "Operating margin check: FY2025 operating profit 287.9m / revenue 425.1m = 67.7%, so the guided 2027 floor of 'at least 67%' means the FY2024 70% level is already gone and will not come back. That is permanent AI/opex cost, as the bear says, and supports the slower 2027 FCF anchor in sop_bear.",
+    "Share count: sop_bear uses about 715m shares. The dossier cites about 726m voting shares in October 2026 and weighted shares of 772m in FY2025. On 726m the 11x bear works out about 5p lower (about 350p rather than 355p), which is footnote-level. Net cash is confirmed small (FY2025 EV less market cap is about -GBP 36m, or about +5p/share), consistent with the +4p overlay, although the new RCF-funded buyback will turn this toward net debt.",
+    "Newman collective claim: the GBP 1.5bn headline equals about 207p/share on about 726m shares. The bear carries only -10p probability-weighted. That is reasonable pending certification, but certification remains an unpriced binary that hits pricing power directly, and it is not a hard catalyst either way.",
+    "Not independently re-verified: the 2026-11-06 trading-update figures (6-7% revenue guide, at least 3% operating profit, 92% retention, 90% Comscore time share, under 1% LLM traffic). The document is confirmed listed on the company IR site, but its PDF text could not be extracted here, so these rest on the record's transcript reading."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Rightmove plc FY2025 reported accounts (period end 2025-12-31, Annual Report published 2026-03; via FMP statements): revenue GBP 425.1m (2024: 389.9m; 2023: 364.3m), operating profit GBP 287.9m, net income GBP 217.1m, ROIC about 236% (2024: 217%), FCF to equity GBP 228.6m, weighted shares 772.4m.",
+    "Rightmove plc investor site (plc.rightmove.co.uk/investors, read 2026-11-30): Trading Update dated 6 November 2026 and H1 2026 results dated 31 July 2026 are listed as the latest primary releases.",
+    "FMP quote 2026-11-30: RMV.L 537p (previous close 548p), 52-week range 391.4-612.4p, 50-day average 517p, so the price is about 7% below the record's 575p base and only modestly above the 50-day average.",
+    "Record dossier backend/_opus_debate/dossiers/RMV.L.md (as of 2026-11-30): Newman GBP 1.5bn claim certification hearing 2-3 Nov 2026 with no ruling published; 2027 operating margin guide 'at least 67%'; buyback partly RCF-funded (2026-11-06)."
+  ]
+}

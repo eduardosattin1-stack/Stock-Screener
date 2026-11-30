@@ -1,0 +1,20 @@
+{
+  "symbol": "CMIG4.SA",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Load-bearing numbers verify against the Q2-2026 balance sheet and income statement: total debt R$22.75bn less cash R$2.16bn and short-term investments R$0.92bn = net debt R$19.67bn (matches the record); Q2-2026 EPS R$0.33 vs R$0.42 in Q2-2025 = -21% (matches); FY net income R$7.12bn (2024) to R$4.90bn (2025) = -31% (matches). FY2024 included about R$1.9bn of other/non-operating income, so the recurring decline is smaller than -31%. That is a footnote and does not change the arithmetic.",
+    "sop_bear gives the preferred class 58.7% of equity. By share count it is 1,905m of 2,861m, or 66.6%. On a pro-rata split, adverse equity of R$17.8bn gives about R$6.2 per share, not R$5.50. The 58.7% looks like a market-value split, because CMIG3 trades at a premium. That is a defensible convention, so bear_px is left at 5.5. The adverse case is a band of R$5.5-6.2, and the record's conclusion (no margin of safety at R$10.07) holds either way.",
+    "No Q3-2026 results yet (Cemig usually reports mid-November). The FMP news feed from 2026-08-15 shows no ruling on the Emborcacao or Nova Ponte renewals and no change on privatisation. Catalyst status SOFT_EXTENDED is accurate: the 2028 tariff reset is regulator-set and soft, not hard."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 10.1,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement CMIG4.SA Q2-2026 (period end 2026-06-30): totalDebt 22,749,945k BRL; cash 2,162,396k; short-term investments 919,713k; lease obligations 397,236k",
+    "FMP income-statement CMIG4.SA quarterly: Q2-2026 (2026-06-30) EPS 0.33 / net income R$945m vs Q2-2025 EPS 0.42 / R$1,188m; weighted shares 2,863.7m",
+    "FMP income-statement CMIG4.SA annual: FY2025 net income R$4,897m vs FY2024 R$7,117m (FY2024 totalOtherIncomeExpensesNet +R$1,866m)",
+    "FMP quote CMIG4.SA close 2026-10-30: R$10.07, 52-week range R$9.87-13.87; FMP stock news CIG/CMIG4.SA 2026-08-15 to 2026-11-03: no renewal or privatisation event"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "symbol": "BAB.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Load-bearing balance-sheet and share-count inputs verify against the FY2026 (31-Mar-2026) statements: net debt incl. leases GBP358.3m (total debt 1,098.2m less cash 739.9m), shares ~487.6m implied by market cap GBP5.14bn at 1,054.5p. Bear arithmetic (450m x 9 = 4.05bn - 358m - 200m assumed Type 31 overrun = 3.49bn / 487m = ~717p) reconciles to the record's 720p.",
+    "Footnote: statutory operating income was GBP305.1m (FY25 363.9m) versus the ~425-433m underlying figure the bear schedule anchors on; the gap is the GBP140m Type 31 charge plus adjustments. Not a stale anchor (FY26 is the latest full year; H1 FY27 interims not yet published as of 2026-11-10), but the underlying-to-statutory gap is a recurring-charge risk the seat already prices as SOFT_EXTENDED catalyst.",
+    "No hidden disqualifier found in FMP data (no new press releases/news returned). Web search budget was exhausted, so an intra-quarter trading update after June 2026 could not be independently ruled out; the stock's slide from a 1,527p 52-week high to an 871p low before recovering to 1,054.5p is consistent with the Type 31 / UK-funding bear already in the record."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet FY to 2026-03-31: cash 739.9m, total debt 1,098.2m, netDebt 358.3m GBP",
+    "FMP income statement FY2026 (2026-03-31): revenue 5,177.7m, operating income 305.1m, diluted EPS 0.41 vs 0.48 FY2025, diluted shares 511.1m weighted",
+    "FMP quote 2026-11-09: price 1,054.5p, market cap GBP5.14bn (~487.6m shares), 52w range 871.2-1,527p",
+    "Babcock FY2026 results call 2026-06-22 (per dossier transcript read): GBP140m Type 31 charge, 8.2% underlying margin, 9%+ target not time-boxed"
+  ]
+}

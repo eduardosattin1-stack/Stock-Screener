@@ -1,0 +1,28 @@
+{
+  "symbol": "NOG",
+  "verdict": "REFUTED",
+  "kill_fact": "The $29.50 base fair value cannot be defended against the peer multiple at current prices. At $29.50 x ~105.9M shares (FMP market cap $2.427B / $22.92, 2026-11-25) plus net debt of $2.590B (10-Q balance sheet, 2026-09-30) the base implies EV of about $5.71B, or about 3.55x LTM adjusted EBITDA of about $1.6B (back-solved from management's own figures on the 2026-11-06 call: Q3 adjusted EBITDA +11% q/q and +15% y/y, and net debt below 1.5x LQA adjusted EBITDA, which puts Q3 at roughly $430M). That is a PREMIUM to Chord Energy, an operator in the same Williston basin, which trades at 3.0x TTM EV/EBITDA with net debt/EBITDA of only 0.27x (FMP key-metrics-ttm, 2026-11-25), whereas NOG is a non-operator carrying about 1.5x. The LTM EBITDA itself was earned on the Hormuz war tape: WTI's 50-day average is $93.68 and spot is $82.51 (FMP, 2026-11-25), so the anchor is a peak-price window, not mid-cycle. Rerating the record's own multiple method at peer 3.0-3.2x on ~$1.6B gives EV of $4.8-5.1B, minus $2.59B net debt, or about $2.2-2.5B of equity: $21-24 a share. The four dissenting absolute models are partly accounting artifacts (EPV and owner earnings read GAAP losses driven by full-cost impairments and hedge mark-to-market; DCF reads standardized FCF that counts acquisitions as capex: -$540M Q4-25, -$311M Q1-26, -$58M Q2-26, +$158M Q3-26). So the right answer is not -100%, but it is not 30% upside either. Repriced base: $24.00, about 5% above $22.92.",
+  "corrections": [
+    "base_fv_px 29.5 -> 24.0: peer EV/EBITDA (CHRD 3.0x TTM) applied to LTM adjusted EBITDA of about $1.6B (from the Q3-26 call), less 2026-09-30 net debt of $2.590B, over ~105.9M shares, rounded to the top of the $21-24 band to credit hedges and the raised 147 MBOE/d guidance.",
+    "The LTM EBITDA anchor is a stale, war-elevated price window: spot WTI is $82.51 against a 50-day average of $93.68 (FMP 2026-11-25), and the strip is lower again. Forward EBITDA at the strip is below LTM, so even 3.0x on LTM is generous.",
+    "Live price is now $22.92 (FMP 2026-11-25), not $23.21.",
+    "Net dilution is confirmed from the cash-flow statement: +$227.9M common stock issued in Q1-26; weighted shares went from 97.7M (Q4-25) to 105.9M (Q3-26). Buybacks ($50.0M in Q2 and $26.0M in Q3) have not offset it."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 24.0,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 29.5,
+      "to": 24.0,
+      "basis": "CHRD 3.0x TTM EV/EBITDA (FMP key-metrics-ttm 2026-11-25) x NOG LTM adj EBITDA ~$1.6B (Q3-26 call 2026-11-06: +11% q/q, +15% y/y, net debt <1.5x LQA) = EV ~$4.8-5.1B; less net debt $2.590B (10-Q 2026-09-30); /105.9M shares = $21-24; set $24"
+    }
+  ],
+  "evidence": [
+    "NOG 10-Q, period 2026-09-30, filed 2026-11-06 (via FMP balance-sheet-statement): total debt $2,616.2M, cash $26.4M, net debt $2,589.8M; Q3 GAAP net loss -$111.8M; weighted shares 105.94M",
+    "NOG Q3 2026 earnings call, 2026-11-06 (FMP transcript): adjusted EBITDA a record, +11% q/q and +15% y/y; net debt below 1.5x LQA adjusted EBITDA; LTM free cash flow of $381M excludes acquisitions; capex guided to the high end of $850-900M; the CEO says 'oil is still 90'",
+    "NOG cash-flow statements Q4-25 through Q3-26 (FMP, filed 2026-02-26 / 2026-04-29 / 2026-08-07 / 2026-11-06): standardized FCF -$539.7M / -$311.1M / -$58.2M / +$158.4M; common stock issued $227.9M in Q1-26",
+    "FMP quotes 2026-11-25: NOG $22.92 (market cap $2.427B); WTI $82.51 (50-day average $93.68); CHRD key-metrics-ttm EV/EBITDA 3.02x, net debt/EBITDA 0.27x"
+  ]
+}

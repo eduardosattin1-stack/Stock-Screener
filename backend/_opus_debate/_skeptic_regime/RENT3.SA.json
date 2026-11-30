@@ -1,0 +1,21 @@
+{
+  "symbol": "RENT3.SA",
+  "verdict": "REFUTED",
+  "kill_fact": "The moat alert is not rebutted by primary data. Returns are recovering but still do not clear the cost of capital: filed ROE was 9.0%/7.1%/6.9%/7.3% (FY22-FY25), and even the best trailing year including the record Q3-2026 (net income Q4-25 0.94B + Q1-26 1.22B + Q2-26 1.00B + Q3-26 1.125B = ~BRL 4.29B on ~BRL 27.1-27.5B equity) is ~15.6% ROE. That is roughly the ~15% Selic risk-free rate and below a high-teens Brazilian cost of equity. The company's 6.4-pt '9M-26 ROIC spread' is measured against after-tax cost of DEBT, not cost of capital, so it does not prove value creation. Pricing power is not durable on the company's own Q3-2026 call (2026-11-06): 'intensifying competition and promotional activity' from new (mostly Chinese) brands, Seminovos margin down to 1.6%, depreciation assumptions raised again in 2026, and the CFO saying higher rate expectations 'will require price adjustments'. Resale values (the moat's input) are set by OEMs and new entrants, not by Localiza. The equity is a thin leveraged slice: net debt BRL 33.1B (company definition, Q3-26) still exceeds the ~BRL 31.8B market cap, so a rate-and-residual shock hits the equity hard.",
+  "corrections": [
+    "Net debt verified: Q2-2026 total debt BRL 45.93B (incl. 1.04B leases) less cash + ST investments 10.15B = 35.78B; company-defined Q3-2026 net debt BRL 33.1B. The record's BRL 33-36B range holds; no level moved.",
+    "Minor: share count. Q2-2026 weighted shares 1.097B (FMP) vs ~1.064B implied by the market cap; the per-share bear value is ~2-3% lower on the higher count. Footnote only, below the threshold for a typed correction.",
+    "Context: the returns trend IS rising (TTM ROE ~7% to ~15.6% in a year), so this is not a melting business. The kill is that rising returns have not yet reached the cost of capital and pricing is now defensive. It is not a claim that returns are falling.",
+    "Gross margin 26.8% in Q1-Q2 2026 vs 28.7% in Q2-2025 is mostly the Seminovos mix; the kill does not rest on it."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP quarterly income statements (company ITR filings) Q3-2025 to Q2-2026: net income 0.26B/0.94B/1.22B/1.00B BRL; Q2-2026 EBIT 2.33B, interest expense 1.52B, weighted shares 1.097B",
+    "FMP balance sheet 2026-06-30 (Q2-2026 ITR): total debt 45.93B BRL, cash 1.80B + ST investments 8.35B, equity 27.10B",
+    "Localiza Q3-2026 earnings call 2026-11-06 (per forensic dossier dated 2026-11-10): net income BRL 1.125B, net debt BRL 33.1B, Seminovos margin 1.6%, 9M-26 ROIC spread 6.4 pts vs cost of debt, CFO: rate expectations 'will require price adjustments'",
+    "FMP quote 2026-11-10: price BRL 29.89, market cap BRL 31.80B, 52-week high 54.87, 200-day average 42.79"
+  ]
+}

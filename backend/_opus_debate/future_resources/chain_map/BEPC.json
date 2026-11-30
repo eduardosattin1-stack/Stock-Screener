@@ -1,0 +1,20 @@
+{
+ "symbol": "BEPC",
+ "physical_anchor": "Hydro, wind and solar generation fleet with hyperscaler PPAs (Microsoft, Google hydro deals)",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Contracted renewable electricity generator selling firm hydro/wind/solar power to datacenter offtakers",
+ "true_competitors": [
+  "BEP",
+  "NEE",
+  "AY",
+  "CWEN",
+  "ORA",
+  "AES",
+  "CEG"
+ ],
+ "chain_fit_confidence": "medium"
+}

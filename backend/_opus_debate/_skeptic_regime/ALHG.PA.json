@@ -1,0 +1,19 @@
+{
+  "symbol": "ALHG.PA",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "MOAT ALERT resolved as a consolidation/lease-accounting artifact, verified against primary sources - NOT a terminal-erosion kill. The deterministic flags (multi-EUR-bn net debt, sub-cost-of-capital returns, eroding gross margin) come from consolidating 100% of Lagardere onto a ~1-year-old 66.29% owner. Ex-lease net debt is EUR1.59bn (company-reported, 19 Feb 2026), matching the ~EUR1.6bn / 1.96x in the Lagardere release; the balance of consolidated net debt is capitalized airport-concession (IFRS-16) leases. Operating returns are RISING, not falling: Lagardere recurring EBIT +8% to EUR641m, Travel Retail +9.5% to EUR334m, cash flow after interest and tax +39% to EUR363m; LHG consolidated EBITA +8% to EUR551m, net profit EUR52m -> EUR112m; de-levering 2.4x -> 1.95x; dividend initiated (EUR0.06). Hachette Livre (world #3 trade publisher, backlist intangible moat) and Travel Retail (#2 airport concessionaire) are narrow-but-stable moats with rising returns. The genuinely melting asset, Prisma Media (rev EUR266m, -10% LFL, EBITA -EUR43m), is a small directly-held sub being carved out (luxury division sold Mar-2026, mass lay-offs Apr-2026) and the bear/PASS case already carries it at a conservative/near-zero value.",
+    "Prisma EBITA -EUR43m is the ALL-IN reported figure (from +EUR13m in 2024); an alternate ex-restructuring line reads ~+EUR6m. The record correctly used the conservative all-in number - no fix needed.",
+    "Lagardere stake / discount check confirms the record: 66.29% x EUR2.857bn (MMB.PA EUR20.00, 11 Jul 2026) = EUR1.894bn look-through vs LHG mcap EUR1.749bn = ~7.7% discount to just the liquid stake (record says ~8%). Net-debt figure EUR1.59bn / 1.95x vs primary EUR1.6bn / 1.96x is rounding-level.",
+    "Catalyst correctly marked FIRED: the 8-Jul-2026 Paris Court of Appeal ruling that Bollore does not control Vivendi has now landed against the re-rating path; the residual CIAM appeal to the Cour de cassation is undated and third-party. Stock at EUR1.764 sits near its 52-wk high (EUR1.83) and did not sell off on the ruling - no wash-out entry, as the record states."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "evidence": [
+    "Bloomberg / Variety / Deadline, 8 Jul 2026 - Paris Court of Appeal ruled Vincent Bollore does not control Vivendi, removing the mandatory-buyout path (est. >EUR10bn); Vivendi shares fell ~10%; CIAM president Catherine Berjal said the group will appeal to the Cour de cassation (undated, third-party). Confirms the load-bearing catalyst FIRED against the thesis.",
+    "Lagardere SA FY2025 results press release, lagardere.com, 19 Feb 2026 - recurring EBIT EUR641m (+8%); Publishing EUR312m, Travel Retail EUR334m (+9.5%); net debt ~EUR1.6bn / 1.96x vs EUR1.85bn / 2.4x in 2024; cash flow after interest and tax +39% to EUR363m. Primary proof of RISING operating returns + de-leveraging - rebuts the terminal-erosion default at the real franchise level.",
+    "Louis Hachette Group FY2025 results (louishachettegroup.com) + Investing.com FY2025 slides, 19 Feb 2026 - Prisma Media revenue EUR266m (-10% LFL), EBITA -EUR43m from +EUR13m (all-in, incl. restructuring); LHG consolidated revenue EUR9.6bn, EBITA EUR551m (+8%), net profit EUR112m (from EUR52m), ordinary dividend EUR0.06/share; stake in Lagardere stated as 66.29%.",
+    "FMP licensed quotes, 11 Jul 2026 - ALHG.PA EUR1.764 (52-wk high EUR1.83, low EUR1.385, 200-day EUR1.599), mcap EUR1.749bn; Lagardere MMB.PA EUR20.00, mcap EUR2.857bn. Confirms stock near highs / no wash-out and the ~8% discount to the liquid 66.29% Lagardere stake."
+  ]
+}

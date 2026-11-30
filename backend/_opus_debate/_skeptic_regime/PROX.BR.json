@@ -1,0 +1,19 @@
+{
+  "symbol": "PROX.BR",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal-erosion screen holds and no primary source refutes it: return on invested capital has fallen from 7.0% (FY2021) to 6.1%, 5.3%, 5.7% and 4.3% (FY2025), below any plausible cost of capital for a 2x-levered incumbent, while domestic EBITDA fell about 4% in Q3 2026 on flat domestic revenue (+0.3%), B2B service revenue fell 2.8% with price-downs on every mobile tender, and price-sensitive customers are trading down to the group's own challenger brands. The only pricing-power evidence (residential service revenue +2.9% on a January price increase) is offset by down-trading and is not showing up in returns. With net debt of EUR 5.07bn including leases against a EUR 1.99bn market value, the equity is a thin stub on a business earning below its cost of capital; the low multiple (EV/EBITDA ~3.2x) is the structural price of that, not an edge.",
+  "corrections": [
+    "Net debt including leases at 2026-09-30 verifies at EUR 5.07bn (total debt 5.47bn incl. 382m leases, less 399m cash), slightly above the record's EUR 5.00bn; about EUR 0.22 per share on 322.8m shares. Footnote-level, does not change the kill.",
+    "Share count verifies at 322.76m weighted average (Q3 2026); market value EUR 1.99bn at EUR 6.17 on 2026-11-25."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP key-metrics (annual filings) FY2021-FY2025: ROIC 7.0% -> 6.1% -> 5.3% -> 5.7% -> 4.3%; EV/EBITDA FY2025 3.18x; tangible asset value negative",
+    "FMP balance sheet Q3 2026 (period 2026-09-30): total debt EUR 5.470bn incl. EUR 382m leases, cash EUR 399m, net debt EUR 5.071bn, minorities EUR 159m",
+    "Proximus Q3 2026 results call 2026-10-30: domestic EBITDA about -4%, domestic revenue +0.3%, B2B service revenue -2.8%, IT projects slipped to Q1 2027, CFO attributes part of the FCF guide raise to capex timing",
+    "FMP quote 2026-11-25: EUR 6.17, market cap EUR 1.993bn, 52-week range 5.46-8.55"
+  ]
+}

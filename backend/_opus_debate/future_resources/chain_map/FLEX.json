@@ -1,0 +1,18 @@
+{
+ "symbol": "FLEX",
+ "physical_anchor": "Contract manufacturer physically building electronics — including power supplies, power shelves and busbars for datacenter/industrial power systems — across many end verticals.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.03,
+ "value_chain_position": "Electronics-manufacturing-services toll-taker with a genuine datacenter/industrial power-equipment build business, inside a much larger diversified EMS book (auto, medical, consumer).",
+ "true_competitors": [
+  "JBL",
+  "CLS",
+  "SANM",
+  "BHE",
+  "2317.TW"
+ ],
+ "chain_fit_confidence": "medium"
+}

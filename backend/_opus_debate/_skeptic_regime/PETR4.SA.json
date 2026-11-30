@@ -1,0 +1,20 @@
+{
+  "symbol": "PETR4.SA",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "Share count is understated: the SoP divides equity by 12.278bn common-equivalent shares, but the 30 Jun 2026 Q2 statements show 12.874bn weighted shares outstanding (EPS 4.19 on R$53.89bn net income). Every per-share level is ~4.6% too high. With the correction base FV R$51.7 sits ~8% BELOW the R$56.00 quote (already a 52-week high, +94% off the low, Brent $107 vs 200d $92.5), so the seat carries no margin of safety on the record's own schedule; adverse case R$26.0 = -54%. The remaining bear facts verify (net debt R$312.2bn incl. R$232.4bn leases; Brent and price levels).",
+  "corrections": "Equity per share recomputed on 12.874bn shares (FMP Q2-2026 income statement weighted shares) instead of 12.278bn: scale factor 12.278/12.874 = 0.9537 applied to the equity-derived levels. Bear R$27.30 -> R$26.04; base R$54.20 -> R$51.69; bull R$73.80 -> R$70.38. Net debt R$312.2bn verified: total debt incl. leases R$365.92bn - cash R$33.50bn - short-term investments R$20.17bn = R$312.25bn (30 Jun 2026 balance sheet). Brent verified at $107.06 (52w high $119.40, low $58.72, 200d $92.49). Price R$56.00 = 52w high, 50d R$46.71, 200d R$42.81 verified.",
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 51.69,
+  "corrections_typed": [
+    {"field": "base_fv_px", "from": 54.2, "to": 51.69, "basis": "Petrobras Q2-2026 statements (period end 2026-06-30, via FMP): weighted shares 12.874bn vs record's 12.278bn; equity per share x 0.9537"},
+    {"field": "bear_px", "from": 27.3, "to": 26.04, "basis": "Same share-count correction: adverse equity R$376.8bn / 12.874bn = R$29.27 common, preferred at the 11.2% PN discount ~R$26.0 (2026-06-30 statements)"},
+    {"field": "bull_px", "from": 73.8, "to": 70.38, "basis": "Same share-count correction (12.874bn weighted shares, Q2-2026 income statement, 2026-06-30) applied to favourable-case equity"}
+  ],
+  "evidence": [
+    "Petrobras Q2-2026 income statement (period 2026-06-30, FMP statements): net income R$53.89bn, EPS 4.19, weighted shares 12,874,074,000; Q1-2026 weighted shares 12,888,733,000",
+    "Petrobras balance sheet 2026-06-30 (FMP): total debt incl. leases R$365.92bn, lease obligations R$232.41bn, cash R$33.50bn, short-term investments R$20.17bn",
+    "FMP quote 2026-10-12: PETR4.SA R$56.00 (52w range 28.86-56.80, 50d 46.71, 200d 42.81); PETR3.SA R$63.06",
+    "FMP commodity quote BZUSD 2026-10-12: Brent $107.06 (52w 58.72-119.40, 200d 92.49); Reuters 2026-10-02 Amapa discovery (Equatorial Margin) - exploration news, no near-term cash-flow change"
+  ]
+}

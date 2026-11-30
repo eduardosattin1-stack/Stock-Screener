@@ -1,0 +1,607 @@
+[
+ {
+  "symbol": "ZETA",
+  "name": "Zeta Global Holdings Corp.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 8171658971,
+  "lane": "a",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 260276000,
+   "ttm_ocf": 274395000,
+   "ttm_capex": -14119000,
+   "ttm_ebitda": 125261000,
+   "ttm_revenue": 1726366000,
+   "rev_yoy": 0.4096,
+   "cash_sti": 340085000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 107491398.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": -0.9668352232801025
+  }
+ },
+ {
+  "symbol": "ZM",
+  "name": "Zoom Communications, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 25793680848,
+  "lane": "a",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 1869440000,
+   "ttm_ocf": 1958767000,
+   "ttm_capex": -89327000,
+   "ttm_ebitda": 3941813000,
+   "ttm_revenue": 5053853000,
+   "rev_yoy": 0.0516,
+   "cash_sti": 7293099000,
+   "balance_date": "2026-10-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 562885939.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": -0.29819191586706806
+  }
+ },
+ {
+  "symbol": "ZWS",
+  "name": "Zurn Elkay Water Solutions Corporation",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 7539797310,
+  "lane": "a",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 383600000,
+   "ttm_ocf": 412300000,
+   "ttm_capex": -28700000,
+   "ttm_ebitda": 418600000,
+   "ttm_revenue": 1777500000,
+   "rev_yoy": 0.0712,
+   "cash_sti": 307100000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 30502947.0,
+   "royalty_hint": false,
+   "funded_solvency": "strong",
+   "net_funded_debt_ebitda": 0.5241593670528398
+  }
+ },
+ {
+  "symbol": "ACCV",
+  "name": "Accelevation Holdings Corp.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 1158216855,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 55430000,
+   "ttm_ocf": 57120000,
+   "ttm_capex": -1690000,
+   "ttm_ebitda": 109541000,
+   "ttm_revenue": 784269500,
+   "rev_yoy": null,
+   "cash_sti": 108512000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 7030122.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 5.426570873006455
+  }
+ },
+ {
+  "symbol": "ACMR",
+  "name": "ACM Research, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 2622880579,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -200109000,
+   "ttm_ocf": -72420000,
+   "ttm_capex": -127689000,
+   "ttm_ebitda": 219702000,
+   "ttm_revenue": 1136299000,
+   "rev_yoy": 0.2907,
+   "cash_sti": 1322140000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 16675750.0,
+   "runway_months": 79.3,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 49940920.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AEHR",
+  "name": "Aehr Test Systems",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 1373773795,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -6806000,
+   "ttm_ocf": -6082000,
+   "ttm_capex": -724000,
+   "ttm_ebitda": 2353000,
+   "ttm_revenue": 72955000,
+   "rev_yoy": 0.284,
+   "cash_sti": 104902000,
+   "balance_date": "2026-09-25",
+   "balance_sheet_stale": false,
+   "monthly_burn": 567167.0,
+   "runway_months": 185.0,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 87127723.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AEVA",
+  "name": "Aeva Technologies, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 577343223,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -113696000,
+   "ttm_ocf": -109544000,
+   "ttm_capex": -4152000,
+   "ttm_ebitda": -27672000,
+   "ttm_revenue": 24688000,
+   "rev_yoy": 0.6291,
+   "cash_sti": 147502000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 9474667.0,
+   "runway_months": 15.6,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 17761040.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AEYE",
+  "name": "AudioEye, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 161474665,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 6114000,
+   "ttm_ocf": 6568000,
+   "ttm_capex": -454000,
+   "ttm_ebitda": 1201000,
+   "ttm_revenue": 42726000,
+   "rev_yoy": 0.0806,
+   "cash_sti": 9327000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4194942.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AGLT",
+  "name": "Agility Robotics, Inc.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 1310521862,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": null,
+   "ttm_ocf": null,
+   "ttm_capex": null,
+   "ttm_ebitda": null,
+   "ttm_revenue": null,
+   "rev_yoy": null,
+   "cash_sti": null,
+   "balance_date": null,
+   "balance_sheet_stale": null,
+   "monthly_burn": null,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 12016606.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AHCO",
+  "name": "AdaptHealth Corp.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 1004824000,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 81920000,
+   "ttm_ocf": 578797000,
+   "ttm_capex": -496877000,
+   "ttm_ebitda": 80708000,
+   "ttm_revenue": 3152043000,
+   "rev_yoy": 0.1978,
+   "cash_sti": 80687000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 9218025.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.222366133593959
+  }
+ },
+ {
+  "symbol": "AI",
+  "name": "C3.ai, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 1529620886,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -154334000,
+   "ttm_ocf": -153178000,
+   "ttm_capex": -1156000,
+   "ttm_ebitda": -435526000,
+   "ttm_revenue": 232382000,
+   "rev_yoy": -0.3755,
+   "cash_sti": 651069000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 12861167.0,
+   "runway_months": 50.6,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 34583349.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AIOT",
+  "name": "PowerFleet, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 256417738,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 3276000,
+   "ttm_ocf": 25057000,
+   "ttm_capex": -21781000,
+   "ttm_ebitda": 78802000,
+   "ttm_revenue": 454493000,
+   "rev_yoy": 0.0672,
+   "cash_sti": 26816000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 8128626.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AIP",
+  "name": "Arteris, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 868009482,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 2168000,
+   "ttm_ocf": 3567000,
+   "ttm_capex": -1399000,
+   "ttm_ebitda": -38473000,
+   "ttm_revenue": 92981000,
+   "rev_yoy": 0.4103,
+   "cash_sti": 104183000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 13108409.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "AKAM",
+  "name": "Akamai Technologies, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 12882534280,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 210945000,
+   "ttm_ocf": 1438395000,
+   "ttm_capex": -1227450000,
+   "ttm_ebitda": 1239201000,
+   "ttm_revenue": 4390165000,
+   "rev_yoy": 0.0622,
+   "cash_sti": 3519318000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 517487389.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.958476657364126
+  }
+ },
+ {
+  "symbol": "ALB",
+  "name": "Albemarle Corporation",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 9515134125,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 1444356000,
+   "ttm_ocf": 1850522000,
+   "ttm_capex": -406166000,
+   "ttm_ebitda": 1371642000,
+   "ttm_revenue": 6153172000,
+   "rev_yoy": 0.244,
+   "cash_sti": 1845999000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 180429863.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1.0601710683068521
+  }
+ },
+ {
+  "symbol": "ALGM",
+  "name": "Allegro MicroSystems, Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 4999609230,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 104905000,
+   "ttm_ocf": 140397000,
+   "ttm_capex": -35492000,
+   "ttm_ebitda": 133793999,
+   "ttm_revenue": 1008524000,
+   "rev_yoy": 0.2792,
+   "cash_sti": 193039000,
+   "balance_date": "2026-09-25",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 87280598.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1.3183724318973093
+  }
+ },
+ {
+  "symbol": "ALH",
+  "name": "Alliance Laundry Holdings Inc.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 4989831930,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 277438000,
+   "ttm_ocf": 325096999,
+   "ttm_capex": -47658999,
+   "ttm_ebitda": 435694000,
+   "ttm_revenue": 1799436000,
+   "rev_yoy": 0.0968,
+   "cash_sti": 133650000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 39006577.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.9430359736623855
+  }
+ },
+ {
+  "symbol": "ALKT",
+  "name": "Alkami Technology, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 1473968340,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 54606000,
+   "ttm_ocf": 57635000,
+   "ttm_capex": -3029000,
+   "ttm_ebitda": 6376000,
+   "ttm_revenue": 511684000,
+   "rev_yoy": 0.2404,
+   "cash_sti": 85228000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 26732238.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 48.26991844416562
+  }
+ },
+ {
+  "symbol": "ALLT",
+  "name": "Allot Ltd.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 379633824,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 31654630,
+   "ttm_ocf": 34155586,
+   "ttm_capex": -2500956,
+   "ttm_ebitda": 14240000,
+   "ttm_revenue": 113137000,
+   "rev_yoy": 0.1485,
+   "cash_sti": 110748000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2459372.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ALM",
+  "name": "Almonty Industries Inc.",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 1920933340,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -44435723,
+   "ttm_ocf": 22471598,
+   "ttm_capex": -66907320,
+   "ttm_ebitda": -77079578,
+   "ttm_revenue": 105862838,
+   "rev_yoy": null,
+   "cash_sti": 1156001447,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 3702977.0,
+   "runway_months": 312.2,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 40978370.0,
+   "royalty_hint": false
+  }
+ }
+]

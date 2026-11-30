@@ -1,0 +1,20 @@
+{
+ "symbol": "FCEL",
+ "physical_anchor": "Builds stationary molten-carbonate and solid-oxide fuel cell power plants for on-site firm power",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Behind-the-meter generation equipment; sells fuel cell platforms and long-term service/PPA output",
+ "true_competitors": [
+  "BE",
+  "GEV",
+  "CAT",
+  "BLDP",
+  "PLUG",
+  "Doosan Fuel Cell",
+  "Wartsila"
+ ],
+ "chain_fit_confidence": "medium"
+}

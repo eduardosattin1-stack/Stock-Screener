@@ -1,0 +1,20 @@
+{
+ "symbol": "GMED",
+ "physical_anchor": "ExcelsiusGPS and ExcelsiusFlex spine surgery robots and navigation, sold with implants",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Surgical robotics layer; robot is a pull-through tool for spine implant revenue",
+ "true_competitors": [
+  "ISRG",
+  "MDT",
+  "SYK",
+  "ZBH",
+  "JNJ",
+  "PRCT",
+  "LIVN"
+ ],
+ "chain_fit_confidence": "medium"
+}

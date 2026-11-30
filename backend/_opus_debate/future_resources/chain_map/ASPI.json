@@ -1,0 +1,22 @@
+{
+ "symbol": "ASPI",
+ "physical_anchor": "Enriched isotopes (Mo-100, Si-28) and HALEU enrichment via laser-based QLE process",
+ "chains": [
+  "uranium_fuel_cycle",
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.35,
+ "value_chain_position": "Pre-scale isotope enrichment developer, conversion/enrichment layer",
+ "true_competitors": [
+  "LEU",
+  "CCJ",
+  "Urenco",
+  "Orano",
+  "Silex",
+  "Rosatom",
+  "GLE",
+  "Nusano"
+ ],
+ "chain_fit_confidence": "medium"
+}

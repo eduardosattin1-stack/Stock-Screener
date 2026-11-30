@@ -1,0 +1,323 @@
+{
+ "ASTE": {
+  "physical_anchor": "Asphalt plants and road-building machinery (paving, crushing, screening); no datacenter-power or robot content",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Infrastructure construction equipment OEM, not in a chain layer",
+  "true_competitors": [
+   "CAT",
+   "TEX",
+   "MTW",
+   "OSK",
+   "ALG",
+   "DE"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ASUR": {
+  "physical_anchor": "None; cloud payroll/HR software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "HR/payroll SaaS, no robotics layer",
+  "true_competitors": [
+   "PAYX",
+   "ADP",
+   "PAYC",
+   "PCTY",
+   "PYCR"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ASYS": {
+  "physical_anchor": "Thermal processing furnaces and substrate equipment for power semis, SiC and solar; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Semiconductor thermal equipment, generic semis not quantum stack",
+  "true_competitors": [
+   "AMAT",
+   "LRCX",
+   "ACLS",
+   "AEIS",
+   "KLIC",
+   "ONTO"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ATEC": {
+  "physical_anchor": "Spine implants and surgical navigation; robotics a minor adjunct, not a robotics platform",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Spine implant maker",
+  "true_competitors": [
+   "GMED",
+   "MDT",
+   "GMED",
+   "SPNE",
+   "SIBN",
+   "ZBH"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ATS": {
+  "physical_anchor": "Builds custom factory automation lines and robotic assembly systems for life sciences, EV/battery, food and consumer customers",
+  "chains": [
+   "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.05,
+  "value_chain_position": "Factory automation integrator: turnkey automated assembly and test systems",
+  "true_competitors": [
+   "ROK",
+   "EMR",
+   "FANUY",
+   "ABBNY",
+   "SIEGY",
+   "TER",
+   "HON"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "AUR": {
+  "physical_anchor": "Aurora Driver autonomous-trucking stack: lidar (FirstLight), compute and sensors on Class 8 trucks, commercial driverless lanes in Texas",
+  "chains": [
+   "robotics_automation"
+  ],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Physical AI developer: autonomy driver for freight trucks, pre-revenue",
+  "true_competitors": [
+   "TSLA",
+   "MBLY",
+   "GOOGL",
+   "PONY",
+   "WRD",
+   "KDK",
+   "TSP"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "AVR": {
+  "physical_anchor": "Transcatheter aortic heart valve (DurAVR); not robotic",
+  "chains": [],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Structural heart implant developer",
+  "true_competitors": [
+   "EW",
+   "MDT",
+   "ABT",
+   "BSX",
+   "JNJ"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AVTR": {
+  "physical_anchor": "Lab reagents, consumables and bioprocess materials; not automation hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Life-science supplies distributor/manufacturer",
+  "true_competitors": [
+   "TMO",
+   "DHR",
+   "WAT",
+   "MTD",
+   "SIAL",
+   "RVTY"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AXGN": {
+  "physical_anchor": "Processed human nerve allografts for surgery; no robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Biologic implant maker",
+  "true_competitors": [
+   "INSP",
+   "TMDX",
+   "GMED",
+   "ESTA",
+   "LMAT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "AZTA": {
+  "physical_anchor": "Automated sample storage freezers and lab sample-management systems; modest life-science lab automation, not chain-defining",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Lab sample management and genomics services",
+  "true_competitors": [
+   "TMO",
+   "DHR",
+   "BRKR",
+   "A",
+   "WAT",
+   "CRL"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "BAND": {
+  "physical_anchor": "None; cloud voice/messaging API network, not quantum",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "CPaaS software/telecom services",
+  "true_competitors": [
+   "TWLO",
+   "SINCH",
+   "VRNS",
+   "LUMN",
+   "RNG"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "BAX": {
+  "physical_anchor": "Infusion pumps, dialysis and hospital supplies; not robotics",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Hospital products maker",
+  "true_competitors": [
+   "BDX",
+   "ABT",
+   "FMS",
+   "MDT",
+   "BSX",
+   "B"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "BBNX": {
+  "physical_anchor": "Insulin pump with closed-loop algorithm (iLet); not industrial or surgical robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Diabetes device maker",
+  "true_competitors": [
+   "PODD",
+   "TNDM",
+   "DXCM",
+   "MDT",
+   "ABT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "BDX": {
+  "physical_anchor": "Needles, syringes, diagnostics and pumps; not robotics",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Medical consumables and devices maker",
+  "true_competitors": [
+   "BAX",
+   "ABT",
+   "TFX",
+   "ICUI",
+   "HOLX",
+   "MDT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "BEPC": {
+  "physical_anchor": "Hydro, wind and solar generation fleet with hyperscaler PPAs (Microsoft, Google hydro deals)",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.3,
+  "value_chain_position": "Contracted renewable electricity generator selling firm hydro/wind/solar power to datacenter offtakers",
+  "true_competitors": [
+   "BEP",
+   "NEE",
+   "AY",
+   "CWEN",
+   "ORA",
+   "AES",
+   "CEG"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "BFLY": {
+  "physical_anchor": "Handheld semiconductor ultrasound probe; not robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Point-of-care imaging device maker",
+  "true_competitors": [
+   "GEHC",
+   "PHG",
+   "SIEGY",
+   "ISRG",
+   "MASI"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "BILL": {
+  "physical_anchor": "None; AP/AR payments software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Fintech SaaS, no physical anchor",
+  "true_competitors": [
+   "INTU",
+   "PAYC",
+   "ADP",
+   "AVDX",
+   "COUP"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "BKSY": {
+  "physical_anchor": "Low-earth-orbit imaging satellites and geospatial analytics; not robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Earth observation satellite operator",
+  "true_competitors": [
+   "PL",
+   "MAXR",
+   "RKLB",
+   "SPIR",
+   "ASTS",
+   "SATL"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "BL": {
+  "physical_anchor": "None; financial-close accounting software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Finance SaaS",
+  "true_competitors": [
+   "WDAY",
+   "SAP",
+   "ORCL",
+   "INTU",
+   "TOST"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "BLCO": {
+  "physical_anchor": "Contact lenses, eye-care drugs and surgical ophthalmic devices; not robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Eye-health products maker",
+  "true_competitors": [
+   "COO",
+   "ALC",
+   "JNJ",
+   "HAE",
+   "TFX",
+   "RGEN"
+  ],
+  "chain_fit_confidence": "low"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "symbol": "KRU.WA",
+  "verdict": "REFUTED",
+  "kill_fact": "The bear's own stated trigger has fired. In its preliminary Q3-2026 release (about 2026-10-09), KRUK reported Q3 spending on debt portfolios of PLN 347m, down 44% y/y, and nominal value bought of PLN 1,400m, down 49%. Q3 collections from purchased portfolios were PLN 960m, down 5% y/y, the first year-on-year fall, and came in only about 1% (PLN 8.1m) above forecast. Spending for 9M-2026 is PLN 1,212m (down 15%). To reach the PLN 2.5B 2026 purchase target, Q4 would need about PLN 1.29B, nearly 4x the Q3 run-rate, so the 2026 target is effectively missed. That follows the 2025 miss (PLN 2.2B against PLN 2.4-2.5B guidance). The Q3 tape therefore shows a step-down, not the step-up the thesis needs. The cushion of collections over forecast has narrowed further, from ~7% to ~5% to ~1%. Collections are falling while the book carries about PLN 7.3B of net debt (2.6x cash EBITDA, up from 2.5x) into rising ECB rates. A 23% upside to PLN 450 on a soft-extended catalyst rests on a growth and recovery path that the latest primary data contradicts. At about 1.3x book (~PLN 280 book per share) there is no structural floor.",
+  "corrections": [
+    "Bear thesis numbers verify against the H1-2026 report (26 Aug 2026): net profit PLN 554.6m vs PLN 584.0m; equity ~PLN 5.5B (~PLN 280/share on ~19.55m shares); net debt ~PLN 7.3B; net debt/cash EBITDA 2.6x. The record's 'borrowings ~PLN 7.44B' is gross, which is consistent with this.",
+    "New since the record: Q3-2026 preliminary portfolio data (about 2026-10-09). Collections fell 5% y/y and purchase spending fell 44% y/y, so the 2026 PLN 2.5B purchase target is out of reach. Final Q3 report due 2026-10-27."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "KRUK S.A. current report 'Expenditure on and recoveries from debt portfolios', about 2026-10-09 (https://www.placera.se/pressmeddelanden/expenditure-on-and-recoveries-from-debt-portfolios-20261009; https://storage.mfn.se/29e17e20-58d6-4f0a-8e5b-bfa892890bfd/expenditure-on-and-recoveries-from-debt-portfolios.pdf): Q3-26 spend PLN 347m (-44% y/y), recoveries PLN 960m (-5% y/y), 9M spend PLN 1,212m",
+    "KRUK Group H1-2026 interim report, 2026-08-26 (https://mfn.se/a/kruk/interim-reports-2q-2026): net profit attributable PLN 554,616k vs 584,018k",
+    "KRUK preliminary H1-2026 estimates, 2026-08-11 (https://storage.mfn.se/0fea2dd0-f565-4dd1-97ea-58aafa4a58d3/preliminary-estimates-of-the-kruk-groups-financial-results-for-the-first-half-of-2026.pdf): net profit ~PLN 555m",
+    "KRUK Q2-2026 results presentation (https://quartr.com/events/kruk-sp-lka-akcyjna-kru-q2-2026_3eEOKCUa): equity PLN 5.5B, net debt ~PLN 7.3B, ND/cash EBITDA 2.6x"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "symbol": "ETN",
+  "sector": "Industrials",
+  "signal_type": "future_resources",
+  "company": "Eaton Corporation plc",
+  "metrics_str": "=== FUNDAMENTALS (screener scan, latest fiscal year unless noted) ===\nSector: Industrials\nRevenue growth: +15.5% YoY\nReturns / leverage: Net debt 3\n\n=== TTM / LATEST QUARTER (FMP, as of 2026-06-30 — USE THESE OVER THE FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\nTTM FCF 4.50B | TTM diluted EPS 9.83 | latest-Q EPS YoY -16%\n\n=== LIVE CORRECTIONS (override the scan's net-debt and insider fields above) ===\nNet debt/cash (recomputed from the balance sheet, 2026-06-30): NET DEBT 20.63B (borrowings 20.61B + capitalized leases 715M, minus cash 695M; ex-lease net debt ≈ 19.92B — filings often quote the ex-lease figure; STATE which definition your SoP uses) — this is a LIABILITY; in any Sum-of-Parts SUBTRACT it from enterprise value, NEVER add it back as 'net cash'; use this, not the scan's net_debt above\nInsider (open-market only): 4 buys (1,161sh) vs 7 sells (43,083sh) — this is the REAL conviction signal, NOT the grant-inflated buy_ratio above\n\n=== ANALYST PRICE TARGETS (FMP, as-of dated — an anchor to BEAT or FADE, not to defer to) ===\nStreet targets: consensus 502.38 | median 502.50 | high 520.00 | low 480.00\nBreadth: last month: 1 PTs avg 503.00 | last quarter: 7 PTs avg 505.57 | last year: 25 PTs avg 435.40\nNewest individual targets (dated — judge freshness yourself):\n  2026-09-24 Wells Fargo: 503.00 (stock was 440.00)\n  2026-09-07 UBS: 515.00 (stock was 410.85)\n  2026-08-28 Toby Okwara: 520.00 (stock was 416.04)\n  2026-08-20 Robert W. Baird: 500.00 (stock was 415.29)\n  2026-08-03 RBC Capital: 512.00 (stock was 430.45)\nNewest PT is 18 day(s) old\n\n=== SEGMENT REVENUE (FMP, 2025-12-31 - build a TRUE segment Sum-of-Parts: value each segment by its peer multiple, then sum) ===\nElectrical Americas Segment: 13.28B (48%) | Electrical Global Segment: 6.82B (25%) | Aerospace: 4.25B (15%) | Vehicle: 2.50B (9%) | eMobility Segment: 618M (2%)",
+  "dossier": "",
+  "chains": [
+    "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "physical_anchor": "Manufactures electrical power-distribution and control equipment — circuit breakers, switchgear, transformers, busway — installed in grids and datacenters.",
+  "commodity_revenue_share": 0.03,
+  "chain_regime": {
+    "power_for_ai": "TAILWIND"
+  },
+  "resource_metrics": {
+    "chain": "power_for_ai",
+    "torque_metrics": true,
+    "commodity_beta_2y": -0.06,
+    "beta_benchmark": "NGUSD",
+    "beta_is_proxy": false,
+    "ndebt_ebitda": 3.41,
+    "commodity_revenue_share": 0.03,
+    "as_of": "2026-10-12",
+    "ebitda_margin_ttm": 0.2151,
+    "ebitda_margin_band": {
+      "band": "low(<25%)",
+      "pct": null,
+      "basis": "fixed_bands",
+      "n_cohort": 7
+    },
+    "fcf_torque_10pct": 0.014,
+    "torque_note": "SYMMETRIC: fcf_torque_10pct is the +/-10% commodity move's % EBITDA swing (read the downside too). beta_is_proxy=False (proxy ETF regression where the spot is off-FMP)."
+  },
+  "gates": {
+    "ttm_fcf": 4504000000,
+    "ttm_ocf": 4950000000,
+    "ttm_capex": -446000000,
+    "ttm_ebitda": 6457000000,
+    "ttm_revenue": 30025000000,
+    "rev_yoy": 0.1553,
+    "cash_sti": 695000000,
+    "balance_date": "2026-06-30",
+    "balance_sheet_stale": false,
+    "monthly_burn": 0.0,
+    "runway_months": null,
+    "growth_capex_fcf_negative": false,
+    "pass_cash": true,
+    "pass_profit": true,
+    "adv_usd": 250271947.0,
+    "royalty_hint": false,
+    "funded_solvency": "moderate",
+    "net_funded_debt_ebitda": 3.413256299149414
+  }
+}

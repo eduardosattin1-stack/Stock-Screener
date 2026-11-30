@@ -1,0 +1,20 @@
+{
+  "symbol": "ROL",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Minor: the $1.006B net debt used in the bear EBITDA cross-check is lease-inclusive (total debt $1.115B incl. $412M finance/operating lease liabilities, less $109M cash, Q2-26 10-Q). Because reported EBITDA already bears lease cost, this double-counts leases and makes the bear $22.5 cross-check ~$0.85/share too low; ex-lease net debt is ~$594M. Not carried to bear_px since the record's $25 bear blends the $24.4 earnings path, which is unaffected.",
+    "Minor: the ~$100M Q3-26 buyback disclosed at the J.P. Morgan conference (2026-09-22/23) is not yet in the 481M share count; at ~$33/share it retires ~3M shares (<1%), offset by funding - no level moves.",
+    "Context, not a kill: price has continued to slide (52-week low $29.29 on 2026-10-05, vs $66.14 high; 200-day avg $49.64) ahead of a Q3 print management itself called the hardest comp of the year - the SOFT_EXTENDED catalyst label is appropriate; there is no hard catalyst and the residential AI-search lead-cost problem is unresolved, so the base $35 relies on multiple stabilisation, not a dated event."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Rollins 10-Q Q2-2026 (filed 2026-07-23, via FMP): cash $109.1M, total debt $1,115.3M incl. lease obligations $412.3M, net debt $1,006.2M; diluted weighted shares 481.4M; Q2 revenue $1,078.6M, diluted EPS $0.30.",
+    "Rollins 10-Q Q1-2026 (filed 2026-04-23, via FMP): revenue $906.4M, diluted EPS $0.22, diluted shares 481.4M - share count stable, no dilution.",
+    "Rollins PR Newswire 2026-09-23: replay of CEO Gahlhoff / CFO Harkins fireside chat at J.P. Morgan U.S. All Stars conference (AI-search residential lead shift, ~6% organic outlook); MarketBeat 2026-09-25 summary of same.",
+    "FMP quote 2026-10-05: ROL $29.68, day low $29.285 = new 52-week low, 52-week high $66.14, market cap $14.28B."
+  ]
+}

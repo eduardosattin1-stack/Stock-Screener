@@ -1,0 +1,22 @@
+{
+ "symbol": "2618.HK",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "The Q3 2026 figures the bear case leaned on are now confirmed in FMP's filed quarterly statements: revenue RMB 63.95B (+16.1% on RMB 55.08B) and IFRS net income RMB 1.705B (-16.0% on RMB 2.030B). Before this they rested on press coverage. Operating income was RMB 1.71B, up 30% on RMB 1.31B. So the bear point stands: operating gains are not reaching shareholder profit, because other income fell from RMB 0.78B to RMB 0.19B.",
+  "The bear's 2026 IFRS profit of about RMB 6.8B is plausible. The first three quarters sum to RMB 5.00B (0.880 + 2.412 + 1.705), so Q4 needs about RMB 1.8B, against RMB 2.04B in Q4-25. Our 'RMB 0.9B after-tax interest income' deduction could not be traced to a separate line. FMP shows net interest as a small net cost (RMB -0.11B in Q3, lease interest included), so the ex-interest profit is a modelling choice, not a filed figure. Footnote only: the bear level is conservative either way.",
+  "The bear case uses 6.6287B shares. That count is implied by market cap (HK$58.93B / HK$8.89 = 6.629B). The filed diluted weighted-average count is 6.404B. On 6.404B shares the same RMB 38.35B gives about HK$7.05. The bear's higher count is the conservative choice, so it is left unchanged.",
+  "Live checks on 2026-11-30: price HK$8.89, 52-week low HK$8.40, 50-day average 10.00, 200-day average 12.36. CNYHKD is 1.1762, against 1.1767 in the record, a negligible difference. The bear level of HK$6.81 recomputes exactly (38.35 / 6.6287 x 1.1767). FMP stock news returned no items for November 2026: no placement, litigation, regulatory or covenant event was found. The catalyst stays correctly labelled SOFT_EXTENDED: JD.com controls the company, and only the capped buyback returns cash."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP quarterly income statements 2618.HK (fetched 2026-11-30): Q3-2026 revenue RMB 63.953B, operating income 1.707B, net income 1.705B; Q3-2025 revenue 55.084B, net income 2.030B; Q1-26 net income 0.880B, Q2-26 2.412B, Q4-25 2.037B; diluted weighted shares 6.404B",
+  "FMP quote 2618.HK 2026-11-30: HK$8.89, market cap HK$58.93B (implies 6.629B shares), 52w range 8.40-16.76, 50d avg 10.00, 200d avg 12.36",
+  "FMP FX CNYHKD 2026-11-30: 1.1762",
+  "2618.HK 2026 interim results announcement on HKEX, dated 2026-08-13 (as cited in the dossier): cash resources RMB 38.2B, borrowings RMB 5.2B, H1 free cash flow after capex and lease payments RMB -0.6B, buyback of up to US$1.2B"
+ ],
+ "carried_from_book": "regime"
+}

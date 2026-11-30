@@ -1,0 +1,20 @@
+{
+ "symbol": "CCJ",
+ "physical_anchor": "Mines uranium at McArthur River/Cigar Lake, converts it at Port Hope, and holds 49% of Westinghouse",
+ "chains": [
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.85,
+ "value_chain_position": "Mining plus conversion and fuel services; the largest western term-contract seller",
+ "true_competitors": [
+  "KAP.IL",
+  "UEC",
+  "NXE",
+  "LEU",
+  "ORANO",
+  "SPUT.TO",
+  "DNN"
+ ],
+ "chain_fit_confidence": "high"
+}

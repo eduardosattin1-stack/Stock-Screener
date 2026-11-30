@@ -1,0 +1,21 @@
+{
+ "symbol": "MP",
+ "physical_anchor": "Mines and separates NdPr at Mountain Pass and is building sintered magnet production in the US",
+ "chains": [
+  "rare_earth_strategic"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.95,
+ "value_chain_position": "Ex-China mining, separation and magnet layers, with DoD price floor and offtake support",
+ "true_competitors": [
+  "LYC.AX",
+  "ILU.AX",
+  "USAR",
+  "UUUU",
+  "NEO.TO",
+  "600111.SS",
+  "ARU.AX",
+  "IPX.AX"
+ ],
+ "chain_fit_confidence": "high"
+}

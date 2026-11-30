@@ -1,0 +1,16 @@
+{
+  "symbol": "CALM",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No load-bearing number moved. Every bear figure checks out against the Q1 FY2027 10-Q (period 2026-08-29, filed 2026-09-30): revenue $539.6M, gross profit $0.403M, operating loss -$83.7M, EPS -$1.26, CFO -$101.4M, capex -$26.6M, acquisitions -$25.0M, FCF -$128.0M, cash+investments $767.6M (down from $924.1M at 2026-05-30), zero debt, 46.7M weighted shares, equity $2.570B less $193.7M goodwill+intangibles = tangible book $2.376B, about $50.9/sh (the record says about $51). The thesis is not stale-anchored: the screener's DCF of about $200 and P/FCF of 9.6x rest on boom-year earnings, but the record's own base of $76 (about 1.38x book of $55) does not use them. No dilution (Q1 was a net buyback of $5.1M), no debt or covenants, no preferred stock. The thesis survives as a trough-cycle, cash-backed asset play, but it has NO edge at today's price: live $67.26 (FMP 2026-11-16) is only about 13% below the $76 base, under the 20% entry bar the record itself states. The catalyst is SOFT (egg supply rebalancing, bird-flu timing) and cannot be timed. Unverified, not a kill: the status of the DOJ civil antitrust investigation into egg pricing, disclosed by the company in 2025, could not be checked this run because the web-search budget was used up. The reader should check it in the next 10-Q's legal-proceedings note.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Cal-Maine 10-Q, quarter ended 2026-08-29 (filed 2026-09-30, via FMP statements): revenue $539.607M, gross profit $0.403M, operating income -$83.749M, EPS -$1.26, total equity $2.570B, goodwill+intangibles $193.7M, total debt 0, cash+short-term investments $767.6M",
+    "Cal-Maine 10-Q Q1 FY2027 cash-flow statement (filed 2026-09-30): operating cash flow -$101.39M, capex -$26.61M, acquisitions -$24.97M, buybacks -$5.06M, FCF -$128.0M",
+    "Cal-Maine 10-K FY2026 balance sheet (period 2026-05-30, filed 2026-07-22): cash+short-term investments $924.06M, zero debt; Q4 FY2026 operating income -$58.8M",
+    "FMP quote 2026-11-16: price $67.26, 52-week range $60.13-$95.25, market cap $3.14B; GlobeNewswire 2026-09-30 'Cal-Maine Foods Reports First Quarter Fiscal 2027 Results'"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "symbol": "ITRI",
+ "physical_anchor": "Smart electric, gas and water meters and grid-edge intelligence hardware for utilities",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Grid equipment and interconnection layer: metering and distribution automation sold to utilities",
+ "true_competitors": [
+  "LNG-ESCO",
+  "BDC",
+  "ROK",
+  "AYI",
+  "ROP",
+  "ENEL-SMART"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,19 @@
+{
+ "symbol": "ISRG",
+ "physical_anchor": "da Vinci and Ion robotic surgical systems plus instruments and accessories",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Surgical robotics platform seller with a razor-blade instrument revenue stream",
+ "true_competitors": [
+  "MDT",
+  "SYK",
+  "JNJ",
+  "ZBH",
+  "PRCT",
+  "TMDX"
+ ],
+ "chain_fit_confidence": "high"
+}

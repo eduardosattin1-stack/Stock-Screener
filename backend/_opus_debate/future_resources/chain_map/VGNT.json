@@ -1,0 +1,19 @@
+{
+ "symbol": "VGNT",
+ "physical_anchor": "Manufactures electrical equipment — switchgear, transformers and power/thermal-management hardware — installed in grids and datacenters.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Grid/datacenter power-equipment layer — sells the switchgear, transformers and thermal/power-management gear that datacenter buildouts queue years for.",
+ "true_competitors": [
+  "ETN",
+  "VRT",
+  "NVT",
+  "HUBB",
+  "ABB",
+  "SIEGY"
+ ],
+ "chain_fit_confidence": "high"
+}

@@ -1,0 +1,20 @@
+{
+ "symbol": "GHM",
+ "physical_anchor": "Makes vacuum, heat-transfer and fluid-handling equipment, notably for naval nuclear propulsion and refining",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "Niche nuclear/energy equipment toll-taker; mostly defense and refining demand",
+ "true_competitors": [
+  "BWXT",
+  "CW",
+  "FLS",
+  "MLI",
+  "Chart Industries",
+  "SPXC",
+  "Ebara"
+ ],
+ "chain_fit_confidence": "medium"
+}

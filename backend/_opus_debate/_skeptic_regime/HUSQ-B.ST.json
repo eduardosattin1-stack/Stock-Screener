@@ -1,0 +1,19 @@
+{
+  "symbol": "HUSQ-B.ST",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source evidence of durable pricing power or recovering returns; the reported numbers show the opposite. Return on invested capital fell from 12.6% (FY2021) to 4.5-6.0% in every year since (5.9% FY2025), below a typical 8-9% cost of capital. Gross margin is still eroding: Q3 2026 gross profit SEK 2,305m on SEK 9,012m revenue = 25.6% vs 28.5% in Q3 2025, with Q3 2026 operating income SEK -230m (FMP statements) vs +151m a year earlier. Management itself cut Automower prices about 5% and reported robotic-mower profitability 'slightly down' (Q2 2026 call, 2026-07-17) - the franchise that is supposed to carry the margin is being competed down by wire-free vision entrants. The SEK 4bn cost-out is real but is being absorbed by volume loss, price cuts and SEK 300-350m of input inflation; the 10% margin target rests on cost savings outrunning a shrinking, deflating top line, which is a terminal-erosion pattern, not mispricing.",
+  "corrections": [
+    "Q3 2026 operating result per FMP statement is SEK -230m (EBIT); the record's SEK -334m is the company's figure before/after items affecting comparability - direction and thesis unaffected.",
+    "FMP balance-sheet net debt at 2026-09-30 is SEK 7.7bn (debt incl. leases 13.1bn less cash 5.4bn); the record's SEK 9.4bn matches the company-defined net debt incl. pension liabilities. Using 9.4bn is the conservative, appropriate choice; no level changed."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement Q3 2026 (period ended 2026-09-30): revenue SEK 9,012m, gross profit 2,305m (25.6%), operating income -230m, EPS -0.70; Q3 2025: revenue 9,204m, gross profit 2,622m (28.5%), operating income +151m.",
+    "FMP key metrics, annual filings FY2021-FY2025: ROIC 12.6% (2021), 4.8% (2022), 6.0% (2023), 4.5% (2024), 5.9% (2025); ROE 20.5% -> 7.5%.",
+    "Husqvarna Q2 2026 earnings call (2026-07-17): Automower profitability slightly down after about 5% price cuts on older models; SEK 240m one-off US tariff refund flattered the 13.6% margin.",
+    "FMP balance sheet 2026-09-30: total debt SEK 13,124m, cash 5,400m, equity 25,928m, goodwill+intangibles 18,426m (71% of equity)."
+  ]
+}

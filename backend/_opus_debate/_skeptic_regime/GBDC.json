@@ -1,0 +1,16 @@
+{
+  "symbol": "GBDC",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source evidence of durable pricing power or rising returns, and the latest filing shows the opposite. FQ3-26 (call 2026-08-03): adjusted ROE was 6.2% annualized, against the 9.4% net IRR since IPO and a likely cost of equity near 10%. The prior quarter was a loss (-$0.18/share). Non-accruals rose every quarter (0.3% -> 0.8% -> 1.4% -> 1.9% of fair value; 19 -> 20 names), NAV fell from $14.97 to $14.25, and the dividend was cut 15% in February 2026. Software is 26% of the book, and management admits an 'identifiable subset' of AI losers that is already being marked down. The 25-50bp spread widening it cites is a market-wide shift, not firm-specific pricing power, and GBDC committed only $13M of new loans that quarter. The only edge that verifies is a funding cost of 5.3%, which supports NII ($0.34 against $0.33 paid) but not a return above the cost of capital. The moat-erosion flag stands. The base case of $13.50 (about 0.95x the June NAV) needs a re-rating in a stressed sector with no hard catalyst (SOFT_EXTENDED), and the 2026-09-30 marks are still unpublished.",
+  "corrections": "The load-bearing facts check out against the FQ3-26 transcript: NAV $14.25, non-accruals 1.9% at fair value, net debt-to-equity 1.23x, adjusted NII $0.34 against a $0.33 distribution, and a $0.33 FQ4 distribution declared. Live price is $12.085 on 2026-10-12 (FMP), about 0.85x NAV, versus $12.03 in the record. No valuation level moved.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-08-03 GBDC FQ3-26 earnings call (FMP transcript): adjusted ROE 6.2% vs 9.4% since-IPO IRR; NII $0.34 vs $0.33 distribution; non-accruals 1.9% of fair value (19 -> 20 names); NAV $14.25 (from $14.35); net debt/equity 1.23x; software 26% of the portfolio, with an internal review finding under 10% of it at elevated AI risk; $13M of new commitments",
+    "2026-08-03 Business Wire, 'Golub Capital BDC, Inc. Announces Fiscal Year 2026 Third Quarter Financial Results' (company press release)",
+    "2026-10-06 Business Wire, company press release: FY2026 Q4 results on 2026-11-17 and call on 2026-11-18, so the 2026-09-30 NAV and marks are still unreported",
+    "2026-10-12 FMP quote: GBDC $12.085, 52-week range $11.77-$14.41, 50-day average $12.81"
+  ]
+}

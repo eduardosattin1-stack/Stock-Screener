@@ -1,0 +1,33 @@
+{
+  "symbol": "KIE.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Per-share levels use the basic share count only (SoP 915m / 215p implies ~425.6m shares, matching the live market cap 1,359.5m / 320.2p = ~424.6m). The FY2026 (year to 30 June 2026) income statement reports diluted weighted shares of 457.5m vs basic 436.1m, a ~21.4m share-scheme overhang (~5%). Carrying that overhang onto the current ~424.6m basic count (~446m diluted) lowers base fair value from 325p to ~309p and the bear level from 215p to ~205p. The record's own 'unfavourable at today's price' conclusion is unchanged; at 320.2p the price now sits slightly ABOVE diluted base value.",
+    "Load-bearing bear figures verified against the FY2026 statements: statutory operating profit 112.0m (revenue 4,352.5m, 2.6% statutory margin), diluted EPS 13p (P/E ~24.6x at 320.2p), tangible equity negative (equity 511.4m less goodwill+intangibles 583.1m = -71.7m), reported net cash 54.4m at period end (cash 1,899.6m vs debt 1,845.2m, grossed-up pooling), FCF 184.3m with 52.0m buybacks + 34.1m dividends. Price 320.2p vs 12m high 323p / low 186.8p / 200-day avg 236.5p all verify.",
+    "No hidden disqualifier found in FMP news (no items returned); not independently checked on a regulator page beyond the statements and live quote."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 309.0,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 325.0,
+      "to": 309.0,
+      "basis": "FY2026 (30 Jun 2026) income statement: diluted weighted shares 457.5m vs basic 436.1m (+21.4m overhang); 325p x 424.6m / (424.6m + 21.4m) = ~309p"
+    },
+    {
+      "field": "bear_px",
+      "from": 215.0,
+      "to": 205.0,
+      "basis": "Record's own SoP 915m equity value / ~446m diluted shares (424.6m basic implied by 1,359.5m mkt cap at 320.2p on 2026-11-02, plus 21.4m FY2026 dilutive overhang) = ~205p"
+    }
+  ],
+  "evidence": [
+    "Kier Group FY2026 income statement (period ended 2026-06-30, via FMP): revenue 4,352.5m GBP, operating income 112.0m, net income 61.7m, EPS 14p basic / 13p diluted, weighted shares 436.1m basic / 457.5m diluted",
+    "Kier Group FY2026 balance sheet (2026-06-30, via FMP): cash 1,899.6m, total debt 1,845.2m (net cash 54.4m), equity 511.4m, goodwill+intangibles 583.1m",
+    "Kier Group FY2026 cash flow (2026-06-30, via FMP): operating cash flow 190.2m, FCF 184.3m, buybacks 52.0m, dividends 34.1m",
+    "LSE quote KIE.L 2026-11-02 (FMP): 320.2p, market cap 1,359.5m GBP, 12m range 186.8-323p, 200-day avg 236.5p"
+  ]
+}

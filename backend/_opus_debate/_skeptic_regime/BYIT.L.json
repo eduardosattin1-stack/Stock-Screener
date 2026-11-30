@@ -1,0 +1,19 @@
+{
+  "symbol": "BYIT.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Operating-profit-to-gross-profit ratio for the year to Feb-2026: the reported income statement shows gross profit GBP164.2m and operating profit GBP62.9m = 38.3%, not 37.5% as stated in the bear thesis. The three-period decline (40.7% -> 38.3% -> 36.4%) still holds, so the conversion argument stands; footnote-level.",
+    "Net cash GBP68.4m at 31-Aug-2026 is a seasonal working-capital figure (payables GBP279m against receivables GBP330m; it was GBP98.6m at Feb-2026). After the GBP19.4m CyberOne initial payment plus earn-out, dividends and buybacks, the bear's ~GBP40m and the ~230m share count (GBP2.304m nominal at 1p) both check out. No level moves."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement FY to 2026-02-28 (company annual results, 12 May 2026): revenue GBP220.6m, gross profit GBP164.2m, operating profit GBP62.93m; FY to 2025-02-28 operating profit GBP66.4m on gross profit GBP163.3m (40.7%).",
+    "FMP balance sheet 2026-08-31 (half-year results, 13 Oct 2026): cash GBP68.4m, total debt GBP2.0m (leases), net cash GBP66.4m; 2026-02-28 cash GBP98.6m; common stock GBP2.304m (about 230m shares).",
+    "FMP quote 2026-11-09: 429.6p, market cap GBP989m, 52-week range 248.6p-494.2p, 200-day average 369.7p.",
+    "Half-year results call 13-14 Oct 2026 (per dossier dated 2026-11-09): H1 gross profit +17.8%, operating profit +6.6% to GBP35.3m, OP/GP 36.4% vs 40.2%; H2 guided to high-single-digit gross-profit growth; Microsoft partner-incentive changes taking effect Oct 2026, not quantified."
+  ]
+}

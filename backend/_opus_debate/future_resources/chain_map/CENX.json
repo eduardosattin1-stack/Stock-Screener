@@ -1,0 +1,20 @@
+{
+ "symbol": "CENX",
+ "physical_anchor": "Operates primary aluminum smelters producing ingot and billet",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.95,
+ "value_chain_position": "Smelting layer; aluminum is the grid and cabling substitute metal with LME price torque",
+ "true_competitors": [
+  "AA",
+  "KALU",
+  "ARNC",
+  "RIO",
+  "NHYKY",
+  "1378.HK",
+  "S32.AX"
+ ],
+ "chain_fit_confidence": "medium"
+}

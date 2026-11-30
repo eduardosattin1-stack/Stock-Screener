@@ -1,0 +1,21 @@
+{
+ "symbol": "IE",
+ "physical_anchor": "Develops the Santa Cruz copper project in Arizona (in-situ/open-pit development) and sells Typhoon geophysical exploration systems",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Pre-production copper developer (permitting/feasibility) with a small exploration-services arm",
+ "true_competitors": [
+  "HBM",
+  "ERO",
+  "TGB",
+  "CMCLF",
+  "SCCO",
+  "FCX",
+  "TECK",
+  "ARREF"
+ ],
+ "chain_fit_confidence": "high"
+}

@@ -1,0 +1,20 @@
+{
+ "symbol": "NRG",
+ "physical_anchor": "Fleet of gas, coal and nuclear-stake generation plus retail power; sells firm electrons and signs datacenter PPAs",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.5,
+ "value_chain_position": "Integrated IPP and retailer; generation and datacenter-linked supply; retail share dilutes pure power-price leverage",
+ "true_competitors": [
+  "VST",
+  "CEG",
+  "TLN",
+  "PEG",
+  "ETR",
+  "AES",
+  "CNP"
+ ],
+ "chain_fit_confidence": "medium"
+}

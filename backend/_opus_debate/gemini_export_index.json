@@ -40,5 +40,102 @@
     "value"
    ]
   }
+ },
+ "2026-W48": {
+  "scope": "debated",
+  "exported_at": "2026-11-25T13:36:52",
+  "books": {
+   "000270.KS": [
+    "value"
+   ],
+   "0175.HK": [
+    "apex"
+   ],
+   "1698.HK": [
+    "value"
+   ],
+   "2618.HK": [
+    "value"
+   ],
+   "9980.HK": [
+    "apex"
+   ],
+   "BCRX": [
+    "value"
+   ],
+   "DECK": [
+    "value"
+   ],
+   "DUE.DE": [
+    "apex",
+    "value"
+   ],
+   "INCH.L": [
+    "apex",
+    "value"
+   ],
+   "LRN": [
+    "apex",
+    "value"
+   ],
+   "MGNS.L": [
+    "value"
+   ],
+   "STRA": [
+    "apex",
+    "value"
+   ],
+   "SWON.SW": [
+    "value"
+   ]
+  }
+ },
+ "2026-W49": {
+  "scope": "debated",
+  "exported_at": "2026-11-30T12:35:04",
+  "books": {
+   "000270.KS": [
+    "value"
+   ],
+   "0175.HK": [
+    "apex"
+   ],
+   "1698.HK": [
+    "value"
+   ],
+   "2601.HK": [
+    "apex",
+    "value"
+   ],
+   "2618.HK": [
+    "value"
+   ],
+   "BCRX": [
+    "value"
+   ],
+   "DECK": [
+    "value"
+   ],
+   "DUE.DE": [
+    "apex",
+    "value"
+   ],
+   "INCH.L": [
+    "value"
+   ],
+   "LRN": [
+    "apex",
+    "value"
+   ],
+   "MGNS.L": [
+    "value"
+   ],
+   "STRA": [
+    "value"
+   ],
+   "SWON.SW": [
+    "value"
+   ]
+  }
  }
 }

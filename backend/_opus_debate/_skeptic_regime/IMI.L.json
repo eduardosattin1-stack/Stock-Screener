@@ -1,0 +1,16 @@
+{
+  "symbol": "IMI.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": "Stale catalyst framing: the 2026-10-29 Q3 trading update has already happened. FY26 adjusted EPS guidance was RAISED to 137-143p (from 136-142p), with Middle East shipments confirmed in line with Q1 expectations. The Truflo Marine disposal slipped from Q3 to Q4, but this ADDS EPS contribution before disposal rather than hurting it. So two of the bear's named risks (ME slip, guidance miss) did not happen; the bear's 136p 'bottom of guidance' is now below the floor of guidance. Offsetting it, Q3 organic growth slowed to about 2% (vs 12% a year earlier). That supports the bear's short-cycle deceleration leg. The bear 2027 anchor (140p x 16.5 = ~2,310p) remains a plausible adverse case, so no level moves. Net debt verifies: GBP 677.5M at 2026-06-30 incl. leases (record: ~GBP 675M, ~290p/share on ~234M shares). Price verified 2,886p (record 2,890p). No hidden disqualifier found: no litigation, covenant or dilution event, and the cyber spend is already in guidance. Valuation is full (~23x P/FCF) but not a melting or below-cost-of-capital franchise. The thesis is a modest-upside quality compounder whose catalyst is soft, not a kill.",
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-10-29 IMI plc Q3 trading update RNS (investegate.co.uk/announcement/rns/imi--imi/trading-update/9846878): FY26 adj EPS guidance raised to 137-143p; Middle East shipments in line; Truflo Marine disposal now expected Q4; on track for mid-single-digit organic growth",
+    "2026-07-31 IMI plc Half Year Results 2026 (imiplc.com/en/news-insights/half-year-results-2026/): 5% H1 organic growth; FY guidance 136-142p reaffirmed",
+    "FMP balance sheet 2026-06-30 (H1 2026): total debt GBP 765.4M incl. GBP 77.1M leases, cash GBP 87.9M, net debt GBP 677.5M",
+    "FMP quote 2026-11-10: IMI.L 2,886p, mkt cap GBP 6.76bn, 52w range 2,346-3,202p"
+  ]
+}

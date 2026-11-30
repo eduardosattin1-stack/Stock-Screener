@@ -1,0 +1,63 @@
+{
+  "symbol": "MDT",
+  "sector": "Healthcare",
+  "signal_type": "future_resources",
+  "chains": [
+    "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "value_chain_position": "Surgical robotics challenger to ISRG; a small share of a diversified medtech",
+  "live_price": 96.13,
+  "price_currency": "USD",
+  "valuation": {
+    "live_price": 96.13,
+    "price_currency": "USD",
+    "quote_listing": "MDT",
+    "bear_px": 72.0,
+    "base_fv_px": 102.0,
+    "bull_px": 122.0,
+    "downside_floor_px": null,
+    "valuation_method": "sop",
+    "horizon_months": 12,
+    "as_of": "2026-11-25"
+  },
+  "cost_curve_verified": "Medtronic has no commodity cost curve (commodity revenue share about 3%) and no torque metric, so the useful check is margins. The proxy figures (free-cash-flow margin 18.5%, EBITDA about $12.2B on $37.9B of trailing revenue, gross margin 65.0% and flat to slightly down) AGREE with company reporting: FY27 adjusted EPS guidance of $5.94-6.00 was reiterated on 2026-11-24, and operating margin is guided up 80-90 basis points, about half of it from MiniMed leaving. The bundle's 'net cash $3.52B, total debt $0' DISAGREES with the company: FMP's 2026-10-30 balance sheet is malformed (total assets $2.3B, negative inventory), and the last clean quarter (2026-07-31) showed $28.2B of debt and $8.8B of cash plus short-term investments. We use net debt of about $22B.",
+  "bull_thesis": "Medtronic is a wide-moat medical-device franchise that has just sharpened itself. Cardiac ablation (pulsed-field ablation, a newer way to treat atrial fibrillation, through Affera's Sphere-9) grew 58% globally and 80% in the U.S. in fiscal Q2 2027 (the quarter ended 2026-10-30), and took another 7 points of U.S. share. The Sphere-360 pivotal trial has finished enrollment. Symplicity renal denervation (a procedure for high blood pressure) and Altaviva (for incontinence) both won Category I billing codes, effective January 2028; management says that changes how payers treat them. Hugo, the surgical robot, gained U.S. clearance for general surgery, which management puts at about 60% of procedures, so the market it can sell into is much wider. On 2026-10-15 the MiniMed split-off retired 55.0M shares (about 4% of the count) with no cash outlay and removed a business that diluted operating margin by 90-100 basis points. Even so, FY27 adjusted EPS guidance of $5.94-6.00 was held and organic growth is guided at 7.25-7.75%. Trailing free cash flow is $7.0B, an 18.5% margin. At $96.13 the stock trades at about 16 times FY27 EPS, a steep discount to faster-growing peers Boston Scientific and Stryker. If Investor Day (December 10-11, 2026) credibly sets high-single-digit EPS growth as tariffs fade in FY28, the multiple can move to 18-20 times about $6.45 of FY28 EPS, roughly $115-125. Conditions: cardiac ablation share holds against Boston Scientific's Farapulse and J&J, tariffs roll off as guided, and no large dilutive acquisition.",
+  "bear_thesis": "This is a priced-in, mature medtech wearing a robotics label it has not earned. Hugo plans about 250 cumulative installs by the end of FY27, against an Intuitive Surgical installed base of well over 10,000. The robotics tailwind in our regime file tracks industrial capital spending (manufacturing surveys, machine-tool orders, humanoid robots), which has almost nothing to do with hospital budgets. The Q2 FY27 report showed the risks: revenue missed the Street, adjusted EPS of $1.34 was flat against $1.36 a year earlier, guidance was reiterated rather than raised, management's tone cooled to 'complex and uneven', and the stock fell 4.6% to $96.13. Gross margin has slipped about 0.65 points over three years, and tariffs cost about $75M a quarter. The +106% EPS growth in the bundle is a one-off accounting gain on the split-off. Insiders made 6 open-market sales and no buys. The bundle's net-cash figure is false: net debt is about $22B, roughly $18 a share, which weighs on the equity. On torque: there is no commodity lever (3% commodity exposure, beta to the robotics ETF 0.05), so a 10% commodity move changes free cash flow by well under 1%. The real downside is the valuation multiple. A slip in cardiac ablation share to Boston Scientific, or slow uptake of renal denervation before the January 2028 billing code, would push the stock back to its 12-13 times trough multiple on FY27 EPS of $5.97, which is $72-78, versus a 52-week low of $73.31. What would confirm the bear case: Investor Day sets FY28 EPS growth below 7%, or quarterly cardiac ablation growth falls below 30%.",
+  "sop_bull": "Continuing operations only (diabetes removed), FY27 run-rate revenue about $34.6B. Cardiac and Vascular about $14.8B at 6.0 times EV/sales (enterprise value divided by revenue; a discounted Boston Scientific multiple) = $88.8B. Neuroscience about $10.7B at 4.6x (Stryker-like) = $49.2B. Medical Surgical including Hugo about $9.1B at 3.7x = $33.7B. Gross value $171.7B, less net debt of about $22B, gives $149.7B over about 1,228M shares (about 1,283M before the split-off, less 55.0M retired) = about $122 a share. Cross-check: 19 times FY28 EPS of about $6.45 = $123.",
+  "sop_bear": "Cardiac and Vascular $14.8B at 3.8x = $56.2B (ablation share loss, mature heart-rhythm devices). Neuroscience $10.7B at 3.0x = $32.1B (valued like a spine company). Medical Surgical $9.1B at 2.4x = $21.8B (Hugo worth nothing, price pressure on staplers and energy devices). Gross value $110.1B, less net debt of about $22B, gives $88.1B over 1,228M shares = about $72 a share. That is 12 times FY27 EPS of $5.97, close to the 52-week low of $73.31. This case assumes the chain regime turns against it, but the commodity channel barely matters: with about 3% commodity revenue and no torque metric, a 10% adverse commodity move changes free cash flow by well under 1%, so nearly all of the bear case is a shrinking valuation multiple and share loss.",
+  "sop_fair_value": 102.0,
+  "sop_breakdown": "Base case: Cardiac and Vascular $14.8B of revenue at 5.0x = $74.0B; Neuroscience $10.7B at 4.0x = $42.8B; Medical Surgical including Hugo $9.1B at 3.2x = $29.1B (Hugo is worth roughly nothing on its own at about 250 installs). Gross value $145.9B, less net debt of about $22B (we reject the bundle's net-cash figure as a data error) = $123.9B, over about 1,228M shares after the split-off = about $101. Cross-check: about 17 times FY27 adjusted EPS of $5.97 = $101.5, in line with the analysts' median target of $101.50. Fair value is about $102.",
+  "risk_reward": "From $96.13: the upside to the $102 fair value is about $6 (6%), against about $24 (25%) of downside to the $72 bear case. Only the $122 bull case (+27%) makes the trade attractive. The asymmetry is unfavorable.",
+  "catalyst_status": "PENDING_HARD",
+  "catalyst_status_note": "The MiniMed split-off has already happened: the exchange offer expired 2026-10-09, was 5.4 times subscribed and closed 2026-10-15, retiring 55,032,401 Medtronic shares (Medtronic press release 2026-10-14; Q2 FY27 release 2026-11-24). The next firmly dated event is Investor Day on December 10-11, 2026 (announced on the 2026-11-24 earnings call), where long-term targets and fiscal 2028 commentary are expected. The Category I billing codes for Symplicity and Altaviva take effect in January 2028. This is recorded for reference only and does not drive the verdict.",
+  "peer_comps_note": "The chain map's true competitors are Intuitive Surgical, Stryker, J&J, Zimmer Biomet, Smith & Nephew, PROCEPT BioRobotics and Boston Scientific. At about 16 times FY27 EPS and about 11.5 times EV/EBITDA (enterprise value divided by operating cash earnings), Medtronic is valued like J&J and Zimmer Biomet and far below Intuitive Surgical, Stryker and Boston Scientific, which grow faster and carry premium multiples. The discount reflects about 6-7% organic growth and a diversified mix. Hugo does not earn a robotics multiple at about 250 installs. Our base-case 17 times sits in the middle of Medtronic's own historical range of about 15-18 times. The chain fit is weak: commodity share is 3% and robotics is a small sliver of revenue.",
+  "verdict": "C",
+  "conviction": 2,
+  "value_conviction": 2,
+  "value_conviction_blocker": "",
+  "moat": "WIDE",
+  "moat_trend": "STABLE",
+  "secular_threat": "manageable - hospital pricing pressure, reimbursement compression and tariffs squeeze margins slowly but are not terminal",
+  "secular_theme": "",
+  "consensus_delta": "Where we disagree with the market: only a little. The Street's median target is $101.50 and the average is $101.56; the newest targets (Piper Sandler at $120, others at $108-115 in November 2026) lean bullish into Investor Day. Our $102 fair value matches the median. The market's real assumption is that Investor Day will re-accelerate FY28 EPS growth to high single digits as tariffs fade. Management did say tariff headwinds 'disappear going into 28', but it has refused to guide FY28, and Q2 FY27 adjusted EPS was flat year on year. The bigger mispricing is the robotics framing that put Medtronic into this resources lane, and it cuts against the name: Hugo will not drive profits for years.",
+  "valley_of_death": "The risky window, the next 3-9 months: (1) Investor Day on December 10-11, 2026 could disappoint if FY28 EPS growth comes in below the roughly 7% the Street already expects, after a quarter where guidance was only reiterated. (2) Tariff carry-over of about $75M a quarter continues through FY27. (3) Stranded costs after MiniMed: about $50M a quarter of transition-services revenue tapers off through FY28, and the cost base has to shrink with it. (4) Cardiac ablation now laps an extraordinary prior year, and Boston Scientific and J&J compete hard; management itself has flagged deceleration. There is no debt maturity wall, and free cash flow of about $7B a year comfortably covers the dividend.",
+  "positioning_washout": "Forced-selling pressure is limited. The split-off already cleared holders who wanted diabetes exposure (the offer was 5.4 times oversubscribed, so proration left tendering holders with most of their shares). The holder base is dividend- and income-oriented and stable. Insider selling (6 sales, 0 buys) is routine but not supportive. The 4.6% drop on 2026-11-24 was a reaction to the results, not mechanical selling.",
+  "forcing_function": "Investor Day on December 10-11, 2026 is the fixed date for long-term targets: fiscal 2028 EPS growth, the margin path after MiniMed, capital deployment and possibly more portfolio pruning. After that come the Sphere-360 approval filing (after 12 months of follow-up, so roughly late 2027) and the Category I billing codes in January 2028. None of these forces a re-rating above fair value. They mainly confirm or deny the current multiple.",
+  "moderator_conclusion": "Pass for now. Medtronic is a high-quality, credibly run medical-device franchise (management credibility 4 of 5, a wide and stable moat), but it does not belong in a resources lane and it is not cheap. (1) Cost curve: there is no commodity curve. Margins match company guidance, gross margin is drifting down slightly, and the bundle's net-cash line is a data error (net debt is about $22B, not $3.5B of net cash). (2) Contracts and reserve life: not applicable. Revenue is recurring procedure demand, not offtake contracts. (3) Capital discipline: good. A split-off that retired about 4% of shares with no cash outlay, tuck-in acquisitions and a covered dividend. (4) Regime: the robotics tailwind tracks industrial capital spending and humanoid robots, not hospital capital budgets, so it does not apply here; Hugo at about 250 installs adds no value today. Valuation: our sum-of-the-parts fair value is about $102 in the base case against $96.13, with $122 in the bull case and $72 in the bear case. That is about 6% upside against 25% downside, which is not enough for real capital. It becomes interesting near $82 (about 13.5 times FY27 EPS), or if Investor Day credibly sets FY28 EPS growth of 8% or more. The value score is low for the same reason as the overall score: quality is high, but there is no discount.",
+  "interrogator_score": 4,
+  "trajectory": "STABLE",
+  "source": "opus_fr_mod",
+  "transcript_source": "fmp",
+  "numeric_gate": "EXCLUDE_ELIGIBILITY",
+  "numeric_gate_reasons": [
+    "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)"
+  ],
+  "computed": {
+    "price_drift_pct": 0.75,
+    "bear_return_pct": -25.1,
+    "floor_distance_pct": 25.1,
+    "rr_ratio": 0.24,
+    "expected_return_pct": 6.11
+  }
+}

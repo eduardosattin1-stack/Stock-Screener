@@ -1,0 +1,20 @@
+{
+  "symbol": "1928.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "MOAT: no primary-source proof of durable pricing power, and the primary record shows the reverse. Per the LVS Q3 2026 release (2026-10-21), Sands China's share gains were bought: Macao property EBITDA margin fell to 27.3% from 31.5% a year earlier (Londoner 26.0% from 31.9%, Venetian 31.6% from 35.0%, Parisian 19.9% from 24.3%) on net revenue of only +1.8%, and only ~US$11M of the ~US$72M EBITDA drop was hold. Promotions and payroll absorbed the rest, and management says it will not cut the payroll. Returns are not rising either: FMP ROIC fell from 14.1% (FY2024) to 13.4% (FY2025) and kept falling into 2026, while marginal debt now costs 6.40-6.70% (notes priced 2026-10-27). The asset is also term-limited: the concession ends 2032-12-31, about 6 years away. The HK$12.60 base case (about 9x EV/EBITDA on ~US$2.1B run-rate EBITDA with ~US$5.85B net debt and ~8.09B shares) puts a perpetual-franchise multiple on a shrinking-margin business with a finite licence. The screen's erosion flag holds, so the cheapness is structural and not an edge.",
+  "corrections": [
+    "Net debt including leases verifies at US$5.58B at 2026-06-30 (FMP balance sheet). The record's ~US$5.85B is consistent once the HK$0.50 interim dividend (~US$0.52B, paid 2026-10-09) is counted. No numeric correction.",
+    "Share count about 8.09B, implied by the FMP quote (market cap HK$81.99B at HK$10.13 on 2026-11-25), matches the record's per-share arithmetic.",
+    "The deterministic moat flag said 'returns rising', but FMP shows ROIC falling (14.1% FY2024 to 13.4% FY2025) and the 2026 margins falling too. The erosion case is stronger than the flag states."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Las Vegas Sands Q3 2026 results release, 2026-10-21 (prnewswire): Macao EBITDA US$529M, margin 27.3% vs 31.5% a year earlier; property margins Londoner 26.0% (31.9%), Venetian 31.6% (35.0%), Parisian 19.9% (24.3%)",
+    "Sands China notes pricing release, 2026-10-27: US$700M 6.400% due 2032 + US$300M 6.700% due 2033",
+    "Sands China balance sheet 2026-06-30 (FMP from the interim report): total debt US$6.43B, cash US$0.85B, net debt US$5.58B; FY2025 ROIC 13.4% vs FY2024 14.1% (FMP key metrics)",
+    "FMP quote 2026-11-25: HK$10.13, market cap HK$81.99B, 52-week range HK$10.05-22.00 (stock at its 52-week low)"
+  ]
+}

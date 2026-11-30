@@ -1,0 +1,20 @@
+{
+ "symbol": "FORM",
+ "physical_anchor": "Cryogenic probe stations and probe cards used to test quantum devices and semiconductors at millikelvin temperatures",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Cryogenics and test toll-taker; sells characterization equipment to quantum labs and chip makers",
+ "true_competitors": [
+  "TER",
+  "ONTO",
+  "COHU",
+  "AEHR",
+  "Bluefors (private)",
+  "OXIG.L",
+  "6857.T"
+ ],
+ "chain_fit_confidence": "medium"
+}

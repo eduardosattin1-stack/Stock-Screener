@@ -1,0 +1,22 @@
+{
+ "symbol": "RCI",
+ "verdict": "REFUTED",
+ "kill_fact": "The sum-of-the-parts understates the debt that ranks ahead of shareholders by about C$4.7 billion. The record starts from Rogers' 'adjusted net debt' of C$37.428 billion (30 September 2026). That figure deliberately removes C$4.698 billion, which is 50% of the subordinated (hybrid) notes, because rating agencies give them half-equity credit. Shareholders get no such credit: the hybrids are about C$9.4 billion of real coupon-paying debt (the September 2026 tranches pay 6.0-7.4%) and rank ahead of common equity. Adding the excluded C$4.7 billion back (C$8.70 per share, about US$6.20) cuts the full parts value from about US$49 to about US$42.8. The US$42 event-win price, which the record called 'only about half the gap', becomes the whole ceiling: it assumes the market pays full parts value for a controlled, leveraged holding company, which the record itself says will not happen. The stressed floor falls from US$26.80 to about US$20.60. Using the record's own schedule and roughly 57% gap closure, the event-win price is about US$38. From US$32.27 that is about +18% upside against about -36% downside. At the record's 55/45 odds the probability-weighted value is about US$30.20, below the live price, so the asymmetry no longer survives. The catalyst itself checks out as described but is soft: the stake sale is non-binding, needs league approval, sends proceeds to debt, and the window is only 'by the first half of 2027'.",
+ "corrections": [
+  "Equity bridge: subtract the full face value of the subordinated notes, not 50%. The 6-K reconciliation removes C$4.698bn as a '50% equity treatment' adjustment. Pro forma debt ranking ahead of common is about C$46.5bn (C$37.43bn + C$4.37bn October Kilmer draw + C$4.70bn hybrid add-back), plus about C$7bn of outside backhaul-network interest. The record used C$41.8bn.",
+  "Full SoP falls from about C$68.70 (US$49) to about C$60.05 (US$42.8): C$85.94bn - C$46.5bn - C$7bn = C$32.44bn over 540.2m shares.",
+  "Stressed floor falls from about C$37.60 (US$26.80) to about C$28.90 (US$20.60): C$69.1bn - C$46.5bn - C$7bn = C$15.6bn over 540.2m shares.",
+  "Event-win price falls from US$42 to about US$38, using the same partial-gap-closure logic. Probability-weighted value at 55/45 is about US$30.20, versus US$35.20 in the record.",
+  "Verified as stated: Kilmer closed on 1 October 2026 for C$4.35bn. US$3,077m (C$4,367m) was drawn in October 2026 on four non-revolving facilities maturing September 2027. Q3 postpaid phone net additions were 6k (62k a year earlier), churn 1.03%, ARPU C$55.22, FCF C$1,370m, leverage 3.7x, 540,225,278 shares, S&P BBB- with a negative outlook. Trailing-12-month adjusted EBITDA is C$10,030m, not the record's C$10.1bn (immaterial). Live price US$32.265 / C$45.24 on 26 October 2026."
+ ],
+ "correction_severity": "material",
+ "kill_scope": "numbers",
+ "revised_fv_px": 38.0,
+ "revised_floor_px": 20.6,
+ "evidence": [
+  "Rogers Q3 2026 MD&A, Form 6-K Exhibit 99.1 (approved 22 Oct 2026), SEC EDGAR 0000733099-26-000019: adjusted net debt reconciliation includes 'Subordinated notes adjustment (50% equity treatment) (4,698)'; adjusted net debt C$37,428m; TTM adjusted EBITDA C$10,030m; leverage 3.7x. https://www.sec.gov/Archives/edgar/data/0000733099/000073309926000019/rci-09302026xexhibit991.htm",
+  "Same 6-K, Exhibit 99.1 (22 Oct 2026): 'On October 1, 2026, we completed the MLSE minority interest acquisition for $4.35 billion in cash'; 'In October 2026, we borrowed US$3,077 million ($4,367 million)' under four non-revolving facilities maturing September 2027; company is 'pursuing the sale of a minority interest' in its sports, media and entertainment assets by the first half of 2027, with proceeds to repay debt; S&P senior unsecured BBB-, outlook Negative.",
+  "Same 6-K, Exhibit 99.1 (22 Oct 2026): September 2026 subordinated notes due 2057 (US$500m at 7.150%, US$500m at 7.400%, C$600m at 6.000%); C$2.0bn 2081 notes to be redeemed December 2026; Q3 postpaid phone net additions 6k vs 62k; 540,225,278 shares outstanding at 30 Sep 2026.",
+  "Exchange quotes, 26 Oct 2026: RCI (NYSE) US$32.265, 52-week range US$29.26-41.14; RCI-B (TSX) C$45.24, market cap about C$24.4bn."
+ ]
+}

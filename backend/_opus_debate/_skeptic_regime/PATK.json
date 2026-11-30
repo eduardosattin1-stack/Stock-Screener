@@ -1,0 +1,28 @@
+{
+  "symbol": "PATK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Share count: the stand-alone (deal-blocked) path divides by ~33M shares, but Q2-2026 diluted weighted shares were 34.99M (basic 32.20M) per the 10-Q filed 2026-08-06; convertible dilution is real. Blocked path re-derives to ~$0.9B / 35.0M = ~$25.7 (vs $27), pulling the blended adverse value to ~$31 (vs $32).",
+    "Load-bearing balance-sheet and earnings figures otherwise VERIFY against the Q2-2026 10-Q: net debt $1.622B incl. $232.7M leases, cash $29.2M, TTM EBITDA $436M (Q3-25 108.3 + Q4-25 100.4 + Q1-26 107.5 + Q2-26 120.0), ~3.7x levered. Merger terms (1.2440 PATK per LCII share, ~52% PATK ownership) confirmed by 2026-09-26 Business Wire releases.",
+    "Live price has moved to $63.69 (2026-10-12, new 52-week low $63.00); not a valuation-level change.",
+    "Not independently verified from a primary source: the September 2026 HSR withdraw-and-refile; treat the antitrust-timing risk as asserted, not confirmed. No regulatory second request or block found in press releases through 2026-10-12. Shareholder-rights 'investigations' (Halper Sadeh, Monteverde, KSF) are routine merger-plaintiff solicitations, not a disqualifier."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 32.0,
+      "to": 31.0,
+      "basis": "Q2-2026 10-Q (filed 2026-08-06) diluted weighted shares 34.993M vs ~33M used: blocked path ($2.52B EV - $1.622B net debt) / 35.0M = $25.7 vs $27; blended adverse value ~$31."
+    }
+  ],
+  "evidence": [
+    "PATK 10-Q for quarter ended 2026-06-28 (filed 2026-08-06, via FMP statements): cash $29.16M, total debt $1.651B incl. $232.7M leases, net debt $1.622B; Q2 EBITDA $120.0M; diluted shares 34.99M.",
+    "PATK 10-Q/10-K quarterly income statements Q3-2025 to Q2-2026 (filed 2025-11-06, 2026-02-19, 2026-05-07, 2026-08-06): EBITDA 108.3 / 100.4 / 107.5 / 120.0 = $436M TTM.",
+    "Business Wire 2026-09-26 (LCII/PATK merger releases): 1.2440 PATK shares per LCII share; PATK holders ~52% of combined company.",
+    "PATK press release 2026-07-30 (Q2 2026 results) and FMP quote 2026-10-12: price $63.69, 52-week range $63.00-$148.50."
+  ]
+}

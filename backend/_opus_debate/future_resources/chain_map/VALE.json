@@ -1,0 +1,20 @@
+{
+ "symbol": "VALE",
+ "physical_anchor": "Mines iron ore and nickel and produces copper concentrate/cathode via Vale Base Metals (Sossego, Salobo)",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Diversified miner; iron ore dominant, copper and nickel a minority of revenue",
+ "true_competitors": [
+  "RIO",
+  "BHP",
+  "FCX",
+  "TECK",
+  "GLEN.L",
+  "SCCO",
+  "FMG.AX"
+ ],
+ "chain_fit_confidence": "medium"
+}

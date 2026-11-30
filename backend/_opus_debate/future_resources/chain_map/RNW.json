@@ -1,0 +1,19 @@
+{
+ "symbol": "RNW",
+ "physical_anchor": "Owns and operates utility-scale wind and solar power-generation assets in India, selling electricity under long-term PPAs to state utilities and commercial/industrial customers.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "IPP layer — independent renewable power producer selling electricity via long-term PPAs; a genuine physical generation asset owner, but India-focused and not nuclear-levered or overtly AI-datacenter contracted as the chain thesis emphasizes.",
+ "true_competitors": [
+  "NEE",
+  "AES",
+  "BEP",
+  "ORA",
+  "CWEN",
+  "ADANIGREEN.NS"
+ ],
+ "chain_fit_confidence": "medium"
+}

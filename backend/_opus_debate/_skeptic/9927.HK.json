@@ -1,0 +1,29 @@
+{
+  "symbol": "9927.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "MOAT: no primary-source evidence of durable pricing power or rising returns - the opposite. Q3-2026 (quarter to 30 Sep 2026, filed results) gross margin 21.0% (CNY 5.90bn GP on CNY 28.08bn revenue) vs 21.8% in H1-2026 and 29.1% in FY2025; operating result a LOSS of CNY 1.51bn; the CNY 1.42bn net profit is entirely non-operating (CNY 2.80bn other/interest income). Operating cash flow was negative again (-CNY 2.05bn; FCF -CNY 2.95bn), on top of Q1's -CNY 20.9bn. Revenue fell a further 11.6% q/q from CNY 31.75bn in the first full post-handover quarter, consistent with company-reported NEV unit sales -34% to -46% y/y in Jul-Sep. ROIC ~0 (below cost of capital) with margins contracting, not expanding: the deterministic 'eroding' moat stands and the brand moat was Huawei's, now handed back (15 Sep 2026). The thesis's cheapness is a cash add-back, and that cash is shrinking.",
+  "corrections": [
+    "Cash and short-term investments fell from CNY 73.15bn (30 Jun 2026) to CNY 46.62bn (30 Sep 2026); short-term debt incl. supplier notes fell CNY 38.81bn -> 30.99bn and trade payables 19.78bn -> 18.74bn, i.e. the supplier float is unwinding as the bear predicted. Cash+STI less all borrowings/notes (CNY 30.99bn ST, 3.35bn LT, 0.65bn leases) = ~CNY 11.6bn; even crediting the CNY 11.3bn q/q rise in other current assets as deposits, defensible net cash is ~CNY 23bn, not the CNY 30bn the base case credits.",
+    "Base FV reduced by ~CNY 7bn net cash (~CNY 4.0/share on 1.742bn shares, ~HK$4.4) from 41 to ~37 HKD; bear (which already assumes CNY 8bn net cash) unchanged.",
+    "Share count 1.742bn verified (common stock CNY 1,741,985,000 at CNY 1 par, 30 Sep 2026 balance sheet); dossier's 2.75bn worry is not supported. Q3 weighted shares 1.726bn (net of treasury).",
+    "Q3 gross margin 21.0% did not breach the bear's 18% trigger, but the bear's other two confirmers (another operating cash outflow; volumes down >30%) did fire.",
+    "Live price HK$30.66 on 3 Nov 2026 (record carries 29.32/30.88)."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 41.0,
+      "to": 37.0,
+      "basis": "30 Sep 2026 balance sheet (Q3-2026 results): cash+STI CNY 46.62bn vs 73.15bn at 30 Jun; net of CNY 34.98bn debt/notes + leases ~CNY 11.6bn, ~CNY 23bn crediting other current assets; midpoint ~CNY 23bn vs 30bn assumed => -CNY 7bn / 1.742bn sh = -CNY 4.0 = -HK$4.4 per share"
+    }
+  ],
+  "evidence": [
+    "Seres Group Q3-2026 results (period ended 2026-09-30, via FMP statements 601127.SS): revenue CNY 28.08bn, gross profit 5.90bn (21.0%), operating income -1.51bn, net income 1.42bn, OCF -2.05bn, FCF -2.95bn",
+    "Seres Group balance sheet 2026-09-30 vs 2026-06-30 (FMP 601127.SS): cash+STI 46.62bn vs 73.15bn; short-term debt incl. notes 30.99bn vs 38.81bn; accounts payable 18.74bn vs 19.78bn; common stock 1,741,985,000 shares",
+    "Seres Group H1-2026 report (2026-08-19) and Q1-2026 cash flow: gross margin 21.8% vs 29.1% FY2025; Q1 OCF -CNY 20.89bn",
+    "Seres monthly production & sales report for Sep 2026 (dated 2026-10-08): NEV sales -34.48% y/y after -45.65% Jul and -43.96% Aug"
+  ]
+}

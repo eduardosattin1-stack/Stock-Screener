@@ -1,0 +1,315 @@
+{
+ "DCI": {
+  "physical_anchor": "Makes air and liquid filtration systems for engines and gas turbines; no direct chain-critical hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.05,
+  "value_chain_position": "Aftermarket and OEM filtration consumables; generic industrial, not a chain toll-taker",
+  "true_competitors": [
+   "PH",
+   "PNR",
+   "CMI",
+   "MANN+HUMMEL",
+   "FLS",
+   "CR",
+   "ATMU"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DCTH": {
+  "physical_anchor": "Makes a liver-directed chemosaturation drug-device kit; not a robot",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Medical device (oncology delivery); no robotics layer",
+  "true_competitors": [
+   "ISRG",
+   "SIBN",
+   "IRTC",
+   "ICUI",
+   "MMSI"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DELL": {
+  "physical_anchor": "Makes servers, PCs and storage; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "General IT hardware OEM; not a quantum layer",
+  "true_competitors": [
+   "HPE",
+   "SMCI",
+   "LNVGY",
+   "IBM",
+   "CSCO",
+   "HPQ"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DFIN": {
+  "physical_anchor": "None: regulatory filing and compliance software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Software and services for financial reporting",
+  "true_competitors": [
+   "BR",
+   "WK",
+   "WKL.AS",
+   "MSCI",
+   "SSNC"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DIOD": {
+  "physical_anchor": "Makes discrete and analog power semiconductors; no cryogenic, photonic or qubit product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Commodity discrete semis; generic hardware",
+  "true_competitors": [
+   "ON",
+   "VSH",
+   "ALGM",
+   "MCHP",
+   "NXPI",
+   "NEXPERIA"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DLB": {
+  "physical_anchor": "None: audio and imaging licensing",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "IP licensing for media",
+  "true_competitors": [
+   "XPER",
+   "IMAX",
+   "SONY",
+   "ADBE"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DLO": {
+  "physical_anchor": "None: emerging-market payments platform",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Payments processing; no physical asset",
+  "true_competitors": [
+   "PAGS",
+   "STNE",
+   "ADYEN",
+   "PYPL",
+   "FOUR",
+   "MELI"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DOCN": {
+  "physical_anchor": "Rents cloud compute; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Small-business cloud infrastructure",
+  "true_competitors": [
+   "AMZN",
+   "MSFT",
+   "GOOGL",
+   "NET",
+   "AKAM",
+   "OVH.PA"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DOCU": {
+  "physical_anchor": "None: e-signature software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Agreement workflow software",
+  "true_competitors": [
+   "ADBE",
+   "BOX",
+   "DBX",
+   "NOW",
+   "PDFS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DOV": {
+  "physical_anchor": "Pumps, fluid handling, refrigeration cases and fueling components; diversified industrial with only minor motion or power exposure",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.05,
+  "value_chain_position": "Diversified machinery; no dominant chain layer",
+  "true_competitors": [
+   "ITW",
+   "PH",
+   "IEX",
+   "PNR",
+   "XYL",
+   "AME",
+   "ROP"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DOX": {
+  "physical_anchor": "None: telecom billing and BSS software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "IT services for carriers",
+  "true_competitors": [
+   "CTSH",
+   "EPAM",
+   "ACN",
+   "AMS.MC",
+   "CSGS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DSGX": {
+  "physical_anchor": "None: logistics routing and customs software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Supply-chain SaaS; no robot or sensor",
+  "true_competitors": [
+   "MANH",
+   "SAP",
+   "BLDR",
+   "KNX",
+   "WK",
+   "OTEX"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DSP": {
+  "physical_anchor": "None: advertising demand-side platform",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Ad tech software",
+  "true_competitors": [
+   "TTD",
+   "MGNI",
+   "PUBM",
+   "CRTO",
+   "APP"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DT": {
+  "physical_anchor": "None: observability software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "IT monitoring software",
+  "true_competitors": [
+   "DDOG",
+   "SPLK",
+   "NEWR",
+   "ESTC",
+   "CSCO"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DUOL": {
+  "physical_anchor": "None: language learning app",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Consumer software",
+  "true_competitors": [
+   "CHGG",
+   "COUR",
+   "UDMY",
+   "BBBY"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DV": {
+  "physical_anchor": "None: ad verification software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Ad measurement software",
+  "true_competitors": [
+   "IAS",
+   "TTD",
+   "MGNI",
+   "CRTO"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DXCM": {
+  "physical_anchor": "Makes wearable continuous glucose sensors; not a surgical or industrial robot",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Medical device for diabetes monitoring",
+  "true_competitors": [
+   "ABT",
+   "PODD",
+   "TNDM",
+   "MDT",
+   "SENS",
+   "ISRG"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "DY": {
+  "physical_anchor": "Builds fiber, wireless and underground telecom networks, including hyperscaler datacenter connectivity; moves data, not electrons",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.1,
+  "value_chain_position": "Telecom specialty contractor; adjacent to datacenter build-out but not power equipment",
+  "true_competitors": [
+   "MTZ",
+   "PRIM",
+   "PWR",
+   "EME",
+   "FIX",
+   "IESC"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ECG": {
+  "physical_anchor": "Electrical and mechanical contractor building transmission, distribution and datacenter electrical infrastructure",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.4,
+  "value_chain_position": "Grid and datacenter EPC layer: installs power distribution and mechanical systems",
+  "true_competitors": [
+   "PWR",
+   "MTZ",
+   "EME",
+   "IESC",
+   "PRIM",
+   "FIX",
+   "STRL"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "ECL": {
+  "physical_anchor": "Makes water-treatment and cleaning chemicals; no strategic metal processing",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Specialty chemicals; not a rare-earth separator",
+  "true_competitors": [
+   "SHW",
+   "DD",
+   "DOW",
+   "PPG",
+   "SXT",
+   "CE"
+  ],
+  "chain_fit_confidence": "low"
+ }
+}

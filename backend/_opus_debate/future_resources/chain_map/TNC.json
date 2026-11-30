@@ -1,0 +1,18 @@
+{
+ "symbol": "TNC",
+ "physical_anchor": "Manufactures industrial/commercial floor-cleaning machines, including autonomous robotic scrubbers deployed in warehouses and retail floors.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Facility/warehouse-robotics equipment maker (autonomous mobile cleaning robots) riding the same automation-penetration wave as AMR vendors, on a niche product line.",
+ "true_competitors": [
+  "NILB.CO",
+  "SWK",
+  "IEX",
+  "ROK",
+  "BDC"
+ ],
+ "chain_fit_confidence": "medium"
+}

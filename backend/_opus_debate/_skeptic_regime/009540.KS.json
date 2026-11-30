@@ -1,0 +1,21 @@
+{
+  "symbol": "009540.KS",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Footnote: FMP's 2026 quarterly weighted share counts (95.7M Q1, 87.6M Q2, 88.2M Q3) are a data artifact; the live share count is 70.71M (FMP market cap 15.628T won / 221,000 won, 2026-11-25), so per-share figures must use 70.71M. Trailing attributable net income (683+844+1,287+623 billion won = 3.44T) / 70.71M = about 48,600 won EPS, matching the record.",
+    "Footnote: FMP's derived Q3-2026 operating income (1.718T won) differs from the company-reported 1.447T won (Q3 results, 2026-10-28); the reported figure should be used for any margin test. Neither moves a valuation level.",
+    "Bear arithmetic re-checked and holds: HD Hyundai Heavy market cap 25.55T won at 243,500 won (FMP 2026-11-25) implies about 104.9M shares; 69.21% x 104.9M x 200,000 won = 14.5T won, as the record's adverse SoP states. At today's price the HHI stake alone is about 17.7T won, above HD KSOE's entire 15.6T won market value.",
+    "Residual hidden risk (not a kill): the May-2026 zero-coupon exchangeable bond (about 2.37T won, backed by 4.32% of HHI, implied exchange price far above today's 243,500 won) is parent-level debt that is out of the money; if the record's -1.5T won parent net debt does not fully net the unspent proceeds against it, NAV moves by at most about 0.9T won (~12,000 won/share) - inside the bear/base band. No separate-basis balance sheet was reachable to verify."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP batch-quote 2026-11-25: 009540.KS 221,000 won, market cap 15,627.9B won (52w range 212,000-488,000); 329180.KS (HD Hyundai Heavy) 243,500 won, market cap 25,551.1B won.",
+    "FMP quarterly income statements 009540.KS (Q4-2025 to Q3-2026): attributable net income 683.3B / 844.3B / 1,287.5B / 623.5B won; Q3-2026 revenue 8,286.2B won; Q3 net income from continuing ops 777.0B won (consistent with the 2026-10-28 Q3 release of 1.447T won operating profit, 17.5% margin).",
+    "FMP stock news search 009540.KS / 329180.KS, 2026-10-25 to 2026-11-25: no company-specific items; the November decline tracks the Korean shipbuilding group (sector factor move), not a disclosed disqualifier.",
+    "Forensic dossier backend/_opus_debate/dossiers/009540.KS.md (updated 2026-11-25): ownership 69.2% HHI / 96.7% Samho; exchangeable bond press dated 2026-03-31 and 2026-05-04; labor settlement 2026-10-27; no new DART disclosure found."
+  ]
+}

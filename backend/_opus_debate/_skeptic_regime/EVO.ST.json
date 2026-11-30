@@ -1,0 +1,21 @@
+{
+  "symbol": "EVO.ST",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Net cash verifies at ~EUR 550m (FMP Q3-2026 balance sheet: cash EUR 659.9m vs total debt incl. leases EUR 109.9m; company cites cash EUR 656.4m). Share count ~191.5m (FMP market cap SEK 167.6bn / SEK 875.4). Bear arithmetic (EUR 1.0bn FCF x10 + 0.55bn net cash = ~SEK 118bn = ~616-618/sh) reproduces; no level moves.",
+    "Brazil: the record treats Brazil as lost. The CEO on 23 Oct 2026 called the ban 'potentially temporary', closed the studio but is 'ready to reopen on short notice', and said Brazil is not ring-fenced - so revenue need not go to zero and the bear's permanent-loss assumption is one-sided. Not a number change; the base case already sits on the stance.",
+    "Unresolved non-killing overhangs confirmed on the call: CEO refused to quantify revenue from markets regulators consider prohibited (only 49% of revenue from locally regulated markets); the Black Cube/Playtech lawsuit continues; headcount +8.1% vs revenue +3.7%; Q3 working capital added EUR 32.5m (one-off-ish). None is a hard disqualifier with a date, but together they justify the bear's no-growth/regulatory multiple.",
+    "Price check: SEK 875.4 (FMP quote, 25 Nov 2026) vs base fair value 870 - zero margin of safety at market; the thesis survives only as an entry-price setup (720), not as a buy-here."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Evolution Q3 2026 earnings call, 23 Oct 2026 (FMP transcript): revenue EUR 526.1m +3.7% y/y, adj. EBITDA margin 65.8%, Europe -4.7% y/y, Asia +1.6%, headcount +8.1%, 49% of revenue from locally regulated markets, Brazil ban 'potentially temporary', no ring-fencing, CEO declined to size prohibited-market revenue, 16.9m shares repurchased YTD, buybacks to slow to match cash generation.",
+    "Evolution Q3 2026 balance sheet as of 30 Sep 2026 (FMP statements): cash EUR 659.9m, total debt incl. leases EUR 109.9m, net cash EUR 550.0m, equity EUR 3.63bn.",
+    "FMP quote EVO.ST 25 Nov 2026: SEK 875.4, market cap SEK 167.6bn (implied ~191.5m shares), 52-week range 515.4-911.",
+    "Note: web search budget was exhausted; Brazil ban status after the late-Oct 2026 election could not be verified independently."
+  ]
+}

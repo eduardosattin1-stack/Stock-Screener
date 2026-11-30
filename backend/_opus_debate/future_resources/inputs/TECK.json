@@ -1,0 +1,56 @@
+{
+  "symbol": "TECK",
+  "sector": "Basic Materials",
+  "signal_type": "future_resources",
+  "company": "Teck Resources Limited",
+  "metrics_str": "=== FUNDAMENTALS (screener scan, latest fiscal year unless noted) ===\nSector: Basic Materials\nRevenue growth: +44.2% YoY\nReturns / leverage: Net debt 1\n\n=== TTM / LATEST QUARTER (FMP, as of 2026-09-30 — USE THESE OVER THE FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\nTTM FCF 2.08B | TTM diluted EPS 7.75 | latest-Q EPS YoY +468%\n\n=== LIVE CORRECTIONS (override the scan's net-debt and insider fields above) ===\nNet debt/cash (recomputed from the balance sheet, 2026-09-30): NET DEBT 3.08B (borrowings 8.82B + capitalized leases 947M, minus cash 6.68B; ex-lease net debt ≈ 2.13B — filings often quote the ex-lease figure; STATE which definition your SoP uses) — this is a LIABILITY; in any Sum-of-Parts SUBTRACT it from enterprise value, NEVER add it back as 'net cash'; use this, not the scan's net_debt above\n\n=== ANALYST PRICE TARGETS (FMP, as-of dated — an anchor to BEAT or FADE, not to defer to) ===\nStreet targets: consensus 68.00 | median 68.00 | high 68.00 | low 68.00\nBreadth: last month: 0 PTs | last quarter: 0 PTs | last year: 4 PTs avg 60.75\n[THIN CONSENSUS: only 0 price target(s) printed last quarter — this is NOT a street-wide view; weigh individual PTs below accordingly]\nNewest individual targets (dated — judge freshness yourself):\n  2026-07-02 Deutsche Bank: 68.00 (stock was 60.64)\n  2026-04-15 Deutsche Bank: 62.00 (stock was 59.03)\n  2026-02-23 Truist Financial: 67.00 (stock was 58.77)\n  2025-11-26 Deutsche Bank: 46.00 (stock was 42.20)\n  2025-09-08 Liam Fitzpatrick: 42.00 (stock was 35.11)\nNewest PT is 146 day(s) old — STALE (>120d): the 'consensus' above predates current fundamentals; verify before citing",
+  "dossier": "",
+  "chains": [
+    "copper_electrification"
+  ],
+  "business_model": "producer",
+  "physical_anchor": "Copper mines (Quebrada Blanca, Highland Valley, Carmen de Andacollo) plus zinc",
+  "commodity_revenue_share": 0.55,
+  "chain_regime": {
+    "copper_electrification": "NEUTRAL"
+  },
+  "resource_metrics": {
+    "chain": "copper_electrification",
+    "torque_metrics": true,
+    "commodity_beta_2y": 0.7,
+    "beta_benchmark": "HGUSD",
+    "beta_is_proxy": false,
+    "ndebt_ebitda": 0.83,
+    "commodity_revenue_share": 0.55,
+    "as_of": "2026-11-25",
+    "ebitda_margin_ttm": 0.5551,
+    "ebitda_margin_band": {
+      "band": "high(>45%)",
+      "pct": null,
+      "basis": "fixed_bands",
+      "n_cohort": 5
+    },
+    "fcf_torque_10pct": 0.099,
+    "torque_note": "SYMMETRIC: fcf_torque_10pct is the +/-10% commodity move's % EBITDA swing (read the downside too). beta_is_proxy=False (proxy ETF regression where the spot is off-FMP)."
+  },
+  "gates": {
+    "ttm_fcf": 2081074970,
+    "ttm_ocf": 5140816725,
+    "ttm_capex": -3059741755,
+    "ttm_ebitda": 8393660052,
+    "ttm_revenue": 15122069905,
+    "rev_yoy": 0.4424,
+    "cash_sti": 6685000000,
+    "balance_date": "2026-09-30",
+    "balance_sheet_stale": false,
+    "monthly_burn": 0.0,
+    "runway_months": null,
+    "growth_capex_fcf_negative": false,
+    "pass_cash": true,
+    "pass_profit": true,
+    "adv_usd": 183706661.0,
+    "royalty_hint": false,
+    "funded_solvency": "moderate",
+    "net_funded_debt_ebitda": 0.8309038320449424
+  }
+}

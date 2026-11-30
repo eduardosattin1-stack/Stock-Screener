@@ -1,0 +1,18 @@
+{
+ "symbol": "ELVA",
+ "physical_anchor": "Manufactures lithium-ion battery cells and energy-storage systems used in electric forklifts/material-handling vehicles and stationary behind-the-meter storage.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Behind-the-meter battery-storage hardware layer — small-cap Li-ion battery/energy-storage system maker; core revenue is forklift batteries with a smaller grid-storage tie-in.",
+ "true_competitors": [
+  "ENVX",
+  "FREY",
+  "QS",
+  "STEM",
+  "EOSE"
+ ],
+ "chain_fit_confidence": "medium"
+}

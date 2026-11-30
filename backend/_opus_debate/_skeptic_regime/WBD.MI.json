@@ -1,0 +1,21 @@
+{
+  "symbol": "WBD.MI",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "The bear's 'trailing free cash flow about -EUR 559M' is the CALENDAR-2025 figure (H1-25 FCF -EUR 883M + H2-25 +EUR 322M = -EUR 561M), not trailing to 2026-06-30. On the statutory half-year cash-flow statements the trailing twelve months to 2026-06-30 are OCF +EUR 930M - capex EUR 667M = FCF about +EUR 263M (H2-25 +322M, H1-26 -59M). The cash-conversion concern is real but overstated in the record; it is a seasonal, lumpy working-capital story, not a structural cash burn.",
+    "Statutory net debt of EUR 0.96B at 2026-06-30 verifies exactly (total debt EUR 3.327B incl. EUR 77M leases minus cash EUR 2.364B = EUR 962.8M), and minorities EUR 142.6M verify. Note net debt ROSE about EUR 340M in H1-26 (EUR 623M at 2025-12-31) while FCF was only -EUR 59M: the gap is dividends (EUR 80M), Trevi/financial-asset purchases (about EUR 133M) and other financing, funded by +EUR 188M short-term borrowing - the cash leak is capital allocation, not operations.",
+    "Price, share count and EPS anchor verify: quote EUR 2.246 (2026-11-30), market cap EUR 2.217B -> about 987M shares; FY2025 net income about EUR 240M -> EPS about EUR 0.24. No level in the record's valuation schedule depends on the mis-dated FCF figure, so no fair-value level moves.",
+    "Not independently verified this pass (search budget exhausted): final Trevi offer take-up after the 2026-11-20 close and the resulting cash outlay, RFI settlement status, and the new plan date. The Trevi mandatory offer at EUR 5.165 is the main unquantified call on cash and should be sized once the final results are published."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement WBD.MI, period ending 2026-06-30 (H1-26 interim report): totalDebt EUR 3,327.2M, cash EUR 2,364.4M, netDebt EUR 962.8M, minorityInterest EUR 142.6M; 2025-12-31 netDebt EUR 623.4M",
+    "FMP cashflow-statement WBD.MI half-years: H1-25 FCF -EUR 883.3M, H2-25 FCF +EUR 322.1M, H1-26 OCF EUR 150.5M / capex EUR 209.8M / FCF -EUR 59.3M / short-term debt +EUR 188.0M / dividends EUR 80.0M; TTM to 2026-06-30 FCF +EUR 262.8M",
+    "FMP quote WBD.MI 2026-11-30: price EUR 2.246, market cap EUR 2,217M, 52-week range EUR 1.806-3.68, 200-day average EUR 2.329",
+    "Forensic dossier dossiers/WBD.MI.md (2026-11-30): 2026-2029 plan postponed 2026-09-23 until after the Trevi offer; Trevi offer mandatory at EUR 5.165 after 2026-10-30, stake 44.41% at 2026-11-12; guidance reconfirmed 2026-11-12"
+  ]
+}

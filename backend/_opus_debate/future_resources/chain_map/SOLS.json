@@ -1,0 +1,19 @@
+{
+ "symbol": "SOLS",
+ "physical_anchor": "Operates the Metropolis Works UF6 uranium conversion plant, the only US converter, alongside refrigerants and electronic materials",
+ "chains": [
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.06,
+ "value_chain_position": "Conversion and enrichment layer: UF6 conversion is a small slice of a mostly specialty-chemicals revenue base",
+ "true_competitors": [
+  "Orano",
+  "Cameco",
+  "Rosatom",
+  "CNNC",
+  "CCJ",
+  "LEU"
+ ],
+ "chain_fit_confidence": "medium"
+}

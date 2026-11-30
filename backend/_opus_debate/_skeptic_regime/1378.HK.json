@@ -1,0 +1,28 @@
+{
+  "symbol": "1378.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Adverse-case earnings look too generous. In H1-2025 (FMP statements, period ending 2025-06-30) the company earned RMB 12.44bn attributable at an implied aluminium ASP of about RMB 17,850/t ex-VAT (about RMB 20,170 incl. VAT), on gross profit of RMB 20.9bn. At the record's own adverse price of RMB 18,500 incl. VAT (about 16,370 ex-VAT, roughly 8% lower), with about RMB 70bn of price-sensitive half-year revenue and H1-2025 costs held flat, that is about RMB 5.6bn less pre-tax and about RMB 4.2bn less after tax and minorities per half. That gives about RMB 8.2bn per half, or about RMB 16.5bn a year, not RMB 18bn. 16.5 / 10.2bn diluted shares = RMB 1.62 = about HK$1.77; at 6x = about HK$10.6, against the record's HK$11.60. This assumes input costs stay flat; falling alumina and coal costs in a downturn would close part of the gap. The base value is not changed.",
+    "The load-bearing balance-sheet inputs check out. FMP's 30-Jun-2026 balance sheet shows total debt of RMB 58.21bn including RMB 1.09bn of leases, and cash plus short-term investments of RMB 57.80bn, so net debt is about RMB 0.4bn, as the record says. H1-2026 attributable profit was RMB 17.21bn, and diluted weighted shares were 10.31bn against 9.92bn basic. FMP's netDebt field (RMB 9.3bn) leaves out the RMB 8.9bn of short-term investments and should not be used.",
+    "The drawdown is real, not a data artefact. FMP's daily market cap falls steadily from about HK$325bn on 2026-05-13 to about HK$159bn on 2026-11-25, with no step change that would point to a split or bonus issue. The market is pricing a cyclical peak, which backs up the bear thesis. It does not kill it: P/E on reported trailing profit is about 5.3x.",
+    "UNVERIFIED: the claim of no H1-2026 interim dividend could not be checked against the HKEX filing. The web search budget was used up and FMP returned no news for 1378.HK after 2026-08-01. It remains a secondary claim."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 11.6,
+      "to": 10.6,
+      "basis": "FMP H1-2025 income statement (2025-06-30): RMB 12.44bn attributable at ~RMB 17,850/t ex-VAT ASP. Repricing to the record's RMB 18,500 incl-VAT adverse price (-8% on ~RMB 70bn price-sensitive revenue, costs flat, 25% tax) gives ~RMB 16.5bn/yr, / 10.2bn diluted = RMB 1.62 = HK$1.77; x6 = HK$10.6."
+    }
+  ],
+  "evidence": [
+    "FMP balance sheet 1378.HK, period ending 2026-06-30: totalDebt RMB 58.213bn (leases RMB 1.090bn), cash + short-term investments RMB 57.799bn, minority interest RMB 10.41bn",
+    "FMP income statement 1378.HK, H1 2026 (2026-06-30): revenue RMB 87.51bn, gross profit RMB 27.00bn, attributable profit RMB 17.21bn, EPS 1.73 basic / 1.67 diluted, diluted shares 10.312bn",
+    "FMP income statement 1378.HK, H1 2025 (2025-06-30): revenue RMB 81.55bn, gross profit RMB 20.94bn, attributable profit RMB 12.44bn; H2 2025 (2025-12-31): attributable profit RMB 10.28bn",
+    "FMP quote and historical market cap 1378.HK, 2026-11-25: price HK$16.07, 52-week range HK$15.98-41.36, 200-day average HK$27.25, market cap HK$159.5bn (HK$325bn on 2026-05-13)"
+  ]
+}

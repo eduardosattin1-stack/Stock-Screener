@@ -1,0 +1,22 @@
+{
+  "symbol": "0RG4.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Net debt USD 686m verifies exactly against the 2026-09-30 balance sheet (total debt USD 1,132.2m incl. USD 8.7m leases, cash USD 446.5m; filed 2026-11-06).",
+    "Share count ~102.8m cross-checks two ways: Hafnia's 20,356,061 shares = ~19.8% and Arrowstreet's 5,234,660 = 5.09% (both imply ~102.8m).",
+    "Not independently verified this pass (web search budget exhausted, FMP lacks it): the broker fleet value USD 4,333m / NAV USD 39.5 per share and the ~USD 40 Oaktree exit price. These come from the dossier's reading of the Q3 release; they set both the base and the bear, so treat NAV as the residual unverified input.",
+    "Stale-anchor check: the base fair value (DKK 271 = ~USD 39.7 at 6.829) sits above the ex-dividend NAV of ~USD 38.1 that is itself marked at peak-cycle ship prices; it is only reachable by crediting ~USD 4/share of booked Q4 earnings. That is a real cyclical-peak anchor, already priced into the record's bear (DKK 172) - a judgement weakness, not a number error.",
+    "Supply overhang is real and dated: Hafnia intends to distribute its entire 20.36m-share stake (~19.8%) as a special dividend (announced 2026-11-18); Oaktree fully exited via a 6.33m-share secondary (closed 2026-10-07; nil holding as of 2026-10-06). Ongoing RSU dilution is small (48,167 sh 2026-11-12; 101,694 sh 2026-11-24 at DKK 179.80)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet TRMD Q3 2026 (period 2026-09-30, filed 2026-11-06): totalDebt 1,132,242,119; cash 446,508,208; netDebt 685,733,911 USD.",
+    "Hafnia Limited, 'Key Information Relating to Dividend for the Third Quarter 2026' (Business Wire, 2026-11-18): preference to pay the special dividend by distributing all 20,356,061 TORM Class A shares.",
+    "TORM plc announcements (PRNewswire): secondary offering of 6,329,874 shares by OCM Njord closed 2026-10-07; Njord holds no shares as of 2026-10-06 (2026-10-08); Arrowstreet 5.09% (2026-11-24); RSU capital increase 101,694 shares at DKK 179.80 (2026-11-24).",
+    "TORM plc, 'Upgrades Full-Year Guidance' (2026-10-12): FY2026 TCE USD 1,700-1,900m, EBITDA USD 1,300-1,500m; Q3 2026 results (2026-11-04): Q3 TCE USD 353m vs USD 236m a year earlier."
+  ]
+}

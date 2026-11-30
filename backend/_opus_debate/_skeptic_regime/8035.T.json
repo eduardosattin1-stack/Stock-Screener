@@ -1,0 +1,22 @@
+{
+  "symbol": "8035.T",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number failed. Net cash verified: cash + short-term investments JPY 579.8B, zero debt at 2026-09-30; over ~2.263B post-split shares (FMP market cap JPY 19.22T / JPY 8,492) that is ~JPY 256/share, as the record states.",
+    "TTM net income to 2026-09-30 = 212.6 + 164.3 + 214.3 + 118.5 = JPY 709.7B, about JPY 314/share post-split, so ~27x trailing at JPY 8,492. That matches the bear text.",
+    "Peak-anchor caution (judgement, not a kill): the JPY 10,000 base implies ~25.5x on the guided FY2027 EPS (~JPY 382 = JPY 865B / 2.263B shares, excluding net cash). That is a full multiple on guided peak-cycle earnings for a WFE cyclical. The base leans on 2027 WFE >$210B, which management itself framed as not a customer commitment (2026-04-30 call). The Director should weigh this as a cycle-timing risk, not a numbers error.",
+    "Data hygiene: FMP quarterly weightedAverageShsOut (454.8M) is still on the PRE-split basis while Q2 FY27 EPS (JPY 93.86) is post-split. Any per-share figure derived from FMP share counts must be multiplied by 5 (1:5 split effective 2026-10-01).",
+    "Could not verify the FY2027 guidance (JPY 3.7T / 1.169T / 865B) or the JPY 150B buyback against the TEL IR release: the web-search budget for this run was exhausted and FMP stock-news returned nothing for 2026-10-20..11-09. They are carried from the dossier unverified, and no correction relies on them."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP quote 8035.T 2026-11-09: price JPY 8,492, market cap JPY 19.222T, 52w range 6,012-16,252, 50d avg 10,709",
+    "FMP balance sheet Q2 FY2027 (2026-09-30): cash JPY 529.8B + ST investments JPY 50.0B, total debt 0, equity JPY 2,194.7B",
+    "FMP income statements Q3 FY26-Q2 FY27: Q2 FY27 revenue JPY 935.1B, gross profit JPY 447.4B (47.8% GM), op income JPY 295.4B, NI JPY 212.6B; TTM NI JPY 709.7B",
+    "FMP income statement Q4 FY26 (2026-03-31) and Q3 FY26: ~JPY 113B of non-operating gains (76.2B + 37.2B) inside pre-tax income, consistent with the record's JPY 115.4B one-off share-sale gain in FY2026"
+  ]
+}

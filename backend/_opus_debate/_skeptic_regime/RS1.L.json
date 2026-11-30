@@ -1,0 +1,19 @@
+{
+  "symbol": "RS1.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Net debt 369.1m GBP incl. 79.9m leases at 30-Sep-2026 verifies exactly; implied share count 457.1m (FMP mkt cap 3,631.5m / 794.5p) matches the record's ~457m; FY26 (Mar-2026) statutory EPS 0.35 and operating profit 238.6m verify, confirming the screener's 0.68 EPS / 488m FCF were half-year double-counts (the record already says so).",
+    "Thesis weakness (not a kill): at 794.5p the record's own base (860p) leaves ~8% upside vs ~36% downside to the 510p adverse case; the value tag came from a data artefact and the recovery is largely priced (52w range 544.5p-835p, 50d avg 764p). Statutory op profit 238.6m sits well below adjusted on recurring restructuring - treat adjusted margin claims with a haircut. This is a sizing/entry issue, not a broken thesis."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet RS1.L Q2 FY27 (30-Sep-2026): total debt 552.5m GBP, cash 183.4m, leases 79.9m, net debt 369.1m",
+    "FMP income statement RS1.L FY to 31-Mar-2026: revenue 2,881.1m, operating income 238.6m, EBITDA 318.7m, EPS 0.35, weighted shares 467.9m",
+    "FMP quote RS1.L 2026-11-09: 794.5p, mkt cap 3,631.5m GBP (implies ~457.1m shares), year range 544.5p-835.01p",
+    "RS Group interim results 5-Nov-2026 (per dossier, company RNS): revenue ~1.5bn, LFL +7%, adj op profit 142m, adj margin 9.2%"
+  ]
+}

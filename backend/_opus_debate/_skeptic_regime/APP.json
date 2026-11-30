@@ -1,0 +1,20 @@
+{
+  "symbol": "APP",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Net debt $461.8M (total debt $3,515M less cash $3,053M, 10-Q 2026-06-30) = ~$1.37/sh on ~337.9M diluted shares, matching the record's ~$1.4/sh. TTM FCF to 2026-06-30 = $869M+$1,291M+$1,285M+$1,053M = $4.50B, matching the dossier; bear 2027 FCF $5.5B / ~336M sh = ~$16.4/sh verifies.",
+    "Caveat (not a kill): the catalyst is a binary print on 2026-11-04, one day out. A miss of the $2.055B Q3 low end turns the August 'timing' story into a second consecutive shortfall, and the bear's 12x mature-ad-network multiple would then be the base case, not the tail. Size for that binary.",
+    "Caveat (not a kill): the Feb 12 - Aug 5 2026 Section 10(b) class action (lead-plaintiff deadline 2026-11-16) is real and live, but it is an ordinary post-drop stock-drop suit with no quantified exposure against $3.05B cash and ~$4.5B TTM FCF. Q2 cash taxes of $640M vs $239M tax expense depressed Q2 FCF; that is a timing catch-up, not a structural margin change."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "AppLovin 10-Q Q2 2026 (filed 2026-08-05, via FMP): revenue $1,923.7M, diluted EPS $3.76, diluted shares 337.9M, cash $3,053M, long-term debt $3,515M, net debt $461.8M, CFO/FCF $869M, buybacks $551M (Q1: $982M)",
+    "AppLovin 10-Q Q1 2026 (filed 2026-05-06) and 10-K FY2025 (filed 2026-02-19), via FMP: quarterly FCF Q3-25 $1,053M, Q4-25 $1,285M, Q1-26 $1,291M; TTM FCF $4.50B",
+    "FMP quote 2026-11-02: price $228.85, 52-week range $225.19-$738.01, market cap $76.9B; stock sits near its 52-week low",
+    "Securities class action notices (Kessler Topaz / Rosen, 2026-11-01/02): class period 2026-02-12 to 2026-08-05, Section 10(b)/20(a) claims over AI-model growth disclosures, lead-plaintiff deadline 2026-11-16"
+  ]
+}

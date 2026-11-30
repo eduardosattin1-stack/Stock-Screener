@@ -1,0 +1,18 @@
+{
+ "symbol": "BWMN",
+ "physical_anchor": "Provides engineering, surveying and construction-management services that directly design and oversee the physical build of grid interconnection, utility and site-development infrastructure.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.1,
+ "value_chain_position": "Grid EPC & interconnection layer — engineering/consulting toll-taker on utility, transportation and data-center infrastructure builds, though diversified across many non-power verticals.",
+ "true_competitors": [
+  "TTEK",
+  "STN",
+  "ACM",
+  "WSP",
+  "NV5"
+ ],
+ "chain_fit_confidence": "medium"
+}

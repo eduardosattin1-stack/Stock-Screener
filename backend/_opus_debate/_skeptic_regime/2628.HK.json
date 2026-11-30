@@ -1,0 +1,20 @@
+{
+  "symbol": "2628.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat-default kill: the deterministic screen flags China Life as a terminal-erosion candidate (earns_below_cost_of_capital=true) and no primary-source proof of durable pricing power or durably rising returns could be obtained (no filing/IR/HKEX access this run; newest management call held is 2024-10-30). The available reported numbers do not supply that proof: returns are equity-mark driven, not franchise driven - quarterly net profit swung CNY126.9bn (Q3-25) -> -CNY13.7bn (Q4-25) -> CNY19.5bn (Q1-26) -> CNY132.6bn (Q2-26) -> -CNY45.1bn (Q3-26), attributable equity moved CNY598.3bn -> CNY664.1bn -> CNY651.8bn in two quarters, on ~12.5x assets/equity, while the guaranteed-cost spread (liability cost 'below 3%', 2024-08-29) sits against Chinese long yields below that level. A spread business with no pricing power over its legacy guaranteed book and returns that track the CSI tape does not clear the CONFIRM bar the moat alert sets. Caveat for the Director: the 'below cost of capital' flag is partly an industrial-model artifact on an insurer - TTM net income sums to ~CNY93bn on ~CNY620bn average equity (~15% ROE) - so this is a missing-proof kill, not a proven melt.",
+  "corrections": [
+    "Load-bearing numbers verify against FMP-reported quarterlies: total assets CNY8.153tn, attributable equity CNY651.8bn (2026-09-30), CNY598.3bn (2026-03-31), 28.265bn shares, Q3-26 net loss CNY45.06bn, Q2-26 profit CNY132.6bn; price HK$21.28 (2026-11-25, 52-week low HK$21.02). Book/share CNY23.06; at the record's own CNY->HKD rate (HK$24.84 / CNY21.17) the P/B is ~0.79x, as stated. No level moved.",
+    "FMP 'filingDate' fields equal the period-end date - they are not true filing dates; FMP 'netDebt' (-CNY85bn) is a float artifact, as the record already says.",
+    "Primary-source verification (HKEX filings / China Life IR) was not possible this run; all figures are FMP-licensed secondary data."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement 2628.HK quarterly, periods 2026-03-31 / 2026-06-30 / 2026-09-30 (retrieved 2026-11-25): equity CNY598.3bn / 664.1bn / 651.8bn, total assets CNY8.153tn at 2026-09-30",
+    "FMP income-statement 2628.HK quarterly, Q3-2025 through Q3-2026 (retrieved 2026-11-25): net income CNY126.9bn, -13.7bn, 19.5bn, 132.6bn, -45.1bn",
+    "FMP quote 2628.HK 2026-11-25: HK$21.28, year range HK$21.02-36.16, 200-day avg HK$27.94",
+    "China Life earnings call 2024-08-29 (per dossier backend/_opus_debate/dossiers/2628.HK.md): liability cost 'below 3%', no dividend formula given"
+  ]
+}

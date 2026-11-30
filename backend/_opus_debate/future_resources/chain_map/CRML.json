@@ -1,0 +1,21 @@
+{
+ "symbol": "CRML",
+ "physical_anchor": "Tanbreez heavy rare earth (Zr/REE) deposit in Greenland plus Wolfsberg lithium project; pre-production, off-take and permitting stage",
+ "chains": [
+  "rare_earth_strategic"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 1.0,
+ "value_chain_position": "Ex-China rare earth mining developer (pre-feasibility/permitting)",
+ "true_competitors": [
+  "MP",
+  "USAR",
+  "UUUU",
+  "LYC.AX",
+  "ARU.AX",
+  "NEO.TO",
+  "ARRNF",
+  "ILU.AX"
+ ],
+ "chain_fit_confidence": "medium"
+}

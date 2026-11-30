@@ -1,0 +1,20 @@
+{
+  "symbol": "1880.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact. The bear's own trigger, a soft third quarter, did not happen. Q3 2026 (quarter to 2026-09-30, 601888.SS statements): attributable net profit was RMB 563.6M against RMB 452.2M in Q3 2025, up 24.6%. Operating profit was RMB 730.6M against RMB 663.8M, up 10%. Gross margin was 34.0% against 32.0%. Revenue was still down 4.7% (RMB 11.17B against RMB 11.71B), so the 'profit without volume' criticism still stands, but the claim that the first-half gain was a one-off is falsified for Q3.",
+  "corrections": [
+    "Net cash is overstated if 'cash' means cash and equivalents only. The dossier gives cash of RMB 36.2B and net cash of about RMB 26B (about HK$13.7 a share) at 2026-06-30. FMP's standardized balance sheet shows cash of RMB 27.2B at 2026-06-30 and RMB 23.4B at 2026-09-30, against total debt including leases of RMB 10.47B. That is net cash of RMB 12.9B, about RMB 6.2 or HK$6.8 a share, unless the time deposits held in other current assets (RMB 13.1B) and long-term investments (RMB 3.9B) are counted. So the 'full net cash HK$13.7 structural floor' rests on including deposits. The bear SOP already uses only HK$6.8 of net cash, so the bear arithmetic (HK$35) is unchanged. Footnote-level only.",
+    "Cash fell about RMB 3.8B during Q3 while inventory rose RMB 1.9B to RMB 19.1B. This is working-capital build into a soft-revenue quarter, not distress (Altman-Z still strong), but watch it alongside the discounting claim.",
+    "The price has moved slightly: HK$44.06 on 2026-11-03 against HK$44.38 in the record. The ratios are essentially unchanged."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement 601888.SS, Q3 FY2026 (period ending 2026-09-30, retrieved 2026-11-03): revenue RMB 11,165,972,544; operating income RMB 730,578,828; net income RMB 563,621,244; EPS RMB 0.27. Q3 FY2025: revenue RMB 11,711,368,978; operating income RMB 663,776,620; net income RMB 452,206,584.",
+    "FMP balance sheet 601888.SS at 2026-09-30 (retrieved 2026-11-03): cash and equivalents RMB 23.41B; total debt including leases RMB 10.47B; net debt RMB -12.94B; inventory RMB 19.07B; other current assets RMB 13.12B; shares 2,077.8M. At 2026-06-30: cash RMB 27.18B; net debt RMB -16.97B.",
+    "FMP quote 1880.HK, 2026-11-03: HK$44.06; 52-week range HK$41.10 to HK$107.00; 200-day average HK$60.64.",
+    "Haikou Customs (reported 2026-10-08, per the dossier): National Day 2026 Hainan offshore duty-free sales RMB 855M over 7 days against RMB 944M over 8 days in 2025, roughly flat per day. Not independently re-fetched."
+  ]
+}

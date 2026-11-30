@@ -1,0 +1,20 @@
+{
+ "symbol": "FRVO",
+ "physical_anchor": "Develops enhanced geothermal wells and plants delivering firm clean power to utilities and datacenters",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Firm generation developer; pre-revenue geothermal capacity sold under PPAs",
+ "true_competitors": [
+  "ORA",
+  "Sage Geosystems",
+  "Quaise",
+  "Eavor",
+  "CEG",
+  "OKLO",
+  "Calpine"
+ ],
+ "chain_fit_confidence": "high"
+}

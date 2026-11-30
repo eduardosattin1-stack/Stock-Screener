@@ -1,0 +1,20 @@
+{
+ "symbol": "XE",
+ "physical_anchor": "Designing and building the Xe-100 small modular nuclear reactor plus a TRISO-X advanced-fuel fabrication facility (Oak Ridge, TN)",
+ "chains": [
+  "power_for_ai",
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "SMR reactor developer AND advanced (TRISO) nuclear fuel fabricator — dated-milestone lane-b name spanning the generation-equipment and fuel-fabrication layers of two chains",
+ "true_competitors": [
+  "OKLO",
+  "SMR",
+  "BWXT",
+  "LEU",
+  "CCJ",
+  "GEV"
+ ],
+ "chain_fit_confidence": "high"
+}

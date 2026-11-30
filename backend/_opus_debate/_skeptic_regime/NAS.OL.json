@@ -1,0 +1,19 @@
+{
+  "symbol": "NAS.OL",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal-erosion screen not rebutted: there is no primary-source proof of durable pricing power. Management told the Q3 2026 call (2026-10-28) that fare increases failed for a second straight quarter ('customers were not willing to pay'; competitors 'very aggressive on pricing ... especially in Norway'), Q3 yield fell 1% even as load factor reached 88.5%, gross margin fell from 20.1% (FY2023) to 16.3% (FY2025), and ROIC (FMP, FY2025 ~9.4%, FY2024 ~6.6%) sits at or below an airline's cost of capital, with trailing EPS of NOK 0.86 against NOK 2.49 for FY2025. 2027 fuel is only ~25% hedged, below the company's own 50% policy. Against a NOK 13.30 price (FMP quote 2026-11-30) the base fair value of NOK 14.0 offers only ~5% headroom, while the adverse case of NOK 9.0 is about -32%. The cheapness is priced structural thin margin, not an edge, and the ~28% NLTG share dilution comes with no target numbers ('We don't know').",
+  "corrections": [
+    "Net debt including leases verifies: NOK 6.10bn per FMP Q3 2026 balance sheet (cash and short-term investments 11.259bn, borrowings 4.708bn, leases 12.612bn), against 6.06bn in the record. Immaterial, so no level moves.",
+    "Live price NOK 13.295 (FMP 2026-11-30) against 13.285 in the record. Immaterial."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Norwegian Air Shuttle Q3 2026 results call, 2026-10-28: fare increases not accepted by customers; aggressive competitor pricing in Norway; 2027 about 25% hedged; 25-40% winter capacity cut; CEO 'We don't know' on how NLTG traded through the summer; EU approval has 'absolutely no guarantee'.",
+    "Norwegian Air Shuttle Q2 2026 results call, 2026-07-14: fare increases 'didn't stick' after the fuel spike; NOK 733m emissions-trading loss in the quarter.",
+    "FMP balance sheet, quarter ended 2026-09-30 (NOK): cash and short-term investments 11.259bn, short- plus long-term debt 4.708bn, lease obligations 12.612bn, equity 9.209bn.",
+    "FMP annual key metrics FY2023-FY2025: ROIC 9.2% / 6.6% / 9.4% and ROCE 10.3% / 7.7% / 11.9%, which shows no rising-returns trend that would establish a moat."
+  ]
+}

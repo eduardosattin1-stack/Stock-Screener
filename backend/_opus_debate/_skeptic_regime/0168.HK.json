@@ -1,0 +1,21 @@
+{
+  "symbol": "0168.HK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Checked against the 2026-09-30 quarterly statements (FMP): cash plus short-term deposits RMB 20.46B, borrowings plus leases about RMB 0.35B, so net cash is about RMB 20.11B / 1,364.2M shares = RMB 14.74 = HKD 17.3 at 1.1734, which matches downside_floor_px 17.3. Q3 2026 attributable profit RMB 1.135B vs RMB 1.37B in Q3 2025 (-17%); 9M 2026 profit RMB 5.03B (1.78 + 2.11 + 1.14); Q3 gross margin 42.1% (3.53/8.38) vs 43.6% (3.865/8.873). All match the bear inputs.",
+    "Context the bear leans on but understates: Q4 is seasonally loss-making (Q4 2025 attributable profit -RMB 0.68B), so TTM attributable profit is about RMB 4.35B (EPS about RMB 3.19 = HKD 3.74). At HKD 41.12 the stock trades at about 11x TTM and about 6.4x ex-net-cash, so the bear's 9x on a 15%-lower core plus a haircut cash figure (HKD 36.5) is an internally consistent adverse case, not a kill.",
+    "Working-capital claims on cash are real and must stay haircut: other current liabilities RMB 5.81B, other payables RMB 5.40B, and non-current deferred revenue RMB 3.10B (distributor deposits and contract liabilities). The record's partial cash credit (about HKD 10 of HKD 17.3) already reflects this; crediting full net cash would overstate value.",
+    "Not verified: a news or regulatory sweep for any hidden disqualifier after 2026-10-28. The FMP news feed returned nothing and the web-search budget for this run was used up. The balance sheet (no debt, no preferred stock, no share-count change at 1,364.195M) shows no covenant or dilution risk."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement 0168.HK, period ending 2026-09-30: cash and short-term investments RMB 20,462.5M; short-term debt RMB 268.8M; lease obligations RMB 80.1M; other current liabilities RMB 5,807.7M; non-current deferred revenue RMB 3,101.2M; share capital 1,364.195M shares",
+    "FMP income-statement 0168.HK, quarterly: Q3 2026 (2026-09-30) revenue RMB 8,380.4M, gross profit RMB 3,530.1M, attributable profit RMB 1,135.1M; Q3 2025 revenue RMB 8,873M, gross profit RMB 3,865M, attributable profit RMB 1,370M; Q4 2025 attributable profit -RMB 676.1M",
+    "FMP quote 0168.HK, 2026-11-25: HKD 41.12, 52-week range HKD 37.20-54.70, 200-day average HKD 46.02",
+    "Company dividend filing 2026-03-26 (per the dossier): 2025 final dividend RMB 2.35 per share; at 1.1734 HKD/RMB that is HKD 2.76, a 6.7% yield at HKD 41.12 (before the H-share dividend withholding tax)"
+  ]
+}

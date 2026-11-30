@@ -1,0 +1,22 @@
+{
+ "symbol": "EFOR",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "No load-bearing number moved. Net debt of about $1.24B checks out: Q3 2026 long-term debt was $1,391.0M and cash at period end was $147.5M (cash-flow statement), so net debt is $1,243.5M. One data warning: FMP's Q3 2026 balance-sheet endpoint shows cash of $58.7M and net debt of $1,332.3M. That $58.7M is actually operating cash flow put in the wrong field (Q2 has the same error: $52.2M). Any automated check that reads netDebt from that endpoint will overstate net debt by about $89M, or about $2.2 per share. Do not use it.",
+  "The base case's end-2026 net debt of $1.17B needs about $73M of Q4 debt paydown. That is plausible: Q4 2025 free cash flow was $93.7M, buybacks have been paused since Q3 2026, and $52.5M of debt was repaid in Q3 2026. But it is an assumption, not a reported figure.",
+  "Stock-based pay of about $55M a year checks out (Q2 2026 $14.6M, Q3 2026 $12.5M). The bear case's owner cash flow of about $140-150M stands.",
+  "Thesis weakness still open (not a kill): ROIC of about 7.7% is at or below a reasonable cost of capital, GAAP EPS has roughly halved since 2022, organic growth is not disclosed because Quinnox is mixed into the 2% headline, and the catalyst is SOFT_EXTENDED. The upside depends on margin recovery continuing, not on a hard event."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP cash-flow statement, Q3 2026 10-Q (filed 2026-10-30): cash at end of period $147.5M; operating cash flow $58.7M; free cash flow $46.5M; net debt repayment $52.5M; stock-based pay $12.5M; no buybacks",
+  "FMP income statement, Q3 2026 (filed 2026-10-30): revenue $1,031.4M; interest expense $20.2M; diluted EPS $0.56 on 41.1M diluted shares; long-term debt $1,391.0M (balance sheet)",
+  "Everforth Q3 2026 results press release, Business Wire 2026-10-28: adjusted EBITDA $106.3M (10.3% of revenue), net income $23.1M, refinancing completed 2026-07-07",
+  "Everforth ECS NGA contract extension, potential value over $200M, Business Wire 2026-11-03 (supports the federal segment; it is a ceiling value, not a firm award)"
+ ],
+ "carried_from_book": "regime"
+}

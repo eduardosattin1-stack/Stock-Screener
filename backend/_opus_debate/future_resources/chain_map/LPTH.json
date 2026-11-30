@@ -1,0 +1,18 @@
+{
+ "symbol": "LPTH",
+ "physical_anchor": "Designs and manufactures precision molded infrared/optical lenses, laser optics and biometric-imaging optical assemblies.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Optics/component supplier occupying the machine-vision & sensing layer — sells molded IR/laser lens assemblies into thermal imaging, LIDAR, defense and industrial sensing systems.",
+ "true_competitors": [
+  "COHR",
+  "MKSI",
+  "LITE",
+  "TDY",
+  "IPGP"
+ ],
+ "chain_fit_confidence": "medium"
+}

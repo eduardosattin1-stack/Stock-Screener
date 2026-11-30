@@ -1,0 +1,20 @@
+{
+ "symbol": "TRMB",
+ "physical_anchor": "Makes GNSS positioning receivers and machine-control guidance systems for construction and agriculture equipment",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.08,
+ "value_chain_position": "Sensing and machine-guidance layer for semi-autonomous heavy equipment; mostly software and subscriptions by revenue",
+ "true_competitors": [
+  "DE",
+  "CAT",
+  "TOPCON",
+  "HEXAGON-B.ST",
+  "GRMN",
+  "ADSK",
+  "CGNX"
+ ],
+ "chain_fit_confidence": "medium"
+}

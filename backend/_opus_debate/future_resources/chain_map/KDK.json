@@ -1,0 +1,21 @@
+{
+ "symbol": "KDK",
+ "physical_anchor": "Autonomous driving system (sensors, compute, software) installed on long-haul and off-road trucks",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.6,
+ "value_chain_position": "Physical-AI autonomy stack for trucking; pre-scale developer with named fleet customers",
+ "true_competitors": [
+  "AUR",
+  "TSLA",
+  "GOEV",
+  "PONY",
+  "WRD",
+  "MBLY",
+  "TSP",
+  "EMBARK"
+ ],
+ "chain_fit_confidence": "medium"
+}

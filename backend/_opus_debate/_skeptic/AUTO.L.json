@@ -1,0 +1,20 @@
+{
+  "symbol": "AUTO.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Net debt including leases at 2026-03-31 was 189.4m pounds (net bank debt 146.8m + lease liabilities 42.6m per the FY26 results RNS 2026-05-21), not 193m. Footnote-level; the bear EV cross-check already rolls net debt forward to ~0.45bn for FY27 returns (c.600m incl. dividends vs ~300m FCF), which is directionally consistent with the RNS guidance.",
+    "Load-bearing inputs verify against primary filings: FY26 group operating profit 392.7m, revenue 624.3m, basic EPS 34.17p, FY27 operating-profit guidance 395-415m, c.500m FY27 buyback (RNS 2026-05-21). The 770m share count is consistent with 774.8m voting rights after buybacks to 2026-09-11 (RNS transaction-in-own-shares 2026-09-14).",
+    "Hidden-disqualifier sweep: the record omits the CMA investigation into online consumer reviews (announced 2026-03-27, Autotrader and moderator Feefo named), disclosed as a contingent liability in the FY26 RNS. Not quantified and not thesis-breaking. RCF raised to 300m (maturing Feb-2030); covenants net bank debt/EBITDA <=3.5x vs ~0.3x actual - no covenant pressure. FCA motor-finance redress: company states no direct exposure.",
+    "Thesis weakness is real but priced: revenue growth decelerating (4% FY26, flat April 2026 per the FY26 call), retailer forecourts -0.5% to 13,942, ARPR growth driven by price. Yet returns on capital remain very high and FY27 guidance implies stable profit; no evidence of a melting business that would void the base case. The 2026-11-05 half-year is a soft, not contractual, catalyst - correctly labelled SOFT_EXTENDED."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Autotrader Group plc FY26 full-year results RNS 1617F, 2026-05-21 (FCA NSM: data.fca.org.uk/artefacts/NSM/RNS/819ee20b-f9a5-4baf-9508-3414c65294c0.html) - revenue 624.3m, operating profit 392.7m, basic EPS 34.17p, net bank debt 146.8m, leases 42.6m, 827.5m shares in issue at 2026-03-31, FY27 OP guidance 395-415m, c.500m buyback, RCF 300m, CMA review investigation contingent liability.",
+    "Autotrader Group plc RNS Transaction in Own Shares, 2026-09-14 (investegate.co.uk) - 780,295,795 shares in issue, 5,524,274 in treasury, 774,771,521 voting rights.",
+    "Autotrader Group plc FY26 analyst presentation / full-year press release, 2026-05-21 (plc.autotrader.co.uk/media/usjleen0/full-year-press-release-fy26.pdf) - capital-return policy c.600m in FY27; half-year results scheduled 2026-11-05."
+  ]
+}

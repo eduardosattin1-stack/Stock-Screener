@@ -1,0 +1,19 @@
+{
+ "symbol": "KALU",
+ "physical_anchor": "Produces semi-fabricated aluminum mill products -- rod, bar, tube, plate and extrusions -- for aerospace, automotive and general engineering customers.",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.5,
+ "value_chain_position": "Downstream aluminum semi-fabricator/converter -- turns primary aluminum into mill products sold to aerospace, automotive (incl. EV structural/battery-enclosure extrusions) and general-engineering OEMs; captures a conversion margin on top of pass-through metal cost, not full commodity torque.",
+ "true_competitors": [
+  "Alcoa (AA)",
+  "Century Aluminum (CENX)",
+  "Constellium (CSTM)",
+  "Novelis (Hindalco, private)",
+  "Norsk Hydro (NHYDY)",
+  "Aleris (private)"
+ ],
+ "chain_fit_confidence": "medium"
+}

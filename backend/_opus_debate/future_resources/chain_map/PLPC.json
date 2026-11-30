@@ -1,0 +1,21 @@
+{
+ "symbol": "PLPC",
+ "physical_anchor": "Overhead and underground power-line hardware (cable anchors, dead-ends, splice and fiber closures) sold to utilities and telecoms.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "Grid hardware layer: transmission and distribution line hardware and enclosures sold to utilities; steel/aluminum cost-driven.",
+ "true_competitors": [
+  "HUBB",
+  "MYRG",
+  "ATKR",
+  "POWL",
+  "AZZ",
+  "PWR",
+  "MTZ",
+  "ETN"
+ ],
+ "chain_fit_confidence": "medium"
+}

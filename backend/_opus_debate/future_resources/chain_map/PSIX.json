@@ -1,0 +1,21 @@
+{
+ "symbol": "PSIX",
+ "physical_anchor": "Engineered natural-gas and diesel engines and power systems used as datacenter backup and prime power gensets.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Generation-equipment layer: heavy-duty engines and gensets sold to OEMs and datacenter backup power channels.",
+ "true_competitors": [
+  "CAT",
+  "CMI",
+  "GNRC",
+  "WRT",
+  "RR",
+  "MTU",
+  "KOHLER",
+  "BE"
+ ],
+ "chain_fit_confidence": "medium"
+}

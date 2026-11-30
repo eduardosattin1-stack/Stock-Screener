@@ -1,0 +1,14 @@
+{
+  "symbol": "GPK",
+  "verdict": "REFUTED",
+  "kill_fact": "GPK is a terminal-erosion value trap, not real edge. The moat is confirmed eroding with no primary-source pricing power to offset it: gross margin collapsed from 21.2% (Q1 2025) to 14.1% (Q1 2026) and adjusted-EBITDA margin from ~17% to 10.8%, while TTM return on invested capital is only 5.3% (FMP key-metrics-ttm) - well below any reasonable cost of capital, so the business earns below its cost of capital and returns are FALLING, not rising. The cheapness is structural (a levered, commodity-adjacent packager with margins melting into bleached-board/URB overcapacity), not a mispricing. The equity is a thin slice on $5,563M net debt with an Altman-Z of 1.40 (distress zone) and net-debt/EBITDA of 4.85x (already above the 4.5x bear-confirmation threshold), and the Feb 4 2025-Feb 2 2026 securities class action (Pomerantz, SDNY 26-cv-03790, lead-plaintiff deadline July 6 2026) is a live overhang tied to management's own 19%-margin guide that delivered 10.8%. On depressed TTM EBITDA the stock is 7.5x EV/EBITDA (FMP), not the ~5.8x the bull frames off a peak/normalized 2025 number. No durable pricing power found to CONFIRM; moat erosion stands as the kill.",
+  "corrections": "Bear's ROIC cited as '8.1% and falling' is generous - actual TTM ROIC is 5.3% (FMP key-metrics-ttm), so the return picture is worse than stated. Net debt verifies at $5,563M (bear said $5.56B). Altman-Z verifies at 1.40. Q1 2026 was a GAAP net LOSS of $43M (-$0.14 GAAP EPS); the $0.09 is an adjusted figure. Net-debt/EBITDA is already 4.85x TTM, i.e. the bear's 'leverage stuck above 4.5x' confirmation trigger has effectively fired. The 5.8x EV/EBITDA cheapness anchor is on a peak/normalized 2025 EBITDA (~$1.5B); on depressed TTM EBITDA the multiple is 7.5x - the 'cheap' anchor is stale.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "evidence": [
+    "GPK 10-Q, quarter ended 2026-03-31 (filed 2026-05-05): revenue $2,156M, gross profit $304M (14.1% GM vs 21.2% in Q1 2025 gross profit $450M/$2,120M), GAAP net loss $43M / -$0.14 EPS, total debt $5,752M, net debt $5,563M (FMP statements, sourced from SEC filing)",
+    "FMP financial-scores 2026: Altman-Z 1.40 (distress zone); FMP key-metrics-ttm: ROIC 5.3%, net-debt/EBITDA 4.85x, EV/EBITDA 7.5x - returns below cost of capital, moat eroding",
+    "Pomerantz LLP, 2026-07-02: securities class action filed against GPK and former officers, SDNY docket 26-cv-03790, class period Feb 4 2025-Feb 2 2026, alleging 10(b)/20(a) violations (lead-plaintiff deadline July 6 2026)",
+    "PRNewswire, 2026-07-13: GPK launches 'PaceSetter Ridgeline' entering the uncoated recycled paperboard (URB) commodity grade - consistent with core coated-board pricing under pressure, not evidence of pricing power"
+  ]
+}

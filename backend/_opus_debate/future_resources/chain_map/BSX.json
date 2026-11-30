@@ -1,0 +1,18 @@
+{
+ "symbol": "BSX",
+ "physical_anchor": "Manufactures implantable/interventional cardiovascular and endoscopy devices, and — via its Auris Health acquisition — the Monarch robotic-assisted bronchoscopy platform, a genuine but small robotic-surgery product line.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.03,
+ "value_chain_position": "Diversified cardiovascular/endoscopy device maker whose only true surgical-robotics platform (Monarch, lung-biopsy navigation) is a small fraction of a much larger conventional device business.",
+ "true_competitors": [
+  "ISRG",
+  "MDT",
+  "SYK",
+  "JNJ",
+  "ABT"
+ ],
+ "chain_fit_confidence": "medium"
+}

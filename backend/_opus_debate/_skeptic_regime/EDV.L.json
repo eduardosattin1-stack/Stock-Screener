@@ -1,0 +1,20 @@
+{
+  "symbol": "EDV.L",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source evidence of durable pricing power or rising returns: Endeavour is a gold price-taker whose mine economics are deteriorating. Per the H1-2026 release (2026-07-30) production was 564koz at AISC $1,871/oz, with Q2-2026 AISC rising again to $1,907/oz (vs $1,129/oz in Q1-2025). FMP quarterly statements show Q2-2026 free cash flow of $174M vs $612M in Q1-2026 despite near-record gold, operating cash flow down 57% q/q, and quarterly ROIC falling 8.3% -> 7.0% while net debt issuance of $315M in Q2 funded $200M of dividends plus $45M of buybacks. Returns are falling, the business is a leveraged gold call with rising host-state take, and gold has since dropped ~28% from its ~$5,600 high to ~$4,027 (FMP GCUSD, 2026-10-26). The moat-erosion screen stands: cheapness is a commodity-price bet, not an edge.",
+  "corrections": [
+    "Q2-2026 standalone FCF was only ~$174M (FMP cash flow, period ending 2026-06-30), not a continuation of the $613M Q1 run-rate; the 'record H1 FCF $761M' headline is front-loaded into Q1.",
+    "Q2-2026 net income of $512M includes ~-$411M of non-cash items reversed in cash flow; reported earnings overstate cash earnings.",
+    "Shareholder returns in Q2 were partly debt-funded (+$315M long-term net debt issuance in Q2-2026)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-07-30 Endeavour H1-2026 results release (GlobeNewswire): H1 production 564koz at AISC $1,871/oz; Q2 283koz at AISC $1,907/oz; H1 FCF $761m; H1 shareholder returns $301m",
+    "FMP cashflow-statement quarterly, EDV.L, periods 2026-03-31 and 2026-06-30: OCF $737.4M -> $317.3M; FCF $611.8M -> $173.6M; Q2 net debt issuance +$314.9M, dividends -$200.4M, buybacks -$45.2M",
+    "FMP key-metrics quarterly, EDV.L: ROIC 8.3% (Q1-2026) -> 7.0% (Q2-2026); FCF yield 4.3% -> 1.5%",
+    "FMP quotes 2026-10-26: EDV.L 3,877p (year high 5,620p); gold GCUSD $4,027/oz"
+  ]
+}

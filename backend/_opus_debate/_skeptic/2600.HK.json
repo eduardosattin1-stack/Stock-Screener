@@ -1,0 +1,20 @@
+{
+  "symbol": "2600.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "STALE ANCHOR (material): the record is dated 2026-11-16, when the aluminium futures price stood at about USD 3,078/t. It has since fallen another ~9.5% to about USD 2,786/t (FMP ALIUSD, 2026-11-30). That is below the pre-war level of about USD 2,990/t implied by the record's own '+29% to 3,855' figure, so the whole war premium is gone and the price has gone through it. The Q3 2026 quarter averaged about USD 3,450/t, and Q4 so far averages about USD 3,050/t. Q4 2026 attributable profit should therefore come in clearly below Q3's RMB 6.04bn. Any base fair value of HKD 7.95 that leaned on the 2026 run-rate, rather than a true mid-cycle number, is too high. The bear case still holds, because the 2023-like trough it uses (2023 LME average about USD 2,250/t) is still below spot.",
+    "PRICE / RANGE: the H-share's 52-week low is now HKD 5.72, not the HKD 6.445 the dossier cites. The last price is HKD 6.36 (FMP quote, 2026-11-30), not HKD 6.505. At 6.36 the base case is about 25% above the price and the bear case about 28% below it, so risk-reward is roughly symmetric, not favourable.",
+    "NUMBERS VERIFIED (no change): Q3 2026 consolidated net profit RMB 10.47bn against RMB 6.04bn attributable, so minorities take 42%. Attributable equity is RMB 85.80bn on about 17.15bn shares, or RMB 5.00 a share; at CNY/HKD 1.176 that is HKD 5.88, which matches the record's HKD 5.90 book value. Cash and short-term investments of RMB 56.39bn against total debt of RMB 47.20bn (including RMB 8.27bn of leases) give net cash of RMB 9.2bn, as the record says. Note that CNY/HKD is 1.176 (USD/CNY 6.64). A weaker yuan would lower every HKD level."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement, Q3 2026 (period ending 2026-09-30): consolidated net profit from continuing operations RMB 10,473.6m; attributable net profit RMB 6,044.3m; EPS 0.35; 17.118bn weighted shares",
+    "FMP balance sheet at 2026-09-30: total equity RMB 143.31bn, of which minority interest RMB 57.51bn and attributable equity RMB 85.80bn; cash and short-term investments RMB 56.39bn; total debt RMB 47.20bn",
+    "FMP ALIUSD aluminium futures daily closes: 3,776.5 (2026-06-02), 3,228 (2026-10-07), 3,077.5 (2026-11-16), 2,785.5 (2026-11-30)",
+    "FMP quote 2600.HK (2026-11-30): price HKD 6.36, 52-week low 5.72, 52-week high 15.55, 200-day average 9.56; FMP forex CNYHKD 1.1762"
+  ]
+}

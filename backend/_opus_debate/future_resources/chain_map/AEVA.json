@@ -1,0 +1,19 @@
+{
+ "symbol": "AEVA",
+ "physical_anchor": "FMCW 4D lidar sensors (silicon-photonics based) for vehicles and industrial machine perception",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Machine vision & sensing layer; sells perception sensors, mostly automotive with early industrial/robotics use",
+ "true_competitors": [
+  "LAZR",
+  "OUST",
+  "MVIS",
+  "HSAI",
+  "INVZ",
+  "CGNX"
+ ],
+ "chain_fit_confidence": "medium"
+}

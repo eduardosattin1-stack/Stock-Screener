@@ -1,0 +1,19 @@
+{
+ "symbol": "TMC",
+ "physical_anchor": "Developing seafloor collection of polymetallic nodules (nickel-copper-cobalt-manganese) via collector vessels for processing into battery/industrial metals — pre-revenue physical deep-sea mining operation.",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Pre-production deep-sea nodule developer targeting battery/industrial metals incl. copper as a co-product; permit-stage, dated ISA/NOAA regulatory milestones.",
+ "true_competitors": [
+  "GSR/DEME (DEME.BR)",
+  "NIC.AX",
+  "TLO.TO",
+  "FOM.TO",
+  "Impossible Metals (private)",
+  "Loke Marine Minerals (private)"
+ ],
+ "chain_fit_confidence": "medium"
+}

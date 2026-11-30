@@ -1,0 +1,324 @@
+{
+ "SKHY": {
+  "physical_anchor": "Makes DRAM and HBM memory chips for AI servers; no quantum hardware",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: memory semiconductor maker caught by the broad quantum semis filter",
+  "true_competitors": [
+   "MU",
+   "005930.KS",
+   "SNDK",
+   "WDC",
+   "STX"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SMTC": {
+  "physical_anchor": "Analog and mixed-signal chips plus LoRa IoT radios; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: generic analog and connectivity semis",
+  "true_competitors": [
+   "ADI",
+   "MCHP",
+   "NXPI",
+   "MPWR",
+   "SLAB",
+   "AVGO"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SMWB": {
+  "physical_anchor": "None: web traffic analytics software",
+  "chains": [],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: SaaS analytics, no physical robotics exposure",
+  "true_competitors": [
+   "SEMR",
+   "DT",
+   "ZI",
+   "TTD",
+   "GTM"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SNDK": {
+  "physical_anchor": "Makes NAND flash and SSDs; no quantum hardware",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: NAND storage maker caught by the broad quantum hardware filter",
+  "true_competitors": [
+   "MU",
+   "WDC",
+   "STX",
+   "KIOXIA",
+   "SKHY",
+   "005930.KS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SNN": {
+  "physical_anchor": "Orthopaedic implants; CORI robotic-assisted knee system is a minor sales tool, not a robotics platform",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: medtech implant maker with a small robotics attachment",
+  "true_competitors": [
+   "ZBH",
+   "SYK",
+   "JNJ",
+   "BSX",
+   "GMED",
+   "ISRG"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SOLS": {
+  "physical_anchor": "Operates the Metropolis Works UF6 uranium conversion plant, the only US converter, alongside refrigerants and electronic materials",
+  "chains": [
+   "uranium_fuel_cycle"
+  ],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.06,
+  "value_chain_position": "Conversion and enrichment layer: UF6 conversion is a small slice of a mostly specialty-chemicals revenue base",
+  "true_competitors": [
+   "Orano",
+   "Cameco",
+   "Rosatom",
+   "CNNC",
+   "CCJ",
+   "LEU"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "SOLV": {
+  "physical_anchor": "Medical and dental consumables and healthcare supplies; no robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: medical supplies maker",
+  "true_competitors": [
+   "BDX",
+   "BAX",
+   "3M",
+   "HOLX",
+   "ALC",
+   "MDT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SPSC": {
+  "physical_anchor": "None: cloud EDI supply-chain software",
+  "chains": [],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: retail supply-chain SaaS",
+  "true_competitors": [
+   "MANH",
+   "DSGX",
+   "DOCN",
+   "CLVT",
+   "SAP",
+   "ORCL"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SQM": {
+  "physical_anchor": "Lithium carbonate, iodine and nitrates from Atacama brines; lithium is not a taxonomy chain and it is not a rare earth",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.5,
+  "value_chain_position": "Not in a chain: lithium and specialty fertilizer producer caught by the specialty chemicals screen",
+  "true_competitors": [
+   "ALB",
+   "LTHM",
+   "PLL",
+   "002466.SZ",
+   "SGML",
+   "LAC"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SRAD": {
+  "physical_anchor": "None: sports betting data and software",
+  "chains": [],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: sports data and betting software",
+  "true_competitors": [
+   "GENI",
+   "DKNG",
+   "FLUT",
+   "EVVO",
+   "IGT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SSNC": {
+  "physical_anchor": "None: financial services software and outsourcing",
+  "chains": [],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: fund administration software",
+  "true_competitors": [
+   "BR",
+   "FIS",
+   "FISV",
+   "NDAQ",
+   "JKHY",
+   "SEIC"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "STAA": {
+  "physical_anchor": "Implantable collamer lenses for the eye; no robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: ophthalmic implant maker",
+  "true_competitors": [
+   "ALC",
+   "BLCO",
+   "COO",
+   "RXST",
+   "EYE"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "STM": {
+  "physical_anchor": "Power, MCU and sensor chips for autos and industrials; no quantum hardware",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: broad semiconductor maker caught by the quantum semis filter",
+  "true_competitors": [
+   "NXPI",
+   "IFX.DE",
+   "TXN",
+   "ON",
+   "MCHP",
+   "ADI"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "STN": {
+  "physical_anchor": "Engineering design and consulting services; designs but does not build or supply equipment",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.05,
+  "value_chain_position": "Professional services around infrastructure projects; no physical product for the power chain",
+  "true_competitors": [
+   "JCI",
+   "TTEK",
+   "WSP.TO",
+   "ACM",
+   "J",
+   "ARCAD.AS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "STRL": {
+  "physical_anchor": "Builds heavy site-development and e-infrastructure for datacenter, warehouse and power-related sites",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.3,
+  "value_chain_position": "Grid EPC and interconnection layer: site prep and civil work for datacenter campuses",
+  "true_competitors": [
+   "PWR",
+   "EME",
+   "FIX",
+   "MTZ",
+   "IESC",
+   "PRIM",
+   "DY"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "STVN": {
+  "physical_anchor": "Glass vials, syringes and drug-delivery devices; automation is only for its own plants",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: pharma packaging maker",
+  "true_competitors": [
+   "WST",
+   "SHL.DE",
+   "GXI.DE",
+   "BDX",
+   "AMCR",
+   "SCHOTT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "STX": {
+  "physical_anchor": "Hard disk drives for datacenter storage; no quantum hardware",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: HDD maker caught by the broad quantum hardware filter",
+  "true_competitors": [
+   "WDC",
+   "SNDK",
+   "MU",
+   "Toshiba",
+   "PSTG",
+   "NTAP"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SWKS": {
+  "physical_anchor": "RF front-end chips for phones; no quantum hardware",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: RF semiconductor maker",
+  "true_competitors": [
+   "QRVO",
+   "AVGO",
+   "QCOM",
+   "MRVL",
+   "MTSI",
+   "Murata"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SXI": {
+  "physical_anchor": "Magnetics, reed switches and sensors plus engineered components; a diversified industrial with no clear anchor in either chain",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.1,
+  "value_chain_position": "Diversified industrial component maker; generic and not a core chain supplier",
+  "true_competitors": [
+   "AME",
+   "ITT",
+   "GRC",
+   "ESE",
+   "CR",
+   "LFUS",
+   "HUBB"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "SXT": {
+  "physical_anchor": "Colors, flavors and fragrances; no rare earth or strategic metal output",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in a chain: specialty chemicals caught by the chemicals screen",
+  "true_competitors": [
+   "IFF",
+   "GIVN.SW",
+   "SY1.DE",
+   "BCPC",
+   "ASH",
+   "BALL"
+  ],
+  "chain_fit_confidence": "low"
+ }
+}

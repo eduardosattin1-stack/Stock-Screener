@@ -1,0 +1,16 @@
+{
+  "symbol": "DRX.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No new numeric correction. The 24 Aug 2026 review's two material corrections (bear_px 455p -> 323p on the FlexGen run-rate of GBP 160m; group Adjusted EBITDA GBP 1,064m (2024) -> GBP 947m (2025) on a consistent basis) are now carried in the record and re-verify: sop_bear blocks sum to GBP 3,188m gross EV = 947p on 336.6m shares, less GBP 2,100m pro-forma net debt (624p) = 323p. Load-bearing inputs re-checked against the 30 Jul 2026 HY RNS and 17 Sep 2026 trading update: H1 2026 Adjusted EBITDA GBP 279m vs GBP 460m; 30 Jun 2026 net debt GBP 1,025m; GBP 0.8bn bridge drawn plus GBP 0.3bn of Bluefield borrowings repaid (pro-forma ~GBP 2.1bn is consistent with GBP 1,025m + ~GBP 1.08bn Bluefield EV); leverage above the ~2x target through 2026, back near it end-2027; FY2026 guide raised to the top of the GBP 680-711m consensus range. Remaining attack points do not break the thesis but sharpen it: (a) the bridge has still not been refinanced as of mid-October 2026 (no bond terms found) - refinancing cost into a high long-rate market is an open number, not a disqualifier; (b) the North Yorkshire AI Growth Zone bid that featured the Selby data centre was declined, which removes the one soft option the bull side leans on - the record already values data centre/CCS at nil in the adverse case, so the floor is unaffected; (c) the structural terminal - biomass CfD ends March 2031 - is already modelled as a pure run-off in sop_bear. With price ~795p vs base 845p and adverse 323p, the cheapness is thin and the downside skew is real; the record's own posture (wait, do not enter) survives the attack.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Drax Group plc 2026 Half Year Results RNS, 30 Jul 2026 (investegate.co.uk/announcement/rns/drax-group--drx/2026-half-year-results/9694684): Adjusted EBITDA GBP 279m (H1 2025 GBP 460m), net debt GBP 1,025m, buyback paused, GBP 0.8bn bridge for Bluefield",
+    "Drax Group plc Trading Update RNS, 17 Sep 2026 (investegate.co.uk/announcement/rns/drax-group--drx/trading-update/8155658): FY2026 Adjusted EBITDA around top of GBP 680-711m consensus; leverage above ~2x target in 2026, deleveraging by end-2027; refinance bridge in due course",
+    "Drax Group plc FY2025 Results RNS, 26 Feb 2026: Adjusted EBITDA GBP 947m (2024 GBP 1,064m); FlexGen & Energy Solutions GBP 160m (2024 GBP 188m) - as verified in the 24 Aug 2026 skeptic review",
+    "Yorkshire Post / York & North Yorkshire Combined Authority, Oct 2026: North Yorkshire AI Growth Zone bid (incl. Drax Selby data centre) declined; Drax says it will still file a planning application for phase 1"
+  ]
+}

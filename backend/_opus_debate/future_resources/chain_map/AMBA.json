@@ -1,0 +1,18 @@
+{
+ "symbol": "AMBA",
+ "physical_anchor": "Designs low-power computer-vision AI system-on-chip processors embedded in security cameras, automotive ADAS and robotic vision systems",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Fabless machine-vision-layer chip supplier selling perception silicon into robotics, automotive and surveillance camera systems",
+ "true_competitors": [
+  "NVDA",
+  "3034.TW",
+  "QCOM",
+  "TXN",
+  "SYNA"
+ ],
+ "chain_fit_confidence": "medium"
+}

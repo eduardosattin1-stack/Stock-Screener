@@ -1,0 +1,28 @@
+{
+  "symbol": "DAVE",
+  "verdict": "REFUTED",
+  "kill_fact": "The Q3 2026 10-Q (filed 2026-11-04) discloses a regulatory front the record never prices: inquiries from the Connecticut and Maryland banking regulators (licensing, the bank-partner relationship, ExtraCash), and subpoenas from the Maryland Attorney General, the New York Department of Financial Services and the New York Attorney General. The same 10-Q cites the NY AG's April 2025 usury suit against MoneyLion's earned-wage product and the DC AG's 'it is a loan' suit against EarnIn. The record's bear case and dossier treat the DOJ case as the only legal risk and call it 'a fine-and-conduct risk rather than a ban'. Multi-state usury and true-lender attacks on ExtraCash fees go after the product's economics in large states. They are not a one-off fine. The $352 base (about 17.8x the 2027 consensus EPS of $19.82) cannot be defended against four dissenting absolute models once this is priced in.",
+  "corrections": [
+    "Legal risk is wider than the DOJ suit. Per the 2026-11-04 10-Q: CT and MD banking-regulator inquiries, plus MD AG, NY DFS and NY AG subpoenas covering ExtraCash/EWA fees, marketing and the bank partnership. The bear case and dossier omit all of these.",
+    "The absolute models' -100% readings are partly a lender-accounting artifact: advances flow through investing cash flow, and GAAP carries warrant noise. TTM GAAP net income is about $194M (Q4-25 through Q3-26). Those flaws do not rescue the $352. It already assumes about 17.8x the 2027 consensus EPS of $19.82, a full multiple for a narrow-moat lender with rising provisions (18.5% of revenue in Q3 2026) that is under multi-state usury scrutiny.",
+    "Repriced on the record's own schedule (multiple x 2027 EPS, less a settlement deduction): 2027 consensus EPS $19.82 x 14x = $277, less $7/share for DOJ plus state remediation/settlement = about $270. The 14x sits between the record's 12x adverse multiple and the 17.8x implied base, to reflect the expanded enforcement surface. The record's bear deduction was only $5, for the DOJ alone.",
+    "The record's price is stale. FMP quote 2026-11-16: $267.63 (previous close $277.04; record cites $282.65 on 2026-11-09)."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 270,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 352,
+      "to": 270,
+      "basis": "2026-11-04 10-Q discloses CT/MD regulator inquiries plus MD AG, NY DFS and NY AG subpoenas on ExtraCash/EWA (the NY AG sued MoneyLion on usury in Apr-2025). Repriced as 2027 consensus EPS $19.82 (FMP estimates, 9 analysts) x 14x = $277, less $7/sh DOJ+state settlement reserve = $270."
+    }
+  ],
+  "evidence": [
+    "2026-11-04 Dave Inc. Form 10-Q for Q3 2026 (sec.gov 0001193125-26-447414, dave-20260930.htm), Legal Proceedings / Risk Factors: CT and MD banking-regulator inquiries; subpoenas from the MD Attorney General, NY DFS and NY Attorney General; cites the NY AG v. MoneyLion usury action (Apr-2025) and the DC AG v. EarnIn suit (Nov-2024).",
+    "2026-11-04 Dave Inc. Q3 2026 income statement (10-Q via FMP): revenue $197.7M; diluted GAAP EPS $3.30 vs $6.34 a year earlier; operating income $48.0M vs $52.2M in Q2 2026 despite higher revenue.",
+    "2026-11-16 FMP analyst estimates: 2027 EPS avg $19.82 (range $18.17-$21.36, 9 analysts); 2026 EPS avg $13.60.",
+    "2026-11-16 FMP quote: DAVE $267.63, previous close $277.04, 50-day average $338.77."
+  ]
+}

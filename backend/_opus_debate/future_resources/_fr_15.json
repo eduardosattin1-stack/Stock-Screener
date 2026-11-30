@@ -1,0 +1,321 @@
+{
+ "SYK": {
+  "physical_anchor": "Mako orthopedic surgical robot and Mako-linked implants/capital systems",
+  "chains": [
+   "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.12,
+  "value_chain_position": "Surgical robotics layer: sells Mako robot platform plus implants pulled through it",
+  "true_competitors": [
+   "ISRG",
+   "ZBH",
+   "SNN",
+   "MDT",
+   "JNJ",
+   "GMED"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "SYM": {
+  "physical_anchor": "AI-enabled robotic warehouse storage-and-retrieval systems (autonomous bots, structure) for Walmart and others",
+  "chains": [
+   "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.9,
+  "value_chain_position": "Warehouse robotics layer: sells full robotic automation systems and software",
+  "true_competitors": [
+   "OCDO.L",
+   "KION.DE",
+   "ZBRA",
+   "DAIFY",
+   "AMZN",
+   "GXO"
+  ],
+  "chain_fit_confidence": "high"
+ },
+ "TCMD": {
+  "physical_anchor": "None for the chain: lymphedema compression pumps",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: home-use medical devices",
+  "true_competitors": [
+   "ZBH",
+   "BSX",
+   "ENOV",
+   "ITGR"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TDC": {
+  "physical_anchor": "None: enterprise data analytics software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: data warehouse software",
+  "true_competitors": [
+   "SNOW",
+   "ORCL",
+   "DBX",
+   "MDB",
+   "DDOG"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TDY": {
+  "physical_anchor": "Machine-vision and infrared imaging sensors/cameras (Teledyne DALSA, FLIR) used in automation and inspection",
+  "chains": [
+   "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.15,
+  "value_chain_position": "Machine vision and sensing layer: sells industrial cameras and sensors",
+  "true_competitors": [
+   "CGNX",
+   "KEYS",
+   "ZBRA",
+   "OUST",
+   "BASLER.DE",
+   "HON"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "TEAM": {
+  "physical_anchor": "None: collaboration and dev-tools software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: SaaS",
+  "true_competitors": [
+   "MSFT",
+   "NOW",
+   "ASAN",
+   "MNDY",
+   "GTLB"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TECK": {
+  "physical_anchor": "Copper mines (Quebrada Blanca, Highland Valley, Carmen de Andacollo) plus zinc",
+  "chains": [
+   "copper_electrification"
+  ],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.55,
+  "value_chain_position": "Majors and mid-tier producers: sells copper concentrate and zinc",
+  "true_competitors": [
+   "FCX",
+   "SCCO",
+   "BHP",
+   "RIO",
+   "ANTO.L",
+   "FM.TO",
+   "LUN.TO",
+   "FQVLF"
+  ],
+  "chain_fit_confidence": "high"
+ },
+ "TEL": {
+  "physical_anchor": "None specific: connectors and sensors for autos and industrial, no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: broad component supplier",
+  "true_competitors": [
+   "APH",
+   "GLW",
+   "AME",
+   "ST",
+   "HON"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TER": {
+  "physical_anchor": "Universal Robots cobots and MiR autonomous mobile robots (inside a semiconductor test company)",
+  "chains": [
+   "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.12,
+  "value_chain_position": "Factory automation and AMR layer: robotics segment is a minority of sales",
+  "true_competitors": [
+   "ROK",
+   "FANUY",
+   "ABBNY",
+   "CGNX",
+   "SYM",
+   "KUKA"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "TMDX": {
+  "physical_anchor": "None for the chain: organ perfusion transport system and aviation logistics",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: transplant medtech",
+  "true_competitors": [
+   "BSX",
+   "ISRG",
+   "ABT",
+   "LIVN"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TOST": {
+  "physical_anchor": "None: restaurant POS payments and software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: fintech/SaaS",
+  "true_competitors": [
+   "SQ",
+   "TOST",
+   "FI",
+   "SHOP",
+   "PAR"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TPC": {
+  "physical_anchor": "None specific: civil, building and specialty construction contractor",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: general contractor",
+  "true_competitors": [
+   "FLR",
+   "KBR",
+   "PWR",
+   "STRL",
+   "ACM"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TRMB": {
+  "physical_anchor": "GNSS positioning and construction/agriculture machine-control hardware, no robot or quantum product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not clearly in chain: positioning hardware plus software",
+  "true_competitors": [
+   "GRMN",
+   "TDY",
+   "DE",
+   "HXGBY",
+   "CAT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TSEM": {
+  "physical_anchor": "None for the chain: specialty analog foundry wafers",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: foundry",
+  "true_competitors": [
+   "GFS",
+   "UMC",
+   "TSM",
+   "SMIC",
+   "VSH"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TSM": {
+  "physical_anchor": "None for quantum: leading-edge chip foundry",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain for quantum: foundry",
+  "true_competitors": [
+   "INTC",
+   "GFS",
+   "UMC",
+   "SSNLF",
+   "SMIC"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TT": {
+  "physical_anchor": "Chillers, heat-pump and thermal-management systems including datacenter liquid cooling",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.2,
+  "value_chain_position": "Datacenter cooling equipment adjacent to power chain: sells HVAC and thermal systems",
+  "true_competitors": [
+   "CARR",
+   "JCI",
+   "LII",
+   "VRT",
+   "MTZ",
+   "DAIKY",
+   "ETN"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "TTEK": {
+  "physical_anchor": "None: water and environmental consulting engineering",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: consulting",
+  "true_competitors": [
+   "JACOB",
+   "ACM",
+   "KBR",
+   "FLR",
+   "STN"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TTMI": {
+  "physical_anchor": "Printed circuit boards for aerospace-defense and networking, no robot or quantum product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: PCB maker",
+  "true_competitors": [
+   "SANM",
+   "FLEX",
+   "JBL",
+   "CLS",
+   "BHE"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TXN": {
+  "physical_anchor": "None for the chain: analog and embedded chips",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: analog semis",
+  "true_competitors": [
+   "ADI",
+   "NXPI",
+   "MCHP",
+   "ON",
+   "STM"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "TYL": {
+  "physical_anchor": "None: public sector software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Not in chain: SaaS",
+  "true_competitors": [
+   "CSGP",
+   "PEGA",
+   "MSFT",
+   "ORCL",
+   "NICE"
+  ],
+  "chain_fit_confidence": "low"
+ }
+}

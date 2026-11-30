@@ -1,0 +1,20 @@
+{
+ "symbol": "RIO",
+ "physical_anchor": "Mines and smelts iron ore, copper, aluminium (bauxite/alumina), and lithium projects; Kennecott and Oyu Tolgoi supply copper concentrate and cathode",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Diversified major producer; copper and aluminium are roughly 40% of revenue, iron ore dominates the remainder",
+ "true_competitors": [
+  "BHP",
+  "FCX",
+  "SCCO",
+  "GLEN.L",
+  "TECK",
+  "VALE",
+  "AAL.L"
+ ],
+ "chain_fit_confidence": "medium"
+}

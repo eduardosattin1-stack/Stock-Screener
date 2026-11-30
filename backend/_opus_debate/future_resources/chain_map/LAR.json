@@ -1,0 +1,18 @@
+{
+ "symbol": "LAR",
+ "physical_anchor": "Operates (44.8%-owned JV with Ganfeng) the Cauchari-Olaroz lithium brine extraction and carbonate-processing facility in Argentina.",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 1.0,
+ "value_chain_position": "Electrification-metals producer — operating lithium-brine mine/refinery (equity-accounted JV), same electrification-demand chain as copper though the commodity is lithium.",
+ "true_competitors": [
+  "ALB",
+  "SQM",
+  "Ganfeng Lithium (1772.HK)",
+  "LAC",
+  "PLL"
+ ],
+ "chain_fit_confidence": "medium"
+}

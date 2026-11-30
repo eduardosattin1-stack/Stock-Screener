@@ -1,0 +1,20 @@
+{
+ "symbol": "ATS",
+ "physical_anchor": "Builds custom factory automation lines and robotic assembly systems for life sciences, EV/battery, food and consumer customers",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Factory automation integrator: turnkey automated assembly and test systems",
+ "true_competitors": [
+  "ROK",
+  "EMR",
+  "FANUY",
+  "ABBNY",
+  "SIEGY",
+  "TER",
+  "HON"
+ ],
+ "chain_fit_confidence": "medium"
+}

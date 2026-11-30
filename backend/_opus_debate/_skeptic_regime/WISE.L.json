@@ -1,0 +1,19 @@
+{
+  "symbol": "WISE.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Share count: the market cap of GBP 7.99bn at 828.2p implies about 965m shares, not 'about 1.0bn'. FMP's FY26 weighted share count of 771m (EPS 0.489) looks like a data artifact of the redomicile, so do not use it. Statutory EPS of about 0.37-0.39 GBP still holds. Footnote only: per-share levels move under 4%.",
+    "The regulatory tail is not resolved. As of 2026-06-01 Belgian prosecutors said the Wise Europe probe was 'at an advanced stage' and that a direct summons to criminal court was being finalised. I found no public outcome as of 2026-11-10. This stays a live binary that the 640p adverse case already carries (a -90p overlay). It is not a kill fact, because no charge, licence restriction or NBB sanction has been published."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement FY to 2026-03-31 (GBP): revenue 2,047.9m, gross profit 1,178.1m (57.5% margin vs 72.4% FY25), net income 377.2m vs 416.7m FY25. This confirms the bear's earnings-decline and margin-compression figures.",
+    "FMP quote 2026-11-10: WISE.L 828.2p, market cap GBP 7.99bn, 52-week range 754-1101.5p. The record's 829.8p live price is current, so there is no stale anchor.",
+    "Euronews / American Banker 2026-06-01: Brussels prosecutors are investigating Wise Europe over about EUR 500m of suspicious flows, are preparing a direct summons and will refer findings to the National Bank of Belgium. Still unresolved.",
+    "Rosen Law / Bragar Eagel securities class actions (GlobeNewswire 2026-09-15 to 09-28): class period 2026-05-11 to 2026-07-23 (Nasdaq: WSE), lead-plaintiff deadline 2026-09-29. Confirms the litigation overhang the bear case cites. Wise Q2 FY27 update 2026-10-15 (MarketBeat transcript summary): net revenue growth raised to the upper half of the range, margin outlook maintained."
+  ]
+}

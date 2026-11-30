@@ -1,0 +1,182 @@
+{
+ "MTRN": {
+  "physical_anchor": "Produces beryllium alloys, precious-metal and engineered materials, and high-performance targets/sputtering materials used in semiconductor, defense and electrical-contact applications",
+  "chains": ["rare_earth_strategic"],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.3,
+  "value_chain_position": "Magnet/alloy and strategic-materials layer: sells beryllium, specialty alloys and sputtering targets downstream to chip, defense and aerospace makers",
+  "true_competitors": ["CRS", "ATI", "HAYW", "KALU", "UMICY", "ENTG", "AMAT", "HWM"],
+  "chain_fit_confidence": "medium"
+ },
+ "MTSI": {
+  "physical_anchor": "None for quantum: sells RF, analog and photonic semiconductors for data-center optics and telecom, not quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Generic analog/RF semiconductor supplier; no quantum value-chain layer",
+  "true_competitors": ["SWKS", "QRVO", "MPWR", "AVGO", "MRVL", "ADI", "SMTC"],
+  "chain_fit_confidence": "low"
+ },
+ "MTZ": {
+  "physical_anchor": "Builds power transmission and distribution lines, substations, pipelines, and renewable and gas generation sites",
+  "chains": ["power_for_ai"],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.35,
+  "value_chain_position": "Grid EPC and interconnection layer: construction contractor for power delivery, clean-energy and pipeline infrastructure",
+  "true_competitors": ["PWR", "MYRG", "EME", "FIX", "DY", "PRIM", "ACM", "STN"],
+  "chain_fit_confidence": "high"
+ },
+ "MU": {
+  "physical_anchor": "None for quantum: makes DRAM and NAND memory chips, with no quantum hardware or cryogenic/control product",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Memory semiconductor maker; not a quantum value-chain layer",
+  "true_competitors": ["005930.KS", "000660.KS", "WDC", "SNDK", "KXIAF", "NVDA", "SIMO"],
+  "chain_fit_confidence": "low"
+ },
+ "MWA": {
+  "physical_anchor": "Makes water valves, hydrants and flow-control and metering products for municipal water infrastructure",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Water infrastructure components; no link to power-for-AI or robotics value chain",
+  "true_competitors": ["WTS", "ZWS", "BMI", "FELE", "AWK", "ROP", "FLS"],
+  "chain_fit_confidence": "low"
+ },
+ "MWH": {
+  "physical_anchor": "Engineers, procures and constructs utility-scale solar, storage and transmission/substation projects",
+  "chains": ["power_for_ai"],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.3,
+  "value_chain_position": "Grid EPC and interconnection layer: builds utility-scale solar, storage and substations for power developers",
+  "true_competitors": ["PWR", "MTZ", "MYRG", "FLR", "PRIM", "EME", "ACM", "ARRY"],
+  "chain_fit_confidence": "medium"
+ },
+ "MYRG": {
+  "physical_anchor": "Builds high-voltage transmission lines, substations and distribution networks for utilities and commercial/industrial sites",
+  "chains": ["power_for_ai"],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.4,
+  "value_chain_position": "Grid EPC and interconnection layer: electrical contractor for transmission, distribution and datacenter power",
+  "true_competitors": ["PWR", "MTZ", "EME", "IESC", "PRIM", "DY", "ACM", "FIX"],
+  "chain_fit_confidence": "high"
+ },
+ "NDSN": {
+  "physical_anchor": "Makes precision fluid-dispensing, adhesive-application and inspection equipment used on automated production lines",
+  "chains": ["robotics_automation"],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.15,
+  "value_chain_position": "Factory automation layer: precision dispensing and test/inspection equipment for electronics, medical and packaging lines",
+  "true_competitors": ["GGG", "IEX", "ITW", "CGNX", "KEYS", "TER", "ROK", "6954.T"],
+  "chain_fit_confidence": "medium"
+ },
+ "NICE": {
+  "physical_anchor": "None: sells cloud contact-center and analytics software; its RPA software bots are not physical automation",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise customer-experience software; not a robotics value-chain layer",
+  "true_competitors": ["TWLO", "FIVN", "GENESYS", "VRNT", "PEGA", "UIPATH", "OCTV"],
+  "chain_fit_confidence": "low"
+ },
+ "NOVT": {
+  "physical_anchor": "Makes precision photonics (lasers, scanners), machine-vision components, motion-control and surgical-imaging subsystems sold to OEMs",
+  "chains": ["robotics_automation", "quantum"],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.1,
+  "value_chain_position": "Component toll-taker: photonics, vision and precision motion subsystems feeding medical-robotics, industrial-automation and quantum/lab OEMs",
+  "true_competitors": ["COHR", "IPGP", "LITE", "CGNX", "MKSI", "TDY", "ROK", "6645.T"],
+  "chain_fit_confidence": "high"
+ },
+ "NOW": {
+  "physical_anchor": "None: sells enterprise workflow software with no physical product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise SaaS workflow platform; not a robotics value-chain layer",
+  "true_competitors": ["CRM", "WDAY", "SAP", "ADBE", "MSFT", "PEGA", "DDOG"],
+  "chain_fit_confidence": "low"
+ },
+ "NPO": {
+  "physical_anchor": "Makes sealing, bearing and engineered-component products (gaskets, seals, compressor parts) for semiconductor, industrial and aerospace equipment",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Industrial sealing/component supplier; no specific chain layer, only generic industrial demand",
+  "true_competitors": ["CRS", "RBC", "CIR", "ITT", "TKR", "GTLS", "CW"],
+  "chain_fit_confidence": "low"
+ },
+ "NTAP": {
+  "physical_anchor": "None for quantum: sells enterprise data-storage arrays and cloud data-management software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise storage hardware and software; no quantum layer",
+  "true_competitors": ["PSTG", "DELL", "HPE", "WDC", "STX", "IBM"],
+  "chain_fit_confidence": "low"
+ },
+ "NTCT": {
+  "physical_anchor": "None for quantum: sells network traffic monitoring and cybersecurity software and appliances",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Network observability software; not a quantum or post-quantum hardware layer",
+  "true_competitors": ["DDOG", "DT", "SPLK", "CSCO", "KEYS", "RPD", "CHKP"],
+  "chain_fit_confidence": "low"
+ },
+ "NTNX": {
+  "physical_anchor": "None for quantum: sells hyperconverged infrastructure and cloud software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise infrastructure software; no quantum layer",
+  "true_competitors": ["VMW", "DELL", "HPE", "PSTG", "NTAP", "RHT"],
+  "chain_fit_confidence": "low"
+ },
+ "NVDA": {
+  "physical_anchor": "Makes GPUs and the CUDA-Q simulation/hybrid platform used to run and control quantum workloads, but its core product is AI accelerators, not quantum hardware",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "AI compute silicon; at most an adjacent quantum-classical simulation supplier, not a quantum chain layer",
+  "true_competitors": ["AMD", "AVGO", "INTC", "MRVL", "TSM", "QCOM"],
+  "chain_fit_confidence": "low"
+ },
+ "NVST": {
+  "physical_anchor": "Makes dental implants, orthodontic products and dental imaging equipment; no robotic platform",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Dental consumables and equipment; not a surgical-robotics layer",
+  "true_competitors": ["XRAY", "ALGN", "STMN.SW", "ZBH", "HSIC", "PDCO"],
+  "chain_fit_confidence": "low"
+ },
+ "NVT": {
+  "physical_anchor": "Makes liquid cooling, enclosures, power distribution units and electrical connection and protection hardware for datacenters and utilities",
+  "chains": ["power_for_ai"],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.3,
+  "value_chain_position": "Grid and datacenter equipment layer: thermal management, power distribution and enclosures for AI datacenters",
+  "true_competitors": ["VRT", "ETN", "HUBB", "ABBN.SW", "SU.PA", "POWL", "AYI", "GEV"],
+  "chain_fit_confidence": "high"
+ },
+ "NXPI": {
+  "physical_anchor": "None for quantum: makes automotive and industrial microcontrollers and secure-connectivity chips",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Automotive/industrial mixed-signal semiconductors; no quantum layer",
+  "true_competitors": ["TXN", "ADI", "ON", "IFX.DE", "STM", "MCHP", "RNECY"],
+  "chain_fit_confidence": "low"
+ },
+ "OCTV": {
+  "physical_anchor": "None: sells customer-engagement and contact-center software; no physical automation product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise software; not a robotics value-chain layer",
+  "true_competitors": ["NICE", "TWLO", "FIVN", "VRNT", "GENESYS", "CRM", "NOW"],
+  "chain_fit_confidence": "low"
+ }
+}

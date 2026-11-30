@@ -1,0 +1,18 @@
+{
+ "symbol": "LAES",
+ "physical_anchor": "Designs and sells physical semiconductor secure-element chips and smart-card microcontrollers, including post-quantum-cryptography-hardened chips, for IoT/defense/government identity applications.",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "Error-correction/security-stack layer — post-quantum-cryptography semiconductor chips, a downstream toll-taker on the quantum-threat/PQC transition rather than qubit hardware itself.",
+ "true_competitors": [
+  "NXPI",
+  "STM",
+  "IFX.DE",
+  "HO.PA",
+  "CEVA"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,20 @@
+{
+ "symbol": "PSN",
+ "physical_anchor": "Designs and constructs physical critical infrastructure (power grid, water, transportation) alongside a larger non-physical federal cyber/IT services business.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.03,
+ "value_chain_position": "Grid EPC/critical-infrastructure layer (partial) -- infrastructure engineering & construction mixed with federal IT/cyber services.",
+ "true_competitors": [
+  "ACM",
+  "J",
+  "FLR",
+  "KBR",
+  "TTEK",
+  "LDOS",
+  "SAIC"
+ ],
+ "chain_fit_confidence": "medium"
+}

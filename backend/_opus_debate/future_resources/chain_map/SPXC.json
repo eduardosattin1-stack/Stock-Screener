@@ -1,0 +1,19 @@
+{
+ "symbol": "SPXC",
+ "physical_anchor": "Manufactures Marley-brand cooling towers and heat-rejection equipment that dissipate waste heat from power plants and datacenters.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Diversified industrial manufacturer — HVAC/cooling-tower segment (Marley) makes heat-rejection equipment used in power-plant and datacenter thermal management; also sells detection & measurement instrumentation to utilities.",
+ "true_competitors": [
+  "VRT",
+  "MOD",
+  "GTLS",
+  "MTRS.ST",
+  "AAON",
+  "JCI"
+ ],
+ "chain_fit_confidence": "medium"
+}

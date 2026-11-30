@@ -1,0 +1,21 @@
+{
+ "symbol": "POWL",
+ "physical_anchor": "Custom-engineered medium-voltage switchgear, power control rooms and bus duct for utilities, oil and gas, and datacenter-adjacent industrial load.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.35,
+ "value_chain_position": "Grid equipment layer: switchgear and e-houses sold to utilities and industrial/datacenter projects; copper/steel input cost.",
+ "true_competitors": [
+  "ETN",
+  "GEV",
+  "HUBB",
+  "AZZ",
+  "ABBN",
+  "SU",
+  "SIEGY",
+  "VRT"
+ ],
+ "chain_fit_confidence": "high"
+}

@@ -1,0 +1,32 @@
+{
+ "symbol": "STRA",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "Share count: record divides by 21.88M shares; after the Q3-2026 buyback of ~347k shares the diluted count is ~21.4M (Q2-2026 diluted weighted 21.736M less Q3 repurchases; Q3 basic weighted 21.028M). Per-share levels are understated by ~2%.",
+  "Net cash after leases: 10-Q 2026-09-30 shows cash+ST investments $131.6M + $7.0M LT investments (management: $139M, no debt) less $102.9M lease liabilities = ~+$36M, not +$29M.",
+  "Applied to the record's own bear SoP: ($496M + $440M + $32M + $36M) / 21.4M = ~$46.9 vs $45. Footnote-level; thesis arithmetic intact.",
+  "Context, not a correction: Q3-2026 GAAP loss of -$4.68/sh is the $134M non-cash Australia goodwill/intangible impairment; adjusted EPS rose 4% to $1.69. The ANZ book value is now written down, so the bear's $8M x 4 ANZ line is not a stale pre-impairment anchor.",
+  "Bear facts verified on the 2026-11-05 call: US HE enrollment -1% to ~84,700, unaffiliated -4% (8th straight decline), Australia enrollment -9%, onshore transfer market effectively closed, 2027 revenue guided flat, ~$50M growth investments with productivity savings offsetting nearly half (opex +2%), ETS margin down 300-400bp in 2027, notional 2026 outlook abandoned. Management declined to quantify US starts or AI-search impact. Sophia revenue growth 20% (subscribers +22%); slowdown attributed to anniversarying one large corporate client.",
+  "Hidden-disqualifier check: the only 'litigation' is a plaintiff-firm solicitation (Ademi LLP, 2026-11-05) after a >20% drop - no filed suit found. Regulatory risk from the incoming Democratic Congress (Jan 2027) on for-profit higher ed / federal aid is real but unquantified - a soft overhang, not a kill fact. No debt, no covenants, no preferred stack.",
+  "Why not REFUTED: at $54.12 the stock trades at ~6.8x run-rate FCF (9M-2026 FCF $137M, +8% y/y) with net cash; even on a ~$5.9 2027 EPS after the investment drag, the $72 base is ~12x. The bear's melting-enrollment case is the risk, not a fact that breaks the thesis - but the 'soft extended' catalyst (return to notional growth in 2028) is management-promise driven and should not be scored as hard."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [
+  {
+   "field": "bear_px",
+   "from": 45.0,
+   "to": 46.9,
+   "basis": "10-Q 2026-09-30 (filed 2026-11-05): net cash after leases ~$36M (139 - 103) not $29M; diluted shares ~21.4M after Q3 buyback of ~347k, not 21.88M -> (496+440+32+36)/21.4 = $46.9"
+  }
+ ],
+ "evidence": [
+  "Strategic Education 10-Q for quarter ended 2026-09-30, filed 2026-11-05 (FMP statements): cash $126.6M + ST inv $5.0M + LT inv $7.0M, lease liabilities $102.9M, no debt; Q3 net loss -$98.3M incl. impairment; Q3 basic weighted shares 21.028M; Q2 diluted 21.736M.",
+  "Q3 2026 earnings call transcript, 2026-11-05: $134M Australia goodwill/intangible impairment; US HE enrollment -1% to ~84,700; Australia enrollment -9%; 2027 revenue 'most likely flat'; ~$50M investments, opex +2%; ETS margin -300 to -400bp; repurchased ~347k shares for $28.5M; $139M cash and marketable securities, no debt.",
+  "Business Wire press release 2026-11-05, 'Strategic Education, Inc. Reports Third Quarter 2026 Results': revenue +1.6% to $325.1M.",
+  "GlobeNewsWire 2026-11-05, Ademi LLP investigation notice (solicitation only, no filed complaint); FMP quote 2026-11-30: price $54.12, 52w range $50.31-$89.73."
+ ],
+ "carried_from_book": "regime"
+}

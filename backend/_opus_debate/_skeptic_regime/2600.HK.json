@@ -1,0 +1,20 @@
+{
+  "symbol": "2600.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "The load-bearing per-share inputs check out against the Q3 2026 statements (period end 2026-09-30, via FMP). Equity attributable to Chalco's shareholders is RMB 85.80bn and the share count is 17.15bn (17.118bn weighted, and HKD 111.59bn market cap / HKD 6.505 = 17.15bn), so book value is RMB 5.00 a share. At HKD 1.1776 per RMB (FMP, 2026-11-16) that is HKD 5.89, which matches the record's HKD 5.90. The trough profit of RMB 7bn works out to RMB 0.408, or HKD 0.48, a share, and 0.8 times book is HKD 4.7, so bear_px HKD 4.6 holds. Net cash is RMB 9.2bn (RMB 56.39bn cash and short-term investments against RMB 47.20bn total debt including leases) and is not counted twice. Minority interest is RMB 57.51bn of RMB 143.31bn total equity. Q3 profit was RMB 10.47bn for the group and RMB 6.04bn attributable to Chalco's shareholders. All of these match.",
+    "Footnote only, no level moves. FMP's 2025-Q4 row is the whole second half of 2025, not one quarter (revenue RMB 122.65bn, about two quarters' worth), just as its 2026-Q2 row is the whole first half. Q4 2025 attributable profit alone is therefore about RMB 1.7bn (RMB 5.50bn for the half less about RMB 3.80bn for Q3 2025, the figure implied by Q3 2026's +59% year on year), not the dossier's RMB 1.48bn. Trailing-twelve-month attributable profit is about RMB 19.6bn, or RMB 1.15 a share, rather than RMB 1.13. The bear case uses trough earnings and is unaffected.",
+    "The bear tape is still moving against the thesis. FMP spot aluminium (ALIUSD) is USD 3,072/t on 2026-11-16, below the USD 3,110-3,135 the bear case cites for early October, so the unwinding of the war premium has not stopped. The H-share sits at its 52-week low of HKD 6.445-6.505, against a 50-day average of HKD 7.64 and a 200-day average of HKD 9.90. Peak earnings are already reported (catalyst FIRED), so nothing near-term re-rates the stock except the metal price. This weakens the timing, but it is not a kill: the H-share is already at about a 30% discount to the A-share (601600.SS RMB 7.93 = HKD 9.34) and at about 1.1 times attributable book."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet 2600.HK, period end 2026-09-30: total stockholders' equity RMB 85.80bn, minority interest RMB 57.51bn, cash and short-term investments RMB 56.39bn, total debt RMB 47.20bn (leases RMB 8.27bn)",
+    "FMP income statement 2600.HK, Q3 2026 (period end 2026-09-30): net income from continuing operations RMB 10.47bn, attributable RMB 6.04bn, weighted shares 17.118bn; the 2025-Q4 row is a full half-year (revenue RMB 122.65bn)",
+    "FMP quotes 2026-11-16: 2600.HK HKD 6.505 (52-week range 6.445-15.55, market cap HKD 111.59bn); CNYHKD 1.17758; ALIUSD USD 3,072/t; 601600.SS RMB 7.93",
+    "Chalco Q3 2026 results, 2026-10-29 (as cited in the dossier): attributable profit RMB 6.04bn, down about 5% from Q2's RMB 6.34bn; nine-month profit RMB 17.92bn"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "symbol": "000270.KS",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "The load-bearing numbers verify against the FMP quarterly balance sheet for 2026-09-30. Cash plus short-term investments are 21.385T won (14.919T cash + 6.466T short-term investments). Total debt including leases is 1.965T. That makes net cash 19.42T, about 49,800 won per share on 390.0M weighted shares, against 49,700 in the record. Q3 2026 operating income was 1.818T, up 24% from 1.462T a year earlier, while net income was 1.286T, down about 9.8% from 1.425T. The bear's below-the-line point stands. No level moves.",
+    "Bear's 'dividend drained net cash' reading is wrong. The 2.64T dividend was paid in Q2 2026, and no dividend was paid in Q3. The 1.8T fall in net cash in Q3 came from a -1.26T currency-translation effect on cash and from negative free cash flow of about -0.22T: operating cash flow of 0.76T after a 1.52T working-capital outflow, less capex of 0.98T. Accumulated other comprehensive income fell from 4.91T to 1.05T. This sharpens the currency-sensitivity risk. The arithmetic is unchanged.",
+    "Bear point confirmed: no share buybacks so far in 2026 (0 in Q1 to Q3, against 18.7B won in Q4 2025). Treasury stock is unchanged at -168.1B. The bear sum of the parts leaves out about 28.6T won of long-term investments, so the 77,600 won bear price is conservative rather than stale.",
+    "Price refresh: the quote is 99,000 won on 2026-11-30, up from 96,000 in the risk_reward text. The 52-week range is 83,800 to 212,500, the 50-day average is 104,774 and the 200-day average is 139,918. FMP stock news returned no items, so no litigation, regulatory or dilution disqualifier was found. Nothing in the filings shows dilution or new borrowing."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet, quarter ended 2026-09-30: cash 14.919T + short-term investments 6.466T = 21.385T KRW; total debt 1.965T; long-term investments 28.599T; treasury stock -168.1B; AOCI 1.051T",
+    "FMP income statement, Q3 2026 vs Q3 2025: operating income 1.818T vs 1.462T; net income 1.286T vs 1.425T; weighted shares 390.03M",
+    "FMP cash-flow statements, Q2 and Q3 2026: Q3 operating cash flow 0.761T, capex 0.980T, currency effect on cash -1.262T, dividends 0, buybacks 0; Q2 dividend paid 2.642T",
+    "FMP quote 000270.KS, 2026-11-30: price 99,000 KRW; market cap 38.48T; 52-week range 83,800 to 212,500"
+  ]
+}

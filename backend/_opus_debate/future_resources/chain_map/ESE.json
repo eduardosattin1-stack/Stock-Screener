@@ -1,0 +1,20 @@
+{
+ "symbol": "ESE",
+ "physical_anchor": "Doble makes transformer and grid-asset diagnostic test instruments; also builds filtration and aerospace test gear",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.35,
+ "value_chain_position": "Grid equipment instrumentation toll-taker (utility test and monitoring)",
+ "true_competitors": [
+  "KEYS",
+  "MIDD",
+  "HUBB",
+  "POWL",
+  "ITRI",
+  "AYI",
+  "MEGGER"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,18 @@
+{
+ "symbol": "UMAC",
+ "physical_anchor": "Sells FPV drone motors, flight controllers, cameras and frames for defense and commercial drones",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.1,
+ "value_chain_position": "Component supplier to the drone (aerial robotics) layer",
+ "true_competitors": [
+  "RCAT",
+  "AVAV",
+  "KTOS",
+  "ONDS",
+  "PDYN"
+ ],
+ "chain_fit_confidence": "medium"
+}

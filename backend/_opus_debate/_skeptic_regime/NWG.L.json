@@ -1,0 +1,21 @@
+{
+  "symbol": "NWG.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "MOAT ALERT does not survive for a bank: the deterministic screen's 'gross-margin eroding' and 'earns below cost of capital' come from non-bank formulas (FMP books interest expense as cost of revenue; ROIC counts deposits as invested capital). On bank metrics returns are ABOVE cost of capital and RISING: Q3 2026 net interest income GBP 3.559bn vs GBP 3.268bn in Q3 2025 (+8.9%), RoTE 21.6% Q3 2026 / 20.2% 9M 2026 vs 19.2% FY2025, against the record's own 13% cost of equity. Pricing power is volume-led and the margin is flat (~250bp), so the moat is stable, not widening - which the bear case (465p at 1.3x TNAV on 16% RoTE) already prices.",
+    "Number truth: tangible book ~359p verifies - Q3 2026 shareholders' equity GBP 38.569bn less GBP 10.125bn intangibles = GBP 28.44bn over ~7.94bn weighted shares = ~358-360p. Q3 2026 attributable profit GBP 1.532bn vs GBP 1.598bn a year earlier (flat, -4%), matching the bear's claim. The GBP 10.17bn 'net debt' is bank funding, correctly excluded.",
+    "Footnote: live price is 578.8p (FMP, 2026-11-25), not 582.8p; upside to the 690p base is ~19%, still under the 20% REFLATION entry bar - no level moves.",
+    "No hidden disqualifier found in news 2026-10-25..11-25 (flat Q3 profit, outlook reaffirmed; known headwinds = surcharge 3%->6% from 2027-01-01, Basel 3.1 RWA ~GBP 210bn, wholesale funding at the margin). The FIRED catalyst means no hard un-fired catalyst remains; the next test is FY2025-26 results/2027 guidance in February 2027."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement NWG.L Q3 2026 (period ended 2026-09-30): NII GBP 3,559m, attributable profit GBP 1,532m; Q3 2025 (filed 2025-10-24): NII GBP 3,268m, attributable GBP 1,598m",
+    "FMP balance sheet NWG.L 2026-09-30: total shareholders' equity GBP 38,569m, intangibles GBP 10,125m, total assets GBP 758.7bn",
+    "NatWest Q3 2026 results and earnings call 2026-10-30 (Reuters 'NatWest reports flat third-quarter profit, reaffirms outlook'): RoTE 21.6% Q3, margin broadly stable ~250bp, CFO on wholesale funding for loan growth",
+    "FMP quote NWG.L 2026-11-25: 578.8p, 52-week range 504.4-788.2p, 50-day average 641.2p"
+  ]
+}

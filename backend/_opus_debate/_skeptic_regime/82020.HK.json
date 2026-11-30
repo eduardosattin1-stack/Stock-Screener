@@ -1,0 +1,19 @@
+{
+  "symbol": "82020.HK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Verified against the ANTA IR site (2026-10-26): Puma completion press release 2026-10-07 states EUR 1,505.5m cash for 29.06% (consistent with EUR 35/share on ~150m Puma shares and with the record's ~RMB 12.4bn draw on the RMB 11.08bn June net cash); H1 2026 revenue RMB 43.51bn, OPM 27.0%, attributable profit RMB 9.49bn match the record.",
+    "The Q3 2026 operational update (filed 2026-10-21) is confirmed to exist on the IR site, but its brand-level wording (ANTA mid-single-digit negative, FILA low-single-digit negative) could not be read verbatim here (PDF text compressed; FMP and Quartr unavailable this run) - it rests on the dossier's reading of that filing.",
+    "Strongest bear point (thesis, not numbers): the two core brands - most of group sales - have turned from growth to decline with Singles' Day discounting ahead, and the Puma stake (loss-making, ~30% under water) consumed the net cash. That is already in the record's RMB 54 bear and in a base FV of RMB 76 that the record itself says clears less than the 20% entry bar. Nothing found breaks the thesis; no litigation, covenant, dilution or regulatory disqualifier surfaced."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "ANTA Sports IR - press release 2026-10-07: 'ANTA Sports Completes Acquisition of 29.06% Stake in PUMA', EUR 1,505.5 million in cash (ir.anta.com/en/news_detail.php?id=170762)",
+    "ANTA Sports IR - 2026 interim results 2026-08-26: revenue RMB 43.51bn, gross margin 63.9%, operating margin 27.0%, attributable profit RMB 9.49bn (ir.anta.com/en/)",
+    "ANTA Sports HKEX announcement 2026-10-21: 'Operational Update for the Third Quarter of 2026' (manager.wisdomir.com/files/394/2026/1021/20261021164501_35546388_en.pdf) - existence and date verified; brand wording per dossier"
+  ]
+}

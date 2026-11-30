@@ -1,0 +1,19 @@
+{
+  "symbol": "ZEAL.CO",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source evidence of durable pricing power or rising returns: Zealand has no recurring commercial revenue (Q3 2026 revenue DKK 4m; the Q2 2026 DKK 4.49bn was a one-off Roche milestone, DKK 4.19bn of it still a receivable at 2026-09-30), returns on invested capital are deeply negative, and spending is expanding, not converging: 9M-2026 opex DKK 1,893m vs 1,479m (+28%), 2026 opex guidance DKK 2.7-3.0bn, plus new platform bets (Cambridge hub, Generate AI-protein deal, OTR small molecules). The lead asset (petrelintide, Phase 3 started Sept 2026) missed management's own 15-20% weight-loss target and will not read out before ~2028. The stock trades at ~net cash + receivables (~DKK 15.4bn vs market cap DKK 15.49bn at DKK 233.5), so the 'cheapness' is a cash floor that erodes ~DKK 40/share a year of burn, not an edge; the base FV of DKK 260 is only ~11% above the live price, below every regime's >=20% entry-discount bar. Moat screen (earns below cost of capital, value-destroying) stands unrebutted.",
+  "corrections": [
+    "Live price DKK 233.5 (FMP quote 2026-11-25), not 234.7 - immaterial.",
+    "Balance-sheet anchors verify: cash+securities DKK 13.509bn, other receivables DKK 4.192bn, total liabilities DKK 2.202bn at 2026-09-30; less ~DKK 0.1bn October buyback tail gives ~DKK 15.4bn, consistent with the record. No numeric level moved."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet Q3 2026 (period end 2026-09-30): cash & ST investments DKK 13,509m; other receivables DKK 4,192m; total liabilities DKK 2,202m; total debt DKK 484m.",
+    "FMP cash-flow statements Q1-Q3 2026: FCF -683m (Q1), +393m (Q2, Roche milestone timing), -185m (Q3); buybacks DKK 438m (Q2) + 757m (Q3); Q4 2025 FCF -1,060m.",
+    "Zealand Q3 2026 interim report / call 2026-11-12: Q3 revenue DKK 4m; 9M opex DKK 1,893m vs 1,479m; 2026 opex guidance narrowed to DKK 2.7-3.0bn; petrelintide Phase 3 started Sept 2026 (via forensic dossier, transcript-sourced).",
+    "FMP quote 2026-11-25: DKK 233.5, market cap DKK 15.49bn, 52-week range 209.3-544.8."
+  ]
+}

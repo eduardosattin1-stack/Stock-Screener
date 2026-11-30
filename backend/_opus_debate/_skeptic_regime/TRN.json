@@ -1,0 +1,19 @@
+{
+  "symbol": "TRN",
+  "verdict": "REFUTED",
+  "kill_fact": "Returns sit below the cost of capital and there is no primary-source proof of durable pricing power. TTM return on invested capital is about 3.1% (FMP key-metrics TTM on the Q2-2026 10-Q) against a marginal funding cost of roughly 5-6% (10y UST about 5.3%), on net debt of $5.07B versus a $2.04B market cap. The leasing pricing signal has collapsed: the future lease rate differential went 18.3% (Q2-25) -> 8.7% -> 6% -> 1.2% (Q1-26) -> 3.5% (Q2-26). Rail Products margin was 1.3% in Q2-26. Reported EPS depends on non-cash Napier Park partnership gains ($194M in Q4-25, $132M in Q2-26), and free cash flow is negative (TTM FCF yield -17%). On top of this, a new tank-car AD/CVD petition from UTLX (Berkshire), filed 2026-10-05, threatens Trinity's Mexican manufacturing footprint. The moat-erosion screen holds and the 'fleet worth more than book' case leans on one-off gain transactions, not on recurring returns above the cost of capital.",
+  "corrections": [
+    "Net debt $5.07B, borrowings $5.23B, cash $156M and book equity $1.14B as of 2026-06-30 all verify against the Q2-2026 10-Q; no numeric correction is needed to the bear schedule.",
+    "Q3-2026 results are due 2026-10-29 (company release 2026-10-08). The manufacturing H2 ramp and the gains-dependent EPS guide are untested until then, so the catalyst stays soft."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Trinity Q2-2026 10-Q balance sheet (filed 2026-07-30): long-term debt $5,226.5M, cash $155.7M, net debt $5,070.8M, total stockholders' equity $1,143.1M",
+    "FMP key-metrics TTM (as of 2026-10-12, built on filings through Q2-2026): ROIC 3.08%, ROA 4.2%, EV/FCF -20.2x, net debt/EBITDA 4.86x, capex/OCF 1.90x",
+    "Trinity press release, Business Wire, 2026-10-05: statement that it will defend against the UTLX Manufacturing (Berkshire Hathaway) antidumping/countervailing duty petition on railway tank car imports from Mexico",
+    "Trinity earnings calls Q2-2025 (2025-07-31) through Q2-2026 (2026-07-30): FLRD 18.3% -> 8.7% -> 6% -> 1.2% -> 3.5%; Q2-2026 EPS $1.25 includes a $132M pre-tax Napier Park gain; Rail Products margin 1.3%"
+  ]
+}

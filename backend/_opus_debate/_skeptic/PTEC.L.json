@@ -1,0 +1,20 @@
+{
+  "symbol": "PTEC.L",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source proof of durable pricing power or durable above-cost-of-capital returns, so the deterministic moat-erosion flag (earns below cost of capital) stands. The H1 2026 step-up (adjusted EBITDA EUR 162.5m, +77%; US/Canada revenue +161%) is partner-driven: Playtech's own 2026-09-10 results say H2 adjusted EBITDA will be LOWER than H1 because Hard Rock Digital revenue is returning to more normal levels. The company does not attribute the gain to pricing. On the statutory record, FY2025 continuing operations lost EUR 166.4m and FY2025 free cash flow was EUR 49.4m (EUR 235.3m in FY2024). That is about a 4% FCF yield on a ~GBP 994m (~EUR 1.15bn) market cap, below any reasonable cost of equity. The cheapness rests on adjusted EBITDA and associate income (Caliente, hit by Mexico's 2026 gaming-tax rise from 30% to 50%), not on proven owner earnings, and the Evolution/Black Cube New Jersey litigation is still an open contingent liability.",
+  "corrections": [
+    "Minor: the bear SoP assumes zero net cash. Playtech reported net cash of EUR 39.2m at 30-Jun-2026, after a EUR 25m buyback (H1 2026 results, 2026-09-10). That is about 12p/share before any remaining Snaitech-related payments the bear deducts. I could not verify those payments against a filing, so no level is moved.",
+    "Confirmed: FY2026 guidance is adjusted EBITDA above EUR 270m with H2 below H1. H1 investment income was EUR 34.2m, which implies FY core B2B of roughly EUR 205-215m. The bear's EUR 190m core figure is a modest haircut to guidance, not a distortion.",
+    "Confirmed: the share count is about 278m (FMP market cap GBP 994.1m / 357.8p on 2026-11-30)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Playtech plc 2026 Half Year Results RNS, 2026-09-10: revenue EUR 425.1m (+10%), adjusted EBITDA EUR 162.5m (H1 2025 EUR 91.6m), B2B adjusted EBITDA EUR 128.1m, adjusted investment income EUR 34.2m, FCF EUR 101.0m, net cash EUR 39.2m after a EUR 25m buyback. H2 adjusted EBITDA expected below H1 as Hard Rock Digital revenue normalises; FY2026 adjusted EBITDA guided above EUR 270m (investegate.co.uk announcement 9764419).",
+    "Playtech FY2025 statutory accounts (via FMP statements, period ended 2025-12-31): continuing-operations net loss EUR -166.4m; operating cash flow EUR 94.4m; free cash flow EUR 49.4m (FY2024: EUR 235.3m); FY2024 continuing loss EUR -136.5m.",
+    "Playtech balance sheet at 2026-06-30 (FMP): cash EUR 426.7m, total debt EUR 354.4m incl. ~EUR 300.5m long-term bond, long-term investments (Caliente / Hard Rock Digital stakes) EUR 1,146.9m.",
+    "Evolution v. Playtech (New Jersey; Playtech named as a defendant in 2026 over the Black Cube report): Playtech's September 2026 statement says it will 'defend itself vigorously' and carries the case as a contingent liability (sbcnews.co.uk 2026-09-09). FMP quote 2026-11-30: 357.8p, 52-week range 261-456p."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "symbol": "BTRW.L",
+  "verdict": "REFUTED",
+  "kill_fact": "No edge survives the bear attack: the record's own base fair value (340p) sits 1.6% above the 334.8p price, while the FY2026 (year to 30 Jun 2026) primary accounts show statutory net income of 243.2m on 7,776m equity, a 3.1% return on equity. That is far below the roughly 10% cost of equity of a cyclical housebuilder, so a 0.73x price-to-tangible-book multiple is fair value, not a discount. The capital-return catalyst (400m buyback-led return) is FIRED, so it is already in the price. The adverse case (230p, about 31% below) dwarfs the base-case upside, and forward cover is weakening. This is a fairly priced stock earning below its cost of capital, not a mispricing.",
+  "corrections": [
+    "Return on equity: the bear cites 5.2%. Statutory FY2026 return on equity is 3.1% (243.2m net income / 7,776.4m equity). The adjusted figure may be higher. This strengthens the bear case and moves no valuation level.",
+    "Price to tangible book: the bear cites 0.76x. FY2026 tangible equity is 6,202.9m (7,776.4m equity less 1,573.5m goodwill and intangibles), about 457p per share on the roughly 1,358m shares implied by the 4,547m market cap. At 334.8p that is 0.73x. This is footnote-level.",
+    "The 723m gross net cash is verified (cash 970.9m less debt 247.6m). The 61.4m post-landowner surplus comes from management's measure in the dossier and was not independently re-verified.",
+    "The 4 Nov 2026 AGM update (completions -12.1%, 56% forward sold) and the 5 Nov 2026 Bank of England rise to 4.00% rest on the dossier's secondary sourcing. They were not re-verified against a primary source because the web search budget was exhausted this run."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet FY2026 (period end 2026-06-30, GBP): cash 970.9m, total debt 247.6m, net debt -723.3m, total equity 7,776.4m, goodwill 1,174.8m + intangibles 398.7m",
+    "FMP income statement FY2026 (period end 2026-06-30, GBP): revenue 6,055m, gross profit 867.7m (14.3% margin), pre-tax profit 363.5m, net income 243.2m, EPS 0.17 vs 0.14 FY2025",
+    "FMP live quote 2026-11-09: BTRW.L 334.8p, market cap 4,547m GBP, 52-week range 235.4-406.5p",
+    "Dossier backend/_opus_debate/dossiers/BTRW.L.md (prepared 2026-11-09): FY2026 results call 2026-09-16 (synergies complete, 61.4m net surplus, underlying ASP deflation just under 1%); 4 Nov 2026 AGM update via secondary source"
+  ]
+}

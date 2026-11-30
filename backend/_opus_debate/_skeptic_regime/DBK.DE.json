@@ -1,0 +1,14 @@
+{
+  "symbol": "DBK.DE",
+  "verdict": "REFUTED",
+  "kill_fact": "The value thesis is dead-on-arrival because the discount that would justify a seat has already closed AND the moat-erosion default stands unrebutted. At EUR 31.875 the stock trades at ~0.96x tangible book (market cap EUR 59.9B vs tangible equity EUR 62.3B, FMP TTM 2026-08-02), in line with European peers, ~77% up its 52-week range (high 34.26 / low 23.815) and +6.7% vs the 200-day average (29.87) — screener margin-of-safety ~-1%, Buffett FV EUR 29.2 BELOW the live price. On the moat: this is a commodity universal bank (the forensic dossier's own words: 'universal banking is close to a commodity'). ROTE is rising (10.3% FY25 to 11.9% H1-26) but only just clears an ~11% cost of equity, is off a low base, and is powered by cost cuts and cyclical fixed-income (FIC) trading, NOT durable pricing power. TTM ROE is 10.2% and ROIC ~0.5% (FMP). No primary-source evidence of durable pricing power or structurally above-cost-of-capital returns exists, so the terminal-erosion (erosion=CAP, severity=eroding) default is CONFIRMED and the pick is refuted: fairly-priced improving franchise, zero idiosyncratic value edge, shared European-bank sector beta only.",
+  "corrections": "No load-bearing number in the record moved. Primary/structured sources confirm the bear anchors: P/TBV ~0.96x (market cap EUR 59.9B vs tangible equity EUR 62.3B), price EUR 31.875 vs 52w high 34.26/low 23.815 (~77% up range), 200d avg 29.87, ROE TTM 10.2%. The 'rising returns / expanding gross margin' flagged by the moat screen are present but do NOT constitute durable pricing power for a commodity universal bank whose returns barely clear cost of equity.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "evidence": [
+    "FMP key-metrics-TTM (retrieved 2026-08-02): tangibleAssetValue EUR 62.348B vs marketCap EUR 59.896B => P/TBV ~0.96x; returnOnEquity TTM 10.2%, returnOnInvestedCapital TTM ~0.5% -- returns only just clear cost of equity, confirming no high-return moat.",
+    "FMP quote DBK.DE (2026-08-02): price EUR 31.875, 52w high 34.26 / low 23.815 (~77% up range), priceAvg200 29.87 (+6.7%) -- entered near the 52w high with margin-of-safety ~-1%, discount closed.",
+    "Deutsche Bank Q2 2026 results call (2026-07-29): H1-26 ROTE 11.9%, cost/income 60.9%, first current-year-funded buyback EUR 500M -- real operational improvement, but a ~12% ROTE vs ~11% cost of equity is cyclical catch-up off a low base, not durable pricing power.",
+    "Deutsche Bank Investor Deep Dive (Nov 2025): >13% 2028 ROTE is a non-binding TARGET ('floor'), undelivered; even if hit it clears cost of equity only modestly -- commodity universal banking, no structural pricing power."
+  ]
+}

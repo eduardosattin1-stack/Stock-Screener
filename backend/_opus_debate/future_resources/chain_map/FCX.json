@@ -1,0 +1,21 @@
+{
+ "symbol": "FCX",
+ "physical_anchor": "Mines and smelts copper (Grasberg, Americas), plus gold and molybdenum",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.75,
+ "value_chain_position": "Major integrated copper producer; sells cathode and concentrate",
+ "true_competitors": [
+  "SCCO",
+  "TECK",
+  "BHP",
+  "RIO",
+  "GLEN.L",
+  "ANTO.L",
+  "FM.TO",
+  "ERO"
+ ],
+ "chain_fit_confidence": "high"
+}

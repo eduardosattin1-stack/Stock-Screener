@@ -1,0 +1,18 @@
+{
+ "symbol": "PLUG",
+ "physical_anchor": "hydrogen fuel cells, electrolyzers, and liquefaction/fueling plants it manufactures and operates",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "electrolyzer/fuel-cell generation-equipment maker and green-hydrogen producer — a speculative, distressed adjacent supplier of firm/backup power hardware rather than a core datacenter-power name",
+ "true_competitors": [
+  "BE",
+  "BLDP",
+  "FCEL",
+  "CEG",
+  "GEV"
+ ],
+ "chain_fit_confidence": "medium"
+}

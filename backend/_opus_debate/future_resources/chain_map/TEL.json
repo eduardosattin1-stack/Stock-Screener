@@ -1,0 +1,20 @@
+{
+ "symbol": "TEL",
+ "physical_anchor": "Makes high-speed and power connectors and sensors used inside datacenter servers and industrial equipment",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.12,
+ "value_chain_position": "Component toll-taker (connectors, sensors) sold into datacenter and industrial builds; not grid or generation equipment",
+ "true_competitors": [
+  "APH",
+  "GLW",
+  "HUBB",
+  "ETN",
+  "MOLX",
+  "LFUS",
+  "BELFB"
+ ],
+ "chain_fit_confidence": "medium"
+}

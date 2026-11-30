@@ -1,0 +1,27 @@
+{
+  "symbol": "2883.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal-moat screen not cleared: there is no primary-source evidence of durable pricing power. Day rates are set by the controlling shareholder CNOOC. Management called vessel pricing 'an old issue... 10-odd years' (FY2025 call, 2026-03-24) and said day rates in the new three-year contract were 'overall maintained steady' (Q3 2026 call, 2026-10-26). Returns are rising off the 2021 trough (ROE 0.7% in 2021, 6.7% in 2024, 8.0% in 2025), but on correctly computed trailing earnings ROE is still only about 7.9% (RMB 3.84B / RMB 48.57B equity, 2026-09-30). That is below a roughly 10% cost of equity for an HK-listed SOE oilfield-services company. Gross margin (about 17-19%) collapsed to 12.3% in 2022 when costs rose, which shows the company cannot pass costs through. The 0.6x book discount looks earned (returns below the cost of capital plus a parent-set price), not mispriced. A 15th-plan CapEx wave at flat day rates would add assets at sub-hurdle returns.",
+  "corrections": [
+    "NUMBER TRUTH: the TTM EPS of RMB 0.99 double-counts Q1 2026. In FMP's Q2-2026 row, net income of RMB 1.98B (EPS 0.42) is the H1 cumulative figure: H1 revenue is RMB 23.41B against RMB 11.30B in Q1. Correct TTM net income = Q4-25 0.632B + H1-26 1.981B + Q3-26 1.224B = RMB 3.84B, so EPS is about RMB 0.81, flat against FY2025's 0.81, not up 22%. At HK$7.165 (RMB 6.10) the stock trades at about 7.5x TTM, not about 6x. The bear's 'HK$6.6 = 5.7x TTM' is really about 6.9x.",
+    "Book value per share (RMB 48.57B / 4.77B shares = RMB 10.18, about HK$11.96) and net debt (RMB 7.58B incl. leases) both verify, so the book-anchored bear_px of HK$6.6 is unaffected.",
+    "If base_fv_px of HK$9.8 is an earnings multiple on RMB 0.99 (record valuation_method = multiple, about 8.4x), rebasing to RMB 0.81 at the same multiple gives about HK$8.0, which is +12% from the live price, not +37%."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 9.8,
+      "to": 8.0,
+      "basis": "FMP statements 2883.HK (Q4-25, H1-26, Q3-26 to 2026-09-30): TTM NI RMB 3.84B -> EPS 0.81, not 0.99 (Q1 double-counted via the H1 cumulative row). Same ~8.4x multiple: 9.8 x 0.81/0.99 = 8.0 HKD."
+    }
+  ],
+  "evidence": [
+    "FMP balance sheet 2026-09-30 (Q3 2026 report): equity RMB 48.57B, total debt RMB 15.05B incl. RMB 1.62B leases, cash RMB 7.48B, net debt RMB 7.58B, shares about 4.77B",
+    "FMP income statements: FY2025 NI RMB 3.84B (EPS 0.81); Q4-25 NI 0.632B; H1-26 cumulative NI 1.981B on revenue 23.41B; Q3-26 NI 1.224B. TTM EPS is about 0.81, not 0.99",
+    "FMP annual income 2020-2025: gross margin 23.0% (2020), 16.4% (2021), 12.3% (2022), 15.9% (2023), 15.7% (2024), 17.4% (2025). The margin fell when costs rose, so the company has no cost pass-through",
+    "COSL earnings calls 2026-03-24 (FY2025) and 2026-10-26 (Q3 2026), via the record's dossier: pricing with CNOOC is 'an old issue'; day rates in the new 3-year contract 'overall maintained steady'"
+  ]
+}

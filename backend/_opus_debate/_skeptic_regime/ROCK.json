@@ -1,0 +1,20 @@
+{
+  "symbol": "ROCK",
+  "verdict": "REFUTED",
+  "kill_fact": "The thesis-gating cash promise failed on primary filings: the Q3 2026 10-Q (filed 2026-11-05) shows long-term debt rising from $1,218.1M (2026-06-30) to $1,238.4M (2026-09-30) with cash only $35.2M, so net debt ex-leases is flat at ~$1.20B (~3.9x) despite the 2026-08-05 promise that operating cash would start paying it down. The same day guidance was cut, the CFO who built the paydown plan resigned (effective 2026-11-20, treasurer as interim), and a ~$30M tax refund slipped into 2027 behind an IRS examination. Deleveraging now rests on asset sales (D.S. Brown $208M, which also removes ~$21M of EBITDA, so leverage barely improves) rather than operating cash, into a roofing market down 13% y/y with unrecovered steel/aluminium/diesel costs. With equity a ~$1.0B sliver on ~$1.2B net debt (plus $147M lease liabilities), a modest further EBITDA miss maps to the ~$17 bear; the claimed cheapness is leverage-priced, not edge.",
+  "corrections": [
+    "Net debt ex-leases verifies at ~$1.20B (LTD $1,238.4M less cash $35.2M, 2026-09-30); FMP total-debt basis including $147.1M lease liabilities is $1.35B. Record's bear excludes leases, which is consistent with post-ASC 842 EBITDA but understates the claims ahead of equity by ~$5/share if leases are treated as debt (footnote, not applied).",
+    "Share count verifies: 29.79M basic / 29.91M diluted weighted (Q3 2026); market cap $1.009B at $33.99.",
+    "D.S. Brown sale ($208M, ~10x EBITDA) cuts EBITDA by ~$21M along with debt, so post-close leverage improves only marginally; any base case that keeps D.S. Brown EBITDA while also deducting the proceeds double-counts."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-11-05 Gibraltar Form 10-Q (Q3 2026, via FMP balance sheet): long-term debt $1,238.4M vs $1,218.1M at 2026-06-30; cash $35.2M; lease liabilities $147.1M; continuing-ops Q3 EBITDA ~$71.9M, interest expense $21.5M",
+    "2026-11-05 Business Wire, 'Gibraltar Reports Third Quarter 2026 Results': residential end market declined 13% in the quarter, 2.5x worse than expected; full-year 2026 guidance lowered",
+    "2026-11-05 Business Wire, 'Gibraltar Industries Announces CFO Transition': CFO Joe Lovechio resigns effective 2026-11-20; Treasurer Jeffrey Watorek interim CFO",
+    "2026-10-15 Business Wire, 'Gibraltar to Sell Infrastructure Business to Saint-Gobain for $208 Million': close expected Q4 2026 subject to conditions"
+  ]
+}

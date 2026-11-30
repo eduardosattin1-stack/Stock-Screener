@@ -1,0 +1,19 @@
+{
+ "symbol": "ALGM",
+ "physical_anchor": "Hall-effect magnetic position/current sensors and motor-driver ICs used in motors, actuators and EV drivetrains",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "Motion control & sensing component layer; sells sensor and motor-driver chips, majority automotive",
+ "true_competitors": [
+  "ON",
+  "NXPI",
+  "TXN",
+  "ADI",
+  "IFX",
+  "MPWR"
+ ],
+ "chain_fit_confidence": "medium"
+}

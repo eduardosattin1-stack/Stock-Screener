@@ -1,0 +1,20 @@
+{
+  "symbol": "JUN3.DE",
+  "verdict": "REFUTED",
+  "kill_fact": "Returns are falling and sit below the cost of capital, and no primary source shows durable pricing power or rising returns. Return on invested capital, from the annual filings via FMP, fell every year: 6.8% (2021), 6.7% (2022), 6.4% (2023), 5.9% (2024), 3.0% (2025). On 10 Nov 2026 management cut the 2030 margin target to 8-9% from about 10% (9M-2026 adjusted EBIT margin 6.8% vs 8.1%). Core truck revenue fell 1.8% (9M 2026) under Chinese price competition. A stable gross margin of about 32% does not prove pricing power while returns are falling. The name trades near a 52-week low (EUR 20.46, low 20.16). The low price reflects returns below the cost of capital, so it is not mispricing the debate can claim as an edge.",
+  "corrections": [
+    "Live price on 25 Nov 2026 is EUR 20.46 (FMP Xetra quote), not EUR 20.48. This is immaterial.",
+    "The dossier's 'pricing power holds' claim (gross margin stable) is not proof of a moat. ROIC fell from 6.8% to 3.0% over 2021-2025, so the moat-erosion flag stands.",
+    "FMP has no Q3-2026 cash-flow filing for this listing. The 9M-2026 FCF of minus EUR 106m is taken from the committee's 10 Nov 2026 reading of the company's nine-month statement and was not re-verified here. The FY guide of more than EUR 50m still needs about EUR 156m+ in Q4."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP key-metrics (annual filings FY2021-FY2025, read 2026-11-25): ROIC 6.82% / 6.72% / 6.42% / 5.85% / 3.04%; ROE 14.8% -> 4.2%.",
+    "Jungheinrich nine-month statement and 2030 target reset, 2026-11-10 (as recorded in dossiers/JUN3.DE.md): 2030 EBIT margin target cut to 8-9% from about 10%; 9M adjusted EBIT margin 6.8% vs 8.1%; 9M FCF minus EUR 106m vs plus EUR 151m.",
+    "FMP quote, Xetra, 2026-11-25: EUR 20.46; 52-week range 20.16-38.16; 200-day average 25.39.",
+    "FMP quarterly cash flow Q2-2026 (period ending 2026-06-30): FCF EUR 18.2m; cash fell EUR 160.6m in the quarter."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "symbol": "NVTS",
+ "physical_anchor": "GaN and SiC power semiconductors for AI datacenter 800V power supplies and EV/solar conversion; small revenue base",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "Power-conversion component supplier into datacenter power racks; component layer, not grid equipment",
+ "true_competitors": [
+  "WOLF",
+  "ON",
+  "IFNNY",
+  "STM",
+  "POWI",
+  "MPWR",
+  "AOSL"
+ ],
+ "chain_fit_confidence": "medium"
+}

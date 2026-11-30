@@ -1,0 +1,56 @@
+{
+  "symbol": "VALE",
+  "sector": "Basic Materials",
+  "signal_type": "future_resources",
+  "company": "Vale S.A.",
+  "metrics_str": "=== FUNDAMENTALS (screener scan, latest fiscal year unless noted) ===\nSector: Basic Materials\nRevenue growth: +6.3% YoY\nReturns / leverage: Net debt 2\n\n=== TTM / LATEST QUARTER (FMP, as of 2026-03-31 — USE THESE OVER THE FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\nTTM FCF 3.35B | TTM diluted EPS 0.66 | latest-Q EPS YoY +33%\n\n=== LIVE CORRECTIONS (override the scan's net-debt and insider fields above) ===\nNet debt/cash (recomputed from the balance sheet, 2026-03-31): NET DEBT 13.55B (borrowings 18.35B + capitalized leases 481M, minus cash 5.28B; ex-lease net debt ≈ 13.07B — filings often quote the ex-lease figure; STATE which definition your SoP uses) — this is a LIABILITY; in any Sum-of-Parts SUBTRACT it from enterprise value, NEVER add it back as 'net cash'; use this, not the scan's net_debt above\nInsider (open-market only): 4 buys (23,801sh) vs 3 sells (249sh) — this is the REAL conviction signal, NOT the grant-inflated buy_ratio above",
+  "dossier": "",
+  "chains": [
+    "copper_electrification"
+  ],
+  "business_model": "producer",
+  "physical_anchor": "Mines and ships iron ore, nickel and copper ore/concentrate from large-scale Brazilian and Indonesian operations.",
+  "commodity_revenue_share": 0.08,
+  "chain_regime": {
+    "copper_electrification": "NEUTRAL"
+  },
+  "resource_metrics": {
+    "chain": "copper_electrification",
+    "torque_metrics": true,
+    "commodity_beta_2y": 0.46,
+    "beta_benchmark": "HGUSD",
+    "beta_is_proxy": false,
+    "ndebt_ebitda": 1.5,
+    "commodity_revenue_share": 0.08,
+    "as_of": "2026-07-14",
+    "ebitda_margin_ttm": 0.2504,
+    "ebitda_margin_band": {
+      "band": "mid(25-45%)",
+      "pct": null,
+      "basis": "fixed_bands",
+      "n_cohort": 2
+    },
+    "fcf_torque_10pct": 0.032,
+    "torque_note": "SYMMETRIC: fcf_torque_10pct is the +/-10% commodity move's % EBITDA swing (read the downside too). beta_is_proxy=False (proxy ETF regression where the spot is off-FMP)."
+  },
+  "gates": {
+    "ttm_fcf": 3351978890,
+    "ttm_ocf": 9289638102,
+    "ttm_capex": -5937659212,
+    "ttm_ebitda": 9898812091,
+    "ttm_revenue": 39533207477,
+    "rev_yoy": 0.0628,
+    "cash_sti": 5276190000,
+    "balance_date": "2026-03-31",
+    "balance_sheet_stale": false,
+    "monthly_burn": 0.0,
+    "runway_months": null,
+    "growth_capex_fcf_negative": false,
+    "pass_cash": true,
+    "pass_profit": true,
+    "adv_usd": 210552680.0,
+    "royalty_hint": false,
+    "funded_solvency": "strong",
+    "net_funded_debt_ebitda": 1.5040395947553686
+  }
+}

@@ -1,0 +1,20 @@
+{
+ "symbol": "MAIR",
+ "physical_anchor": "Manufactures physical industrial air-handling/HVAC and cooling equipment, including data-center thermal-management systems.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Manufactures industrial air-handling, filtration and mission-critical cooling equipment (including data-center thermal-management systems) -- a physical equipment toll-taker adjacent to the AI-datacenter power/infrastructure buildout.",
+ "true_competitors": [
+  "VRT",
+  "MTRS.ST",
+  "MOD",
+  "TT",
+  "JCI",
+  "CARR",
+  "CECO"
+ ],
+ "chain_fit_confidence": "medium"
+}

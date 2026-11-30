@@ -1,0 +1,20 @@
+{
+  "symbol": "6198.HK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Minor: 9M 2026 attributable profit verifies at RMB4.13B (Q1 1.362 + Q2 1.382 + Q3 1.386), not ~4.15B; still ~1% below 9M 2025, so the flat-earnings bear point stands but does not break the value case.",
+    "Minor: net cash at 2026-09-30 is RMB11.48B including leases (cash+ST inv RMB16.49B vs total debt RMB5.00B); share count 6.4911B unchanged all of 2026 (no dilution). The FMP Q4-2025 share count of 4.07B is a feed artifact, not a real event.",
+    "Thesis weakness noted, not a kill: catalyst is SOFT_EXTENDED (no dated hard catalyst); upside to HK$9.4 relies on a re-rating of a flat-EPS state-owned port whose net cash minorities may never receive. Bear level HK$6.3 (~0.73x book of ~HK$8.66/share, ~6.8x TTM EPS ~HK$0.92) is consistent with the verified balance sheet."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statements Q1-Q3 2026 (periods ending 2026-03-31/06-30/09-30): attributable net income RMB1.362B/1.382B/1.386B; Q3 revenue RMB5.02B; weighted shares 6.4911B each quarter.",
+    "FMP balance sheet 2026-09-30: cash+short-term investments RMB16.485B, total debt RMB5.000B (incl. RMB0.613B leases), stockholders' equity RMB47.66B, no preferred stock.",
+    "FMP quote 2026-11-03: HK$7.62, 52-week range HK$6.25-8.27, market cap ~HK$63.4B.",
+    "FMP stock news search 2026-11-03: no litigation, regulatory, dilution or covenant items returned for 6198.HK."
+  ]
+}

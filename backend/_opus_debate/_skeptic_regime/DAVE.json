@@ -1,0 +1,28 @@
+{
+  "symbol": "DAVE",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Net cash is overstated in the adverse case. The 10-Q balance sheet at 2026-09-30 shows cash and short-term investments of $313.3M against total debt of $268.7M, so reported net debt is -$1.2M. That is about $0.10 a share, not the 'about $3 a share' the adverse case keeps. The dossier's 'net cash about $45M' does not reconcile with the filed balance sheet. Carried through the record's own schedule: 10 x $16 = $160, less $10 for the settlement reserve, plus about $0 of net cash, gives about $150 minus $3, so about $147. Footnote-level: the thesis arithmetic is intact.",
+    "The national bank charter is no longer an 'if'. Dave filed an application for Dave Bank, N.A. on 2026-11-16 (company press release). The capital requirement and federal examiner risk the adverse case describes is therefore a live, dated process, not a hypothetical. It does not move a number.",
+    "Context on '-48% reported EPS': Q3-2026 diluted EPS is $3.30 against $6.34 a year earlier, which verifies. But the year-ago quarter carried a $33.6M income-tax benefit (tax line of -$33.6M against $58.4M pre-tax income), so most of the decline is a tax-comparison artifact rather than operating erosion. Pre-tax income was $74.5M against $58.4M. Trailing diluted EPS of $12.38 (3.30 + 0.49 + 4.02 + 4.57) verifies. The point about adjusted numbers flattering the business still holds through Q2-2026 reported pre-tax income of $14.7M, but the specific y/y figure overstates the case.",
+    "Legal overhang has widened since the 2026-11-10 skeptic pass: plaintiff-firm 'investigations' kept coming through 2026-11-24 (Portnoy 11-23, Pomerantz 11-24). These are still solicitations, not a filed or certified class action, and they relate to the 10-Q disclosure of inquiries from the CT and MD banking regulators and subpoenas from the MD and NY Attorneys General and NY DFS. No new regulatory action, settlement or ruling was found. This is not a kill fact, but the reserve of about $140M in the adverse case is a judgement, not a disclosed number."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 150.0,
+      "to": 147.0,
+      "basis": "10-Q period ended 2026-09-30 (filed 2026-11-04): cash+STI $313.3M less total debt $268.7M = net debt -$1.2M, about $0.1/sh, not the assumed +$3/sh; so 10x$16 - $10 reserve + ~$0 = ~$147 (was $150)"
+    }
+  ],
+  "evidence": [
+    "Dave Inc. Form 10-Q, quarter ended 2026-09-30, filed 2026-11-04: revenue $197.7M, net income $63.8M, diluted EPS $3.30 on 13.92M diluted shares, cash+STI $313.3M, total debt $268.7M (short-term $75.0M, long-term $193.5M), net debt -$1.2M (via FMP statements)",
+    "Dave Inc. Form 10-Q, quarter ended 2025-09-30, filed 2025-11-04: diluted EPS $6.34, including an income-tax benefit of $33.6M on $58.4M pre-tax income (via FMP statements)",
+    "Dave Inc. press release 2026-11-16 (GlobeNewswire): 'Dave Files Application to Establish Dave Bank, N.A.', a full-service national bank charter",
+    "Plaintiff-firm notices 2026-11-11 to 2026-11-24 (Holzer, Lowey Dannenberg, Kirby McInerney, Portnoy, Pomerantz) cite the 2026-11-04 10-Q disclosure of CT/MD banking-regulator inquiries and MD/NY AG and NY DFS subpoenas; none reports a filed complaint. Close on 2026-11-24 was $229.96, market cap $2.64B (FMP quote)"
+  ]
+}

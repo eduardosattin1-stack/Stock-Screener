@@ -1,0 +1,21 @@
+{
+ "symbol": "FLR",
+ "physical_anchor": "Engineers and builds power plants, LNG and industrial facilities; holds NuScale SMR stake",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.25,
+ "value_chain_position": "Grid/generation EPC; toll-taker on energy and nuclear project construction",
+ "true_competitors": [
+  "PWR",
+  "KBR",
+  "J",
+  "ACM",
+  "MTZ",
+  "BWXT",
+  "Bechtel",
+  "Samsung C&T"
+ ],
+ "chain_fit_confidence": "medium"
+}

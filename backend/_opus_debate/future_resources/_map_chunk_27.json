@@ -1,0 +1,602 @@
+[
+ {
+  "symbol": "NAVN",
+  "name": "Navan, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 6481639657,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 30323000,
+   "ttm_ocf": 47275000,
+   "ttm_capex": -16952000,
+   "ttm_ebitda": -265358000,
+   "ttm_revenue": 825873000,
+   "rev_yoy": 0.3483,
+   "cash_sti": 909884000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 72536823.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NB",
+  "name": "NioCorp Developments Ltd.",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 331028487,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -34402000,
+   "ttm_ocf": -15446000,
+   "ttm_capex": -18956000,
+   "ttm_ebitda": -11040000,
+   "ttm_revenue": 0,
+   "rev_yoy": null,
+   "cash_sti": 403364000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2866833.0,
+   "runway_months": 140.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 4966542.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NBIS",
+  "name": "Nebius Group N.V.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 20954400000,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -12421299999,
+   "ttm_ocf": 5065400000,
+   "ttm_capex": -17486700000,
+   "ttm_ebitda": 1379600000,
+   "ttm_revenue": 2189800000,
+   "rev_yoy": 5.3583,
+   "cash_sti": 7425600000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1035108333.0,
+   "runway_months": 7.2,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2471734750.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 0.20877020630526033
+  }
+ },
+ {
+  "symbol": "NCNO",
+  "name": "nCino, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 2236320080,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 132169000,
+   "ttm_ocf": 133613000,
+   "ttm_capex": -1444000,
+   "ttm_ebitda": 92506000,
+   "ttm_revenue": 622244000,
+   "rev_yoy": 0.0857,
+   "cash_sti": 83290000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 30793808.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.111955857007839
+  }
+ },
+ {
+  "symbol": "NEOG",
+  "name": "Neogen Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 2379535400,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 49749000,
+   "ttm_ocf": 85247000,
+   "ttm_capex": -35497999,
+   "ttm_ebitda": 105129000,
+   "ttm_revenue": 883991000,
+   "rev_yoy": -0.0033,
+   "cash_sti": 172000000,
+   "balance_date": "2026-08-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 16266898.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 0.3589257816007327
+  }
+ },
+ {
+  "symbol": "NET",
+  "name": "Cloudflare, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 102962510364,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 321982000,
+   "ttm_ocf": 681670000,
+   "ttm_capex": -359688000,
+   "ttm_ebitda": 28071000,
+   "ttm_revenue": 2732836000,
+   "rev_yoy": 0.3573,
+   "cash_sti": 5128693000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 588521035.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 18.72080036551669
+  }
+ },
+ {
+  "symbol": "NEXA",
+  "name": "Nexa Resources S.A.",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 1324386110,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 149218720,
+   "ttm_ocf": 558748016,
+   "ttm_capex": -409529296,
+   "ttm_ebitda": 1024110000,
+   "ttm_revenue": 3621132000,
+   "rev_yoy": 0.2804,
+   "cash_sti": 415103000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4433800,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NGVT",
+  "name": "Ingevity Corporation",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 1939689230,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 122600000,
+   "ttm_ocf": 180500000,
+   "ttm_capex": -57900000,
+   "ttm_ebitda": 188700000,
+   "ttm_revenue": 1132300000,
+   "rev_yoy": -0.1161,
+   "cash_sti": 85400000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 18288959.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 67.21052631578948
+  }
+ },
+ {
+  "symbol": "NIQ",
+  "name": "NIQ Global Intelligence Plc",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 4970429145,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 409508340,
+   "ttm_ocf": 523888498,
+   "ttm_capex": -114380158,
+   "ttm_ebitda": 883199999,
+   "ttm_revenue": 4455100000,
+   "rev_yoy": -0.0061,
+   "cash_sti": 614900000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 23028809.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.79279535497489
+  }
+ },
+ {
+  "symbol": "NN",
+  "name": "NextNav Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 1111961053,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -56810000,
+   "ttm_ocf": -56431000,
+   "ttm_capex": -379000,
+   "ttm_ebitda": -108094000,
+   "ttm_revenue": 4672000,
+   "rev_yoy": -0.1565,
+   "cash_sti": 264097000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 4734167.0,
+   "runway_months": 55.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 25543249.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NNDM",
+  "name": "Nano Dimension Ltd.",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 240724561,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -67028050,
+   "ttm_ocf": -66040440,
+   "ttm_capex": -987610,
+   "ttm_ebitda": -144553000,
+   "ttm_revenue": 125918000,
+   "rev_yoy": 0.5414,
+   "cash_sti": 395418000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5585671.0,
+   "runway_months": 70.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 2242795.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NNE",
+  "name": "Nano Nuclear Energy Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 474691611,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -39502218,
+   "ttm_ocf": -23572938,
+   "ttm_capex": -15929280,
+   "ttm_ebitda": -45701206,
+   "ttm_revenue": 214042,
+   "rev_yoy": null,
+   "cash_sti": 579991110,
+   "balance_date": "2026-06-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 3291852.0,
+   "runway_months": 176.2,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 17384682.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NRG",
+  "name": "NRG Energy, Inc.",
+  "sector": "Utilities",
+  "industry": "Independent Power Producers",
+  "mcap": 19090934352,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": 689000000,
+   "ttm_ocf": 2168000000,
+   "ttm_capex": -1479000000,
+   "ttm_ebitda": 3957000000,
+   "ttm_revenue": 35000000000,
+   "rev_yoy": 0.1753,
+   "cash_sti": 148000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 347060654.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 8.986397201710066
+  }
+ },
+ {
+  "symbol": "NRGV",
+  "name": "Energy Vault Holdings, Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 512716943,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -62805000,
+   "ttm_ocf": 63216000,
+   "ttm_capex": -126021000,
+   "ttm_ebitda": -81911000,
+   "ttm_revenue": 205623000,
+   "rev_yoy": 1.4527,
+   "cash_sti": 180521000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5233750.0,
+   "runway_months": 34.5,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 20085330.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NTSK",
+  "name": "Netskope, Inc. Class A Common Stock",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 10431244696,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -68264000,
+   "ttm_ocf": -41093000,
+   "ttm_capex": -27171000,
+   "ttm_ebitda": -718740000,
+   "ttm_revenue": 802636000,
+   "rev_yoy": 0.304,
+   "cash_sti": 1067363000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5688667.0,
+   "runway_months": 187.6,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 167300030.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NUAI",
+  "name": "New Era Energy & Digital, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 482068229,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -29620869,
+   "ttm_ocf": -24057333,
+   "ttm_capex": -5563536,
+   "ttm_ebitda": -55381303,
+   "ttm_revenue": 1176944,
+   "rev_yoy": 0.6453,
+   "cash_sti": 117570836,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2468406.0,
+   "runway_months": 47.6,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 36583505.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NVCR",
+  "name": "Novocure Ltd",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 1342195209,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -20298000,
+   "ttm_ocf": 3587000,
+   "ttm_capex": -23885000,
+   "ttm_ebitda": -104207000,
+   "ttm_revenue": 725388000,
+   "rev_yoy": 0.1294,
+   "cash_sti": 463479000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1691500.0,
+   "runway_months": 274.0,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 16186215.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NVMI",
+  "name": "Nova Ltd.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 9293442183,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 254539000,
+   "ttm_ocf": 279204999,
+   "ttm_capex": -24665999,
+   "ttm_ebitda": 349917000,
+   "ttm_revenue": 1000731000,
+   "rev_yoy": 0.1736,
+   "cash_sti": 1077318000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 106250803.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1.2933364696709893
+  }
+ },
+ {
+  "symbol": "NVTS",
+  "name": "Navitas Semiconductor Corp",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 1754494007,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -76414000,
+   "ttm_ocf": -75012999,
+   "ttm_capex": -1401000,
+   "ttm_ebitda": -108383000,
+   "ttm_revenue": 40414000,
+   "rev_yoy": -0.2859,
+   "cash_sti": 531479000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 6367833.0,
+   "runway_months": 83.5,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 88755869.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "NXE",
+  "name": "NexGen Energy Ltd.",
+  "sector": "Energy",
+  "industry": "Uranium",
+  "mcap": 4699277418,
+  "lane": "b",
+  "chains_hint": [
+   "uranium_fuel_cycle"
+  ],
+  "gates": {
+   "ttm_fcf": -301563348,
+   "ttm_ocf": -90145367,
+   "ttm_capex": -211417979,
+   "ttm_ebitda": -140635427,
+   "ttm_revenue": 0,
+   "rev_yoy": null,
+   "cash_sti": 824453256,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 25130279.0,
+   "runway_months": 32.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 56879154.0,
+   "royalty_hint": false
+  }
+ }
+]

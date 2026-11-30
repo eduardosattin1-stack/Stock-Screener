@@ -1,0 +1,27 @@
+{
+  "symbol": "POL.OL",
+  "verdict": "REFUTED",
+  "kill_fact": "The cheapness is not there at the verified price. FMP quote 2026-11-16: NOK 60.00, market cap NOK 2,940m, against the record's own base fair value of NOK 61 (about 2% upside, no margin of safety for a value seat). On the 2026-09-30 balance sheet (cash plus bond funds NOK 840.4m, leases NOK 529.8m, minorities NOK 85.3m, associates/long-term investments NOK 287.5m) the operating business has an EV of about NOK 2,427m, which is about 23x trailing EBIT of NOK 103.6m (Q4-25 12.7 + Q1-26 -8.8 + Q2-26 34.4 + Q3-26 65.3) and about 44x trailing EPS of NOK 1.37 (net income 4.5 - 15.8 + 34.7 + 43.4 = NOK 66.8m over 49.0m shares). The margin recovery is already in the price; revenue is flat to down (Q3-26 NOK 818.6m vs NOK 830.0m in Q3-25, -1.4%), so the only path to upside is further cost cuts, and the cash that could be returned is partly prepaid subscriptions (other current liabilities NOK 719.9m) and is being spent on low-return local-paper buy-ins (minority fell NOK 115.0m to 85.3m in Q3 with the Polaris Media Sor buy-out). A priced recovery with a symmetric-to-negative skew is not a value edge.",
+  "corrections": [
+    "Bear case arithmetic: the record's own sop_bear sums to NOK 1,698m (1,430 + 638 + 245 - 530 - 85) and then adds an unexplained ~NOK 452m 'credit for the dividend-paying base' to reach NOK 2,150m. That add-on double counts: the dividend is paid out of the same EBIT and cash already valued. Without it the bear level is NOK 1,698m / 49.0m shares = about NOK 34.7, not NOK 44. Downside to bear at NOK 60 is therefore about NOK 25, not NOK 16.",
+    "All other load-bearing inputs verify against FMP's 2026-09-30 statements: cash and short-term investments NOK 840.4m, lease liabilities NOK 529.8m, bank debt NOK 1.7m, minorities NOK 85.3m, long-term investments NOK 287.5m, ~49.0m shares, TTM EPS NOK 1.37. No hidden debt or preferred stack found.",
+    "Could not re-verify the Q3-2026 adjusted EBITDA/digital-revenue figures from the company release this run (web search budget exhausted; dossier flags them as summary-sourced). FMP reported Q3-26 EBITDA NOK 119.2m and EBIT NOK 65.3m, consistent with the dossier's 'Q3 EBIT NOK 58-65m'."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 44.0,
+      "to": 34.7,
+      "basis": "Record's own sop_bear components (EBIT 130m x 11 = 1,430 + adj. cash 638 + associates 245 - leases 530 - minorities 85 = 1,698m, inputs verified vs FMP balance sheet 2026-09-30) / 48.99m shares = NOK 34.7; the extra NOK 452m 'dividend-paying base' credit double counts the same earnings and cash and is removed."
+    }
+  ],
+  "evidence": [
+    "FMP quote POL.OL 2026-11-16: price NOK 60.00, market cap NOK 2,939.5m, 52-week range 49.4-64.6.",
+    "FMP quarterly balance sheet 2026-09-30 (Q3 2026): cash+short-term investments NOK 840.4m, lease obligations NOK 529.8m, long-term debt NOK 1.7m, other current liabilities NOK 719.9m, minority interest NOK 85.3m (115.0m at 2026-06-30), long-term investments NOK 287.5m.",
+    "FMP quarterly income statements Q3-2025 to Q3-2026: revenue Q3-26 NOK 818.6m vs Q3-25 NOK 830.0m; EBIT Q4-25 12.7m, Q1-26 -8.8m, Q2-26 34.4m, Q3-26 65.3m (TTM 103.6m); net income TTM NOK 66.8m, weighted shares 48.99m (EPS TTM 1.37).",
+    "Polaris Media Q2 2026 press release (2026-08-14, as cited in dossier): revenue -2% to NOK 902m; digital subscriptions 492,500 (+8%)."
+  ]
+}

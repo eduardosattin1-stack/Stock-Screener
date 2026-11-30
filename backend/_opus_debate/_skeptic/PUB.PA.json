@@ -1,0 +1,19 @@
+{
+  "symbol": "PUB.PA",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Balance sheet: the thesis carries 'net debt ~EUR 1.46B (~EUR 5.8/share)' as a load-bearing anchor. The company's FY2025 release (Feb 3, 2026) reports a NET CASH position of EUR 548M at Dec 31, 2025 (vs EUR 775M net cash at Dec 31, 2024; LTM average net debt EUR 971M). The EUR 1.46B figure appears to be a lease-inclusive recomputation, not the company's definition. Direction is FAVORABLE to the value case (balance sheet better than modeled); SoP arithmetic is intact because the debt line was treated as 'already embedded in equity value', not additive.",
+    "Per-share claim: '2025 EPS flat-to-down (about -0.5% YoY)' conflates net income with EPS. Primary: net income EUR 1,653M vs EUR 1,660M (-0.4%), but HEADLINE DILUTED EPS was EUR 7.48 vs EUR 7.30 = +2.5% reported, +6.6% at constant currency. The 'per-share engine quietly stalled' pillar is overstated; it holds only on a GAAP net-income-per-share basis (~flat), driven by FX, EUR 151M restructuring, and a EUR 59M earn-out revaluation expense.",
+    "Verified intact: FCF EUR 2,032M in 2025 and 2026 guide 'c. EUR 2.1B' (confirms ~EUR 8.3/share on 253.3M diluted shares); dividend EUR 3.75 (+4.2%, AGM May 27, 2026); FY2025 organic +5.6%, margin 18.2%; Q1 2026 net organic +4.5% with 4-5% guidance reaffirmed and '4% rock solid'; Omnicom-IPG merger CLOSED Nov 26, 2025 (0.344x all-stock, ~$25B pro forma revenue) so catalyst_status FIRED is correct; spot ~EUR 87-88 and market cap ~EUR 22B verify; next print Jul 16, 2026.",
+    "No hidden disqualifier found: no litigation, covenant, or dilution event in Feb-Jul 2026 news flow; impairments fell (EUR 37M vs EUR 86M); Sapient drag is disclosed and ongoing, not new. Q4 2025 print was a revenue miss with a stock drop, consistent with the thesis's 43% beat-rate caution."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "evidence": [
+    "Publicis Groupe FY2025 Results press release, Feb 3, 2026 (publicisgroupe.com / GlobeNewswire): headline diluted EPS EUR 7.48 vs 7.30, net income EUR 1,653M, net revenue EUR 14,547M (+5.6% organic), FCF EUR 2,032M, net cash EUR 548M at Dec 31 2025, dividend EUR 3.75, 2026 guide +4-5% organic and c. EUR 2.1B FCF",
+    "Publicis Groupe Q1 2026 Revenue press release, Apr 14, 2026 (publicisgroupe.com / GlobeNewswire): net revenue EUR 3,460M, +4.5% net organic, 4-5% FY guidance confirmed with 4% floor 'rock solid', EUR/USD 1.170 avg FX headwind -7.6%",
+    "Omnicom press release / Form 8-K, Nov 26, 2025 (omc.com, sec.gov): 'Omnicom Completes Acquisition of Interpublic' — all-stock 0.344 exchange ratio, ~$25B pro forma revenue combined entity",
+    "Market data (Investing.com/Yahoo Finance, early Jul 2026): PUB.PA ~EUR 87-88, market cap ~EUR 22.0B (~251-253M shares), next earnings Jul 16, 2026; Q4 2025 earnings-call coverage noted revenue miss and stock drop (Investing.com transcript, Feb 2026)"
+  ]
+}

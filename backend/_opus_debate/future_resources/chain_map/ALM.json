@@ -1,0 +1,19 @@
+{
+ "symbol": "ALM",
+ "physical_anchor": "Tungsten concentrate and oxide from Sangdong (Korea) and Panasqueira (Portugal) mines",
+ "chains": [
+  "rare_earth_strategic"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.95,
+ "value_chain_position": "Ex-China tungsten mining; sells APT/concentrate into carbide, defense and industrial users",
+ "true_competitors": [
+  "ALM.AX",
+  "EQ.AX",
+  "ILA.AX",
+  "SANDVIK",
+  "GTBIF",
+  "CHINATUNGSTEN"
+ ],
+ "chain_fit_confidence": "high"
+}

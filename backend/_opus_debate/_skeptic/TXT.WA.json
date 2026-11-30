@@ -1,0 +1,21 @@
+{
+ "symbol": "TXT.WA",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "No load-bearing level moved. The bear-side figures check against primary sources: MRR USD 7.29m at the end of the September quarter (-2.3% q/q, +3.3% y/y) and payments received USD 23.61m (+6.2% y/y, -2.4% q/q), per the company's 2 Oct 2026 release. FY2025/26 net profit was PLN 116.6m on PLN 329.1m revenue, a 35% net margin and PLN 4.53 a share on 25.75m shares. Q1 2026/27 net profit was PLN 29.1m against PLN 31.0m a year earlier (-6%), which puts trailing EPS at about PLN 4.45. The PLN 109.7m (PLN 4.26) payout is 94% of profit, consistent with the record's 90-100% payout claim.",
+  "Net-cash leg of bear_px: the basis of the 2026-10-12 correction (PLN 89.8m net cash at 30 Jun less the PLN 54.8m October final = PLN 1.4 a share) left out the second advance of PLN 25.235m, paid 29 Jul 2026 and also after the 30 Jun balance sheet. Only cash generated in the September quarter offsets it. Q1 2026/27 operating cash flow was PLN 41.5m and cash stood at PLN 93.9m. That gives roughly 93.9 - 25.2 - 54.8 + about 30 of Jul-Sep free cash flow = about PLN 44m gross, or about PLN 40m net of leases, which is about PLN 1.5-1.7 a share. The 1.4 level survives within about PLN 0.3. The bear_px of 29.4 stands and is not re-typed.",
+  "Thesis weakness, not a kill: the load-bearing catalyst (end of grandfathered LiveChat pricing) is FIRED and spent, and the September quarter gave back about a third of the June-quarter MRR gain. What is left is a stabilisation bet at about 1:1 reward-to-risk (bear 29.4 / base 50 around a price of about PLN 40). The pressures on it are real: acquisition is still weak, the sales team is disbanded, net margin is falling and AI exposure is material. In PLN, revenue is still shrinking (-2% y/y in Q1) while USD revenue grows +2%, so PLN strength is an extra headwind the bear does not price. None of this breaks the arithmetic. Returns remain far above the cost of capital, and MRR is still up year on year, so this is not a melting business.",
+  "Hidden-disqualifier sweep: the company's current-report feed from 1 Jun to 2 Oct 2026 shows no litigation, no covenant (no bank debt), no dilution and no buyback. The management board was reappointed for 2026-2029 (in force 6 Aug 2026). There have been no new filings since the 2 Oct KPI release. The next information event is the H1 2026/27 report, expected late November on the company's pattern (26 Nov 2025, 26 Nov 2024); that is the cost-line test. Process note: the FMP MCP key was rejected again in this session (Invalid API KEY), so the facts were verified against the company IR site and Polish press reports of the company filings."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "2026-10-02 Text S.A. IR release 'Text's Q2 KPIs: USD 7.29 mn MRR and USD 23.61 mn payments received' (investor.text.com/news): MRR +3.3% y/y, -2.3% q/q; payments received +6.2% y/y, -2.4% q/q; API usage fees >USD 450k",
+  "2026-08-28 Text S.A. Q1 2026/27 report (investor.text.com/financial-reports; figures as reported by Parkiet 2026-08-31 'Analitycy: ciemnozolta lampka ostrzegawcza dla Text'): revenue PLN 83.2m, EBITDA PLN 38.6m, net profit PLN 29.1m vs 31.0m y/y, operating cash flow PLN 41.5m, cash PLN 93.9m at 30 Jun 2026",
+  "2026-06-30 / 2026-08-06 Text S.A. current reports (investor.text.com/current-reports): second advance of PLN 25.235m on the FY2025/26 dividend (paid 29 Jul 2026); AGM adopts PLN 109.7m = PLN 4.26/share on 25,750,000 shares, PLN 2.13 balance with record date 8 Oct and payment 15 Oct 2026",
+  "2026-06-26 Text S.A. FY2025/26 annual report (as reported by BiznesRadar): revenue PLN 329.1m, net profit PLN 116.6m, ARR USD 83.12m"
+ ]
+}

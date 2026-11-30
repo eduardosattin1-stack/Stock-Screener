@@ -1,0 +1,35 @@
+{
+  "symbol": "GPOR",
+  "verdict": "REFUTED",
+  "kill_fact": "The base fair value's free-cash-flow cross-check is built on a ~$380M 'normalized' FCF that the filed cash flow does not support. Per the Q2-2026 10-Q (CIK 0000874499, filed 2026-08-04), Q2 GAAP FCF was NEGATIVE $25.0M ($149.929M operating cash flow less $174.954M invested in PP&E), and LTM GAAP FCF is $250.0M (Q3-25 $79.179M + Q4-25 $40.762M + Q1-26 $155.085M + Q2-26 -$25.025M). The company's own non-GAAP route agrees: H1-2026 adjusted FCF is $125.4M ($119.0M Q1 + $6.4M Q2, per the 2026-08-03 release), annualizing to ~$251M. So the record assumes a 42% EBITDA-to-FCF conversion ($380M on $900M) against an actual ~28% ($125.4M on $443.1M H1 adjusted EBITDA) -- and it does so in a half-year that CONTAINED the strong-gas Q1, i.e. the favourable half. Re-running the record's own base schedule with the verified LTM FCF: EBITDA leg $900M x 4.7x = $4,230M EV less $921.361M net debt = $3,308.6M / 17.945M diluted shares = $184.38; FCF leg $250.0M / 17.945M = $13.93/sh x 9.5x = $132.35; blended base fair value $158, not $193. At the $169.60 mark the stock trades ABOVE its own corrected base case (-6.8%), so the deep-value premise -- the entire reason for the seat -- does not survive its own arithmetic once the cash-flow input is marked to the filed statement.",
+  "corrections": "(1) FCF anchor is the kill: normalized FCF $380M is ~52% above LTM actual $250M; the same inflation runs through every rung of the ladder (bear $300M, bull $430M all assume ~40% conversion vs ~28% actual), so all three levels are restated on the record's own multiples -- see corrections_typed. The mechanism is capex the record never deducts: it books the $140M discretionary-acreage program announced 2026-08-03 ($40.3M already spent in Q2) as a soft CATALYST while leaving it out of the cash-flow schedule, which is why cash capex ($174.954M in Q2) runs far above the $148.6M accrual capex the adjusted-FCF headline uses. (2) The buyback -- the single load-bearing re-rating mechanism (catalyst_status SOFT_EXTENDED) -- is majority debt-funded, not cash-funded. H1-2026 repurchases were $242.343M of cash ($169.752M Q1 + $72.591M Q2) against $130.06M of GAAP FCF, with long-term net debt issuance of +$133.0M (+$35.0M Q1, +$98.0M Q2). Net debt went $786.934M (2025-12-31) -> $821.154M (2026-03-31) -> $921.361M (2026-06-30), +$134.4M YTD, up ~34% from $689.059M at 2025-09-30. This is balance-sheet-financed per-share accretion at an average price ABOVE the current quote (~$178.50 in Q2), not free-cash compounding, and it is self-limiting. Leverage is no longer comfortably 'sub-one-times': $921.361M net debt against ~$938M LTM GAAP EBITDA is ~0.98x and rising. (3) The overhang is larger than the record's qualitative note: Silver Point Capital L.P., a 10%-owner with board representation, still held 2,605,729 shares after selling 844,156 in early March 2026 at $204.22 (Form 4 filed 2026-03-04) -- ~14.5% of the ~18.0M share count, roughly fifteen quarters of the decelerated Q2 buyback pace. (4) Minor: bear_thesis names the new CEO 'Nick Delazzo'; SEC Forms 3/4 (CIK 0001504988) show Domenic J. Dell'Osso Jr., as the rest of the record has it. Severity is material because a load-bearing valuation input moved and the corrected base fair value falls below the live price.",
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 158.0,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 193.0,
+      "to": 158.0,
+      "basis": "Q2-2026 Form 10-Q (CIK 0000874499, filed 2026-08-04): LTM GAAP FCF = $250.0M (79.179 + 40.762 + 155.085 - 25.025), not the $380M 'normalized' the record assumes; company's own H1-2026 adjusted FCF $125.4M annualizes to ~$251M. Record's own base schedule re-run: EBITDA leg $900M x 4.7x = $4,230M EV - $921.361M net debt = $3,308.6M / 17.945M diluted sh = $184.38; FCF leg $250.0M / 17.945M = $13.93 x 9.5x = $132.35; blend = $158.4 -> $158."
+    },
+    {
+      "field": "bear_px",
+      "from": 120.0,
+      "to": 98.0,
+      "basis": "Same 10-Q. sop_bear's FCF cross-check ($300M) carries the identical ~42%-conversion error; scaled to the verified actual (250/380 = 0.658) gives $197.4M -> /17.945M = $11.00/sh x 7.5x = $82.5. EBITDA leg unchanged at $800M x 3.7x = $2,960M - $921.361M = $2,038.6M / 17.945M = $113.6. Blend = $98.0."
+    },
+    {
+      "field": "bull_px",
+      "from": 259.0,
+      "to": 214.0,
+      "basis": "Same 10-Q. sop_bull's $430M FCF cross-check carries the same conversion error; scaled by 0.658 = $282.9M -> /17.945M = $15.77/sh x 11x = $173.4. EBITDA leg unchanged at $1,000M x 5.5x = $5,500M - $921.361M = $4,578.6M / 17.945M = $255.1. Blend = $214.3 -> $214."
+    }
+  ],
+  "evidence": [
+    "Gulfport Energy Q2-2026 Form 10-Q, CIK 0000874499, filed 2026-08-04 (statement of cash flows): net cash provided by operating activities $149.929M less investments in property, plant & equipment $174.954M = GAAP free cash flow of NEGATIVE $25.025M for the quarter; balance sheet total debt $922.415M less cash $1.054M = net debt $921.361M; diluted weighted-average shares 17.945M.",
+    "Gulfport Energy press release, 'Gulfport Energy Reports Second Quarter 2026 Financial and Operating Results and Provides Outlook on Discretionary Acreage Opportunities', Business Wire, 2026-08-03: $87.1M net income, $179.1M adjusted EBITDA, $149.9M operating cash flow, $6.4M adjusted free cash flow, ~962.8 MMcfe/d production, $148.6M capital expenditures (accrual) -- versus $174.954M of cash capex in the filed 10-Q.",
+    "Forms 10-Q/10-K cash-flow statements (filed 2026-05-06, 2026-08-04, 2026-02-25): H1-2026 common stock repurchased $242.343M ($169.752M + $72.591M) against $130.06M of H1 GAAP FCF, with long-term net debt issuance of +$133.0M (+$35.0M Q1, +$98.0M Q2); net debt $786.934M at 2025-12-31 -> $921.361M at 2026-06-30.",
+    "SEC Form 4, Silver Point Capital L.P. (reporting CIK 0001332784, issuer CIK 0000874499), filed 2026-03-04: sales of 759,740 shares (2026-03-02) and 84,416 shares (2026-03-03) at $204.22, leaving 2,605,729 shares held -- ~14.5% of the ~18.0M share count."
+  ]
+}

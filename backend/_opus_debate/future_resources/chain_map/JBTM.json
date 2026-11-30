@@ -1,0 +1,15 @@
+{
+ "symbol": "JBTM",
+ "physical_anchor": "Automated poultry, meat and fish processing lines — cutting, grading, deboning and packaging machinery.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Factory-automation equipment maker for protein and food processors — sells automated processing/packaging lines plus aftermarket parts and service.",
+ "true_competitors": [
+  "MIDD",
+  "ITW"
+ ],
+ "chain_fit_confidence": "medium"
+}

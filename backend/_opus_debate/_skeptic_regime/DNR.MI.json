@@ -1,0 +1,20 @@
+{
+  "symbol": "DNR.MI",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is unrebutted. The deterministic screen flags DNR.MI as a terminal-erosion candidate (gross margin eroding, returns below cost of capital), and nothing on the record proves durable pricing power or rising returns. ROIC ran 10.9% (2023), 7.2% (2024) and 7.7% (2025), at or below a fair cost of capital. Gross margin is 29.2% on the latest screen year against 38.2% in 2022. Pool-chemical growth above 60% was price passed through on raw-material inflation, with volumes up only low single digits; that is cost pass-through, not pricing power. The cash picture points the same way: 87m EUR of net cash (Dec-2025) became about 30m EUR of net debt including leases (30-Jun-2026) after a 134.7m EUR first-half working-capital build, of which management explained only about 50m. Inventory reached 369.5m EUR, the cash cycle is about 247 days, and trailing FCF is about -12m EUR, all before the BW Water payment of about 52m EUR on 1-Jul-2026. The working-capital recovery has already slipped once, from 'from second half-year' (6-May-2026) to 'gradual improvement' (30-Jul-2026). I could not verify any of this against a primary source this session. The FMP MCP returned 'Method not found' on statements and quote, and the shared web-search budget was used up. With nothing primary to confirm the moat, the default verdict stands.",
+  "corrections": [
+    "The record has no structural floor (downside_floor_px null) and the catalyst is SOFT_EXTENDED. The 9M-2026 statement (about 3-6 Nov 2026) is the first test of the cash recovery, so it is a binary, not a hard catalyst.",
+    "Overhang: Snam's remaining 16.6% stake (about 33m shares, about 150 days of average volume) comes free when its lock-up ends around late Dec-2026. Placement reference: 6.69 EUR on 21-22 Sep 2026.",
+    "Earlier screen figures (1.61 EUR EPS, 5.3x FCF, 87m EUR net cash, fair value 44.51) are void: they rest on a 51.2m share count against the real 198.9m. Trailing P/E is about 14-15x at 5.405 EUR. The record's own valuation already uses 198.9m shares, so no level moves."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "De Nora H1-2026 half-year report and call (30-Jul-2026), as recorded in dossier dossiers/DNR.MI.md: borrowings 160.5m + leases 14.6m - cash/ST investments 144.8m = net debt about 30m EUR; inventory 369.5m EUR (vs 330.5m at 31-Mar-2026); first-half working-capital build 134.7m EUR; guidance changed to 'gradual improvement'.",
+    "De Nora Q1-2026 call (6-May-2026), per dossier: working capital to improve 'from second half-year'. This promise slipped by 30-Jul-2026.",
+    "FY2023-FY2025 annual financials, per dossier/screen: ROIC 10.9% / 7.2% / 7.7%; gross margin 38.2% (2022) vs 29.2% latest screen year; TTM FCF about -12m EUR.",
+    "Verification limits, 26-Oct-2026: FMP MCP statements/quote endpoints returned 'Method not found' and the web-search budget was used up. No primary filing could be independently re-checked, so the verdict defaults to REFUTED per the skeptic contract."
+  ]
+}

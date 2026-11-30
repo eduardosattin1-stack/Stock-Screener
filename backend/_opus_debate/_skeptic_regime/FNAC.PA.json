@@ -1,0 +1,20 @@
+{
+  "symbol": "FNAC.PA",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source evidence of durable pricing power or rising returns: return on invested capital was 3.8% (FY2022), 1.0% (FY2023), 1.9% (FY2024) and 4.2% (FY2025) per FMP key-metrics from the filed accounts, far below any plausible cost of capital for a BB+ retailer, with an operating margin of about 2%. The deterministic moat screen (terminal-erosion, earns below cost of capital) stands. On top of that the price (EUR 34.90, 2026-11-16) is pinned to the EUR 35 EP Group offer, the base value of EUR 36.5 sits only about 5% above it, the reopened offer closes 2026-11-25, and EP Group (69.3%) has said it will not squeeze out minorities, so a buyer after that date holds an illiquid controlled-minority stub (6,388 shares traded in the latest session) with no exit mechanism. The screener's cheapness (2.4x P/FCF) is a lease-depreciation add-back, not edge.",
+  "corrections": [
+    "The dossier calls the moat NARROW/STABLE; the filed returns do not support 'stable' as a defence - ROIC has been 1-4% for four straight years, below cost of capital, which is the erosion signature regardless of the margin being flat.",
+    "Could not independently re-confirm the 2026-11-10 AMF result (69.3%) and the no-squeeze-out statement against the AMF/EP Group release in this pass (web search budget exhausted); these are taken from the record's dated cites and are not load-bearing for the moat kill.",
+    "No numeric level moved: bear EUR 26 and base EUR 36.5 are left as the record has them."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP key-metrics (annual, from filed accounts), retrieved 2026-11-16: ROIC FY2025 4.2%, FY2024 1.9%, FY2023 1.0%, FY2022 3.8%; ROE FY2025 -10.0%; tangible asset value FY2025 EUR -971M.",
+    "FMP quote 2026-11-16: price EUR 34.90, volume 6,388, 52-week range EUR 26.25-35.95, market cap EUR 1.025B - pinned to the EUR 35 offer.",
+    "Fnac Darty FY2025 results call 2026-02-25: current operating income EUR 203M (about 2% margin), 'a challenging consumption situation in France', EUR 78M Nature & Decouvertes write-down, no numeric 2026 guidance.",
+    "EP Group / AMF tender-offer result 2026-11-10 (as cited in the record and dossier): 69.3% held, offer reopened to 2026-11-25 at EUR 35, no squeeze-out intended."
+  ]
+}

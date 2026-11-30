@@ -1,0 +1,19 @@
+{
+ "symbol": "CDNL",
+ "physical_anchor": "Engineering & construction contractor building electrical, power-delivery and industrial infrastructure projects for utility and data-center clients.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Grid/datacenter EPC layer — builds the interconnection and power-delivery infrastructure datacenter and utility power buyers need, billed as construction contracts.",
+ "true_competitors": [
+  "PWR",
+  "MTZ",
+  "MYRG",
+  "IESC",
+  "GVA",
+  "ATKR"
+ ],
+ "chain_fit_confidence": "medium"
+}

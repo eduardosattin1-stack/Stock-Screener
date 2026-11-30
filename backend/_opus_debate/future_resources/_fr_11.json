@@ -1,0 +1,322 @@
+{
+ "OKTA": {
+  "physical_anchor": "None: cloud identity/access software; no physical product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Identity software; not a quantum-stack layer (post-quantum crypto mention only)",
+  "true_competitors": [
+   "MSFT",
+   "PING",
+   "CYBR",
+   "CRWD",
+   "ZS",
+   "SAIL"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "OLED": {
+  "physical_anchor": "Phosphorescent OLED emitter materials and licensing for display makers; not quantum or robotics hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Display materials licensor; outside every chain",
+  "true_competitors": [
+   "LPL",
+   "SSNLF",
+   "SMSN",
+   "DUPONT",
+   "IDEX",
+   "MERCK"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "ON": {
+  "physical_anchor": "SiC/power semiconductors and image sensors sold into datacenter power conversion and industrial machine vision",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.12,
+  "value_chain_position": "Power semiconductors layer feeding datacenter/industrial power; AI-power exposure still a minority of revenue",
+  "true_competitors": [
+   "IFNNY",
+   "STM",
+   "NXPI",
+   "WOLF",
+   "TXN",
+   "MPWR",
+   "ADI"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "ONTO": {
+  "physical_anchor": "Wafer inspection/metrology tools for semiconductor fabs; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Semicap process control; generic semis, not quantum",
+  "true_competitors": [
+   "KLAC",
+   "AMAT",
+   "CAMT",
+   "NVMI",
+   "LRCX"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "OSIS": {
+  "physical_anchor": "X-ray security/cargo inspection scanners and patient monitors; no robotics or quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Security and healthcare screening hardware; unrelated to chains",
+  "true_competitors": [
+   "SMIDF",
+   "TDY",
+   "AXON",
+   "VNT",
+   "MIR",
+   "NSSC"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "OSPN": {
+  "physical_anchor": "None: authentication/digital-agreement software and security tokens; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Security software; not a quantum layer",
+  "true_competitors": [
+   "OKTA",
+   "PING",
+   "MSFT",
+   "CRWD",
+   "ADBE"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "OTEX": {
+  "physical_anchor": "None: enterprise information-management software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise content software; no physical anchor",
+  "true_competitors": [
+   "MSFT",
+   "ORCL",
+   "BOX",
+   "PEGA",
+   "SAP",
+   "DBX"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "OTIS": {
+  "physical_anchor": "Elevators and escalators and their service contracts; not robotics automation or grid power equipment",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Building vertical-transport OEM and service; outside chains",
+  "true_competitors": [
+   "KONE.HE",
+   "SCHP.SW",
+   "TKA.DE",
+   "CARR",
+   "JCI",
+   "HON"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "P": {
+  "physical_anchor": "Flash storage arrays for datacenters; compute-adjacent, not quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise storage hardware; generic hardware filter catch",
+  "true_competitors": [
+   "NTAP",
+   "DELL",
+   "HPE",
+   "WDC",
+   "STX",
+   "SMCI"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "PANW": {
+  "physical_anchor": "None: cybersecurity software and firewalls; post-quantum is marketing, not a quantum layer",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Cybersecurity platform; no physical chain product",
+  "true_competitors": [
+   "CRWD",
+   "FTNT",
+   "ZS",
+   "CSCO",
+   "CHKP",
+   "NET"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "PATH": {
+  "physical_anchor": "None: software RPA bots; no physical robots despite the name",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Process automation software; not physical-AI",
+  "true_competitors": [
+   "MSFT",
+   "NOW",
+   "PEGA",
+   "SAP",
+   "APPN",
+   "ORCL"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "PAY": {
+  "physical_anchor": "None: bill payment software and network",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Payments software; anti-Visa rule applies",
+  "true_competitors": [
+   "BILL",
+   "FI",
+   "FIS",
+   "PYPL",
+   "ACIW",
+   "FOUR"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "PAYC": {
+  "physical_anchor": "None: HR and payroll software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "HCM software; no physical anchor",
+  "true_competitors": [
+   "ADP",
+   "PCTY",
+   "WDAY",
+   "PAYX",
+   "DAY",
+   "PAYC"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "PAYO": {
+  "physical_anchor": "None: cross-border payments platform",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Payments network; no physical anchor",
+  "true_competitors": [
+   "WISE.L",
+   "PYPL",
+   "AFRM",
+   "FOUR",
+   "FLYW",
+   "REMX"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "PCAR": {
+  "physical_anchor": "Class 8 trucks (Kenworth, Peterbilt, DAF) and truck engines; not datacenter power or robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Heavy-truck OEM; freight cyclical outside chains",
+  "true_competitors": [
+   "VOLV-B.ST",
+   "DTG.DE",
+   "TRATON",
+   "CMI",
+   "NAV",
+   "DE"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "PCOR": {
+  "physical_anchor": "None: construction project-management software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Construction software; no physical anchor",
+  "true_competitors": [
+   "ADSK",
+   "TRMB",
+   "BSY",
+   "PTC",
+   "CCCS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "PCTY": {
+  "physical_anchor": "None: HR and payroll software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "HCM software; no physical anchor",
+  "true_competitors": [
+   "PAYC",
+   "ADP",
+   "WDAY",
+   "PAYX",
+   "DAY",
+   "TNET"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "PDFS": {
+  "physical_anchor": "None: yield-analytics software and test-chip services for fabs; no quantum hardware",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Semiconductor analytics software; generic filter catch",
+  "true_competitors": [
+   "KLAC",
+   "ONTO",
+   "CAMT",
+   "NVMI",
+   "SNPS",
+   "KEYS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "PEGA": {
+  "physical_anchor": "None: workflow/decisioning software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise software; no physical anchor",
+  "true_competitors": [
+   "NOW",
+   "PATH",
+   "CRM",
+   "APPN",
+   "ORCL",
+   "SAP"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "PEN": {
+  "physical_anchor": "Catheter-based thrombectomy and embolization devices (Lightning, Ruby); not surgical robotics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Neurovascular and peripheral-vascular device maker; not a surgical-robot platform",
+  "true_competitors": [
+   "ISRG",
+   "BSX",
+   "MDT",
+   "ABT",
+   "TFX",
+   "INSP"
+  ],
+  "chain_fit_confidence": "low"
+ }
+}

@@ -1,22 +1,20 @@
 {
- "symbol": "BKNG",
- "verdict": "CONFIRMED_WITH_CORRECTIONS",
- "kill_fact": null,
- "corrections": [
-  "FCF margin: TTM to 2026-09-30 FCF is $9.237B (OCF $9.561B - capex $0.324B) on TTM revenue $28.126B = 32.8%, not the 34% cited in the bear thesis. TTM FCF still covers ~7.9% of the $116.8B market cap at $157.08.",
-  "Share count: the current share count is ~744M (FMP market cap $116.82B / $157.08) and Q3 weighted basic was 750M, against the 751M in sop_bear. Buybacks of $12.0B TTM are shrinking it fast. Re-running sop_bear on 744M gives ~$140 instead of $138, and the 13x EPS cross-check still holds the bear level near $135. No level moves materially.",
-  "Net debt of $4.762B checks out exactly against the Q3-2026 10-Q (debt $20.576B incl. leases, cash $15.814B). Caveat: the cash figure includes customer-prepayment float (deferred revenue $6.45B), so economic net debt is higher than the headline. This is a bear-side point, not a number error.",
-  "Q3-2026 reported revenue was $8.893B. If Q3 2025 was ~$9.0B, the quarter shows no reported top-line growth even though room nights rose 7%. The record attributes this to the ~$0.9B FTC-related Priceline revenue reduction, which is consistent with the gap, but the base case should not assume headline revenue growth carries through. The base fair value was not attacked on this point (bull side not read)."
- ],
- "correction_severity": "minor",
- "kill_scope": "thesis",
- "revised_fv_px": null,
- "corrections_typed": [],
- "evidence": [
-  "Booking Holdings 10-Q for Q3 2026 (filed 2026-11-03, via FMP statements): revenue $8.893B, diluted EPS $3.61, weighted shares 750M basic, total debt $20.576B, cash $15.814B, net debt $4.762B, deferred revenue $6.45B",
-  "Booking Holdings TTM cash flow to 2026-09-30 (10-Q filed 2026-11-03, via FMP): OCF $9.561B, capex $0.324B, FCF $9.237B, buybacks $12.019B, dividends $1.285B, net debt issuance +$3.701B (buybacks funded partly with debt, confirming the bear's balance-sheet drift)",
-  "Booking Holdings 10-K FY2025 (filed 2026-02-18, via FMP): revenue $26.917B, diluted EPS $6.62 GAAP",
-  "FMP quote 2026-11-16: $157.08, market cap $116.82B, 52-week range $146.28-$220.81. News: WSJ 2026-11-11, United Airlines bans AI bots from booking flights (agentic-disintermediation risk is live but not yet quantified); 24/7 Wall St 2026-11-06, Airbnb +10% on re-acceleration while BKNG fell 2%"
- ],
- "carried_from_book": "regime"
+  "symbol": "BKNG",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Live price has drifted from $146.64 (record, 2026-11-25) to $150.39 (FMP quote, 2026-11-30); the downside to the $130 bear level is about 13.6% and the upside to the $190 base about 26%, not 11% / 30%. Levels are unchanged; the pipeline recomputes the ratios.",
+    "Net debt of $4.76B at 2026-09-30 verifies, but it rests on $15.81B of cash that is partly merchant-model float (accounts payable $5.22B + deferred revenue $6.45B). Deferred revenue already fell from $10.12B (Q2) to $6.45B (Q3) and Q4 is seasonally the low point, so year-end net debt will likely print higher than $4.76B. That is seasonal, not a valuation input change; the record states its no-float-unwind choice explicitly. Not load-bearing for the $130 bear level.",
+    "The ~$900M Q3 2026 regulatory revenue reduction verifies (segment revenue $9.793B vs reported $8.893B). Accrued expenses rose from $3.81B to $5.71B in Q3, consistent with the amount being accrued and not yet paid, so the bear's separate $0.9B cash deduction is correct and not double counting. The 10-Q nature of the matter (one-off vs recurring) was not confirmed from a primary source; if it recurs it hits the moat/take-rate leg, which the bear already flags."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Form 10-Q Q3 2026 (filed 2026-11-03, via FMP statements): revenue $8.893B; segment revenue agency $2.463B + merchant $6.998B + advertising/other $0.332B = $9.793B; diluted EPS $3.61; weighted diluted shares 753M; total debt incl. leases $20.576B, cash $15.814B, net debt $4.762B; stockholders' equity -$10.407B; accrued expenses $5.713B (Q2: $3.805B).",
+    "Form 10-K FY2025 (filed 2026-02-18, via FMP): net debt $2.090B at 2025-12-31 (total debt $19.293B less cash $17.203B) - confirms the $2.09B -> $4.76B rise.",
+    "TTM cash flow to 2026-09-30 (via FMP, from 10-Q filed 2026-11-03): operating cash flow $9.561B, capex $0.324B, FCF $9.237B; buybacks $12.019B and dividends $1.285B funded partly by $3.70B net debt issuance - confirms buybacks exceeding FCF.",
+    "FMP quote 2026-11-30: price $150.39, market cap $111.85B (implies ~744M basic shares, consistent with the record's ~747M diluted on the post-split basis); 52-week range $143.55-$220.81."
+  ]
 }

@@ -1,0 +1,28 @@
+{
+  "symbol": "6936.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Balance sheet is not net cash. FMP 002352.SZ 2026-09-30: short-term debt RMB 31.38B + long-term debt RMB 25.44B = RMB 56.82B of borrowings against cash + short-term investments of RMB 54.33B, so net debt excluding leases is about RMB 2.5B (not the bundle's RMB 0.8B net cash). Lease liabilities of RMB 10.07B take it to RMB 12.6B, but on a P/E basis lease cost already sits in profit, so the ex-lease RMB 2.5B is the right bridge figure; the bear case's RMB 12.6B partly double-counts leases. Swing vs bundle about RMB 3.3B = RMB 0.65/share = about HKD 0.76/share at RMB 1 = HKD 1.1733.",
+    "Profit anchor verifies: attributable net income Q4-25..Q3-26 = 2.81 + 2.53 + 2.98 + 2.71 = RMB 11.02B TTM (FMP), so the bear case's RMB 10.5B core is a modest 5% haircut, not a stale anchor. Share count about 5.105B (common stock after cancellation, 2026-09-30) verifies.",
+    "Long-term debt rose RMB 9.4B q/q (16.0B to 25.4B) in Q3-26, consistent with the J&T-stake funding; it raises gearing but is not a covenant or solvency issue at this size.",
+    "No disqualifying news found in FMP for 6936.HK/002352.SZ since 2026-10-01. Thesis is thin rather than broken: at HKD 29.18 vs a corrected base of about HKD 33.2 the discount is about 12%, below the 20% entry bar, as the record itself concedes."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 33.2,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 34.0,
+      "to": 33.2,
+      "basis": "FMP 002352.SZ balance sheet 2026-09-30: borrowings RMB 56.82B less cash+STI RMB 54.33B = RMB 2.5B net debt ex-leases vs bundle RMB 0.8B net cash; RMB 3.3B / 5.105B sh = RMB 0.65 x 1.1733 = HKD 0.76 off the base"
+    }
+  ],
+  "evidence": [
+    "FMP balance-sheet-statement 002352.SZ quarter 2026-09-30: shortTermDebt 31.378B, longTermDebt 25.438B, lease liabilities 10.069B, cash+STI 54.333B, minority interest 11.45B, commonStock 5.105B (CNY)",
+    "FMP income-statement 002352.SZ quarters 2025-12-31 to 2026-09-30: net income 2.809B / 2.526B / 2.976B / 2.713B (TTM RMB 11.02B); Q3-26 revenue RMB 82.2B",
+    "FMP quote 6936.HK 2026-11-25: HKD 29.18, 52w range 27.56-37.62, 200d avg 32.40",
+    "SF Holding Q3-2026 report published 2026-10-30 (as summarized in the forensic dossier): recurring profit +13.8%, express revenue +0.4%, revenue per parcel +7.4%"
+  ]
+}

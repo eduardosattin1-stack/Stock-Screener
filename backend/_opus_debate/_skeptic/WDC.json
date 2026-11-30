@@ -1,0 +1,28 @@
+{
+  "symbol": "WDC",
+  "verdict": "REFUTED",
+  "kill_fact": "The $340 base fair value capitalises peak-pricing earnings, not mid-cycle earnings. Primary filings verify the operating facts (Q1 FY27 revenue $4.381B, gross margin 57.8%, operating income $2.046B, diluted EPS $4.63, net cash $0.525B, 384M diluted shares), but they also show how fast and how recently the margin arrived: quarterly operating income went $0.79B (Q1 FY26) -> $0.91B -> $1.19B -> $1.56B -> $2.05B in four quarters, driven by price per terabyte +28% y/y while cost per terabyte falls <10%. $340 is ~16x an annualised FY27 run-rate (~$21-23 EPS) that sits at the top of the price cycle, and ~30x FY26 core operating earnings. The dissenting models are broken on WDC (EPV/DCF at -100% with $4.29B TTM FCF is an input artifact from the ~$4.9B non-cash Sandisk-stake gain in TTM net income), so they do not prove a negative MoS - but the analyst number cannot be defended against them either: on a mid-cycle earnings base the stock is roughly fairly priced at ~$250, below the current $273.95 quote. No positive margin of safety survives a cycle-average earnings anchor.",
+  "corrections": [
+    "Base fair value re-derived on mid-cycle earnings: average of FY26 actual operating income ($4.453B = 792+908+1190+1563M, 10-Q/10-K) and an FY27 estimate of ~$10.0B (Q1 FY27 $2.046B actual plus Dec-quarter guide implying ~+69% y/y revenue at ~50% operating margin) = ~$7.2B; x (1 - ~12% tax, Q1 FY27 effective rate 12.7%) = ~$6.35B / 384M diluted shares = ~$16.5 mid-cycle EPS; x 15x (upper end of the historical hard-drive oligopoly range, granting the post-consolidation 3-player structure and areal-density capex discipline) = ~$248 + net cash $1.37/share = ~$250.",
+    "Screen fair-value models (DCF-FCFF / EPV / Graham / IV15 at -100%) are corrupted by the Sandisk-stake gain: TTM net income $10.02B includes ~-$4.94B 'other non-cash items' reversal; TTM FCF is a clean +$4.29B. The models are wrong on input, but correcting them points to ~$200-300, not $340.",
+    "Live price is $273.95 (FMP quote 2026-11-25), not $284.47 used in the record's risk_reward; $261.11 was the 2026-11-20 close.",
+    "Bear $150 is intact as a trough case (normalised ~$14-16 EPS x 9-10x) and is not moved."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 250,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 340,
+      "to": 250,
+      "basis": "Mid-cycle EPS ~$16.5 = avg(FY26 op income $4.453B per FY26 10-Qs/10-K, FY27E ~$10.0B from Q1 FY27 10-Q filed 2026-10-23 $2.046B + Dec-quarter guide) x 0.88 tax / 384M diluted shares; x 15x + net cash $0.525B/384M = ~$250"
+    }
+  ],
+  "evidence": [
+    "WDC Q1 FY27 10-Q (period ended 2026-10-02, filed 2026-10-23): revenue $4.381B, gross profit $2.534B, operating income $2.046B, diluted EPS $4.63, 384M diluted shares, cash $1.314B, total debt $0.789B (via FMP statements).",
+    "WDC FY26 quarterly filings (10-Qs filed 2025-10-31, 2026-01-30, 2026-04-30; 10-K filed 2026-08-14): operating income $792M, $908M, $1,190M, $1,563M; Q3/Q4 net income inflated by $2.2B/$1.7B non-operating gains (Sandisk stake).",
+    "FMP TTM cash flow to 2026-10-02: operating cash flow $4.861B, capex $0.572B, FCF $4.289B, other non-cash items -$4.935B (stake-gain reversal), buybacks $3.04B.",
+    "Oct-2026 earnings call (2026-10-22, per forensic dossier): price per terabyte +28% y/y, cost per terabyte down <10% near term on DRAM/NAND inflation; FMP quote 2026-11-25 $273.95 (52w range $147.70-$799.87)."
+  ]
+}

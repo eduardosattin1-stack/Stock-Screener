@@ -1,0 +1,27 @@
+{
+  "symbol": "0135.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "The bear's 'operating profit fell 28% (13.55bn -> 9.71bn yuan, 2023-2025)' compares 2023 EBIT, which excludes 3.08bn of non-operating items, with a 2025 figure in a reclassified presentation. In the 2025 accounts gross profit is 13.4bn against 25.4bn in 2024 on similar revenue, so the line items were re-cut. On a like-for-like basis, profit before tax went 12.59bn (2023) -> 12.64bn (2024) -> 11.36bn (2025), down about 10%, and attributable net income went 5.68bn -> 5.96bn -> 5.21bn, down about 8%. The margin erosion is real but about a third of the size the bear quotes; the thesis arithmetic is unaffected.",
+    "Net cash verifies: cash plus short-term investments 48.06bn against total debt 21.30bn at 30 Jun 2026 gives 26.76bn yuan. But the balance sheet also carries 10.49bn yuan of contract liabilities (customer gas prepayments and connection fees), which are operating working capital, not shareholder surplus. Removing them leaves about 16.27bn yuan, or about 19.1bn HKD at 1.1747. With the same minority look-through ratio as the record (2.70/3.63, about 0.74) over 8.659bn shares, the structural floor is about HK$1.65, not HK$2.70. bear_px is unaffected: the bear already credits net cash at 60%, about HK$1.62, which matches the ex-prepayment figure.",
+    "Returns are below the cost of capital (ROE about 7.9%, ROIC about 5.8%) and the parent controls the cash. This is the priced, structural reason for a roughly 10.7x P/E (HK$7.57 against FY25 EPS of 0.60 yuan, about HK$0.70), not a hidden edge. Base-case upside is only about 13% (HK$8.55). A modest regulated-utility value case, not a deep discount."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "downside_floor_px",
+      "from": 2.7,
+      "to": 1.65,
+      "basis": "30-Jun-2026 interim balance sheet: net cash 26.76bn CNY includes 10.49bn CNY contract liabilities (customer prepayments); (26.76-10.49)=16.27bn CNY x1.1747 = 19.1bn HKD x record look-through ratio 0.744 / 8.659bn shs = HK$1.65"
+    }
+  ],
+  "evidence": [
+    "Kunlun Energy interim balance sheet 30 Jun 2026 (via FMP licensed statements, reported CNY): cash+ST investments 48.06bn, total debt 21.30bn, contract liabilities 10.49bn, minority interest 24.21bn",
+    "Kunlun Energy FY2023/FY2024/FY2025 annual income statements (via FMP): pre-tax profit 12.59bn / 12.64bn / 11.36bn CNY; attributable net income 5.68bn / 5.96bn / 5.21bn CNY; EPS 0.66 / 0.69 / 0.60 CNY; 8.659bn shares",
+    "FMP live quote 0135.HK 10 Nov 2026: HK$7.57, mkt cap HK$65.25bn, 52-week range 6.34-8.83",
+    "FMP stock-news search for 0135.HK 10 Nov 2026: no new company news or disclosures since the 1H26 results (Aug 2026)"
+  ]
+}

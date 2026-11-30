@@ -1,0 +1,21 @@
+{
+  "symbol": "012330.KS",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. The adverse-case schedule reproduces from the 2026-09-30 statements: trailing four-quarter operating profit 930+803+975+914 = 3.62tn won (about 2.75tn after tax at ~24%, x5 = 13.75tn); Hyundai Motor market cap 54.9tn won on 2026-11-25 x ~21.9% stake = ~12.0tn, at a 50% discount = 6.0tn; net cash 10.99tn cash and short-term investments less 2.41tn total debt (incl. 0.60tn leases) = 8.58tn, x0.7 = 6.0tn; implied share count 31.17tn market cap / 349,500 won = ~89.2m. Sum 25.75tn / 89.2m = ~289,000 won, matching bear_px.",
+    "Strongest attack is on the catalyst, not the numbers: catalyst_status SOFT_EXTENDED and the cheapness is the long-standing holding-company discount on a control stake Mobis will not sell. With price 349,500 won vs base 397,000 won (~14% upside) the record's own risk_reward already says 'not enough discount to buy'; nothing here clears a value seat bar on its own.",
+    "Hidden-disqualifier check: the dissenter buy-back right at 408,394 won (17% above the 2026-11-25 price, window to 2026-12-14) gives holders of record an obvious arbitrage, so claims above the 230bn-won threshold are likely; the board may then abandon the ~600bn-won lamp sale. That is a ~2% (about 6,700 won a share) swing on proceeds, not a thesis break; the adverse case already gives the lamp sale no credit.",
+    "Q3 2026 earnings drop is non-operating: total other income fell to 5.9bn won (Q2 2026: 379.9bn) while operating profit was 914bn; the effective tax rate on Q3 pre-tax profit was ~35% (321.6bn / 920.0bn), worth watching but not load-bearing."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet 012330.KS quarter ended 2026-09-30 (from the DART quarterly filing): cash and short-term investments 10,987bn won, total debt 2,406bn won, deferred tax liabilities 5,070bn won, long-term investments 25,494bn won.",
+    "FMP quarterly income statements 012330.KS Q4 2025 - Q3 2026: operating income 930 / 803 / 975 / 914bn won; Q3 2026 net income 598bn won, other income 5.9bn won, weighted shares 89.9m.",
+    "FMP quotes 2026-11-25: 012330.KS 349,500 won, market cap 31.17tn won, 52-week range 291,500-822,000; 005380.KS (Hyundai Motor) 269,500 won, market cap 54.90tn won.",
+    "Forensic dossier dossiers/012330.KS.md (as of 2026-11-25): carve-out approved at EGM 2026-11-24, appraisal price 408,394 won until 2026-12-14, 230bn-won abandonment threshold (press-reported; not verified against the DART notice in this pass)."
+  ]
+}

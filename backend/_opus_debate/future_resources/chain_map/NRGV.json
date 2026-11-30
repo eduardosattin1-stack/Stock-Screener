@@ -1,0 +1,20 @@
+{
+ "symbol": "NRGV",
+ "physical_anchor": "Battery energy storage systems (BESS) and owned storage/generation assets for grid and datacenter firming",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.1,
+ "value_chain_position": "Storage integrator and IPP-lite developer; grid firming equipment and owned-asset revenue",
+ "true_competitors": [
+  "FLNC",
+  "TSLA",
+  "STEM",
+  "EOSE",
+  "GEV",
+  "ENPH",
+  "BE"
+ ],
+ "chain_fit_confidence": "medium"
+}

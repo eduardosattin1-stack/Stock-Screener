@@ -1,0 +1,23 @@
+{
+ "symbol": "PRKS",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "Crash framing: this is not a fresh break to new lows. It fully reverses a spring rally. Price was $32.66 at 2026-03-31 and $47.74 at 2026-06-30 (FMP enterprise-values), and is $32.07 on 2026-09-29 against a 52-week low of $28.77. The Q2 print (2026-08-04) caused the unwind: adjusted EPS of $1.34 vs a consensus of about $1.62-1.67, revenue down 1.4% (a ~$8.8M miss), attendance down 2.9% in the quarter and 3.6% in H1, and H1 adjusted EBITDA down 7.4%. No formal guidance was given, so none was withdrawn.",
+  "Structural rather than one-quarter: attendance fell in 2025 and again in every 2026 quarter so far, and management blames weather, Easter timing and international visitation each time. Treat the attendance reset as the base case, not a timing blip. Record per-capita in-park spend (+5.1%) is holding up revenue on a shrinking guest base.",
+  "Management turnover around the event: the Chief Commercial Officer (Finazzo) is departing, and a new President and Chief Parks Operating Officer were named on 2026-09-22. Finazzo sold 6,622 shares at $44.20 on 2026-08-06. There has been no open-market insider buying since the break, only awards. There is no CFO or auditor change, so this is not a disqualifier.",
+  "Leverage check: net debt is $2.388B (total debt $2.407B, cash $19.1M) at 2026-06-30, with stockholders' deficit of -$617M and $50M drawn on the revolver after $217.7M of H1 buybacks. That is about 4.1x TTM adjusted EBITDA. It is tight but has no covenant event, which is consistent with the record's bear. Sell-side 2027 EBITDA consensus of about $585M (flat on trailing) sits above the record's adverse $525M, so the bear level is a stress case, not consensus.",
+  "Share count is unverified: the record uses about 45.3M shares, while FMP's implied count at the current market cap is about 47.1M (Q2 basic weighted average 48.04M before 3.3M shares were repurchased in Q2). If the true count is closer to 47M, per-share levels fall about 4%. This could not be confirmed against the 10-Q cover, so no typed correction is emitted."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "2026-08-04 PRNewswire / company release: Q2 2026 revenue $483.3M (-1.4%), attendance 6.1M (-2.9%), adj. EBITDA $195.5M (-5.2%); H1 revenue -2.0%, attendance -3.6%, adj. EBITDA -7.4%; H1 buybacks 5.9M shares for $217.7M; total debt $2.29B incl. $50M revolver, cash $19.1M, stockholders' deficit $617M",
+  "2026-08-07 Form 10-Q (FMP statements): Q2 net income $63.3M, diluted EPS $1.29, basic weighted shares 48.04M; net debt $2.388B at 2026-06-30",
+  "2026-09-22 PRNewswire / company release: Kyle Miller promoted to President, Scott Maupin to Chief Parks Operating Officer, CCO Christopher Finazzo departing",
+  "SEC Form 4 filed 2026-08-10: CCO Finazzo sold 6,622 shares at $44.20 on 2026-08-06; Form 4 filed 2026-09-24: Miller award only, no open-market insider purchases since the break"
+ ],
+ "carried_from_book": "regime"
+}

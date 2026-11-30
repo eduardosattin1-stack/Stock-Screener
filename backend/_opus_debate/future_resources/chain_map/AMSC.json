@@ -1,0 +1,21 @@
+{
+ "symbol": "AMSC",
+ "physical_anchor": "Builds grid power electronics (D-VAR/STATCOM reactive compensation, wind converters) and HTS wire, plus Navy ship protection systems",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.55,
+ "value_chain_position": "Grid equipment and interconnection layer; sells voltage-stability and grid-planning hardware to utilities and wind OEMs",
+ "true_competitors": [
+  "ETN",
+  "HUBB",
+  "POWL",
+  "GEV",
+  "SU.PA",
+  "ABBN.SW",
+  "PRY.MI",
+  "NVT"
+ ],
+ "chain_fit_confidence": "high"
+}

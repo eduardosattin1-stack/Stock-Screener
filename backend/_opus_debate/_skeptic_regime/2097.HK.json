@@ -1,0 +1,21 @@
+{
+  "symbol": "2097.HK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Net cash verified: 2026-06-30 balance sheet shows cash + short-term investments RMB 19.92bn against total debt (leases) RMB 0.23bn = RMB 19.69bn, about RMB 51.9/share on 379.6m shares, about RMB 49/share after the ~HKD 3.08 interim dividend paid 2026-11-06 = about HKD 53.5, matching the record's HKD 54 / downside_floor 53.7.",
+    "1H 2026 net profit of about RMB 2.30bn corroborated independently: retained earnings rose RMB 2.30bn from 2025-12-31 (17.67bn) to 2026-06-30 (19.96bn) with no dividend paid in the half. Annualised EPS RMB 12.1 (2.30bn x2 / 379.6m) is arithmetically correct, so the bear SOP (9x HKD 13.2 + 2/3 of HKD 54 = ~HKD 155) reconciles.",
+    "Footnote: annualising 1H is conservative for the bear because Mixue is H2-weighted (FY2025 net RMB 5.73bn vs 1H2025 RMB 2.69bn => 2H2025 RMB 3.04bn, +13% over 1H); a seasonally adjusted run-rate would put the bear level modestly higher, not lower. No stale-anchor problem: the record's base FV (HKD 212) already discards the screener's HKD 1,072 growth-extrapolated value.",
+    "No hidden disqualifier found (no debt/covenants, no preferred stack, share count stable at 379.6m, no litigation/regulatory item surfaced in FMP news, which returned nothing for the ticker). Open risk remains the soft one the bear names: saturation/franchisee economics, unconfirmed until the FY2026 print (~late March 2027)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement 2097.HK period 2026-06-30 (from HKEX interim report filed 2026-08-27): cash+ST investments RMB 19,922.7m, total debt RMB 227.8m, retained earnings RMB 19,964.7m vs RMB 17,668.4m at 2025-12-31.",
+    "FMP income-statement 2097.HK FY2025 (annual report): revenue RMB 32,691m, net income RMB 5,734m, EPS RMB 15.25 on 376.1m weighted shares; FY2024 revenue RMB 24,829m (+31.7%).",
+    "FMP quote 2097.HK 2026-11-10: price HKD 176.6, market cap HKD 67.04bn, 52-wk range 157.7-464, 200-day avg 262.4.",
+    "HKEX interim results announcement 2026-08-27 (as summarised in backend/_opus_debate/dossiers/2097.HK.md): 1H2026 revenue RMB 15.2bn (+2.3%), net profit RMB 2.30bn (-15%), interim dividend ~HKD 3.08 ex 2026-10-05, paid 2026-11-06."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "symbol": "ARLP",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Load-bearing balance-sheet facts verify against the Q3 2026 10-Q (filed 2026-11-06): total debt $679.6M incl. $10.7M leases, cash $84.8M, net debt $594.8M (up from $479.7M at 2026-06-30); weighted units 128,658,801; Q3 net income $139.6M ($1.08/unit); distribution $0.60/qtr declared 2026-10-26. No dilution, covenant or litigation disqualifier found.",
+    "Bear SoP omits the noncontrolling interest created by consolidating AllDale III/IV: minority interest on the balance sheet rose from $17.4M (2026-06-30) to $172.0M (2026-09-30). Deducting it from the bear equity ($1.67B - $0.172B = $1.50B / 128.66M units = ~$11.6, plus the record's own ~$1 round-up for priced 2027 tons) gives a bear of ~$12.7, not $14. The base schedule was not inspected (bear-side only); if it also values consolidated royalty EBITDA without deducting NCI, the same ~$1.3/unit haircut applies there.",
+    "No kill: the thesis (high-yield, finite coal cash stream at ~7.8x FCF, 0.78x leverage, 1.76x coverage) survives the bear attack; the bear's price-slide, earnings-quality (Bitcoin/remeasurement gains) and debt-funded-royalty points are real but already in the record."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 14.0,
+      "to": 12.7,
+      "basis": "ARLP 10-Q Q3 2026 (filed 2026-11-06): noncontrolling interest $172.0M after AllDale consolidation, not deducted in sop_bear; ($1.67B - $0.172B)/128.66M = $11.64 + record's ~$1 priced-2027 round-up = ~$12.7"
+    }
+  ],
+  "evidence": [
+    "ARLP Form 10-Q for quarter ended 2026-09-30, filed 2026-11-06 (via FMP balance sheet): cash $84.8M, total debt $679.6M, net debt $594.8M, minority interest $172.0M (vs $17.4M at 2026-06-30)",
+    "ARLP Form 10-Q Q3 2026, filed 2026-11-06 (via FMP income statement): revenue $603.0M, net income $139.6M, EPS $1.08, 128,658,801 weighted units",
+    "ARLP press release (Business Wire) 2026-10-26: Q3 2026 results, quarterly distribution $0.60/unit, updated guidance",
+    "FMP quote 2026-11-30: $23.15, 52-week range $22.57-$29.45, market cap $2.98B"
+  ]
+}

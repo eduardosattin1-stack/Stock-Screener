@@ -1,0 +1,23 @@
+{
+  "symbol": "B",
+  "verdict": "REFUTED",
+  "kill_fact": "There is no live, dated or binding event, and nothing contractual sets a floor. SEC EDGAR for American Barrick Gold Corp (CIK 2162540), checked 30 Nov 2026, still lists only the preliminary Form S-1 of 10 Nov 2026. There is no S-1/A, price range, share count, offering size, 424B or effectiveness. The S-1 leaves the offer size, price range, Barrick's post-offering percentage and the Promissory Note principal blank. The offering is subject to market conditions and SEC review, and the CEO has said it 'may slide into January'. It is a minority IPO in a controlled company: Barrick holders receive no shares, so the 'Spin_index_flow' driver does not apply to B. B's index demand is unchanged, and any inclusion buying goes to a 10-15% ABGC float. Both legs of the trade are gold beta. Gold futures are $3,684, down 35% from the $5,627 high and below the 50-day ($4,035) and 200-day ($4,339) averages. B closed at $36.54 on 27 Nov after printing $31.54 on 20 Nov, which is below the board's earlier $33 floor. On the record's own levels, from $36.54 the upside to $45.5 is about +24.5% and the downside to a non-contractual $30 is about -17.9%, roughly 1.4 to 1. The base case of $37.5 sits at the market price. The record itself rates this SOFT_EXTENDED, and it is a gold position with an optional listing, not a defined-risk special situation.",
+  "corrections": [
+    "Filing form: it is a Form S-1 (sec.gov accession 0001193125-26-455481), not an S-11. Still the only filing on EDGAR as of 2026-11-30.",
+    "Proceeds mechanics: under the S-1, ABGC issues a Promissory Note to Barrick as a dividend immediately before closing and repays it from IPO proceeds (amount blank). Only Barrick's 10 Nov press release says Barrick 'expects to return' the cash to its shareholders. The ~$3.70/share return is unsized, undated and non-binding, and the record rightly says it is not extra value.",
+    "Missing from the record: ABGC plans a $1.25B annualized base dividend (Barrick-approved, and it cannot be changed without Barrick's consent while Barrick holds 35% or more), plus special top-ups above a $1.0B (plus or minus $2.0B) target net cash. ABGC also stays obligor on about $2.75B of subsidiary debt plus the Note and a new revolver; pro forma 30 Jun 2026 it had about $2.8B cash and about zero net debt. This does not move the SoP, but it means the ABGC equity value carries the subsidiary debt.",
+    "The bull anchor is stretched. ABGC's S-1 shows 2025 attributable adjusted EBITDA of $4.02B and attributable FCF of $1.98B, earned at a lower gold average but also lower costs. The $55B bull equity value is about 13.7x 2025 EBITDA and about 28x FCF; the $44B base is about 10.9x and 22x. Those are premium multiples for a gold producer pricing into a market where gold is down 35%. Treat $45.5 as an upper case, not the event-win anchor.",
+    "The 'no spin-off' framing needs a caveat. The S-1 restricts ABGC's actions to preserve Barrick's ability to make a tax-free distribution later (80% voting-power threshold). That is an option, not a filed intent or a date, and it does not create a catalyst.",
+    "Live check 2026-11-27/30 (FMP): B $36.54, 52-week range $31.35-$54.69, market cap $59.51B (about 1.629B shares, matches); gold $3,684. Q3 2026 net cash of about $909M is confirmed (9 Nov results)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "revised_floor_px": null,
+  "evidence": [
+    "SEC EDGAR, American Barrick Gold Corp Form S-1, filed 2026-11-10 (sec.gov/Archives/edgar/data/0002162540/000119312526455481/d338869ds1.htm): offer size, price range and Barrick % blank; controlled company; Promissory Note dividend repaid from proceeds; $1.25B base dividend; about $2.75B subsidiary debt; 2025 attributable adj. EBITDA $4.02B, 2.0 Moz; tax-free-distribution preservation restrictions.",
+    "SEC EDGAR company filing index, CIK 0002162540, checked 2026-11-30: one filing only (S-1, 2026-11-10); no S-1/A, no 424B, no price range.",
+    "Barrick Q3 2026 results, 2026-11-09 (GlobeNewswire): net cash of about $909M; IPO targeted 'year-end or early 2027' subject to regulatory review and market conditions. Mining Weekly / Engineering News 2026-09-30: CEO Hill says the IPO 'may slide into January'.",
+    "FMP live quotes, 2026-11-27 close / 2026-11-30: B $36.54 (52-week low $31.35, high $54.69, 50-day average $39.17, market cap $59.51B); gold futures GCUSD $3,684.4 (52-week high $5,626.8, 50-day average $4,034.65, 200-day average $4,338.85)."
+  ]
+}

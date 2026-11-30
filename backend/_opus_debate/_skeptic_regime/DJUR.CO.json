@@ -1,0 +1,16 @@
+{
+  "symbol": "DJUR.CO",
+  "verdict": "REFUTED",
+  "kill_fact": "The rising returns the moat screen flags are borrowed from the interest-rate regime, not from a proven franchise, and no primary-source proof of durable pricing power could be obtained. Earnings per share were DKK 43.15 (2021) and DKK 48.32 (2022) at zero/negative Danish rates, then stepped to DKK 89-94 (2023-2025) when deposit margins opened; the trailing four quarters sum to about DKK 99 (Q4-25 24.36 + Q1-26 20.59 + Q2-26 26.89 + Q3-26 27.24). The base value of DKK 1,220 is about 12.3x that rate-regime EPS and about 1.56x book (equity DKK 2,051M / ~2.633M shares = ~DKK 779 per share), i.e. it capitalises a cyclical deposit margin plus a non-repeatable DKK 12M nine-month impairment reversal on a book growing loans 16.5% a year. Q3-2026 pre-tax fell to DKK 97.4M from DKK 113.2M a year earlier. The record's own risk_reward concedes downside to the adverse case (DKK 850, -24%) exceeds upside to base (DKK 1,220, +9%). Mitigant noted for the Director: net interest income rose in FY2025 (DKK 439M vs 397M) despite policy-rate cuts and ROE is roughly 13% on a 26.3% capital ratio, so the deterministic 'earns below cost of capital' flag is likely a bank-ROIC artifact (deposits counted as invested capital) - but resilience through one shallow cutting cycle is not primary-source proof of durable pricing power, and the company IR site (403) and filings could not be reached to establish it.",
+  "corrections": "No load-bearing number moved: the FMP quarterly and annual statements reproduce the record's figures (Q3-26 EPS 27.24 vs Q3-25 31.45; FY2022 net profit DKK 130M, FY2023 DKK 239M; equity DKK 2,051M and 'net cash' DKK 1,138M at 30 Sep 2026; price DKK 1,120, 52-week low DKK 830). Footnote: the adverse case's EPS of DKK 85 is still well above the DKK 43-48 the bank earned at zero rates, so the DKK 850 bear is a mild-cut scenario, not a full rate-regime reversal; left unchanged because a return to zero Danish rates is not a near-term base case. Primary-source verification was limited: the web-search budget for this run was exhausted and the company IR page returned 403, so cites are the licensed FMP statements plus the record's dossier summary of the 6 Nov 2026 interim report.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement (annual), DJUR.CO, retrieved 2026-11-30: EPS 2020 18.85, 2021 43.15, 2022 48.32, 2023 89.01, 2024 92.02, 2025 94.37 DKK; NII 2024 DKK 396.6M, 2025 DKK 438.6M",
+    "FMP income statement (quarterly), DJUR.CO, retrieved 2026-11-30: Q3-2026 pre-tax DKK 97.4M / EPS 27.24 vs Q3-2025 pre-tax DKK 113.2M / EPS 31.45; Q4-25 24.36, Q1-26 20.59, Q2-26 26.89",
+    "FMP balance sheet 30 Sep 2026, DJUR.CO, retrieved 2026-11-30: total equity DKK 2,051.4M, total assets DKK 18,890.7M, net debt DKK -1,138M (deposit-funded liquidity)",
+    "FMP quote 2026-11-30: DJUR.CO DKK 1,120, 52-week range DKK 830-1,240, volume 649 shares"
+  ]
+}

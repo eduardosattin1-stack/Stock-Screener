@@ -1,0 +1,20 @@
+{
+  "symbol": "ELEC.PA",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Every load-bearing figure in the record matches the FMP half-year 2026 statements: H1-2026 net income 56.527M, H2-2025 73.694M, so trailing twelve-month EPS is 130.2M / 7,169,386 = 18.16 EUR. Trailing FCF is 77.1M + 8.2M = 85.3M. The record's correction of the doubled screen figures (39.84 EPS, 237M FCF) is right.",
+    "The net-cash definition needs a footnote. At 30-Jun-2026, cash and equivalents were 235.1M and short-term investments 127.2M (362.4M in total), against 11.4M of total debt including leases. That gives about 351M (49 EUR/share) only if the short-term investments count as cash. On cash and equivalents alone, FMP's netDebt is -223.7M, about 31 EUR/share. The bear SoP already haircuts net cash to 280M, so the adverse level of 133 still holds.",
+    "The thesis survives but its edge is thin. The base fair value of 185 is only about 8.6% above the 170.40 price. Catalyst_status is FIRED: the ARENH cliff has already shown up in H1. There is no structural floor. H1-2026 dividends paid were 98.2M against H1 operating cash flow of 135.7M, which was helped by a 50.5M working-capital release. A dividend cut in Feb-2027 is the open risk, and the record already prices it."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet, H1 period ending 2026-06-30: cash 235.122M, short-term investments 127.237M, total debt 11.439M, 7,169,386 weighted shares (company half-year 2026 report, board of 30-Jul-2026)",
+    "FMP income statements for H1-2026 (net income 56.527M, revenue 628.261M) and H2-2025 (net income 73.694M): TTM EPS 18.16 EUR",
+    "FMP cash flow statement, H1 2026-06-30: operating cash flow 135.745M including a 50.471M working-capital release, capex 58.636M, dividends paid 98.221M. H2-2025 FCF was 8.151M",
+    "FMP quote, 2026-11-16: price 170.40, market cap 1.222bn, 52-week range 152.6-252. FMP stock-news search returned no items after 2026-07-01, so there is no post-H1 disclosure, restart notice or EDF offer"
+  ]
+}

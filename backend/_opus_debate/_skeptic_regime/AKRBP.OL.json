@@ -1,0 +1,20 @@
+{
+  "symbol": "AKRBP.OL",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is not disproved: Aker BP is a price-taker with no primary-source evidence of pricing power or rising returns. Return on invested capital stayed below any plausible cost of capital in every year FY2022-FY2025 (5.2%, 4.1%, 4.9%, 0.3%), and pre-tax return on capital employed fell from 28.5% (2022) to 26.7%, 21.9% and 11.6% (2025). Unit production cost drifted from the USD 7/boe target to about USD 8.5 guidance for 2026. The 2026 margin recovery (Q3 2026 gross margin 78% vs 58% in Q4 2025) follows the Brent supply shock, not company-specific pricing power. On top of that the record's own levels give about 7% upside to the NOK 350 base against about 34% downside to the NOK 215 adverse case at NOK 325.90.",
+  "corrections": [
+    "No load-bearing number moved. Net debt USD 7.07B including leases (total debt 9.674B less cash and short-term investments 2.605B) and USD 5.84B excluding leases (1.23B of leases) verify against the 2026-09-30 balance sheet.",
+    "9M-2026 net income of USD 2.26B (Q1 0.755B + Q2 0.521B + Q3 0.986B) and the Q4 2025 loss of USD 145M verify. The share count is about 631M, so the bear arithmetic of USD 13.9B equity, about USD 22/share and about NOK 212 holds at USD/NOK 9.64.",
+    "The dossier's 'returns cyclical, not structurally falling' is not supported by the reported returns. Even in the 2022-2024 high-price years ROIC was only 4-5%, depressed by the 78% Norwegian tax and the USD 11.3B of Lundin goodwill. The best case is that it stays at or below the cost of capital."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Aker BP Q3 2026 balance sheet at 2026-09-30 (results released 2026-10-29, via FMP statements): cash 2.305B + short-term investments 0.300B; long-term debt 8.318B; leases 1.230B; total debt 9.674B; net debt incl. leases about 7.07B; goodwill 11.27B",
+    "Aker BP quarterly income statements Q3 2025-Q3 2026 (via FMP): net income Q4-2025 -145.3M, Q1-2026 755.4M, Q2-2026 521.0M, Q3-2026 986.4M; weighted shares 631.2M; Q3-2026 gross margin 77.8% vs 58.1% in Q4-2025",
+    "Aker BP annual key metrics FY2022-FY2025 (via FMP): ROIC 5.20% / 4.06% / 4.93% / 0.33%; ROCE 28.5% / 26.7% / 21.9% / 11.6%; capex/OCF 1.03 in FY2025 (FCF negative)",
+    "FMP quote 2026-11-16: AKRBP.OL NOK 325.90, 52-week range 240.60-394.80, 50-day average 356.91"
+  ]
+}

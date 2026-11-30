@@ -1,0 +1,16 @@
+{
+  "symbol": "2015.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source proof of durable pricing power: the Q3 2026 filing (2026-11-25) shows gross margin of 16.7% (RMB 4.82B on RMB 28.83B revenue), barely above Q3 2025's 16.3% and below Q2 2025's 20.1%, with an operating loss of RMB 0.66B - the fourth operating loss in the last five quarters (Q4 2025 operating loss RMB 0.53B, Q1 2026 RMB 2.95B, Q2 2026 RMB 2.21B). Returns stay far below cost of capital, management itself calls the premium segment flat and says its flagship 'has been copied'. The moat screen's ERODING default stands; the thesis rests on the net-cash floor plus an unproven Q4 2026 profit promise, not on a franchise that earns its keep.",
+  "corrections": "Load-bearing numbers verify against the Q3 2026 filing: cash and short-term investments RMB 86.09B, total debt incl. leases RMB 17.75B (net cash about RMB 68.3B), supplier payables RMB 40.72B, long-term investments RMB 6.11B; HK market cap HK$95.8B at HK$49.02 (about 1.955B shares). No numeric level moved; the kill is the moat, not the arithmetic. Note the RMB 40.7B payables float is roughly 60% of net cash, so a volume decline shrinks the floor faster than the bear's RMB 5B-a-year burn assumption.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Li Auto Q3 2026 results filed 2026-11-25 (FMP income statement, CIK 0001791706): revenue RMB 28.83B, gross profit RMB 4.82B (16.7%), operating loss RMB 0.66B, net loss RMB 0.31B",
+    "Li Auto Q1 2026 / Q2 2026 filings (2026-03-31 / 2026-08-26): operating losses RMB 2.95B and RMB 2.21B; gross margins 7.9% and 11.0%",
+    "Li Auto balance sheet at 2026-09-30 (filed 2026-11-25): cash + short-term investments RMB 86.09B, total debt RMB 17.75B, accounts payable RMB 40.72B, long-term investments RMB 6.11B",
+    "Q3 2025 earnings call (2025-11-26) and Q3 2026 call (2026-11-25) per dossier: L9 'has been copied'; premium market >RMB 200k 'flat year-over-year'; Q4 2026 profit is guidance only"
+  ]
+}

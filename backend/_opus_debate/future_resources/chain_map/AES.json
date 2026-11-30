@@ -1,0 +1,19 @@
+{
+ "symbol": "AES",
+ "physical_anchor": "Owns and operates power-generation plants (renewables, gas, coal) that generate and sell electricity, including firm/renewable PPAs to hyperscale datacenter customers (Amazon, Google, Microsoft).",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.55,
+ "value_chain_position": "Independent power producer with a PPA-levered generation fleet — sells firm and renewable electrons directly into the datacenter power queue (nuclear/renewable-levered IPP & PPA layer).",
+ "true_competitors": [
+  "VST (Vistra)",
+  "CEG (Constellation Energy)",
+  "TLN (Talen Energy)",
+  "NRG (NRG Energy)",
+  "NEE (NextEra Energy)",
+  "BEP (Brookfield Renewable)"
+ ],
+ "chain_fit_confidence": "high"
+}

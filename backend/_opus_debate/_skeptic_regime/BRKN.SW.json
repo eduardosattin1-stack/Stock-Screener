@@ -1,0 +1,22 @@
+{
+  "symbol": "BRKN.SW",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Feed data error, not a thesis number: the screener's TTM diluted EPS 11.41 and TTM FCF CHF 174M stack half-years as quarters. True trailing EPS is about CHF 5.96 (H2-25 3.52 + H1-26 2.44). Any multiple or yield read off the screener TTM fields is roughly 2x wrong; the record's own levels use ~CHF 6.0-6.1 2026 EPS and are unaffected.",
+    "FMP's FY2025 revenue is CHF 1,201.5M against the company's reported CHF 1,207.6M. Footnote-level; EPS 5.78 and group profit CHF 61.3M verify exactly.",
+    "Thesis weakness, not a kill: the record's own numbers have the bear case (CHF 105, -21%) about twice as far away as base fair value (CHF 145, +9%). Base FV implies about 23.8x 2026E EPS of ~6.10, against installer peers at about 10-16x. The cheapness is a de-rating from the April 2026 peak (yearHigh 192.4), not a mispriced asset. Organic sales were flat to slightly down in H1 2026 despite five bolt-ons. The edge is thin, and sizing should treat this as a dividend compounder near fair value rather than as a discount.",
+    "No hidden disqualifier found: the 2026 release list shows no profit warning, litigation or management change. The 23 Jun 2026 capital increase was about 0.4% dilution for anplaq; FMP market cap / price gives ~10.66M shares, consistent with 10,661,614.",
+    "H1 2026 line items (sales 587.3M, EPS 2.44, net cash 1.5M) were not independently re-read from the interim PDF in this pass; the web-search budget was exhausted. They rest on the forensic dossier's reading of the 7 Sep 2026 interim report. The headline 'further increase' is confirmed on burkhalter.ch."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income-statement FY2025 (period end 2025-12-31): net income CHF 61.34M, EPS 5.78, weighted shares 10.62M; FY2024 EPS 5.39 (+7.2% y/y confirmed).",
+    "FMP quote 2026-11-10: BRKN.SW CHF 133.40, market cap CHF 1.422B (~10.66M shares), 52w range 116.6-192.4, 200d avg 149.66.",
+    "burkhalter.ch media releases (fetched 2026-11-10): 7 Sep 2026 'Half-year results for 2026 show a further increase'; 23 Jun 2026 capital increase; 2026 acquisitions Elektro Gasser, Enplan, Caotec, Progressio/anplaq, AZ systems, Plasco, BZ-Depannage; no profit warning, litigation or management-change release.",
+    "Burkhalter Interim Report 2026 (published 7 Sep 2026), per forensic dossier dossiers/BRKN.SW.md: H1 sales CHF 587.3M vs 586.8M, EPS 2.44, net cash CHF 1.5M at 30 Jun 2026, CHF 447.9M goodwill offset against equity under Swiss GAAP FER."
+  ]
+}

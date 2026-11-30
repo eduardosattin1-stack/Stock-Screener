@@ -1,0 +1,14 @@
+{
+  "symbol": "SAM",
+  "verdict": "REFUTED",
+  "kill_fact": "MOAT ALERT confirmed against primary sources: Boston Beer has NO durable pricing power to offset structural volume decline, so the terminal-erosion screen stands. FY2025 net revenue FELL 2.4% to $1.965B and Q1 2026 net revenue fell a further 4.4% to $433.9M (depletions -4%, shipments -6.9%); 2026 list pricing is only +1-2% and management explicitly defers meaningful 'revenue management' benefit to 2027, so revenue keeps declining. The 49.3% gross margin is cost-out/procurement/brewery-efficiency driven on a shrinking volume base, NOT pricing power, while ROIC (~5.5%) sits below cost of capital (value-destroying). No primary source shows rising returns on capital or durable pricing power; the load-bearing value catalyst (a depletions inflection) has been promised and missed for six consecutive quarters. The 'cheap' read depends on a recovery two of five earnings-power methods (EPV, owner-earnings) already reject.",
+  "corrections": "(1) MATERIAL: the bear_thesis/bull claim that revenue is 'dead flat' at $2.09B in 2025 is wrong per the company's own FY2025 release - FY2025 net revenue was $1.965B, DOWN 2.4% y/y, and Q1 2026 net revenue fell another 4.4%. Revenue is in active multi-quarter decline, not flat, which invalidates the bull's core 'needs only stabilization, not growth' premise. (2) MINOR/favorable: the Ardagh drag is modestly smaller than booked - Boston Beer will reverse $21.0M of previously recorded costs in Q2 2026, partially offsetting the $216M Q1 pre-tax charge; the amended final judgment is $175.5M verdict + $15.5M interest = $191.0M pre-tax (per 8-K May 26, 2026), consistent with the record's $191M figure.",
+  "correction_severity": "material",
+  "kill_scope": "moat",
+  "evidence": [
+    "Boston Beer 8-K, May 26, 2026: U.S. District Court (N.D. Ill.) amended final judgment for Ardagh Metal Packaging = $175.5M verdict + $15.5M pre-judgment interest = $191.0M pre-tax; company to appeal and to reverse $21.0M of previously recorded costs in Q2 2026.",
+    "Boston Beer Q1 2026 results (earnings 8-K, released ~Apr 30/May 1, 2026): net revenue $433.9M down 4.4%; depletions -4%; shipments -6.9%; gross margin 49.3% (+1.0pp, driven by pricing/mix/procurement/brewery efficiency); GAAP net loss $145.3M on the $216.0M litigation charge; non-GAAP EPS $1.64.",
+    "Boston Beer FY2025 results (Q4/full-year 8-K, Feb 2026): FY2025 net revenue $1.965B, DOWN 2.4% vs 2024 on lower volume partly offset by pricing/mix; operating cash flow $270.2M; 2026 price increase guided +1-2%.",
+    "Boston Beer Q1 2026 guidance/earnings call: 2026 depletions narrowed to down low-to-mid single digits (from flat to down mid-single digits); 17-week depletions -4%; revenue-management capability in early stages, 'more meaningful contribution expected in 2027.'"
+  ]
+}

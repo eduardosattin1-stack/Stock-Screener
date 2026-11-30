@@ -1,0 +1,19 @@
+{
+  "symbol": "DANR.MI",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source evidence of durable pricing power or rising returns; the reported figures point the other way. FY2025/26 (year to 30 Jun 2026): revenue EUR 3.83B (-8.7%), EBITDA EUR 438.9M (flat against EUR 479M in FY24), operating EBIT EUR 220.8M (down from EUR 303M), and net income of EUR 229.6M includes EUR 83.4M of interest income. Return on invested capital is 3.9% (5.6% in FY25), below any plausible cost of capital. The FY26/27 guide repeats EBITDA of EUR 430-450M, and the plant-making unit took unusually high write-downs. This is a record backlog earning below its cost of capital, which is the moat-erosion profile the screen flagged. The record's own base fair value of EUR 35 is only about 5% above the EUR 33.26 quote, against a EUR 23 bear case (-31%). The setup has no edge.",
+  "corrections": [
+    "The record's 5.5% return on invested capital is the FY25 figure. FY26 reported financials give 3.9% (FMP key metrics, 30 Jun 2026), so returns are falling, not rising.",
+    "The share count rose from 74.0M to 81.0M weighted shares in FY26 (FMP income statement), so earnings per share fell to EUR 2.83 from EUR 3.05. Per-share figures in the sum-of-parts should use the higher count. Fair-value levels were not re-derived because the kill is on the moat, not the numbers."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Danieli FY2025/26 consolidated results (FY ended 2026-06-30, published 2026-09-25) via FMP income statement: revenue EUR 3,833.5M, EBITDA EUR 438.9M, EBIT EUR 220.8M, interest income EUR 83.4M, net income EUR 229.6M, EPS EUR 2.83 on 81.0M weighted shares",
+    "FMP key metrics, FY2026 (2026-06-30): ROIC 3.86% (FY2025 5.63%, FY2024 5.06%); net debt / EBITDA -4.45x, i.e. about EUR 1.95B net cash, which supports the cash figure but also the low return on capital",
+    "Danieli FY2026/27 guidance (IR outlook with the 2026-09-25 results, as reported by Milano Finanza 2026-09-28): revenue EUR 3.9-4.2B, EBITDA EUR 430-450M, backlog EUR 5.8-6.0B, flat against the year just delivered",
+    "FMP quote 2026-10-05: DANR.MI EUR 33.26 against the record's base fair value of EUR 35 and bear case of EUR 23"
+  ]
+}

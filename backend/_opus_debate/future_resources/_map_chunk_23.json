@@ -1,0 +1,603 @@
+[
+ {
+  "symbol": "FCEL",
+  "name": "FuelCell Energy, Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 567674792,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -113231000,
+   "ttm_ocf": -96301000,
+   "ttm_capex": -16930000,
+   "ttm_ebitda": -129440000,
+   "ttm_revenue": 154137000,
+   "rev_yoy": 0.0109,
+   "cash_sti": 658082000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 9435917.0,
+   "runway_months": 69.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 35907121.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "FER",
+  "name": "Ferrovial N.V.",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "mcap": 42590043104,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": 3005000000,
+   "ttm_ocf": 3447000000,
+   "ttm_capex": -442000000,
+   "ttm_ebitda": 2287500000,
+   "ttm_revenue": 14658000000,
+   "rev_yoy": 0.5679,
+   "cash_sti": 3864000000,
+   "balance_date": "2026-06-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 165622017.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.3908045977011496
+  }
+ },
+ {
+  "symbol": "FIG",
+  "name": "Figma, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 8262462306,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 223474000,
+   "ttm_ocf": 246492000,
+   "ttm_capex": -23018000,
+   "ttm_ebitda": -511149000,
+   "ttm_revenue": 1398713000,
+   "rev_yoy": 0.4435,
+   "cash_sti": 1720278000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 154742076.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "FLNC",
+  "name": "Fluence Energy, Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 823941478,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -408613000,
+   "ttm_ocf": -370827000,
+   "ttm_capex": -37786000,
+   "ttm_ebitda": -232367000,
+   "ttm_revenue": 2334064000,
+   "rev_yoy": 0.0315,
+   "cash_sti": 352810000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 34051083.0,
+   "runway_months": 10.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 162358340.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "FLR",
+  "name": "Fluor Corporation",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "mcap": 5778546441,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -425000000,
+   "ttm_ocf": -387000000,
+   "ttm_capex": -38000000,
+   "ttm_ebitda": 734000000,
+   "ttm_revenue": 15888000000,
+   "rev_yoy": 0.0192,
+   "cash_sti": 3079000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 35416667.0,
+   "runway_months": 86.9,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 49868578.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "FOUR",
+  "name": "Shift4 Payments, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 4053475535,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 399000000,
+   "ttm_ocf": 642000000,
+   "ttm_capex": -243000000,
+   "ttm_ebitda": 956300000,
+   "ttm_revenue": 4924000000,
+   "rev_yoy": 0.2696,
+   "cash_sti": 1242000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 83817067.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.7646103896103895
+  }
+ },
+ {
+  "symbol": "FPS",
+  "name": "Forgent Power Solutions, Inc.",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 5114439873,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 101349000,
+   "ttm_ocf": 219071000,
+   "ttm_capex": -117722000,
+   "ttm_ebitda": 276972999,
+   "ttm_revenue": 1615351000,
+   "rev_yoy": null,
+   "cash_sti": 199916000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 174091239.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.649630703054136
+  }
+ },
+ {
+  "symbol": "FROG",
+  "name": "JFrog Ltd.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 12665489539,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 207381000,
+   "ttm_ocf": 215421000,
+   "ttm_capex": -8040000,
+   "ttm_ebitda": 1144000,
+   "ttm_revenue": 642225000,
+   "rev_yoy": 0.2778,
+   "cash_sti": 880888000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 231676508.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 0.8069868683985155
+  }
+ },
+ {
+  "symbol": "FRVO",
+  "name": "Fervo Energy Company",
+  "sector": "Utilities",
+  "industry": "Renewable Utilities",
+  "mcap": 2760794041,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -179825000,
+   "ttm_ocf": -19350000,
+   "ttm_capex": -160475000,
+   "ttm_ebitda": -110091000,
+   "ttm_revenue": 373000,
+   "rev_yoy": null,
+   "cash_sti": 1916477000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 14985417.0,
+   "runway_months": 127.9,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 65323695.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "FSLY",
+  "name": "Fastly, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 2519556000,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 49235000,
+   "ttm_ocf": 130615000,
+   "ttm_capex": -81380000,
+   "ttm_ebitda": 9634000,
+   "ttm_revenue": 719143000,
+   "rev_yoy": 0.2148,
+   "cash_sti": 365218000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 58530271.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 18.624903722721438
+  }
+ },
+ {
+  "symbol": "FUL",
+  "name": "H.B. Fuller Company",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 2615017678,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 100031000,
+   "ttm_ocf": 289365999,
+   "ttm_capex": -189334999,
+   "ttm_ebitda": 540794000,
+   "ttm_revenue": 3554078000,
+   "rev_yoy": 0.0148,
+   "cash_sti": 97230000,
+   "balance_date": "2026-08-29",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 21080174.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.8252259307881955
+  }
+ },
+ {
+  "symbol": "GEVO",
+  "name": "Gevo, Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 390854080,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -30684000,
+   "ttm_ocf": 31980000,
+   "ttm_capex": -62664000,
+   "ttm_ebitda": -132284000,
+   "ttm_revenue": 217750000,
+   "rev_yoy": 0.8006,
+   "cash_sti": 67554000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2557000.0,
+   "runway_months": 26.4,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 3507066.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "GHM",
+  "name": "Graham Corporation",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 858162840,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 28918000,
+   "ttm_ocf": 38679000,
+   "ttm_capex": -9761000,
+   "ttm_ebitda": 23121000,
+   "ttm_revenue": 264881000,
+   "rev_yoy": 0.1623,
+   "cash_sti": 71427000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 8837098.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 0.5212343280946494
+  }
+ },
+ {
+  "symbol": "GKOS",
+  "name": "Glaukos Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 15212411653,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 36020000,
+   "ttm_ocf": 47710000,
+   "ttm_capex": -11690000,
+   "ttm_ebitda": -123998000,
+   "ttm_revenue": 690332000,
+   "rev_yoy": 0.4694,
+   "cash_sti": 336699000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 202192635.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "GRRR",
+  "name": "Gorilla Technology Group Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 211483428,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -278224447,
+   "ttm_ocf": -47877533,
+   "ttm_capex": -230346914,
+   "ttm_ebitda": -66674925,
+   "ttm_revenue": 183439177,
+   "rev_yoy": 0.839,
+   "cash_sti": 56591979,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 23185371.0,
+   "runway_months": 2.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 23002279.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "GSM",
+  "name": "Ferroglobe PLC",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 431648910,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -14838000,
+   "ttm_ocf": 45551000,
+   "ttm_capex": -60389000,
+   "ttm_ebitda": 59766000,
+   "ttm_revenue": 1425509000,
+   "rev_yoy": 0.0381,
+   "cash_sti": 93277000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1236500.0,
+   "runway_months": 75.4,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 4256958.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "GTLB",
+  "name": "GitLab Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 7491010625,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 213673000,
+   "ttm_ocf": 223290000,
+   "ttm_capex": -9617000,
+   "ttm_ebitda": -36807000,
+   "ttm_revenue": 1055167000,
+   "rev_yoy": 0.2299,
+   "cash_sti": 1256986000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 81636929.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "GTM",
+  "name": "ZoomInfo Technologies Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 874457160,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 411300000,
+   "ttm_ocf": 507600000,
+   "ttm_capex": -96300000,
+   "ttm_ebitda": -418200000,
+   "ttm_revenue": 1248500000,
+   "rev_yoy": 0.0073,
+   "cash_sti": 140000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 14253605.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "HNRG",
+  "name": "Hallador Energy Company",
+  "sector": "Utilities",
+  "industry": "Independent Power Producers",
+  "mcap": 422892901,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -133006000,
+   "ttm_ocf": -16988000,
+   "ttm_capex": -116018000,
+   "ttm_ebitda": 32253000,
+   "ttm_revenue": 433875000,
+   "rev_yoy": -0.0603,
+   "cash_sti": 103155000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 11083833.0,
+   "runway_months": 9.3,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 3877587.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "HPE",
+  "name": "Hewlett Packard Enterprise Company",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 53337342800,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 3862000000,
+   "ttm_ocf": 6566000000,
+   "ttm_capex": -2704000000,
+   "ttm_ebitda": 8360000000,
+   "ttm_revenue": 46739000000,
+   "rev_yoy": 0.3621,
+   "cash_sti": 5753000000,
+   "balance_date": "2026-10-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 1862366586.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 5.0857507172457765
+  }
+ }
+]

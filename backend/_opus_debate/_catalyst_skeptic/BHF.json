@@ -1,0 +1,23 @@
+{
+  "symbol": "BHF",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "The catalyst is still live and binding, but the downside floor is set too high. Live: EDGAR shows no 8-K since the routine 18 August 2026 officer change, so there has been no termination, amendment or extension notice. The merger proxy confirms the $70.00 cash price, the automatic extension of the outside date to 6 December 2026, and a $225.5M Parent Termination Fee that pays ONLY when every condition is met and Parent then fails to close. Nothing is paid on a regulatory refusal or on a Burdensome Condition walk, which matches the record. The problem is the $45 'practical floor' and the $47 expected break value. In 16-30 October 2025 the shares closed between $45.14 and $47.10 (52-week low $44.51), even though Sixth Street/Talcott's ~$55 bid was publicly reported at the time. So the market already marked the Talcott alternative at a 15-18% discount to its headline price, BEFORE AM Best's negative watch (29 July 2026) and another year of statutory losses. The record treats $45 as a floor, but on the tape it is the price a live second bidder already got the stock to. The tail is unchanged (Goldman's standalone DDM is $30.40-$52.57). Also, the board's '$51.80 floor' is just the 5 November 2025 close, the day before the deal was announced and already lifted by leaks, so it was never a fundamental backstop.",
+  "corrections": [
+    "Downside floor: $45 -> about $41. The record's $45 sits at the October 2025 trading range that already included a publicly reported ~$55 Talcott bid, and it ignores the AM Best negative watch and further statutory deterioration since then.",
+    "Expected post-break value: $47 -> about $44.5 (60% standalone near $41, 40% a Talcott-led sale near $50, the sale level haircut the way the October 2025 tape haircut the $55 headline).",
+    "Probability-weighted value: about $55 -> about $53.4 (27% x $70 + 15% x $58 + 58% x $44.5). The edge shrinks from about 9% to about 6.5% over $50.13.",
+    "Gross upside/downside ratio: 3.9x -> about 2.2x ($19.87 up vs $9.13 down to a $41 floor).",
+    "Provenance: the board's $51.80 'floor' is the 2025-11-05 pre-announcement close, not a valuation anchor. Drop it entirely.",
+    "Not independently verified from a primary page (the record relies on Bloomberg/AdvisorHub): the Delaware DOI 17 August statement, the 26 August Sahay meeting, the Mubadala $750M loan repayment / Evercore syndication, and the Talcott August letter. The EDGAR record is consistent with all of them (no termination or amendment filed)."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 70.0,
+  "revised_floor_px": 41.0,
+  "evidence": [
+    "SEC EDGAR submissions index for BHF (CIK 1685040), checked 2026-10-05: latest 8-K is 2026-08-18 (Items 5.02/9.01, officer change). No termination, amendment or outside-date 8-K since; last filing is a Form 3 on 2026-09-03.",
+    "Brighthouse DEFM14A merger proxy (accession 0001140361-26-000522, Jan 2026): $70.00 cash. The outside date of 6 Sep 2026 auto-extends to 6 Dec 2026 if only regulatory approvals are outstanding. The $225,537,000 Parent Termination Fee pays only if all conditions are satisfied and Parent fails to close within 5 business days. A Burdensome Condition is a closing condition for Parent. Goldman DDM standalone range is $30.40-$52.57.",
+    "BHF EOD price tape (FMP): closes of $45.14-$47.10 from 2025-10-16 to 2025-10-30 while the ~$55 Sixth Street bid was publicly reported; $51.80 close on 2025-11-05 (day before announcement); $50.02 on 2026-10-02 and $50.13 live on 2026-10-05; 52-week low $44.51.",
+    "Brighthouse 8-K 2026-08-05 (Q2 2026 earnings) and the 10-Q filed 2026-08-06: reported book value supports the 0.83x-of-book framing, but no capital or rating relief is disclosed. The AM Best negative watch (29 July 2026) is reported secondhand, not seen on a primary page."
+  ]
+}

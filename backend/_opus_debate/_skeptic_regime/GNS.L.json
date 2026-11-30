@@ -1,0 +1,16 @@
+{
+  "symbol": "GNS.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No load-bearing number moved. FMP FY26 (period to 2026-06-30) statements verify the record's anchors: revenue 658.1m GBP (FY25 672.8m, -2%), statutory PBT 310.5m distorted by the China JV disposal gain (other income 223.2m) as the record says, borrowings 91.1m + leases 16.4m - cash 43.7m = net debt 63.8m pre-buyback (record uses reported 71.8m; ~132m after the 60m buyback assumes it completes in full - conservative, so the bear SOP is if anything slightly low on net debt, immaterial at ~0.1 pence/share per 0.1m). Share count: market cap 1,353m / 2,108p = ~64.2m, consistent with the record's ~64.5m. Live price 2,108p (FMP 2026-11-30) vs record 2,124p, within 1%. Thesis weakness noted but not a kill: the dossier's own clean basis (~100-105p adjusted EPS, ~21x) says the shares are roughly fair; the 2,500p base case needs either a premium multiple or PRP value, PRP still has no disclosed revenue and the US launch depends on Mexico/Japan/China approvals Genus does not control (catalyst correctly labelled SOFT_EXTENDED, not hard). Upside to base ~19% from 2,108p is below the 20% bar the record itself sets - an entry-price issue, not a broken thesis. No litigation, covenant, dilution or regulatory disqualifier found (leverage ~0.4x, no minorities, no preferred). Could not run a fresh web search this turn (search budget exhausted); FMP news/press-release endpoints returned nothing for GNS.L, so the 2026-11-18 AGM currency-headwind claim rests on the dossier and was not independently re-verified.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement FY ended 2026-06-30 (GNS.L, GBP): revenue 658.1m vs 672.8m FY25; operating income 87.3m; PBT 310.5m incl. 223.2m other income (China JV gain); diluted EPS 4.25 GBP statutory",
+    "FMP balance sheet 2026-06-30 (GNS.L): cash 43.7m, short-term debt 14.1m, long-term debt 77.0m, leases 16.4m, net debt 63.8m, minority interest 0, preferred 0, long-term investments 214.2m (JV stake)",
+    "FMP quote 2026-11-30 (GNS.L, LSE): price 2,108p, market cap 1,353.5m GBP (~64.2m shares), 52-week range 1,943-3,220p",
+    "Genus FY26 results 2026-09-10 per forensic dossier (dossiers/GNS.L.md): adjusted PBT 100.2m incl. 5.6m China milestone and ~5m one-offs; CFO normalised FY27 PBT ~90m; group adjusted operating profit incl. JVs 116.0m"
+  ]
+}

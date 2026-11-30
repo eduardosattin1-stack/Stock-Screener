@@ -1,0 +1,27 @@
+{
+  "symbol": "267260.KS",
+  "verdict": "REFUTED",
+  "kill_fact": "The 680,000-won base fair value cannot be defended against the reported numbers. It is about 29x trailing EPS of 23,364 won (Q4-25 6,775 + Q1-26 5,773 + Q2-26 5,731 + Q3-26 5,085), and that EPS is falling for three straight quarters. Q3-26 operating profit was 284.5bn won on 1,179.9bn revenue (24.1% margin) against 320.9bn (27.6%) in Q4-25. On the 2027 consensus EPS of 31,345 won it is still about 22x, and that consensus needs +28% EPS growth while reported EPS shrinks and Q3 orders are down 19% y/y. The base rests on an earnings re-acceleration that the latest filings contradict. Repriced on the record's own method (earnings multiple plus net cash): about 20x trailing EPS of 23,400 = 468,000, plus about 22,400 won/share of net cash = about 490,000 won.",
+  "corrections": [
+    "base_fv_px 680,000 -> 490,000 won: 20x trailing EPS of 23,364 (quarterly filings Q4-25..Q3-26) = 467,300, plus net cash of 806bn won / 36.0m shares = 22,400 -> about 490,000. 20x is a premium to the 15x adverse-case multiple, for the backlog and roughly 35%+ ROE. Paying more than that needs the unsigned big-tech orders the bear case flags.",
+    "Partial defence of the dissenting models: EPV/Graham at -100% look like data artefacts. FMP's Q3-26 income-statement row reports gross profit, D&A and interest as 0. DCF-FCFF/owner earnings are depressed by the 2026 inventory build (Q2-26 FCF 80bn vs net income 207bn). FY2025 FCF was 726bn (about 20,000 won/share), so cash conversion is lumpy, not broken. That supports a value above the 232k-ish DCF read, but not 680k.",
+    "Net cash (~806bn at 2026-06-30) sits beside 1.87tn won of customer advances (deferred revenue). If order intake keeps falling, those advances unwind and net cash shrinks. Treat the 22,400/share net-cash add-back as an upper bound."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 490000,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 680000,
+      "to": 490000,
+      "basis": "Quarterly income statements to 2026-09-30 (via FMP): TTM EPS 23,364, declining 6,775 -> 5,773 -> 5,731 -> 5,085. 20x TTM = 467,300, plus net cash 806bn / 36.0m shares (balance sheet 2026-06-30) = 22,400, total about 490,000."
+    }
+  ],
+  "evidence": [
+    "HD Hyundai Electric Q3 2026 income statement (period end 2026-09-30, FMP): revenue 1,179.9bn KRW, operating income 284.5bn, net income 184.2bn, EPS 5,085 on 36.22m shares.",
+    "HD Hyundai Electric Q4 2025 / Q1 2026 / Q2 2026 income statements (FMP): operating income 320.9bn / 258.3bn / 287.0bn; EPS 6,775 / 5,773 / 5,731.",
+    "Balance sheet and cash flow 2026-06-30 (FMP): cash plus short-term investments 1,009bn, total debt 182bn, net cash 806bn; deferred revenue (customer advances) 1,872bn; inventory 1,539bn; Q2 FCF 80bn vs net income 207bn. FY2025 FCF 726bn.",
+    "FMP quote 2026-11-10: price 394,000 KRW, 52-week range 346,000-1,430,000, 200-day average 872,015; consensus EPS FY2026 24,500 / FY2027 31,345 (FMP financial-estimates)."
+  ]
+}

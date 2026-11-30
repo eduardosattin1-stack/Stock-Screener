@@ -1,0 +1,19 @@
+{
+  "symbol": "OPM.PA",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal-erosion moat not rebutted: no primary-source evidence of durable pricing power. H1-2026 gross margin is 9.6% (EUR 500m on EUR 5,202m revenue), resin is explicitly unhedged and cost recovery from carmakers is negotiated case by case with the CEO calling H2 recovery 'really hard to anticipate' (22 Jul 2026 call) - the opposite of pricing power. Trailing returns sit at/below cost of capital: TTM EBIT EUR 417m (H2-25 198m + H1-26 219m) on ~EUR 3.65bn invested capital (equity 2.22bn + net debt 1.43bn) = ~11.4% pre-tax, ~7.4% after the 35% guided tax rate, ~6% ROIC on the record's own measure - for a levered (44% of EV debt), tangible-book ~EUR 0.70/sh supplier whose most profitable segment (fuel tanks/Powertrain) is ICE-terminal. Cheapness is priced structure, not edge: on true TTM EPS of EUR 1.37 the stock is ~8.7x earnings and above Valeo/Forvia on EV/EBITDA, so the EUR 15.40 base FV requires a peer premium the returns do not earn.",
+  "corrections": [
+    "Live price has moved from the record's EUR 12.65 to EUR 11.96 (FMP quote 2026-10-05), near the 52-week low of 11.64 - informational, not a valuation-level change.",
+    "Net debt EUR 1,433m, gross debt EUR 2,248m, goodwill EUR 1,295m, intangibles EUR 794m, equity EUR 2,189m and TTM EPS EUR 1.37 (0.71 + 0.66 diluted) all verify against the 30 Jun 2026 half-year statements; no load-bearing number moved."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "OPmobility H1-2026 interim statements (period ended 2026-06-30, via FMP statements): revenue EUR 5,202m, gross profit EUR 500m, EBIT EUR 219m, net income EUR 102m, EPS 0.71; total debt EUR 2,248m, cash EUR 815m, net debt EUR 1,433m, goodwill EUR 1,295m, intangibles EUR 794m, shareholders' equity EUR 2,189m.",
+    "OPmobility FY2025 accounts (period ended 2025-12-31, via FMP statements): H2-2025 EBIT EUR 198m, net income EUR 95m, diluted EPS 0.66 - TTM EPS EUR 1.37, confirming the screen's 2.49 doubled half-years.",
+    "OPmobility H1-2026 results call, 2026-07-22 (per forensic dossier dated 2026-08-31): 2026 market forecast cut from flat to -2.3%; resin unhedged ('what we are hedging today is the energy'); H2 cost recovery 'really hard to anticipate'; European restructuring 'not embedded in our figures'; Hyundai Mobis lighting deal impact undisclosed.",
+    "FMP quote 2026-10-05: OPM.PA EUR 11.96, 52-week range 11.64-18.16, 200-day average 14.62, market cap EUR 1.71bn."
+  ]
+}

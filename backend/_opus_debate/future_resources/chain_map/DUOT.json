@@ -1,0 +1,19 @@
+{
+ "symbol": "DUOT",
+ "physical_anchor": "designs and deploys AI-driven machine-vision inspection portals (camera/sensor gantries) that scan railcars and transit assets for defects",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "machine-vision & sensing toll-taker selling railcar-inspection hardware plus a recurring monitoring/analytics service into rail operators",
+ "true_competitors": [
+  "WAB",
+  "RVSN",
+  "Wi-Tronix (priv.)",
+  "Konux (priv.)",
+  "Beena Vision (priv.)",
+  "Nordco (priv.)"
+ ],
+ "chain_fit_confidence": "medium"
+}

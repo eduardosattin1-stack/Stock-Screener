@@ -1,0 +1,16 @@
+{
+  "symbol": "SSRM",
+  "verdict": "REFUTED",
+  "kill_fact": "No durable pricing power exists to confirm: SSRM is a price-taker whose cost per ounce is rising while the metal price falls. AISC guidance was missed three times in a row, each time by more (high end in Q3-25, upper end in Q2-26, then about 10% above the top end at the 2026-11-03 call). Q3-26 AISC was $2,527/oz, there are no diesel hedges for 2027, and spot gold is $3,511 (FMP, 2026-11-25), so the margin is roughly $1,000/oz, down from about $1,350 two weeks earlier. Returns are below the cost of capital (ROIC 2.2%). Q3-26 free cash flow was negative: OCF $92.1M less capex $100.2M = -$8.1M (10-Q filed 2026-11-03), even as $193.6M went to buybacks at prices above today's $22.56. The deterministic CAP / value-destroying moat-erosion screen stands, with no primary-source evidence of rising returns or pricing power against it. The flagship Marigold $3.3B NPV is struck at a $3,948 gold deck, about 12% above spot.",
+  "corrections": "The load-bearing balance-sheet inputs verify against the 2026-09-30 10-Q. Cash plus short-term investments are $1,621.0M and total debt is $2.4M (leases only). The ~$464M Roxmore cash outlay leaves about $1.157B of pro-forma net cash. Market cap is $4.502B at $22.56, which implies ~199.6M shares, so the net-cash floor is $5.80/sh. These match the record; no numeric level moved.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "SSR Mining Q3-2026 10-Q / results release, filed 2026-11-03 (FMP statements): cash+STI $1,621.0M, total debt $2.369M, OCF $92.1M, capex $100.2M, FCF -$8.1M, working-capital build -$104.9M, buybacks $193.6M",
+    "SSR Mining Q3-2026 earnings call, 2026-11-03: full-year AISC about 10% above the top of guidance, Q3 AISC $2,527/oz, no 2027 diesel hedges (third straight upward cost revision after Q3-25 'high end' and Q2-26 'upper end')",
+    "SSR Mining release 2026-10-13 (Business Wire): Marigold 20-year LOM, after-tax NPV5% $3.3B at a $3,948/oz gold deck; Roxmore acquisition for about $464M cash",
+    "FMP quotes 2026-11-25: SSRM $22.56 (market cap $4.502B, 52-wk range $20.76-$39.44), gold $3,510.9/oz, silver $39.60/oz"
+  ]
+}

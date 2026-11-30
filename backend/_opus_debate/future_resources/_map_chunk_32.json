@@ -1,0 +1,605 @@
+[
+ {
+  "symbol": "UEC",
+  "name": "Uranium Energy Corp.",
+  "sector": "Energy",
+  "industry": "Uranium",
+  "mcap": 2760406584,
+  "lane": "b",
+  "chains_hint": [
+   "uranium_fuel_cycle"
+  ],
+  "gates": {
+   "ttm_fcf": -8783000,
+   "ttm_ocf": 0,
+   "ttm_capex": -8783000,
+   "ttm_ebitda": -128076000,
+   "ttm_revenue": 37250000,
+   "rev_yoy": -0.4427,
+   "cash_sti": 495460000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 731917.0,
+   "runway_months": 676.9,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 57076330.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ULBI",
+  "name": "Ultralife Corporation",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 259629981,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -694000,
+   "ttm_ocf": 2002000,
+   "ttm_capex": -2696000,
+   "ttm_ebitda": 3264000,
+   "ttm_revenue": 192140000,
+   "rev_yoy": 0.0301,
+   "cash_sti": 8628000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 57833.0,
+   "runway_months": 149.2,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 3437556.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "UMAC",
+  "name": "Unusual Machines, Inc.",
+  "sector": "Technology",
+  "industry": "Hardware, Equipment & Parts",
+  "mcap": 459937662,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation",
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -90330416,
+   "ttm_ocf": -83337472,
+   "ttm_capex": -6992946,
+   "ttm_ebitda": -31820907,
+   "ttm_revenue": 43619695,
+   "rev_yoy": 4.2523,
+   "cash_sti": 260357271,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 7527535.0,
+   "runway_months": 34.6,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 22691656.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "UPBD",
+  "name": "Upbound Group, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 1572998212,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 433557000,
+   "ttm_ocf": 498685000,
+   "ttm_capex": -65128000,
+   "ttm_ebitda": 1412240000,
+   "ttm_revenue": 4725761000,
+   "rev_yoy": 0.0323,
+   "cash_sti": 125097000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 41889580.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1.5355838169460927
+  }
+ },
+ {
+  "symbol": "UROY",
+  "name": "Uranium Royalty Corp.",
+  "sector": "Energy",
+  "industry": "Uranium",
+  "mcap": 337162766,
+  "lane": "b",
+  "chains_hint": [
+   "uranium_fuel_cycle"
+  ],
+  "gates": {
+   "ttm_fcf": 285276118,
+   "ttm_ocf": 285287251,
+   "ttm_capex": -19524,
+   "ttm_ebitda": 93858259,
+   "ttm_revenue": 294169059,
+   "rev_yoy": 5.0272,
+   "cash_sti": 160859743,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 7087970.0,
+   "royalty_hint": true
+  }
+ },
+ {
+  "symbol": "USAR",
+  "name": "USA Rare Earth Inc",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 886025587,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -461789000,
+   "ttm_ocf": -246909000,
+   "ttm_capex": -214880000,
+   "ttm_ebitda": -241539000,
+   "ttm_revenue": 16164000,
+   "rev_yoy": null,
+   "cash_sti": 1090877000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 38482417.0,
+   "runway_months": 28.3,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 97526049.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "USAS",
+  "name": "Americas Gold and Silver Corporation",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 649551100,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -70229721,
+   "ttm_ocf": 64246715,
+   "ttm_capex": -134476436,
+   "ttm_ebitda": 25767037,
+   "ttm_revenue": 206961180,
+   "rev_yoy": 0.8966,
+   "cash_sti": 63071951,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5852477.0,
+   "runway_months": 10.8,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 10990951.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "UUUU",
+  "name": "Energy Fuels Inc.",
+  "sector": "Energy",
+  "industry": "Uranium",
+  "mcap": 1358567322,
+  "lane": "b",
+  "chains_hint": [
+   "uranium_fuel_cycle"
+  ],
+  "gates": {
+   "ttm_fcf": -109541420,
+   "ttm_ocf": -52318901,
+   "ttm_capex": -57222519,
+   "ttm_ebitda": -108375000,
+   "ttm_revenue": 117228000,
+   "rev_yoy": 0.4888,
+   "cash_sti": 855893000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 9128452.0,
+   "runway_months": 93.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 57121303.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "VECO",
+  "name": "Veeco Instruments Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 2208993872,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 125804000,
+   "ttm_ocf": 142218000,
+   "ttm_capex": -16414000,
+   "ttm_ebitda": 52432000,
+   "ttm_revenue": 726223000,
+   "rev_yoy": 0.0658,
+   "cash_sti": 482505000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 22718472.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1.4438122082269005
+  }
+ },
+ {
+  "symbol": "VERX",
+  "name": "Vertex, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 3005199119,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 58829000,
+   "ttm_ocf": 167260000,
+   "ttm_capex": -108431000,
+   "ttm_ebitda": 54215000,
+   "ttm_revenue": 808602000,
+   "rev_yoy": 0.1044,
+   "cash_sti": 217797000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 26106088.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1.2205022488755621
+  }
+ },
+ {
+  "symbol": "VGNT",
+  "name": "Versigent PLC",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 3073241264,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 438000000,
+   "ttm_ocf": 647000000,
+   "ttm_capex": -209000000,
+   "ttm_ebitda": 859000000,
+   "ttm_revenue": 9408000000,
+   "rev_yoy": 0.0884,
+   "cash_sti": 638000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 18349914.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 2.8748019017432647
+  }
+ },
+ {
+  "symbol": "VIA",
+  "name": "Via Transportation, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 3629682817,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -49481000,
+   "ttm_ocf": -46830000,
+   "ttm_capex": -2651000,
+   "ttm_ebitda": -68754000,
+   "ttm_revenue": 525578000,
+   "rev_yoy": 0.2777,
+   "cash_sti": 322803000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 4123417.0,
+   "runway_months": 78.3,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 37321104.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "VREX",
+  "name": "Varex Imaging Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 741835598,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -29599999,
+   "ttm_ocf": 6700000,
+   "ttm_capex": -36300000,
+   "ttm_ebitda": 82600000,
+   "ttm_revenue": 856100000,
+   "rev_yoy": 0.0136,
+   "cash_sti": 94800000,
+   "balance_date": "2026-10-02",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2466667.0,
+   "runway_months": 38.4,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 64340123.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 2.9222577209797658
+  }
+ },
+ {
+  "symbol": "VRNS",
+  "name": "Varonis Systems, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 5677301488,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 117233000,
+   "ttm_ocf": 132980000,
+   "ttm_capex": -15747000,
+   "ttm_ebitda": -121682000,
+   "ttm_revenue": 715979000,
+   "rev_yoy": 0.1763,
+   "cash_sti": 631442000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 105630879.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "VSH",
+  "name": "Vishay Intertechnology, Inc.",
+  "sector": "Technology",
+  "industry": "Hardware, Equipment & Parts",
+  "mcap": 3149287230,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation",
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 115942000,
+   "ttm_ocf": 464153000,
+   "ttm_capex": -348211000,
+   "ttm_ebitda": 416578000,
+   "ttm_revenue": 3507678000,
+   "rev_yoy": 0.176,
+   "cash_sti": 1145191000,
+   "balance_date": "2026-10-03",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 58525092.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 1.997275379248595
+  }
+ },
+ {
+  "symbol": "VST",
+  "name": "Vistra Corp.",
+  "sector": "Utilities",
+  "industry": "Independent Power Producers",
+  "mcap": 40971726132,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": 1929000000,
+   "ttm_ocf": 5762000000,
+   "ttm_capex": -3833000000,
+   "ttm_ebitda": 7506000000,
+   "ttm_revenue": 20588000000,
+   "rev_yoy": 0.1976,
+   "cash_sti": 2743000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 542885808.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 2.961218836565097
+  }
+ },
+ {
+  "symbol": "VZLA",
+  "name": "Vizsla Silver Corp.",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 955102986,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -25511991,
+   "ttm_ocf": -32790343,
+   "ttm_capex": 7278353,
+   "ttm_ebitda": -53271455,
+   "ttm_revenue": 0,
+   "rev_yoy": null,
+   "cash_sti": 576771428,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2125999.0,
+   "runway_months": 271.3,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 18592080.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "WEX",
+  "name": "WEX Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 5974355286,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -291300000,
+   "ttm_ocf": -124900000,
+   "ttm_capex": -166400000,
+   "ttm_ebitda": 1104900000,
+   "ttm_revenue": 2880300000,
+   "rev_yoy": 0.0975,
+   "cash_sti": 5266800000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 24275000.0,
+   "runway_months": 217.0,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 70924460.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "WIX",
+  "name": "Wix.com Ltd.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 2824525674,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 375125010,
+   "ttm_ocf": 387426153,
+   "ttm_capex": -12301143,
+   "ttm_ebitda": -95833000,
+   "ttm_revenue": 2198663000,
+   "rev_yoy": 0.1397,
+   "cash_sti": 1035418000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 86320827.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "WK",
+  "name": "Workiva Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 3501826003,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 223177000,
+   "ttm_ocf": 225294000,
+   "ttm_capex": -2117000,
+   "ttm_ebitda": 95210000,
+   "ttm_revenue": 1004494000,
+   "rev_yoy": 0.188,
+   "cash_sti": 817395000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 36137604.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 14.093753842370589
+  }
+ }
+]

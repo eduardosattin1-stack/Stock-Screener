@@ -1,0 +1,20 @@
+{
+ "symbol": "0175.HK",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "Bear-side framing only, not load-bearing: on the filed numbers the company earns far more than a 2.5-2.8% return on capital implies. H1 2026 attributable profit RMB 8,965m plus Q3 RMB 4,837m gives about RMB 13.8bn for nine months against shareholders' equity of RMB 94.6bn at 30 June 2026, i.e. an annualised return on equity near 19%, not 11.7%. Part of that return is supplier-funded (net current liabilities RMB 15.0bn at 30 June, RMB 8.75bn at 30 September), so the working-capital caveat stands, but the 'earns almost nothing on capital' claim does not.",
+  "Share count: market cap HK$141.73bn / HK$13.14 = about 10.79bn shares outstanding; the adverse-case arithmetic uses about 11.07bn diluted shares. The diluted count is the conservative choice and leaves the levels intact."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP income statement, H1 2026 (period ending 2026-06-30, interim results released 2026-08-17): revenue RMB 171.2bn, net income RMB 8,965m, diluted weighted shares 11.07bn",
+  "FMP balance sheet, 2026-06-30: cash and equivalents RMB 64.1bn, total debt RMB 12.98bn incl. leases, current assets RMB 174.7bn vs current liabilities RMB 189.8bn (net current liabilities, supplier credit RMB 122.7bn payables), equity RMB 94.6bn",
+  "FMP quote 2026-11-30: HK$13.14, market cap HK$141.73bn, 52-week range HK$12.76-25.62; ~6.7x annualised 2026 profit before netting cash",
+  "Q3 2026 results 2026-10-29 (as cited in the dossier): profit RMB 4,837m (+28%), core RMB 5,212m (+32%), net current liabilities RMB 8.75bn at 30 September; October 2026 sales release 2026-11-01: 310,183 units (+1%), exports 107,153 (+158%). FMP stock news returned nothing dated after 2026-10-25"
+ ],
+ "carried_from_book": "regime"
+}

@@ -1,0 +1,22 @@
+{
+  "symbol": "RENT3.SA",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "MOAT SCREEN IS PARTLY A STALE ANCHOR: the 'returns falling / gross margin eroding' flags lean on FY-2025, which carried the BRL 929m IPI impairment (Q3-2025 gross margin 19.9%, net income BRL 0.26bn). Quarterly primary data run the other way: gross margin 29.5% (Q4-25), 26.8% (Q1-26), 26.8% (Q2-26), 28.4% (Q3-26); EBIT BRL 2.39bn -> 2.45bn -> 2.33bn -> 2.92bn; company-reported ROIC-minus-cost-of-debt spread 4.1 pts (Q2-25) -> 6.4 pts (9M-26). Returns are rising, not falling.",
+    "BUT 'value-destroying' is overstated, not refuted: TTM EBIT ~BRL 10.1bn, ~BRL 7.6bn after ~25% tax, on invested capital ~BRL 62.9bn (equity 27.56bn + net debt 35.3bn incl. leases at 2026-09-30) = ROIC ~12%. TTM interest expense BRL 6.41bn on ~BRL 46.7bn gross debt = ~13.9% pre-tax cost of debt; a BRL WACC is roughly 12%. The business earns about its cost of capital, not above it - the company's 'spread' is measured against after-tax cost of DEBT only, not WACC. Pricing power is cost pass-through (CFO, Q3-26 call: rate expectations plus depreciation 'will require price adjustments'), not proven durable; competition from new Chinese brands and the 1.6% Seminovos margin are live risks the bear case already prices.",
+    "NUMBER TRUTH: net debt verifies - FMP 2026-09-30 balance sheet total debt BRL 46.67bn (incl. BRL 1.35bn leases) less cash + short-term investments BRL 11.37bn = BRL 35.3bn, inside the record's BRL 33-36bn band. Reported TTM free cash flow verifies near zero (Q4-25 +0.53bn, Q1-26 +1.18bn, Q2-26 -1.53bn, Q3-26 +0.17bn = ~BRL 0.35bn). Q3-26 net income BRL 1.125bn / diluted EPS 1.02 verifies.",
+    "PRICE MOVED: live quote BRL 29.25 (2026-11-16, -2.7% on the day), vs the record's BRL 30.06; 50-day average 39.56, 200-day 42.39. No primary-source news, litigation, covenant or dilution event found since the Q3 release; this is a price move, not a level change.",
+    "No hidden disqualifier found; no level on the record's valuation schedule moved, so corrections_typed is empty."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income-statement (quarterly), RENT3.SA, Q3-2026 (period end 2026-09-30): revenue BRL 12.28bn, gross profit 3.49bn (28.4%), EBIT 2.92bn, interest expense 1.66bn, net income 1.125bn, diluted EPS 1.02; Q3-2025 gross margin 19.9% (IPI one-off).",
+    "FMP balance-sheet-statement (quarterly), RENT3.SA, 2026-09-30: total debt BRL 46.67bn incl. 1.35bn leases, cash + short-term investments 11.37bn, equity 27.56bn.",
+    "FMP cashflow-statement (quarterly), RENT3.SA, Q4-2025 to Q3-2026: free cash flow +0.53bn / +1.18bn / -1.53bn / +0.17bn (TTM ~BRL 0.35bn).",
+    "Localiza Q3-2026 earnings call, 2026-11-06 (via forensic dossier transcript quotes): ROIC spread 6.4 pts for 9M-26; 'intensifying competition and promotional activity'; rate expectations plus depreciation 'will require price adjustments going forward'. FMP quote 2026-11-16: BRL 29.25."
+  ]
+}

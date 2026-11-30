@@ -1,0 +1,21 @@
+{
+  "symbol": "2601.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "MOAT ALERT is an insurer artefact, not terminal erosion: the 'earns below cost of capital' flag comes from ROIC ~1.6% (denominator includes policy liabilities). Filed return on equity was 10.9% (FY2023), 15.4% (FY2024), 17.2% (FY2025), above a ~10% cost of equity and rising. Nine-month 2026 net profit of ~36.4bn yuan annualises to ~15% on 330bn equity. Caveat that survives: these returns depend on investment markets, not pricing power. Q3 2026 net profit fell ~68% while book value still rose. The net investment yield keeps falling against legacy guarantees, so the spread business has no durable moat. That is the sector discount the bear thesis already names, and it is not a hidden disqualifier.",
+    "Load-bearing numbers verified: shareholders' equity 330.146bn yuan over 9.62bn shares = 34.32 yuan/share at 30 Sep 2026; x 1.1793 HKD/yuan (live 1.1767) = ~HKD 40.4-40.5 book per share, so the price of HKD 27.50 is about 0.68x book. The price matches the live quote.",
+    "sop_bear subtracts ~113bn yuan of 'net borrowings'. That figure is the 30 Jun 2026 line, driven by ~170bn of short-term repo (assets sold under repurchase, i.e. investment leverage). The 30 Sep 2026 balance sheet shows total debt of 23.6bn and cash of 65.0bn. If the life embedded value already nets that repo funding, the deduction double-counts it and the adverse case is too punitive, not too generous. The level is left unchanged because the embedded-value treatment could not be confirmed against the filing. Footnote only.",
+    "NOT independently verified (web search budget exhausted this run; FMP holds no transcript or embedded-value data for this listing): nine-month new business value of 14.35bn (-6.5%), solvency of 255% at June 2026, and the net investment yield of 2.4%. These rest on the dossier's broker summaries."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet (company quarterly filing), 2026-09-30: totalStockholdersEquity 330,146m yuan, commonStock 9,620m shares, minorityInterest 32,007m, totalDebt 23,645m, cash 64,987m",
+    "FMP balance sheet (interim report), 2026-06-30: equity 319,138m yuan; shortTermDebt (repo) 170,064m, which drives the 113bn 'net borrowings' used in sop_bear",
+    "FMP key metrics (annual reports FY2023-FY2025): returnOnEquity 10.9% / 15.4% / 17.2%; returnOnInvestedCapital ~1.6% (the insurer-denominator artefact behind the moat flag)",
+    "FMP quote 2026-11-30: 2601.HK HKD 27.50 (52-week range 25.00-40.46); CNYHKD 1.1767; 601601.SS CNY 33.80"
+  ]
+}

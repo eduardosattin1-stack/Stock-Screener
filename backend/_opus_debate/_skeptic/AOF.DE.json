@@ -1,0 +1,21 @@
+{
+  "symbol": "AOF.DE",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "STALE INPUTS: the record and dossier reason from H1-2026 only and carry a 2026 target of 'about EUR 215M at >32% EBIT margin'. The 9M-2026 statement (2026-10-23) is out: revenue +12% to EUR 155.8M (9M-2025 EUR 139.3M), software revenue +14% to EUR 117.5M, cloud & subscription backlog +23% to EUR 125.0M; FY2026 EBIT-margin guide raised to about 37% (from at least 34%), while revenue guidance of EUR 210-215M is now pointed to the LOWER end, and 2027 revenue is also guided toward the lower end of its range. Net: margin better than the record assumes, top line slightly softer.",
+    "TTM refresh: the half-year-as-quarter vendor artefact is verified against FMP's stored periods (H1-26 EPS 1.54, H2-25 1.68, H1-25 1.37, H2-24 1.52; true TTM through June EUR 3.22, TTM gross profit EUR 79.7M + 73.7M = EUR 153.4M; 15,906,272 shares). Rolling in Q3 (Q3 EBIT reported about +23% to roughly EUR 21M, secondary source) lifts TTM EPS to roughly EUR 3.35-3.40 - a few percent, not load-bearing for the EUR 61 / 105 levels.",
+    "Price has drifted: FMP live quote EUR 82.30 on 2026-11-30 (record uses EUR 88.00 / 83.70). The pipeline recomputes ratios from the typed levels; no level change is required by this.",
+    "Bear arithmetic checks out on primary-stored numbers (5.6x EUR 153.4M GP = EUR 859M EV, /15.906M = EUR 54 + EUR 7.18 net cash = EUR 61). No covenant, dilution, litigation or regulatory disqualifier found; the catalyst is correctly labelled soft (SOFT_EXTENDED) - there is no hard event forcing a re-rating, and no buyback."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income-statement (period=quarter), AOF.DE, retrieved 2026-11-30: stored periods 2026-06-30 'Q2' revenue EUR 103.2M EPS 1.54, 2025-12-31 'Q4' revenue EUR 97.2M EPS 1.68, 2025-06-30 'Q2' EPS 1.37, 2024-12-31 'Q4' EPS 1.52 - half-years filed under quarter labels; weighted shares 15,906,272-15,947,000.",
+    "ATOSS Software SE, EQS News 2026-10-23, 'Revenue growth and high profitability in the third quarter put ATOSS on track for another record year' (live.deutsche-boerse.com): 9M revenue EUR 155.8M (+12%), software revenue EUR 117.5M (+14%), cloud & subscription backlog EUR 125.0M (+23%).",
+    "Q3-2026 guidance update reported 2026-10-23 (stock3.com 'Atoss: Margenausblick angehoben, Umsatzprognose festgezurrt'; Quartr Q3-2026 summary): FY2026 EBIT margin raised to about 37%, revenue EUR 210-215M at the lower end; 2027 revenue toward the lower end of range.",
+    "FMP quote AOF.DE 2026-11-30: EUR 82.30, 52-week range EUR 65.00-124.00, market cap EUR 1.309bn."
+  ]
+}

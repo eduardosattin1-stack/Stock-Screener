@@ -1,0 +1,19 @@
+{
+  "symbol": "DRW3.DE",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source proof of durable pricing power or rising returns, so the moat-erosion default stands. Return on invested capital was 7.8% in FY-2021, -2.5% in FY-2022, 6.6% in FY-2023, 5.4% in FY-2024 and 6.3% in FY-2025, below a normal 8-9% cost of capital and still under its 2021 level. The 2026 numbers show no step-up: Q3-2026 reported EBIT was EUR 49.4M on sales of EUR 850.8M; take out the EUR 20.1M of one-off US customs refunds booked in the quarter and underlying EBIT is about EUR 29.3M (3.4%), against EUR 58.2M (7.0%) in Q3-2025, roughly half. Over nine months the underlying margin is about 3.5% (EUR 114.8M less EUR 27.9M of refunds on EUR 2.45B of sales) against 3.2% a year earlier, which is flat. Operating costs grew faster than sales (Q3 operating expenses EUR 354.4M vs EUR 321.9M, +10%, on sales +2%). The 24% rerating since 2026-11-02 rests on the Ambition-2030 target of a 10-12% margin, not on delivered returns. At EUR 128 the preference shares trade about 1.5% below the EUR 130 base fair value, far short of the 20% entry bar, and the record itself says they are a buy only near EUR 108.",
+  "corrections": [
+    "Live price is EUR 128.00 (FMP quote 2026-11-25), not EUR 127.00; the ordinary shares are EUR 96.40, so the preference premium is about 33%. This is footnote-level and changes no valuation level.",
+    "Reported gross margin rose (Q3-2026 47.5% vs 45.6%). If the customs refunds were booked in cost of sales, the underlying Q3 gross margin is about 45.1%, flat to slightly down, so the gross-margin line cannot be cited as proof of pricing power."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Draegerwerk Q3-2026 interim figures (period to 2026-09-30, published 2026-10-29) via FMP income statement: sales EUR 850.8M, EBIT EUR 49.4M, operating expenses EUR 354.4M; Q3-2025: sales EUR 833.3M, EBIT EUR 58.2M, operating expenses EUR 321.9M. The Q3-2026 call (2026-10-29) attributed EUR 20.1M of Q3 profit and EUR 27.9M over nine months to one-off US customs refunds.",
+    "Draegerwerk annual reports FY-2021 to FY-2025 via FMP key metrics (FY-2025 dated 2025-12-31): ROIC 7.8% / -2.5% / 6.6% / 5.4% / 6.3%, ROE 8.6% in FY-2025.",
+    "FMP batch quote 2026-11-25: DRW3.DE EUR 128.00, 52-week high EUR 130.00, 50-day average EUR 110.54; DRW8.DE EUR 96.40.",
+    "Draegerwerk Capital Markets Day release 2026-11-18 (cited in the dossier): Ambition 2030 targets EUR 4.5B of sales and a 10-12% EBIT margin. This is a target, not delivered returns."
+  ]
+}

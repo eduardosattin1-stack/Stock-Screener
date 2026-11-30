@@ -1,0 +1,21 @@
+{
+ "symbol": "CMI",
+ "physical_anchor": "Makes diesel and natural-gas generator sets and engines used for datacenter prime and backup power",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "Turbines & generation equipment layer: sells gensets/engines (Power Systems segment) into datacenter and behind-the-meter firm power; most revenue is still trucks and components",
+ "true_competitors": [
+  "CAT",
+  "GEV",
+  "RR.L",
+  "WRT1V.HE",
+  "KOHLER-private",
+  "MTU-Rolls-Royce-Power",
+  "BWXT",
+  "HON"
+ ],
+ "chain_fit_confidence": "medium"
+}

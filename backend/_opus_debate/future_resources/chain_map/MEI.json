@@ -1,0 +1,19 @@
+{
+ "symbol": "MEI",
+ "physical_anchor": "Manufactures electronic sensors, switches and human-machine-interface control devices (joysticks, pedal/position sensors) used in industrial, off-highway and automotive equipment.",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Machine-vision & sensing / motion-control layer — supplies sensors and HMI controls into industrial and off-highway automation equipment.",
+ "true_competitors": [
+  "AME",
+  "LFUS",
+  "ST",
+  "HON",
+  "TEL",
+  "CTS"
+ ],
+ "chain_fit_confidence": "medium"
+}

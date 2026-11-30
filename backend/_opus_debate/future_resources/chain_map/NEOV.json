@@ -1,0 +1,18 @@
+{
+ "symbol": "NEOV",
+ "physical_anchor": "Manufactures behind-the-meter battery energy storage systems and inverters for residential/commercial customers.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Small-cap behind-the-meter BESS/inverter OEM — a genuine storage-equipment maker matching the 'behind-the-meter' keyword hint, but its customer base looks residential/commercial solar rather than datacenter/grid-scale power for AI.",
+ "true_competitors": [
+  "ENPH",
+  "SEDG",
+  "GNRC",
+  "TSLA",
+  "BE"
+ ],
+ "chain_fit_confidence": "medium"
+}

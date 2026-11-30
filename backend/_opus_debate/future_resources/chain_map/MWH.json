@@ -1,0 +1,21 @@
+{
+ "symbol": "MWH",
+ "physical_anchor": "Engineers, procures and constructs utility-scale solar, storage and transmission/substation projects",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Grid EPC and interconnection layer: builds utility-scale solar, storage and substations for power developers",
+ "true_competitors": [
+  "PWR",
+  "MTZ",
+  "MYRG",
+  "FLR",
+  "PRIM",
+  "EME",
+  "ACM",
+  "ARRY"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,19 @@
+{
+ "symbol": "XNDU",
+ "physical_anchor": "Builds photonic quantum-computing hardware — chip-based photonic quantum processors and quantum networking nodes",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Photonic qubit-hardware platform developer — pre-revenue quantum computing/networking toll-taker at the hardware-platform layer",
+ "true_competitors": [
+  "IONQ",
+  "RGTI",
+  "QBTS",
+  "IBM",
+  "GOOGL",
+  "HON"
+ ],
+ "chain_fit_confidence": "high"
+}

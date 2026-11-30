@@ -1,0 +1,19 @@
+{
+ "symbol": "TER",
+ "physical_anchor": "Universal Robots cobots and MiR autonomous mobile robots (inside a semiconductor test company)",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.12,
+ "value_chain_position": "Factory automation and AMR layer: robotics segment is a minority of sales",
+ "true_competitors": [
+  "ROK",
+  "FANUY",
+  "ABBNY",
+  "CGNX",
+  "SYM",
+  "KUKA"
+ ],
+ "chain_fit_confidence": "medium"
+}

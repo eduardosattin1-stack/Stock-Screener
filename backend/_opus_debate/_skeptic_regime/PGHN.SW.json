@@ -1,0 +1,20 @@
+{
+  "symbol": "PGHN.SW",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Net debt CHF 2.65bn incl. leases (total debt 2.8235bn less cash 0.1731bn) at 2026-06-30 verifies; FY-2025 diluted EPS 48.45 and FY-2021 diluted EPS 55.12 verify; share count ~25.8m (mkt cap CHF 16.31bn / CHF 633.2) consistent with the record.",
+    "Footnote the bear omits: debt maturity is now front-loaded - short-term debt rose to CHF 1.898bn at 2026-06-30 from CHF 1.056bn at 2025-12-31, while long-term debt fell to 0.830bn from 1.330bn; equity fell to CHF 1.464bn from 2.187bn over H1-2026 as the ~CHF 1.26bn dividend exceeded H1 net income. This is refinancing exposure inside a 12-month window, not a covenant breach; a Swiss-franc A-rated issuer with ~63% management-income EBITDA margins refinances routinely, so it does not break the thesis.",
+    "The withdrawal-gate, performance-fee guidance cut (25-40% to ~20-25%) and Grizzly short-report allegations are already the record's own bear inputs and are priced in the CHF 520 bear level; I found no NEW hidden disqualifier (no regulatory action or covenant event) in the FMP feed. Web search budget was exhausted this run, so post-2026-09-01 news could not be independently swept beyond FMP (FMP stock-news returned no items for 2026-09-15..2026-11-25)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet (company H1-2026 interim, period end 2026-06-30): total debt CHF 2,823.5m, cash CHF 173.1m, net debt CHF 2,650.4m, short-term debt CHF 1,898.1m, long-term debt CHF 829.6m, total equity CHF 1,464.2m",
+    "FMP balance sheet (FY-2025 annual report, 2025-12-31): short-term debt CHF 1,056.0m, long-term debt CHF 1,329.7m, net debt CHF 2,157.3m, equity CHF 2,187.2m",
+    "FMP income statement (FY-2025 annual report, 2025-12-31): revenue CHF 2,804.4m, net income CHF 1,260.7m, diluted EPS 48.45; FY-2021 diluted EPS 55.12",
+    "FMP quote 2026-11-25 SIX: CHF 633.20, market cap CHF 16.31bn, 52-week range 582.60-1,097.50"
+  ]
+}

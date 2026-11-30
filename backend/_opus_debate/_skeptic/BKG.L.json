@@ -1,0 +1,20 @@
+{
+  "symbol": "BKG.L",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary source shows durable pricing power or rising returns, and Berkeley's own filing says the opposite. The FY2026 final results (RNS, 24 Jun 2026) report that every return measure fell: pre-tax return on equity was 12.5% (2025: 14.9%), core return on capital was 14.9% (2025: 16.9%), below the company's own 15% target, and gross margin was 25.1% (2025: 26.6%). The company also states it 'does not currently believe it can make its required rate of return' on new land, and it has stopped buying land outside joint ventures. That is management conceding that the moat's reinvestment engine earns below its hurdle. The four-year plan of GBP 1.4bn pre-tax profit (about GBP 350m a year, reconfirmed 11 Sep 2026) on about GBP 3.64bn of book equity (3,917p NAV x 92.9m shares) gives about 9.6% pre-tax, or about 7% after tax. That is below a 9-10% cost of equity. A base fair value of 4,200p is about 1.07x the reported NAV, which pays more than book for a business whose own guided return is below its cost of capital. The discount is priced and structural: peers trade at 0.6-0.7x book. The deterministic moat-erosion flag stands.",
+  "corrections": [
+    "The moat screen's 'gross margin stable' input is contradicted by the primary filing. Gross margin fell from 26.6% to 25.1% in FY2026, and the embedded margin on the land bank also eased, from 24.7% to 24.4% (GBP 6,442m vs GBP 6,722m of future gross profit). This strengthens the erosion read. It is not a valuation-level change.",
+    "The record's NAV of 'about GBP 39.90 a share' is not a reported figure. The last reported NAV per share is 3,917p at 30 Apr 2026, on 92.9m shares. Rolling forward first-half after-tax profit less buy-backs, over roughly 90.5m shares, gives about 4,000-4,100p at the October half-year. On that basis 0.70x NAV is about 2,740-2,870p, so the 2,790p bear level sits inside the range. No level was moved.",
+    "Price and share count verify against company buy-back notices. The company bought 159,626 shares from 7 to 14 Oct 2026 at 3,156-3,268p, which matches the record's 3,180p. Shares in issue excluding treasury were 90,477,607 at 14 Oct 2026.",
+    "Paid FMP MCP rejected its API key this run, so the figures were verified from the company's RNS on investegate. No half-year or forward-sales update has been published since 11 Sep 2026."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Berkeley Group Final Results RNS, 24 Jun 2026 (investegate.co.uk/announcement/rns/berkeley-group-holdings-the---bkg/final-results/9633027): pre-tax ROE 12.5% (2025: 14.9%); core ROCE 14.9% (2025: 16.9%) vs a 15% target; gross margin 25.1% (2025: 26.6%); operating margin 18.7% (2025: 20.1%); cash due on forward sales GBP 1,006m (2025: GBP 1,403m); NAV per share 3,917p on 92.9m shares; the company 'does not currently believe it can make its required rate of return' on new land.",
+    "Berkeley Group Trading Statement RNS, 11 Sep 2026 (investegate.co.uk/announcement/rns/berkeley-group-holdings-the---bkg/trading-statement/9766632): four-year GBP 1.4bn pre-tax profit plan, 'broadly even'; net cash about GBP 250m at the half-year; buyers may defer until after the end-October Budget; no forward-sales, pricing or return figures disclosed.",
+    "Berkeley Group Transaction in Own Shares RNS, 14 Oct 2026 (investegate.co.uk/announcement/rns/berkeley-group-holdings-the---bkg/transaction-in-own-shares/9823403): 159,626 shares bought from 7 to 14 Oct 2026 at 3,156-3,268p; 90,477,607 shares in issue excluding treasury."
+  ]
+}

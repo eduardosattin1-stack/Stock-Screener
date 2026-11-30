@@ -1,0 +1,19 @@
+{
+  "symbol": "ZTS",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Net debt $7.56B incl. leases verifies against the Q2 2026 10-Q balance sheet (total debt $9.238B incl. $190M leases less $1.476B cash and $0.200B short-term investments = $7.562B). Share count ~419M is slightly high vs 417.7M Q2 2026 diluted weighted average (footnote-level, <0.5%). Price $74.94 on 2026-10-12 vs record $74.54 (drift 0.5%).",
+    "Strongest residual attack (moat, not fatal): base FV $95 is ~15.6x TTM GAAP diluted EPS $6.07 (Q3'25 1.63 + Q4'25 1.37 + Q1'26 1.42 + Q2'26 1.65) for a franchise with negative organic growth, negative price guidance and 2030-2032 patent cliffs - the base case requires U.S. companion-animal stabilization that is SOFT and undated; nothing in primary sources since the 2026-08-06 print (dividend held at $0.53 on 2026-10-08, guidance reiterated 2026-09-14/18) shows either stabilization or a further break. The 2026-11-05 Q3 call (first with CFO-COO Saccaro) is the live kitchen-sink risk. Thesis survives but carries no hard catalyst."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-08-06 Zoetis 10-Q / Q2 2026 results (Business Wire + FMP balance sheet, filed 2026-08-06): revenue $2.468B, -1% organic operational; diluted EPS $1.65; total debt $9.238B, cash $1.476B, ST investments $0.200B; diluted weighted shares 417.7M",
+    "2026-08-06 Zoetis press release: Jay Saccaro appointed EVP, CFO and COO effective 2026-08-17 (newly created role)",
+    "2026-09-24 Zoetis press release (Business Wire): Q3 2026 results call scheduled 2026-11-05, 8:30 ET",
+    "2026-10-08 Zoetis press release (Business Wire): Q4 2026 dividend $0.53/share declared, payable 2026-12-01 (no cut)"
+  ]
+}

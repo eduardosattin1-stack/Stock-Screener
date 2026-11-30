@@ -1,0 +1,18 @@
+{
+ "symbol": "GLW",
+ "physical_anchor": "Manufactures optical fiber, fiber-optic cable and specialty photonic glass used in the physical links and components of photonics and quantum-networking hardware.",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Photonics/fiber-optic component layer — supplies fiber, connectors and specialty glass that quantum-networking/QKD and lab photonics builds run over, alongside its much larger display and mobile-glass businesses.",
+ "true_competitors": [
+  "COHR",
+  "LITE",
+  "FN",
+  "Nokia optics (HEL:NOKIA)",
+  "AMPH"
+ ],
+ "chain_fit_confidence": "medium"
+}

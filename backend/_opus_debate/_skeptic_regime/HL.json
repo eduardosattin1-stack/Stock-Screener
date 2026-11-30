@@ -1,0 +1,21 @@
+{
+  "symbol": "HL",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Spot silver is $39.61 (FMP SIUSD, 2026-11-25), slightly below the record's $40.08; this marginally worsens the spot-deck FCF (~$100M, ~1.4% yield on the verified $7.32B market cap) and does not move any level materially.",
+    "Structural floor verifies: cash $691.6M + short-term investments $75.6M + long-term investments $45.6M - leases $11.2M = ~$801M, ~$1.19/share on ~672M shares (10-Q 2026-09-30) vs record $1.16 - within rounding, no typed change.",
+    "Series B preferred redemption (announced 2026-11-10, effective 2026-12-11, $50/share) is a small cash outflow, housekeeping only; no dilution, no debt (long-term debt $0 at 2026-09-30).",
+    "No hidden disqualifier found in news 2026-11-04..2026-11-25 (no litigation, covenant, dilution or regulatory action); the 2026-11-24 slide is the silver/rate-hike move the bear case already names. Note the record's own base FV $10.20 sits below the $10.90 price: no value discount exists at spot, so the seat case rests entirely on a commodity-deck view, not on a mispricing."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "HL 10-Q balance sheet 2026-09-30 (filed 2026-11-04): cash $691.6M, ST investments $75.6M, LT investments $45.6M, long-term debt $0, lease obligations $11.2M",
+    "HL 10-Q cash flow Q3-2026 (filed 2026-11-04): operating cash flow $203.0M, capex $51.7M, FCF $151.2M; Q2-2026 repaid $263M notes",
+    "FMP quote 2026-11-25: HL $10.90, market cap $7.32B, 52-week range $10.38-$34.17; spot silver SIUSD $39.61",
+    "Hecla Business Wire 2026-11-10: redemption of all Series B Cumulative Convertible Preferred at $50.00 plus accrued dividends on 2026-12-11"
+  ]
+}

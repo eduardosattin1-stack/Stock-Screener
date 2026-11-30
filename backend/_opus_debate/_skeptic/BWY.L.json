@@ -1,0 +1,19 @@
+{
+ "symbol": "BWY.L",
+ "verdict": "REFUTED",
+ "kill_fact": "Terminal-erosion moat alert is confirmed, not rebutted: the FY26 results (RNS 13 Oct 2026) show underlying operating margin down 80bp to 10.1%, gross margin down ~70bp to 15.7% (incentives -50bp, build-cost inflation -110bp), underlying ROCE ~9.2% / ROE ~7.6% (below a reasonable cost of equity), and management guiding FY27 completions DOWN to 9,000-9,400 with a FURTHER margin reduction. No primary-source evidence of durable pricing power or rising returns exists; the only upside levers are external (lower mortgage rates, a government first-time-buyer scheme). A sub-book discount on a book earning below cost of capital with falling returns is priced/structural, not edge.",
+ "corrections": [
+  "Headline FY26 figures verify against the RNS (revenue 3,162.2m, 9,695 completions, underlying op profit 320.6m, margin 10.1%, net cash 157.7m, adjusted op cash flow 868.6m). The bundle's 'net cash 288M' and the screener's 'net debt 31.59B' are both wrong; reported net cash is 157.7m (~130-140p/share).",
+  "NAV per share 3,116p could not be independently confirmed from a primary page in this session (FMP key rejected, Quartr disconnected); the H1-26 call figure of 'just over GBP30' is consistent in magnitude. No level moved."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Bellway plc Full Year Results RNS, 13 Oct 2026 (investegate.co.uk/announcement/rns/bellway--bwy/full-year-results/9819158): revenue 3,162.2m, 9,695 completions, underlying operating profit 320.6m, margin 10.1% (-80bp), net cash 157.7m, FY27 guide 9,000-9,400 completions with a further reduction in underlying operating margin.",
+  "Bellway FY26 results call, 13 Oct 2026 (per forensic dossier dossiers/BWY.L.md): underlying ROCE 9.2%, gross margin 15.7% (-70bp), private sales rate ex-bulk 0.45 vs 0.48 per outlet per week, order book value -6% y/y; CEO says volume is being 'forced' and recovery needs lower mortgage rates.",
+  "Bellway Trading Update RNS (investegate.co.uk/announcement/rns/bellway--bwy/trading-update/9714330): subdued private trading backdrop preceding the FY27 down-guide."
+ ],
+ "carried_from_book": "regime"
+}

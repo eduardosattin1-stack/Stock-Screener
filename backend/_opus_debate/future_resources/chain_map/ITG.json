@@ -1,0 +1,19 @@
+{
+ "symbol": "ITG",
+ "physical_anchor": "Designs, builds and maintains physical broadband, wireless-tower, data-center and utility infrastructure for telecom and digital-infrastructure customers.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Digital-infrastructure EPC/services provider — builds and services broadband, wireless, data-center and utility physical infrastructure (the grid/interconnection-EPC layer).",
+ "true_competitors": [
+  "DY",
+  "MTZ",
+  "PWR",
+  "MYRG",
+  "IESC",
+  "AGX"
+ ],
+ "chain_fit_confidence": "high"
+}

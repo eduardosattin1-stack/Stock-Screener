@@ -1,0 +1,597 @@
+[
+ {
+  "symbol": "PRM",
+  "name": "Perimeter Group Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 4670563025,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 51718850,
+   "ttm_ocf": 89736406,
+   "ttm_capex": -38017556,
+   "ttm_ebitda": 184114000,
+   "ttm_revenue": 831494000,
+   "rev_yoy": 0.3067,
+   "cash_sti": 115911000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 17725095.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 6.2405303236038545
+  }
+ },
+ {
+  "symbol": "PRTH",
+  "name": "Priority Technology Holdings, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 653984979,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 108465000,
+   "ttm_ocf": 134869000,
+   "ttm_capex": -26404000,
+   "ttm_ebitda": 180625000,
+   "ttm_revenue": 1027565000,
+   "rev_yoy": 0.1014,
+   "cash_sti": 660648000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2625694.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "QBTS",
+  "name": "D-Wave Quantum Inc.",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 2540217686,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -142013000,
+   "ttm_ocf": -127397000,
+   "ttm_capex": -14616000,
+   "ttm_ebitda": -165925000,
+   "ttm_revenue": 13199000,
+   "rev_yoy": -0.4533,
+   "cash_sti": 503356000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 11834417.0,
+   "runway_months": 42.5,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 101016141.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "QMCO",
+  "name": "Quantum Corporation",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 489720525,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 8206000,
+   "ttm_ocf": 8949000,
+   "ttm_capex": -743000,
+   "ttm_ebitda": -219124000,
+   "ttm_revenue": 323008000,
+   "rev_yoy": 0.246,
+   "cash_sti": 67416000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 7987749.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "QNT",
+  "name": "Quantinuum Inc. Class A Common Stock",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 7986135553,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -372087000,
+   "ttm_ocf": -293326000,
+   "ttm_capex": -78761000,
+   "ttm_ebitda": -1181741000,
+   "ttm_revenue": 29308000,
+   "rev_yoy": null,
+   "cash_sti": 1936114000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 31007250.0,
+   "runway_months": 62.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 73929314.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "QUBT",
+  "name": "Quantum Computing, Inc.",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 991691782,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -61107000,
+   "ttm_ocf": -46030000,
+   "ttm_capex": -15077000,
+   "ttm_ebitda": -20322000,
+   "ttm_revenue": 18940000,
+   "rev_yoy": 33.6886,
+   "cash_sti": 901614000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5092250.0,
+   "runway_months": 177.1,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 27262114.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "RAL",
+  "name": "Ralliant Corp",
+  "sector": "Technology",
+  "industry": "Hardware, Equipment & Parts",
+  "mcap": 7108534110,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation",
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 303000000,
+   "ttm_ocf": 337500000,
+   "ttm_capex": -34500000,
+   "ttm_ebitda": -1011200000,
+   "ttm_revenue": 2277100000,
+   "rev_yoy": 0.1042,
+   "cash_sti": 365800000,
+   "balance_date": "2026-10-02",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 66226656.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "RBBN",
+  "name": "Ribbon Communications Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 222175285,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -29114000,
+   "ttm_ocf": -18676000,
+   "ttm_capex": -10438000,
+   "ttm_ebitda": 41150000,
+   "ttm_revenue": 800979000,
+   "rev_yoy": -0.0778,
+   "cash_sti": 40383000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2426167.0,
+   "runway_months": 16.6,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 2364396.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "RBRK",
+  "name": "Rubrik, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 22770813372,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 306873000,
+   "ttm_ocf": 340148000,
+   "ttm_capex": -33275000,
+   "ttm_ebitda": -192187000,
+   "ttm_revenue": 1542178000,
+   "rev_yoy": 0.4245,
+   "cash_sti": 1747649000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 299136772.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "RCEL",
+  "name": "Avita Medical Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 416118575,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -18241000,
+   "ttm_ocf": -19716000,
+   "ttm_capex": 1475000,
+   "ttm_ebitda": -28519000,
+   "ttm_revenue": 84683000,
+   "rev_yoy": 0.1697,
+   "cash_sti": 10500000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1520083.0,
+   "runway_months": 6.9,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 6298787.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "RELL",
+  "name": "Richardson Electronics, Ltd.",
+  "sector": "Technology",
+  "industry": "Hardware, Equipment & Parts",
+  "mcap": 190947157,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation",
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -5699000,
+   "ttm_ocf": -644000,
+   "ttm_capex": -5055000,
+   "ttm_ebitda": 13444000,
+   "ttm_revenue": 238880000,
+   "rev_yoy": 0.1387,
+   "cash_sti": 36915000,
+   "balance_date": "2026-08-29",
+   "balance_sheet_stale": false,
+   "monthly_burn": 474917.0,
+   "runway_months": 77.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 4331200.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "RGEN",
+  "name": "Repligen Corporation",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 10765390317,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 106215000,
+   "ttm_ocf": 129864000,
+   "ttm_capex": -23649000,
+   "ttm_ebitda": 125871000,
+   "ttm_revenue": 805610000,
+   "rev_yoy": 0.138,
+   "cash_sti": 862979000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 149708406.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 0.5743126795240049
+  }
+ },
+ {
+  "symbol": "RGTI",
+  "name": "Rigetti Computing, Inc.",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 2601722970,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -111133000,
+   "ttm_ocf": -63962000,
+   "ttm_capex": -47171000,
+   "ttm_ebitda": -28716000,
+   "ttm_revenue": 12817000,
+   "rev_yoy": 0.7103,
+   "cash_sti": 383313000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 9261083.0,
+   "runway_months": 41.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 115518176.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "RMNI",
+  "name": "Rimini Street, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 453283440,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 22339000,
+   "ttm_ocf": 27239000,
+   "ttm_capex": -4900000,
+   "ttm_ebitda": 34702999,
+   "ttm_revenue": 438394000,
+   "rev_yoy": 0.0292,
+   "cash_sti": 93321000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 5158055.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "RNW",
+  "name": "ReNew Energy Global Plc",
+  "sector": "Utilities",
+  "industry": "Renewable Utilities",
+  "mcap": 2518022650,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -41263001000,
+   "ttm_ocf": 57460101000,
+   "ttm_capex": -98723104000,
+   "ttm_ebitda": 108429543871,
+   "ttm_revenue": 148967989507,
+   "rev_yoy": 0.2133,
+   "cash_sti": 45566000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 3438583583.0,
+   "runway_months": 13.3,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 8507599.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 6.784039059079065
+  }
+ },
+ {
+  "symbol": "ROAD",
+  "name": "Construction Partners, Inc.",
+  "sector": "Industrials",
+  "industry": "Engineering & Construction",
+  "mcap": 3386261167,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": 161822000,
+   "ttm_ocf": 343951000,
+   "ttm_capex": -182129000,
+   "ttm_ebitda": 427797000,
+   "ttm_revenue": 3674112000,
+   "rev_yoy": 0.3064,
+   "cash_sti": 132887000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 52207770.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 4.49800977182956
+  }
+ },
+ {
+  "symbol": "RPD",
+  "name": "Rapid7, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 1069157981,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 132341000,
+   "ttm_ocf": 144503000,
+   "ttm_capex": -12162000,
+   "ttm_ebitda": 74242000,
+   "ttm_revenue": 850366000,
+   "rev_yoy": -0.0097,
+   "cash_sti": 731567000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 24773471.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 7.541198297500818
+  }
+ },
+ {
+  "symbol": "RRX",
+  "name": "Regal Rexnord Corporation",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 10528351348,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 486000000,
+   "ttm_ocf": 579200000,
+   "ttm_capex": -93200000,
+   "ttm_ebitda": 1122000000,
+   "ttm_revenue": 6148700000,
+   "rev_yoy": 0.0471,
+   "cash_sti": 449600000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 131320146.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.7379755320931793
+  }
+ },
+ {
+  "symbol": "RXST",
+  "name": "RxSight, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 233126352,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 18645000,
+   "ttm_ocf": 23671000,
+   "ttm_capex": -5026000,
+   "ttm_ebitda": -49602000,
+   "ttm_revenue": 121827000,
+   "rev_yoy": -0.1426,
+   "cash_sti": 254683000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 7892292.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "RXT",
+  "name": "Rackspace Technology, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 473487941,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -500000,
+   "ttm_ocf": 69000000,
+   "ttm_capex": -69499999,
+   "ttm_ebitda": 332099999,
+   "ttm_revenue": 2636300000,
+   "rev_yoy": -0.0194,
+   "cash_sti": 108000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 41667.0,
+   "runway_months": 2592.0,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 18269824.0,
+   "royalty_hint": false
+  }
+ }
+]

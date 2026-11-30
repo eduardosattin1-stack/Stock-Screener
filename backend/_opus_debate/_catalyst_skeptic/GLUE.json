@@ -1,0 +1,16 @@
+{
+  "symbol": "GLUE",
+  "verdict": "REFUTED",
+  "kill_fact": "The catalyst this event line was built on has already fired. Monte Rosa released the full GFORCE-1 Phase 1 results for MRT-8102 on 1 October 2026 (company IR release / GlobeNewswire): 108 subjects, 5/20/40 mg once daily for 4 weeks, hsCRP down a median 85%, IL-6 down 54%, no serious adverse events. The stock sold the news and trades at about $10.27 on 5 October 2026 (FMP quote; prior close $10.50, 50-day average $14.81, 200-day $18.19). The next dated clinical readout (GEMINI-1 gout Phase 2) is not due until the second half of 2027, outside any event window. There is no live, dated, binding catalyst left, so the event asymmetry is gone. The record itself grades it FIRED / verdict C / pass, and this check concurs.",
+  "corrections": "1) The $8.90 'floor' is not a hard floor: $3.15 per share of it is a risk-adjusted value for Novartis's MRT-6160 (Phase 2 started 8 September 2026, $50M milestone per 8-K), plus $0.39 for Roche/platform. Neither is cash, and neither backstops the price. The only hard backstop is net cash. On the 10-Q share base (85,226,427 common shares plus 16,487,961 pre-funded warrants at $0.0001, together about 101.7M), that is about $5.3 to $5.8 per share after leases. The 52-week low of $7.235 shows the stock already trades near that zone without news. 2) The 10-Q gives $621.1M of cash and marketable securities at 30 June 2026, or $626.0M including restricted cash. The record's estimate of '$626M at 30 September' should be read as unverified until the Q3 10-Q, expected in November. The share-count correction the record already applied (101.7M fully diluted) is confirmed against the 10-Q.",
+  "correction_severity": "material",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "revised_floor_px": null,
+  "evidence": [
+    "2026-10-01 Monte Rosa IR / GlobeNewswire: 'Monte Rosa Therapeutics Announces Positive Results for MRT-8102 in GFORCE-1 Phase 1 Study' (ir.monterosatx.com news release; financialcontent gnwcq-2026-10-1) - readout fired",
+    "2026-09-30 Monte Rosa notice of 1 Oct 8:00am ET call/webcast for GFORCE-1 results (StockTitan event notice) - event date confirmed as past",
+    "2026-08 Form 10-Q for the period ending 2026-06-30 (sec.gov/Archives/edgar/data/0001826457/000119312526336711/glue-20260630.htm): 85,226,427 common shares, 16,487,961 pre-funded warrants at $0.0001, $621.1M cash and marketable securities ($626.0M incl. restricted)",
+    "2026-09-08 Form 8-K Ex.99.1 (sec.gov/Archives/edgar/data/0001826457/000119312526384360): Novartis started the MRT-6160 Phase 2 in Sjogren's disease and paid a $50M milestone - a risk-adjusted pipeline asset, not a cash floor"
+  ]
+}

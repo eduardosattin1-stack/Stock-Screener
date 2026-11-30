@@ -1,0 +1,14 @@
+{
+  "symbol": "IOS.DE",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill. The bear's load-bearing facts verify against IONOS's own Q1 2026 interim statement: United Internet controls 63.8% (free float only ~27.1%, even thinner than the ~36% claimed), the business is growing not shrinking (Q1 2026 revenue +5.7% to EUR348.4M, +7.6% constant-currency; adj EBITDA EUR118.2M; FY2026 adj EBITDA guide ~EUR530M), and the EUR60M buyback is spent (~2.3% treasury). The cheapness is real but partly a structural controlled-company discount minorities cannot harvest, with no hard-dated catalyst -- exactly as framed, and already reflected in the DISCOUNT_TOO_SMALL blocker at conviction 3. The bear's own leverage pillar is weaker than stated (see corrections), which helps rather than breaks the thesis. Nothing found refutes the underwrite.",
+  "corrections": "(1) NET DEBT: the dossier/bear sop math uses ~EUR771M net debt (~1.4x EBITDA). IONOS reports net debt of EUR645M at 31-Mar-2026, leverage 1.3x, DELEVERAGING from EUR842M/2.0x a year earlier. The bear overstates leverage; correcting to EUR645M raises per-share equity by ~EUR0.9 (favorable to the value thesis, not the bear). (2) FREE FLOAT: ~27.1% at 31-Mar-2026 (Helikon 6.1%, Wellington 3.0% among the balance), not the ~36% cited -- the controlled-company overhang is if anything thinner/worse, reinforcing the already-priced structural discount.",
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "evidence": [
+    "IONOS Group SE Interim Statement Q1 2026: United Internet AG 63.8%, Helikon 6.1%, Wellington 3.0%, free float ~27.1% (IONOS treasury ~2.3%) as of 2026-03-31 (ionos-group.com IR / Q1 2026 statement)",
+    "IONOS Q1 2026 results (2026-03-31): revenue +5.7% to EUR348.4M (+7.6% constant-currency), adjusted EBITDA EUR118.2M at 33.9% margin, +180k net new customers; FY2026 adj EBITDA guide ~EUR530M (MarketScreener / Investing.com Q1 2026 earnings-call coverage citing the company)",
+    "IONOS Q1 2026: net debt EUR645M at 2026-03-31, leverage 1.3x adj EBITDA, down from EUR842M / 2.0x a year earlier; 3,153,361 treasury shares (~2.3%) (Investing.com Q1 2026 transcript / MarketScreener, sourced to IONOS)",
+    "IOS.DE quote ~EUR29.78-30.40 (2026-07-15), 52-week range EUR21.00-EUR43.05 (Yahoo Finance / IONOS IR share page)"
+  ]
+}

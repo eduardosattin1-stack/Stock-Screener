@@ -1,0 +1,27 @@
+{
+  "symbol": "PAH3.DE",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal moat erosion at the investee level is confirmed by primary source, not refuted: Porsche SE's H1 2026 report (30 Jun 2026) booked a further EUR 3.0bn impairment on the Volkswagen stake and EUR 0.2bn on Porsche AG (group result after tax -EUR 2.2bn; adjusted result down to EUR 0.9bn from 1.1bn), on top of the ~EUR 20bn 2024 write-down. No primary-source evidence of durable pricing power or rising returns exists (ROE/ROIC negative, below cost of capital). And the EUR 52 fair value is a stale anchor: marked to today's XETRA prices (VW ~EUR 68.6, Porsche AG ~EUR 43.0), the look-through NAV is only ~EUR 38.8/share before ANY holding discount, so the record's base sits ~34% above even a zero-discount NAV.",
+  "corrections": [
+    "STALE ANCHOR: sop_fair_value EUR 52 (and sop_bear's 'VW stake at market ~22bn') pre-date the VW de-rating. At VW ~EUR 68.6 (52w low 67.0, high 110.2) Porsche SE's 31.9% capital stake (~160m shares) is worth ~EUR 11.0bn, not ~22bn. Porsche AG 25%+1 ordinary stake (~113.75m shares x EUR 42.98) ~EUR 4.9bn. Ventures ~EUR 1.0bn. Net debt EUR 5.0bn at 30 Jun 2026. NAV ~EUR 11.9bn / 306.25m shares = ~EUR 38.8 at zero discount; at the 20% historical-average discount ~EUR 31.",
+    "Net debt confirmed as real recourse debt: EUR 5.0bn at 30 Jun 2026 (EUR 5.1bn at 31 Dec 2025) - the screener's net-cash input is wrong, as the dossier says.",
+    "Price is EUR 24.46 (5 Oct 2026), a new 52-week low; the holding discount to market NAV is ~37% and widening - still no break-up, buyback or forced sale; catalyst remains soft.",
+    "H1 2026 impairments (EUR 3.0bn VW + 0.2bn Porsche AG) show the Q1 value-in-use (EUR 36.1bn) has already been cut further; the investee asset base is still shrinking."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 52,
+      "to": 31,
+      "basis": "Market NAV 2026-10-05: VW 31.9% stake ~160m sh x EUR 68.65 = 11.0bn + Porsche AG ~113.75m sh x EUR 42.98 = 4.9bn + ventures ~1.0bn - net debt 5.0bn (H1 2026 report, 30 Jun 2026) = 11.9bn / 306.25m = EUR 38.8; less 20% historical-average holding discount = ~EUR 31"
+    }
+  ],
+  "evidence": [
+    "Porsche SE H1 2026 half-year release (porsche-se.com, period to 30 Jun 2026): impairments VW EUR 3.0bn, Porsche AG EUR 0.2bn; group result after tax -EUR 2.2bn; adjusted result EUR 0.9bn (PY 1.1bn); net debt EUR 5.0bn (31 Dec 2025: 5.1bn)",
+    "Porsche SE Q1 2026 release 'Porsche SE starts fiscal year 2026 as expected' (porsche-se.com, period to 31 Mar 2026): EUR 1.3bn VW impairment, VW value-in-use EUR 36.1bn vs 36.6bn at YE2025, net debt EUR 5,147m",
+    "XETRA quotes 2026-10-05 (FMP): PAH3 EUR 24.46 (52w low 24.29), VOW EUR 68.65 / VOW3 EUR 68.54 (52w high ~110), P911 EUR 42.98; PAH3 market cap EUR 7.49bn"
+  ]
+}

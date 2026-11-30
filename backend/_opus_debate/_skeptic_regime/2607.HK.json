@@ -1,0 +1,16 @@
+{
+  "symbol": "2607.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source evidence of durable pricing power or rising returns; the filed numbers show the opposite. Gross margin has fallen every year: 13.2% (FY2021), 13.1% (FY2022), 11.9% (FY2023), 11.1% (FY2024), 10.7% (FY2025), and 9.5% in Q3 2026 (RMB 7.20B on RMB 75.48B revenue), the lowest of the last five quarters, versus 10.2% in Q3 2025. Return on invested capital was 6.7% (2021), 6.2% (2022), then 4.5% / 4.5% / 5.0% (2023-2025), below any reasonable RMB cost of capital (~8%). The 57% Q3 profit rise came from opex cuts (RMB 5.27B vs 6.02B), not pricing. This is a low-return distributor whose margin is still being squeezed by volume-based procurement and medical-insurance cost control. The moat screen's terminal-erosion flag stands and the cheapness looks structural, not mispriced: earnings per share fell from RMB 1.79 (2021) to 1.54 (2025) while invested capital grew from RMB 57.6B to 86.1B.",
+  "corrections": "The record's load-bearing figures check out against FMP's filed statements: Q3 2026 revenue RMB 75.48B, attributable profit RMB 1.08B, gross margin 9.5%, FY2025 EPS RMB 1.54, share count about 3.708B, price HK$11.05 (2026-11-09 close). Minor: FMP reports FY2025 ROIC at 5.0%, not the record's 5.4%. No valuation level moves.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income-statement (quarterly), period ending 2026-09-30: revenue RMB 75,482,650,956, gross profit RMB 7,203,167,292 (9.5%), opex RMB 5.27B vs RMB 6.02B in Q3 2025 (gross margin 10.2%)",
+    "FMP income-statement (annual) FY2021-FY2025: gross margin 13.2% -> 13.1% -> 11.9% -> 11.1% -> 10.7%; EPS RMB 1.79 (2021) -> 1.54 (2025)",
+    "FMP key-metrics (annual) FY2021-FY2025: ROIC 6.7% / 6.2% / 4.5% / 4.5% / 5.0%; invested capital RMB 57.6B -> 86.1B; DSO 107 -> 115 days",
+    "FMP quote 2026-11-09: 2607.HK HK$11.05, 52-week range 10.70-12.39"
+  ]
+}

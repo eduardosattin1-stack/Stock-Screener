@@ -1,0 +1,19 @@
+{
+ "symbol": "WRD",
+ "physical_anchor": "Designs, builds and operates autonomous-driving vehicles (robotaxis, robobuses, robovans) with in-house sensor and compute stacks",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Autonomous-vehicle (robotaxi/robobus) developer and operator — physical-AI fleet deployment, pre-scale humanoid-adjacent mobility play",
+ "true_competitors": [
+  "PONY",
+  "BIDU",
+  "AUR",
+  "MBLY",
+  "TSLA",
+  "GOOGL"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,26 @@
+{
+  "symbol": "1308.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "No margin of safety exists. On 2026-11-10 the price is HK$45.20 and the record's own base fair value is HK$38. That puts the stock about 19% ABOVE fair value, while the value lane needs at least a 20-25% discount BELOW it. The earnings behind the price are near the top of the cycle. Profit over the last twelve months was US$1.27B (H2-2025 US$594M + H1-2026 US$675M), the highest since the 2022 pandemic peak and about 2.4 times the 2023 trough of US$0.53B. At that profit the stock trades on about 12.3 times earnings and about 5.5 times book value (book equity US$2.83B at 2026-06-30), so the cheap-looking 12x is a peak-earnings multiple. The stock has risen from a 52-week low of HK$23.05 to a 50-day average of HK$47.68, so the market has already priced the strong first half. Every load-bearing bear number checks out against the 2026 interim figures, which means there is no cheapness to own. This is a cyclical stock near peak profit, not a discount.",
+  "corrections": [
+    "Bear-case arithmetic is a little generous. Trough net income US$531M / 2.69B diluted shares (consistent with the HK$121.6B market cap / HK$45.20 = 2.69B) = US$0.197 per share = HK$1.54 at 7.8. At 10x that is HK$15.4. Add net cash of (US$1.006B cash + short-term investments - US$0.327B debt including leases) = US$0.679B, or HK$1.97 per share. Total about HK$17.4, not HK$18. Footnote-level; the thesis arithmetic is otherwise intact.",
+    "Net cash includes US$794M of short-term investments. FMP's own netDebt field (US$115M of net DEBT) counts only the US$212M of cash and cash equivalents. The net-cash figure therefore depends on those short-term investments being liquid deposits."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 18.0,
+      "to": 17.4,
+      "basis": "FY2023 net income US$531.4M (FMP income statement, FY to 2023-12-31) / 2.69B shares x HK$7.8 x 10 = HK$15.4, plus net cash US$0.679B (cash+STI 1.006B - debt 0.327B at 2026-06-30) / 2.69B x 7.8 = HK$1.97; total HK$17.4"
+    }
+  ],
+  "evidence": [
+    "FMP quote 1308.HK, 2026-11-10: price HK$45.20, market cap HK$121.6B, 52-week range HK$23.05-52.15, 50-day average HK$47.68, 200-day average HK$37.92",
+    "SITC interim results for the period to 2026-06-30 (via FMP income statement): revenue US$1.838B, net income US$674.9M, diluted EPS US$0.25; H2-2025 net income US$594.0M",
+    "SITC balance sheet at 2026-06-30 (via FMP): cash US$212M + short-term investments US$794M = US$1.006B; total debt US$327M (US$294M of it leases); stockholders' equity US$2.83B; minority interest US$26M",
+    "SITC annual net income history (via FMP, FY2020-FY2025): US$352M, US$1,163M, US$1,944M, US$531M, US$1,028M, US$1,225M, confirming the cyclical swing and the 2023 trough anchor"
+  ]
+}

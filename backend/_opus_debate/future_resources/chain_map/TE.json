@@ -1,0 +1,19 @@
+{
+ "symbol": "TE",
+ "physical_anchor": "Manufactures crystalline-silicon solar photovoltaic cells and modules at its domestic Dallas (G1) gigafactory.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.1,
+ "value_chain_position": "US-based solar cell/module manufacturer (generation-equipment layer) explicitly marketing its output to surging AI-datacenter power demand; an equipment toll-taker, not a firm/dispatchable-power producer, and it carries no gas-price revenue exposure.",
+ "true_competitors": [
+  "FSLR",
+  "CSIQ",
+  "JKS",
+  "DQ",
+  "MAXN",
+  "TSL"
+ ],
+ "chain_fit_confidence": "medium"
+}

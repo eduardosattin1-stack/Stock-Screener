@@ -1,0 +1,18 @@
+{
+  "symbol": "81810.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "The claimed cheapness is not real. The record's own fair value of RMB 24 is only about 11% above RMB 21.56 (HK$25.20 on 1810.HK, 2026-09-29), below the 20% minimum entry discount, while the bear case of RMB 14 is 35% lower. The risk is skewed the wrong way. The core business barely earns: Q2 2026 operating income was RMB 2.24B on RMB 108.5B of revenue, and H1 2026 operating income was RMB 5.2B in total. Pre-tax profit of RMB 11.5B relied on RMB 9.28B of other and investment income. Trailing free cash flow is -RMB 3.15B, driven by a RMB 35.6B inventory build (memory stockpiling). The value case therefore depends on marks on the investment book plus car and AI optionality, not on cash earnings. The 88% screener margin of safety is anchored to the 2025 peak (EPS RMB 1.56 against TTM RMB 1.23).",
+  "corrections": [
+    "All load-bearing bear figures check out against the 2026-06-30 interim balance sheet and income statement: payables RMB 118.3B, inventory RMB 84.9B, cash plus short-term investments RMB 125.8B against debt RMB 39.3B (net cash RMB 86.6B), long-term investments RMB 173.6B, Q2 operating income RMB 2.24B, pre-tax profit RMB 11.5B, TTM FCF -RMB 3.15B. No level needed correcting. The kill is on the thesis (not enough discount, and earnings quality), not on the numbers."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Xiaomi 2026 interim results (period ended 2026-06-30, released 2026-08-18), via FMP quarterly income statement: Q2 revenue RMB 108.46B, operating income RMB 2.238B, other income net RMB 9.278B, pre-tax RMB 11.516B; Q1 operating income RMB 2.922B",
+    "Xiaomi balance sheet at 2026-06-30 (interim report), via FMP: accounts payable RMB 118.31B, inventory RMB 84.87B, cash plus short-term investments RMB 125.84B, total debt RMB 39.27B, long-term investments RMB 173.65B",
+    "Xiaomi TTM cash flow to 2026-06-30, via FMP: operating cash flow RMB 8.14B, capex RMB 11.28B, FCF -RMB 3.15B, inventory working-capital drag -RMB 35.57B",
+    "HKEX quote 1810.HK on 2026-09-29, via FMP: HK$25.20 (52-week range HK$21.30-56.55), which equals RMB 21.56 on 81810.HK"
+  ]
+}

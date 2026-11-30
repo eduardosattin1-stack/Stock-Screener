@@ -1,0 +1,330 @@
+{
+ "UEC": {
+  "physical_anchor": "Mines U3O8 by in-situ recovery at Texas and Wyoming hubs and holds physical uranium inventory",
+  "chains": [
+   "uranium_fuel_cycle"
+  ],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.9,
+  "value_chain_position": "Mining and ISR production; sells U3O8 into utility term contracts",
+  "true_competitors": [
+   "CCJ",
+   "UUUU",
+   "NXE",
+   "DNN",
+   "PDN.AX",
+   "BOE.AX",
+   "KAP.IL",
+   "URG"
+  ],
+  "chain_fit_confidence": "high"
+ },
+ "ULBI": {
+  "physical_anchor": "Makes lithium and zinc-air batteries and radio communications gear for defense; no clear chain-specific physical output",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.05,
+  "value_chain_position": "Niche battery and comms supplier; not a chain layer",
+  "true_competitors": [
+   "EOSE",
+   "ENS",
+   "SLDP",
+   "AMPX",
+   "BLDP"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "UMAC": {
+  "physical_anchor": "Sells FPV drone motors, flight controllers, cameras and frames for defense and commercial drones",
+  "chains": [
+   "robotics_automation"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.1,
+  "value_chain_position": "Component supplier to the drone (aerial robotics) layer",
+  "true_competitors": [
+   "RCAT",
+   "AVAV",
+   "KTOS",
+   "ONDS",
+   "PDYN"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "UPBD": {
+  "physical_anchor": "None; rent-to-own retail leasing of consumer goods",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Consumer finance and retail leasing; no robotics layer",
+  "true_competitors": [
+   "AAN",
+   "FCFS",
+   "CACC",
+   "WRLD"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "UROY": {
+  "physical_anchor": "Holds royalties and physical U3O8 inventory on mines such as Cigar Lake and McArthur River",
+  "chains": [
+   "uranium_fuel_cycle"
+  ],
+  "business_model": "royalty_streamer",
+  "commodity_revenue_share": 0.9,
+  "value_chain_position": "Physical trusts and royalties layer; sells uranium plus royalty income",
+  "true_competitors": [
+   "CCJ",
+   "NXE",
+   "SRUUF",
+   "U.UN",
+   "DNN",
+   "UEC",
+   "YCA.L"
+  ],
+  "chain_fit_confidence": "high"
+ },
+ "USAR": {
+  "physical_anchor": "Builds a sintered NdFeB magnet plant in Oklahoma and owns the Round Top heavy rare earth deposit",
+  "chains": [
+   "rare_earth_strategic"
+  ],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.8,
+  "value_chain_position": "Magnet and alloy production plus a developer-stage mining asset",
+  "true_competitors": [
+   "MP",
+   "NEO.TO",
+   "LYC.AX",
+   "ILU.AX",
+   "VAC.DE",
+   "IPX.AX",
+   "ARU.AX"
+  ],
+  "chain_fit_confidence": "high"
+ },
+ "USAS": {
+  "physical_anchor": "Mines silver, zinc and lead at the Galena and Cosala complexes; copper is a minor byproduct",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.05,
+  "value_chain_position": "Silver-led producer; not a core copper or rare earth layer",
+  "true_competitors": [
+   "HL",
+   "CDE",
+   "AG",
+   "FSM",
+   "SVM",
+   "PAAS"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "UUUU": {
+  "physical_anchor": "Produces U3O8 at White Mesa Mill and separates monazite into NdPr oxide and heavy rare earths",
+  "chains": [
+   "uranium_fuel_cycle",
+   "rare_earth_strategic"
+  ],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.8,
+  "value_chain_position": "Mining plus separation and refining across both chains",
+  "true_competitors": [
+   "CCJ",
+   "UEC",
+   "MP",
+   "LYC.AX",
+   "NEO.TO",
+   "ILU.AX",
+   "IPX.AX"
+  ],
+  "chain_fit_confidence": "high"
+ },
+ "VECO": {
+  "physical_anchor": "Makes ion beam, MBE and MOCVD deposition tools for semiconductors and data storage; quantum link is tenuous",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Semiconductor process equipment; no clear quantum layer",
+  "true_competitors": [
+   "AMAT",
+   "LRCX",
+   "ACLS",
+   "AXTI",
+   "ASYS",
+   "AIXA.DE"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "VERX": {
+  "physical_anchor": "None; tax compliance software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise software",
+  "true_competitors": [
+   "WK",
+   "AVLR",
+   "TOST",
+   "INTU"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "VGNT": {
+  "physical_anchor": "Makes vehicle wiring harnesses and electrical distribution systems; no grid or datacenter output",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.05,
+  "value_chain_position": "Auto wiring supplier; weak adjacency to power chain",
+  "true_competitors": [
+   "APTV",
+   "LEA",
+   "YZN",
+   "PCRFY",
+   "6807.T",
+   "STRT"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "VIA": {
+  "physical_anchor": "None; transit routing software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Software platform for public transit",
+  "true_competitors": [
+   "UBER",
+   "LYFT",
+   "TRMB",
+   "NVEE"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "VREX": {
+  "physical_anchor": "Makes X-ray tubes and flat panel detectors for imaging; not robotic",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Medical and industrial imaging components",
+  "true_competitors": [
+   "PHG",
+   "6501.T",
+   "TDY",
+   "CNMD",
+   "HOLX"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "VRNS": {
+  "physical_anchor": "None; data security software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Security software; not quantum hardware",
+  "true_competitors": [
+   "CYBR",
+   "S",
+   "CRWD",
+   "QLYS",
+   "TENB"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "VSH": {
+  "physical_anchor": "Makes MOSFETs, power capacitors, resistors and inductors used in power conversion",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.1,
+  "value_chain_position": "Passive and discrete component toll-taker into power supplies and industrial gear",
+  "true_competitors": [
+   "ON",
+   "STM",
+   "IFX.DE",
+   "AVX",
+   "KEMET",
+   "MCHP",
+   "6981.T",
+   "NXPI"
+  ],
+  "chain_fit_confidence": "medium"
+ },
+ "VST": {
+  "physical_anchor": "Operates a gas, nuclear and coal generation fleet and sells firm power and datacenter PPAs",
+  "chains": [
+   "power_for_ai"
+  ],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.9,
+  "value_chain_position": "Nuclear-levered IPP selling firm electrons",
+  "true_competitors": [
+   "CEG",
+   "TLN",
+   "NRG",
+   "GEV",
+   "NEE",
+   "OKLO",
+   "D"
+  ],
+  "chain_fit_confidence": "high"
+ },
+ "VZLA": {
+  "physical_anchor": "Develops the Panuco silver-gold project in Mexico; no copper or rare earth output",
+  "chains": [],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Pre-revenue silver developer",
+  "true_competitors": [
+   "AG",
+   "SVM",
+   "GAU",
+   "MAG",
+   "FR",
+   "FSM"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "WEX": {
+  "physical_anchor": "None; fleet and corporate payments",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Payments network",
+  "true_competitors": [
+   "FLT",
+   "FOUR",
+   "PYPL",
+   "AFRM",
+   "V"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "WIX": {
+  "physical_anchor": "None; website builder software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Consumer web software",
+  "true_competitors": [
+   "GDDY",
+   "SQSP",
+   "SHOP",
+   "WXXWY"
+  ],
+  "chain_fit_confidence": "low"
+ },
+ "WK": {
+  "physical_anchor": "None; reporting and compliance software",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Enterprise software",
+  "true_competitors": [
+   "VERX",
+   "BL",
+   "WDAY",
+   "DOCN"
+  ],
+  "chain_fit_confidence": "low"
+ }
+}

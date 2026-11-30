@@ -1,0 +1,21 @@
+{
+ "symbol": "MTRX",
+ "physical_anchor": "Builds storage tanks, thermal and electrical infrastructure, and LNG and power-delivery projects as an EPC contractor",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "Grid and energy-infrastructure EPC with a thin margin and an uneven backlog",
+ "true_competitors": [
+  "PWR",
+  "MTZ",
+  "EME",
+  "FIX",
+  "PRIM",
+  "ACM",
+  "FLR",
+  "KBR"
+ ],
+ "chain_fit_confidence": "medium"
+}

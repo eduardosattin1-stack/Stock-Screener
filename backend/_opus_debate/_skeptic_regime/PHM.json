@@ -1,0 +1,14 @@
+{
+  "symbol": "PHM",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "",
+  "corrections": "MATERIAL book-value error. The bear repeatedly anchors on 'book value per share of ~$47', 'price-to-book a rich ~2.7x', and a downside floor at '1.7-2.2x book = $95-105'. Primary Q2-2026 10-Q (filed 2026-07-22): total stockholders' equity $13,013.7M / ~193M shares out = BVPS ~$67, not $47. So P/B at $126.47 is ~1.9x, NOT 2.7x, and the same multiples the bear cites imply a book-based floor of ~$115 (1.7x) to ~$135-150 (2.0-2.2x) - well ABOVE, not near, the $95 downside target. The book-value cushion is materially stronger than the thesis states, which weakens (does not break) the -25%/$95 downside leg; the $95 downside now rests almost entirely on the separate earnings-reset scenario (~$7.50 EPS at 10-12x) plus the Buffett/Graham intrinsic reads, not on the balance sheet. MINOR: (a) net income fell ~28% ($3,083M->$2,219M FY24->FY25), not 24% - it is DILUTED EPS that fell 24% ($14.69->$11.12), buybacks cushioning the per-share line; (b) Q2-2026 diluted EPS was $2.43 (basic $2.46) vs the bear's '$2.48', prior-year Q2 $3.03 confirmed; (c) net debt: FMP headline is $962M (nets cash only); the bear's ~$413M is defensible only if the $550M of short-term investments is treated as cash. The core earnings engine of the bear thesis SURVIVES: FY diluted EPS $14.69->$11.12->TTM $9.74 and still sliding, Q2-2026 down YoY, zero open-market insider buys against continued disposals - all verified against primary filings.",
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "evidence": [
+    "PHM FY2025 10-K, filed 2026-02-04 (FMP income-statement): net income $2,218.7M vs FY2024 $3,083.3M (-28%); diluted EPS $11.12 vs $14.69 (-24%) - confirms the falling-earnings engine, corrects the 'net income -24%' label to an EPS figure",
+    "PHM Q2-2026 10-Q, filed 2026-07-22 (FMP income-statement): diluted EPS $2.43 (basic $2.46) vs $3.03 in Q2-2025; TTM diluted EPS = 2.96+2.56+1.79+2.43 = $9.74 - confirms trough not yet visible",
+    "PHM Q2-2026 balance sheet, filed 2026-07-22 (FMP): total equity $13,013.7M, ~193M shares -> BVPS ~$67 (P/B ~1.9x at $126.47, not 2.7x); total debt $2,298.2M less cash $1,335.7M = net debt $962M ($413M only if netting $549.7M short-term investments)",
+    "FMP insider-trade-statistics (trailing 4 quarters through Q2-2026): totalPurchases (open-market buys) = 0 every quarter, disposals only - confirms one-directional insider selling"
+  ]
+}

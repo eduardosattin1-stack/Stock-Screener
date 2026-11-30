@@ -1,0 +1,20 @@
+{
+ "symbol": "MDA",
+ "physical_anchor": "builds robotic servicing arms (Canadarm3), synthetic-aperture-radar Earth-observation satellites (RADARSAT), and satellite-constellation buses",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "space-technology manufacturer occupying the motion-control/actuator layer via space robotic manipulators, plus satellite hardware manufacturing (Geointelligence, Robotics & Space Operations, Satellite Systems segments)",
+ "true_competitors": [
+  "RDW",
+  "RKLB",
+  "LHX",
+  "AIR.PA",
+  "IRDM",
+  "VSAT",
+  "TSAT"
+ ],
+ "chain_fit_confidence": "medium"
+}

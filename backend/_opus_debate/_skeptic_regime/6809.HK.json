@@ -1,0 +1,16 @@
+{
+  "symbol": "6809.HK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No load-bearing number moved. The record's figures check out against the 2026-09-30 quarterly statements (688008.SS, CNY): Q3 revenue CNY 2.079B, net profit CNY 1.240B, cash plus short-term investments CNY 18.87B against total debt CNY 0.136B (net cash about CNY 18.7B), weighted diluted shares 1.227B. FMP market cap of HKD 199.9B at HKD 163.80 implies about 1.22B shares, which matches. Trailing four-quarter net profit is CNY 3.84B (Q4-25 0.60 + Q1 0.85 + Q2 1.15 + Q3 1.24), about 44x at roughly CNY 170B market value, as the bear says. Q3 operating income of CNY 1.0B sits beside CNY 0.31B of other and investment income, so headline profit is flattered, also as the bear says. Remaining risks I could not close: (1) the DOJ, Rambus-subpoena and Seoul price-fixing probes are disclosed and unresolved, and no charge, fine or settlement has surfaced. That is a real binary on the product behind about 98% of revenue, but it is already in the record's adverse case (CNY 4B legal bill plus a margin reset to HKD 76), so it is not a hidden disqualifier. (2) The shares fell 9.45% on the latest close (HKD 180.90 to 163.80) and FMP news returned no explanation. The web-search budget for this run was used up, so I could not rule out new legal news, and the Director should check this before seating. (3) Base fair value HKD 160 sits below the HKD 163.80 price, so the record shows no base-case upside. That is a ranking problem for the Director, not a factual error.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "688008.SS balance sheet 2026-09-30 (FMP statements, quarterly filing): cash and short-term investments CNY 18,867M, total debt CNY 136M, total equity CNY 22,300M",
+    "688008.SS income statement Q3 2026 (period ending 2026-09-30, FMP): revenue CNY 2,079M, operating income CNY 995M, other income CNY 307M, net income CNY 1,240M, diluted weighted shares 1,227M",
+    "688008.SS income statements Q4-2025 to Q2-2026 (FMP): net income CNY 603M / 847M / 1,150M, so trailing four quarters are about CNY 3.84B",
+    "6809.HK quote (FMP, latest session): HKD 163.80, -9.45% on the day, 52-week range HKD 152.7-543, market cap HKD 199.9B"
+  ]
+}

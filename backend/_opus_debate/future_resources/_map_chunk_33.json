@@ -1,0 +1,389 @@
+[
+ {
+  "symbol": "WLK",
+  "name": "Westlake Corporation",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 7740996781,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 12000000,
+   "ttm_ocf": 844000000,
+   "ttm_capex": -832000000,
+   "ttm_ebitda": 684000000,
+   "ttm_revenue": 11437000000,
+   "rev_yoy": -0.0037,
+   "cash_sti": 1971000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 70809689.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 5.785087719298246
+  }
+ },
+ {
+  "symbol": "WLTH",
+  "name": "Wealthfront Corporation",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 1574258515,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 143015000,
+   "ttm_ocf": 144774000,
+   "ttm_capex": -1759000,
+   "ttm_ebitda": -130028000,
+   "ttm_revenue": 371714000,
+   "rev_yoy": 0.0871,
+   "cash_sti": 1282388000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 22662753.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "WOLF",
+  "name": "Wolfspeed Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 975190180,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -349100000,
+   "ttm_ocf": -265000000,
+   "ttm_capex": -84100000,
+   "ttm_ebitda": -239100000,
+   "ttm_revenue": 623300000,
+   "rev_yoy": -0.1795,
+   "cash_sti": 995100000,
+   "balance_date": "2026-09-27",
+   "balance_sheet_stale": false,
+   "monthly_burn": 29091667.0,
+   "runway_months": 34.2,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 68012799.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "WRD",
+  "name": "WeRide Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 863533436,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 0,
+   "ttm_ocf": 0,
+   "ttm_capex": 0,
+   "ttm_ebitda": -1476963628,
+   "ttm_revenue": 981328346,
+   "rev_yoy": 0.9188,
+   "cash_sti": 4655075424,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 10679791.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "WRN",
+  "name": "Western Copper and Gold Corporation",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 267005680,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -16373768,
+   "ttm_ocf": -3142042,
+   "ttm_capex": -13231725.18,
+   "ttm_ebitda": -9463620,
+   "ttm_revenue": 0,
+   "rev_yoy": null,
+   "cash_sti": 120688252,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1364481.0,
+   "runway_months": 88.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 2900541.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "XE",
+  "name": "X-Energy, Inc. Class A Common Stock",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 189418299,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -488989000,
+   "ttm_ocf": -272960000,
+   "ttm_capex": -216029000,
+   "ttm_ebitda": -337419000,
+   "ttm_revenue": 198213000,
+   "rev_yoy": 1.2496,
+   "cash_sti": 1558402000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 40749083.0,
+   "runway_months": 38.2,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 52454495.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "XIFR",
+  "name": "XPLR Infrastructure, LP",
+  "sector": "Utilities",
+  "industry": "Renewable Utilities",
+  "mcap": 602403160,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai"
+  ],
+  "gates": {
+   "ttm_fcf": -713000000,
+   "ttm_ocf": 71000000,
+   "ttm_capex": -784000000,
+   "ttm_ebitda": 790000000,
+   "ttm_revenue": 1219000000,
+   "rev_yoy": -0.0097,
+   "cash_sti": 505000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 59416667.0,
+   "runway_months": 8.5,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 14225597.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 6.519370460048426
+  }
+ },
+ {
+  "symbol": "XMAX",
+  "name": "XMax Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 404823744,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -5156267,
+   "ttm_ocf": -5107879,
+   "ttm_capex": -54740,
+   "ttm_ebitda": 28320974,
+   "ttm_revenue": 12712188,
+   "rev_yoy": -0.2504,
+   "cash_sti": 10631743,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 430218.0,
+   "runway_months": 24.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 5835873.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "XPER",
+  "name": "Xperi Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 270459919,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -14242000,
+   "ttm_ocf": 4734000,
+   "ttm_capex": -18976000,
+   "ttm_ebitda": 40900000,
+   "ttm_revenue": 459158000,
+   "rev_yoy": 0.0115,
+   "cash_sti": 87026000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1186833.0,
+   "runway_months": 73.3,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2925713.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "XRAY",
+  "name": "DENTSPLY SIRONA Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Instruments & Supplies",
+  "mcap": 1869939357,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 103000000,
+   "ttm_ocf": 272000000,
+   "ttm_capex": -169000000,
+   "ttm_ebitda": 341000000,
+   "ttm_revenue": 3575000000,
+   "rev_yoy": -0.0135,
+   "cash_sti": 195000000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 45127527.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 12.05232558139535
+  }
+ },
+ {
+  "symbol": "YALA",
+  "name": "Yalla Group Limited",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 847205764,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 0,
+   "ttm_ocf": 0,
+   "ttm_capex": 0,
+   "ttm_ebitda": 125669678,
+   "ttm_revenue": 335908008,
+   "rev_yoy": -0.0373,
+   "cash_sti": 770354893,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 2215439.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "YEXT",
+  "name": "Yext, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 742131670,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 52982000,
+   "ttm_ocf": 55092000,
+   "ttm_capex": -2110000,
+   "ttm_ebitda": 72182000,
+   "ttm_revenue": 443022000,
+   "rev_yoy": -0.0148,
+   "cash_sti": 86828000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 2798189.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "ZS",
+  "name": "Zscaler, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 37766799100,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 800005000,
+   "ttm_ocf": 1222417000,
+   "ttm_capex": -422412000,
+   "ttm_ebitda": 227308000,
+   "ttm_revenue": 3513737000,
+   "rev_yoy": 0.2402,
+   "cash_sti": 3891241000,
+   "balance_date": "2026-10-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 1580533420.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 12.726200311630672
+  }
+ }
+]

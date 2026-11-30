@@ -1,0 +1,19 @@
+{
+  "symbol": "JET2.L",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source proof of durable pricing power or rising returns; the evidence points the other way. In the half to 30 Sep 2026 (interim results 18 Nov 2026) package prices rose only 1% against hotel costs up 14% and room rates up 5%, flight-only yield fell 14% after -7% the prior year, operating profit fell 18% (588.3m vs 715.2m, margin 10.4% vs 13.4%) on 9% more passengers, and management cut 240k winter seats with no full-year guidance. FMP key-metrics show return on invested capital sliding 12.4% (FY23) -> 10.6% -> 11.0% -> 8.4% (FY26), i.e. at or below an airline/tour-operator cost of capital and falling into a weaker FY27. Market-share gains are being bought with price, which is the erosion pattern the moat screen flagged; the cheap headline multiple rests on a 2.2bn net-cash figure that is largely customer deposits (own cash ~1.2bn at Mar 2026) while gross debt rose from 1,280m to 1,623m.",
+  "corrections": [
+    "Share count: FMP market cap 2,328.2m at 1,313p implies ~177.3m shares, not ~181m used in the bear SoP; at 1,705m the bear value is ~962p rather than ~940p (minor, not load-bearing).",
+    "Live price is 1,313p (FMP quote 2026-11-25), not 1,334p."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Jet2 plc interim results 18 Nov 2026 (half year to 30 Sep 2026), as summarised in dossiers/JET2.L.md: operating profit 588.3m vs 715.2m (-18%), package price +1% vs hotel costs +14%, flight-only yield -14% to 104.82 GBP, 240k winter seats cut, no FY guidance",
+    "FMP balance sheet 30 Sep 2026: cash 3,807.2m, total debt 1,623.4m (vs 1,279.6m at 31 Mar 2026), net cash 2,183.8m",
+    "FMP key-metrics FY2023-FY2026 (year ends 31 Mar): ROIC 12.4%, 10.6%, 11.0%, 8.4% - falling, not rising",
+    "FMP quote 2026-11-25: 1,313p, market cap 2,328.2m GBP (~177.3m shares)"
+  ]
+}

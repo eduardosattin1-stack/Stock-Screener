@@ -1,0 +1,22 @@
+{
+  "symbol": "CDI.PA",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Formula precision (minor): the EUR 6.05 interim dividend is a FIXED euro add-on, not a scalar on LVMH. The family illustration EUR 469.05 on an LVMH average of EUR 423.18 decomposes to (469.05 - 6.05) / 423.18 = 1.094x LVMH + EUR 6.05, consistent with 95% x ~1.152-1.154 LVMH shares per Dior share. Re-running the record's own levels on that form: bear 1.094 x 343 + 6.05 = ~EUR 381 (record 380), base 1.094 x 398 + 6.05 = ~EUR 441.5 (record 441), bull 1.094 x 440 + 6.05 = ~EUR 487 (record 488). Every level moves by less than EUR 1.5, so no typed correction is emitted; the flat 1.108x shortcut slightly understates the downside cushion and overstates the upside.",
+    "Number truth, verified on FMP closes: LVMH (MC.PA) trailing 21-session close average 12 Oct - 9 Nov 2026 = EUR 393.35, so the implied payout today is ~1.094 x 393.35 + 6.05 = ~EUR 436.4, 1.0% above Dior's EUR 432.20 close on 9 Nov. The record's 'about EUR 436, roughly 1%' is correct. LVMH 52-week low EUR 375.65 verified; the bear input of EUR 343 sits ~9% below it, as stated.",
+    "Thesis weakness (accepted, not a kill): this is not value edge, it is LVMH beta plus a ~1% gross spread to the trailing-average formula over ~4 months to a Q1-2027 cash leg. With no fixed floor the bear is pure LVMH: the luxury tape is weak (LVMH Q3 Fashion & Leather Goods about -5% organic per the 12-13 Oct coverage; 23 Oct sector sell-off). Unhedged, the payoff is essentially symmetric LVMH exposure with a 1% sweetener - the record already frames it as an event-book hedged spread only, so the thesis survives on its own terms but carries no Dior-specific edge.",
+    "Catalyst verification gap: the web search budget for this run was exhausted and dior-finance.com / GlobeNewswire / Reuters refused direct fetch, so the December EGM date, the exact pricing-window dates and the independent expert's fairness opinion could NOT be re-verified independently this pass. The offer mechanics rely on the 23 Sep 2026 release verified by the prior regime skeptic (29 Sep 2026) and on the 7 Oct 2026 board refresh (Reuters via FMP feed). No news since indicates withdrawal, amendment or AMF challenge. Any timetable slip lengthens carry on a 1% spread with full LVMH beta.",
+    "Hidden disqualifier check: none found. Family controls 97.56% of votes (approval near-certain); no squeeze-out means non-tendering holders are stranded in a thinner SCA, irrelevant to a tendering arb holder; parent-level net debt ~EUR 40m at 30 Jun 2026 per prior primary verification, immaterial."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-11-09 FMP batch quote: CDI.PA EUR 432.20, MC.PA EUR 402.45 (52w low 375.65); FMP EOD closes MC.PA 2026-10-12..2026-11-09, 21-session average EUR 393.35",
+    "2026-09-23 Christian Dior SE / Arnault family press release (GlobeNewswire 3367722, verified by prior regime skeptic 2026-09-29): cash offer to 2.44% minority at 95% of revalued NAV on LVMH one-month average, illustrative EUR 469.05 incl. EUR 6.05 dividend on LVMH EUR 423.18, no squeeze-out, offer opening expected Q1 2027 after AMF clearance",
+    "2026-10-07 Reuters (FMP news feed): Christian Dior board replaces two independent members ahead of the new shareholding structure - process proceeding",
+    "2026-10-12 Christian Dior press release (GlobeNewswire 3379156, FMP feed): 9M-2026 revenue EUR 57.1bn, organic +2%; 2026-10-13 coverage: LVMH Q3 Fashion & Leather Goods ~-5% organic"
+  ]
+}

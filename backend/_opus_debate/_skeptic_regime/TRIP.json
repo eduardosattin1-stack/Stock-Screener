@@ -1,0 +1,21 @@
+{
+  "symbol": "TRIP",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is confirmed by the latest primary filing, and nothing in it shows durable pricing power or rising returns. Q2 2026 (8-K Ex.99.1, 2026-08-06): Hotels revenue fell 23% y/y ($117.9M) and the whole Hotels & Other segment fell 21% ($163.3M), with segment adjusted EBITDA down from $59.4M to $45.6M. That is the legacy funnel melting, as the SEO/AI-search bear says. The growth engine is not offsetting it. Experiences (Viator) revenue grew only 3% (about 2% ex-FX), GBV grew about 3%, and Experiences adjusted EBITDA fell from $37.8M to $30.8M, with margin down from 14.0% to 11.1%. Viator is buying growth at a lower margin, which is the opposite of pricing power. Group revenue was down 7%, continuing-ops EPS fell from $0.28 to $0.19, and there were no buybacks in H1 2026. The $700M TheFork cash is real but sits under shrinking parts. The deterministic moat screen (erosion=CAP, earns below cost of capital) stands, and the cheapness looks structural rather than an edge.",
+  "corrections": [
+    "Gross-margin-eroding flag is not supported on the reported basis: Q2 2026 cost of sales (ex-D&A) was 7.0% of revenue vs 7.7% a year earlier (8-K Ex.99.1, 2026-08-06). The erosion shows up in segment EBITDA margins (Experiences 14.0% to 11.1%; Hotels & Other 28.9% to 27.9%), not in gross margin. This does not change any number.",
+    "Net-debt input checks out: cash $843.2M vs debt about $824.4M at 2026-06-30, after the 2026 Senior Notes ($345.4M) were repaid from cash on 2026-04-01. That is roughly flat ex-leases, consistent with the record's -$0.45/sh including leases. Shares outstanding are 117.1M, consistent with TheFork at $630M equalling $5.40/sh.",
+    "TheFork deal is not yet a hard catalyst: the $700M cash price is 'subject to certain adjustments' and to regulatory approvals, with close 'expected by end of 2026'. The filing gives no tax or use-of-proceeds detail, so the record's $630M net figure is an estimate, not a disclosed number.",
+    "Could not cross-check the Q3 2026 guide against the primary source (the Ex.99.1 excerpt read stopped before guidance). FMP MCP returned 'Method not found', Quartr needs a subscription, and the web-search budget was used up."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "SEC EDGAR 8-K Ex.99.1 (acc. 0001193125-26-336666), filed 2026-08-06: Q2 2026 revenue $441.9M (-7%); Experiences revenue $278.6M (+3%), adj. EBITDA $30.8M (11.1%) vs $37.8M (14.0%); Hotels & Other revenue $163.3M (-21%), Hotels -23%, adj. EBITDA $45.6M vs $59.4M; GBV ~$1.4B (+~3%).",
+    "Same 8-K Ex.99.1, 2026-08-06: cash $843.2M, debt ~$824.4M after the $345.4M 2026 Senior Notes repayment on 2026-04-01; 117,108,481 shares outstanding; no repurchases in H1 2026.",
+    "Same 8-K Ex.99.1 and 8-K (acc. 0001193125-26-330742), filed 2026-08-03: TheFork sale to American Express TRS for $700.0M cash 'subject to certain adjustments' and regulatory approvals, close expected by end of 2026.",
+    "SEC EDGAR 10-Q for the period ended 2026-06-30 (acc. 0001193125-26-336693), filed 2026-08-06: TheFork presented as discontinued operations."
+  ]
+}

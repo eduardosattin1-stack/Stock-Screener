@@ -1,41 +1,23 @@
 {
  "symbol": "SWON.SW",
- "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "verdict": "CONFIRMED",
  "kill_fact": null,
  "corrections": [
-  "Share denominator: the record's levels divide equity by ~214.5m basic shares (CHF 1,630m / CHF 7.60). The H1 2026 statement shows 217.06m weighted diluted shares (215.58m basic). On the diluted count the bear case is ~CHF 7.51, base ~CHF 11.89, bull ~CHF 14.33 (about -1.2%). Footnote-level; the arithmetic is otherwise intact.",
-  "Cash flow on the statement basis is softer than the CHF ~200m company figure: H2 2025 FCF CHF 146.1m + H1 2026 FCF CHF 28.1m (operating cash flow CHF 64.6m less capex CHF 36.5m, after a CHF 79.4m working-capital outflow) = ~CHF 174m over the last twelve months. This supports the bear's 'pass-through working capital is not free cash' point but does not move a valuation level, because the record values the business on EBITDA multiples.",
-  "Financing cost is rising: H1 2026 interest expense was CHF 31.9m (net CHF -26.1m), against CHF 18.9m in H1 2025, on CHF 865.8m of gross debt (CHF 310.8m short-term, CHF 555.0m long-term). This is consistent with the bear's floating-rate term-loan point; no level change.",
-  "Verified as stated: net debt CHF 483.0m at 2026-06-30 (debt CHF 865.8m less cash CHF 382.8m); pass-through receivables of CHF 4.52bn against payables of CHF 4.52bn; H1 2026 net income CHF 54.3m; price CHF 8.78, 52-week low CHF 5.83, market cap CHF 1.886bn. The Q3 2026 trading-update figures (7.4% like-for-like growth, channel +7.3%, margin guide raised to above 24%) could not be independently re-checked in this pass because the web-search budget was exhausted and FMP had no Q3 data for this semiannual reporter. They rest on the dossier."
+  "Minor: the bear text says net debt rose 'from CHF 369m at December 2025'; FMP's standardized 2025-12-31 balance sheet shows total debt CHF 74.5m and net cash CHF 344.6m, with CHF 1,024.6m in other non-current liabilities (likely the borrowings, classified differently). The comparison base cannot be confirmed from the licensed feed, but it is not load-bearing: the valuation uses the 2026-06-30 figure, which verifies exactly.",
+  "Load-bearing inputs verify against FMP's 2026-06-30 statements: total debt CHF 865.8m, cash CHF 382.8m, net debt CHF 483.0m; weighted diluted shares 217,061,070; H1 pre-tax CHF 93.9m, tax CHF 39.6m. Bear arithmetic checks: 1,890 + 663 + 440 - 880 = 2,113; less 483 = 1,630; less 35 = 1,595; / 217.06m = CHF 7.35.",
+  "Bear EBITDA stack (net ~CHF 338m) sits below H1 2026 reported EBITDA of CHF 185.4m annualised (~CHF 370m), so the adverse case is not built on a peak anchor. Other financial assets of CHF 519.1m are not netted, which is conservative.",
+  "No company news in FMP's licensed feed 2026-11-01 to 2026-11-30; no new disqualifier (litigation, covenant, dilution, regulatory action) found. The Microsoft incentive cut (effective 2026-10-01) remains untested until FY2026 results around end-March 2027 - a real but already-disclosed risk, not a kill.",
+  "Live price CHF 8.275 (FMP quote 2026-11-30) vs record CHF 8.265 - immaterial."
  ],
  "correction_severity": "minor",
- "kill_scope": "numbers",
- "revised_fv_px": 11.89,
- "corrections_typed": [
-  {
-   "field": "bear_px",
-   "from": 7.6,
-   "to": 7.51,
-   "basis": "H1 2026 income statement (period end 2026-06-30, FMP): 217.06m weighted diluted shares; record equity CHF 1,630m / 217.06m = CHF 7.51"
-  },
-  {
-   "field": "base_fv_px",
-   "from": 12.02,
-   "to": 11.89,
-   "basis": "H1 2026 diluted share count 217.06m (2026-06-30, FMP) against the record's ~214.5m basic shares implied; 12.02 x 214.5 / 217.06 = CHF 11.89"
-  },
-  {
-   "field": "bull_px",
-   "from": 14.5,
-   "to": 14.33,
-   "basis": "Same diluted denominator (217.06m, H1 2026 statement, 2026-06-30): 14.50 x 214.5 / 217.06 = CHF 14.33"
-  }
- ],
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
  "evidence": [
-  "FMP balance sheet, SoftwareONE Holding AG, period ending 2026-06-30 (H1 2026): total debt CHF 865.8m, cash CHF 382.8m, net debt CHF 483.0m, receivables CHF 4,524m, payables CHF 4,518m",
-  "FMP income statement, H1 2026 (2026-06-30): revenue CHF 818.3m, EBITDA CHF 185.4m, interest expense CHF 31.9m, net income CHF 54.3m, weighted shares 215.58m basic / 217.06m diluted",
-  "FMP cash-flow statement, H1 2026 (2026-06-30): operating cash flow CHF 64.6m, capex CHF 36.5m, FCF CHF 28.1m; H2 2025 (2025-12-31) FCF CHF 146.1m",
-  "FMP quote SIX:SWON 2026-11-16: CHF 8.78, 52-week range CHF 5.83-10.04, market cap CHF 1.886bn"
+  "FMP balance-sheet-statement SWON.SW, period 2026-06-30 (H1 2026 report): totalDebt 865.8m, cash 382.8m, netDebt 483.0m, receivables 4,524.0m, payables 4,518.3m, long-term investments 519.1m",
+  "FMP income-statement SWON.SW, period 2026-06-30: revenue 818.3m, EBITDA 185.4m, pre-tax 93.9m, tax 39.6m, diluted weighted shares 217,061,070",
+  "FMP balance-sheet-statement SWON.SW, period 2025-12-31: totalDebt 74.5m, netDebt -344.6m, other non-current liabilities 1,024.6m (classification differs from the record's CHF 369m Dec-2025 net debt)",
+  "FMP quote SWON.SW 2026-11-30: CHF 8.275, 52-week range 5.83-10.04, 50-day avg 8.93; FMP stock news 2026-11-01..2026-11-30: no items"
  ],
  "carried_from_book": "regime"
 }

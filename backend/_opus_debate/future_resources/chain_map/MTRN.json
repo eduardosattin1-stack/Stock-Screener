@@ -1,0 +1,21 @@
+{
+ "symbol": "MTRN",
+ "physical_anchor": "Produces beryllium alloys, precious-metal and engineered materials, and high-performance targets/sputtering materials used in semiconductor, defense and electrical-contact applications",
+ "chains": [
+  "rare_earth_strategic"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Magnet/alloy and strategic-materials layer: sells beryllium, specialty alloys and sputtering targets downstream to chip, defense and aerospace makers",
+ "true_competitors": [
+  "CRS",
+  "ATI",
+  "HAYW",
+  "KALU",
+  "UMICY",
+  "ENTG",
+  "AMAT",
+  "HWM"
+ ],
+ "chain_fit_confidence": "medium"
+}

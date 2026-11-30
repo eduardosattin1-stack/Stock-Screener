@@ -1,0 +1,21 @@
+{
+ "symbol": "CWEN",
+ "physical_anchor": "Owns about 10+ GW of contracted wind, solar, storage and gas generation selling firm-contracted power via long-term PPAs, including to large tech buyers",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Contracted generation yieldco; sells electrons under PPAs, exposure to datacenter demand is partial and through renewables/gas repowering",
+ "true_competitors": [
+  "NEP",
+  "AY",
+  "BEP",
+  "ORA",
+  "NRG",
+  "AES",
+  "CEG",
+  "VST"
+ ],
+ "chain_fit_confidence": "medium"
+}

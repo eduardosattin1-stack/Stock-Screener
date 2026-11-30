@@ -1,0 +1,22 @@
+{
+  "symbol": "NOS.LS",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Q3-2026 IT and B2B growth was partly carried by the closing of the RRF (EU recovery fund) programmes; management said on 2026-11-04 that this tailwind 'is not going to be there' going forward. The +137% equipment/licences line is therefore not only volatile but partly non-recurring - it should not support any revenue-growth anchor.",
+    "B2C was held flat in Q3 by handset sales (new iPhone) as well as tourist SIMs and premium channels; management said recurring service revenue kept declining (at a slightly slower rate than H1). The core consumer service line is still negative, not flat.",
+    "Telco EBITDA fell 1% to EUR 203M in Q3-2026 after management had guided last quarter that it would keep growing; the CEO said cost inflation (energy, memory chips +60-70%, fibre cable) will continue to offset efficiencies, so the Telco EBITDA decline should be treated as the run-rate, not a one-quarter blip.",
+    "Load-bearing numbers verified unchanged: price EUR 5.76 (52-week high), ~512.5M shares (FMP market cap / price), net financial debt ex-leases EUR 975M at 2026-09-30, leverage 1.4x, EUR 47M non-recurring FCF uplift, EBITDA margin 46.9% (-1.8pt), average cost of debt 3.1%, spectrum partly renewed for only 6-7 years (probable decision, contested). Bear arithmetic (660 x 4.75 - 975 = EUR 2.16B / 513M = EUR 4.21) reproduces. No new litigation, covenant, dilution or regulatory disqualifier found beyond the known spectrum term.",
+    "At EUR 5.76 the record's own base fair value of EUR 6.15 is only ~7% above the price - the cheapness is largely priced after the 13% run; the thesis survives as a quality cash compounder, not as a discount."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "NOS Q3-2026 earnings call transcript, 2026-11-04 (FMP): revenue +5.1% to EUR 480.6M, EBITDA +1.3% to EUR 225.6M, margin -1.8pt to 46.9%, Telco revenue -0.3%, Telco EBITDA -1% to EUR 203M, IT equipment/licences +137%, non-recurring FCF +EUR 47M, net financial debt EUR 975M, leverage 1.4x, cost of debt 3.1%.",
+    "Same call, 2026-11-04, Q&A: RRF programme tailwind in IT and Telco B2B will not recur; recurring B2C service revenue still declining; spectrum 'most of it for 15 years and part of it for 6, 7 years' (probable decision); dividend decision February 2027; no material M&A short-to-medium term.",
+    "FMP quote 2026-11-16: NOS.LS EUR 5.76, year high 5.76, market cap EUR 2.952B (~512.5M shares).",
+    "FMP balance sheet Q2-2026 (2026-06-30): total debt EUR 1,705M incl. EUR 533M capitalised leases; cash EUR 4.8M - consistent with the company's ex-lease net financial debt definition used in the record."
+  ]
+}

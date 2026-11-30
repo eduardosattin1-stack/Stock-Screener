@@ -1,0 +1,20 @@
+{
+ "symbol": "WLDN",
+ "physical_anchor": "Utility-grid engineering and energy-efficiency design services; owns no equipment, designs and manages grid, storage and onsite power projects",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Engineering/consulting services layer of grid interconnection and efficiency programs",
+ "true_competitors": [
+  "PWR",
+  "MTZ",
+  "ACM",
+  "J",
+  "TTEK",
+  "FIX",
+  "PRIM"
+ ],
+ "chain_fit_confidence": "medium"
+}

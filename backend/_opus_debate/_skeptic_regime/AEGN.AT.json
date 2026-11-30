@@ -1,0 +1,19 @@
+{
+  "symbol": "AEGN.AT",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion confirmed, no pricing power found: return on invested capital fell from 10.2% (FY2023) to 7.5% (FY2024) to 4.9% (FY2025), below any plausible airline cost of capital, and H1 2026 turned to a EUR 3.3M net loss as fuel roughly doubled and revenue grew only ~3-4% on flat capacity. Management's own 2026-09-15 language ('defend our routes', capacity growth cut from 7-9% to ~flat for Q4) is the opposite of durable pricing power, and only ~15% of 2027 fuel is hedged at ~20% above 2026 levels. The cheapness on trailing EPS is a peak-earnings anchor, not edge.",
+  "corrections": [
+    "Headline cash of EUR 956M (2026-06-30) includes EUR 523M current deferred revenue (unflown tickets) plus EUR 53M non-current; lease-inclusive net debt is EUR 676M (borrowings 669 + leases 963 - cash 956), FMP's netDebt definition gives EUR 1,003M. These verify the bear's inputs; no level moved.",
+    "Returns are declining, not rising as the deterministic screen flagged: FY ROIC 10.2% -> 7.5% -> 4.9% (FMP key-metrics); the 26% ROE is lease leverage on EUR 526M equity.",
+    "The nine-month trading update due 2026-11-16 was not available to this check (web search budget exhausted); unverified."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet 2026-06-30 (Q2 2026, EUR): cash+ST investments 956.1M, deferred revenue 523.1M current + 52.6M non-current, short-term debt 173.0M, long-term debt 496.1M, lease obligations 963.4M, total equity 526.1M.",
+    "FMP key-metrics annual FY2023-FY2025: returnOnInvestedCapital 0.102 / 0.075 / 0.049; netDebtToEBITDA 1.25 / 2.05 / 3.48; evToFreeCashFlow FY2025 30.4.",
+    "Aegean Airlines H1 2026 earnings call 2026-09-15 (via forensic dossier): H1 net loss EUR 3.3M vs +EUR 48M prior year, EBIT -35%, jet fuel ~100% above start of year, Q4 capacity guided -1% to +1%, ~15% of 2027 fuel hedged ~20% above 2026 hedges, Volotea 'significantly undercapitalized'."
+  ]
+}

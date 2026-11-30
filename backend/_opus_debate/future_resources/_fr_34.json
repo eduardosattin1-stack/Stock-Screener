@@ -1,0 +1,110 @@
+{
+ "WEX": {
+  "physical_anchor": "none — WEX issues and processes fleet fuel/corporate payment cards; it moves transaction data, not any physical good (the anti-Visa case exactly)",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Payments network/processor for fleet fuel, travel and corporate card transactions — a financial toll-taker, not a physical link in any chain",
+  "true_competitors": ["CPAY", "MA", "V", "GPN", "FIS", "EEFT"],
+  "chain_fit_confidence": "low"
+ },
+ "WIX": {
+  "physical_anchor": "none — cloud website-building SaaS platform, pure software with no physical product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "DIY website/e-commerce SaaS builder — software subscription business, no physical or robotics link",
+  "true_competitors": ["SQSP", "SHOP", "GDDY", "BIGC", "HUBS", "ADBE"],
+  "chain_fit_confidence": "low"
+ },
+ "WK": {
+  "physical_anchor": "none — cloud compliance/ESG/financial-reporting SaaS platform, no physical product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Regulatory/financial reporting and ESG-disclosure SaaS platform — pure software, no robotics or physical-AI link",
+  "true_competitors": ["OS", "SAP", "IBM", "MSFT", "ORCL", "INTU"],
+  "chain_fit_confidence": "low"
+ },
+ "WLK": {
+  "physical_anchor": "Manufactures bulk petrochemicals, PVC/vinyls resin and chlor-alkali products (ethylene, caustic soda, PVC pipe resin) at owned crackers and plants",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.7,
+  "value_chain_position": "Integrated commodity petrochemicals/PVC producer selling into construction and packaging — a real physical producer, but of bulk chemicals, not rare earths or strategic metals",
+  "true_competitors": ["DOW", "LYB", "OLN", "HUN", "EMN", "CE"],
+  "chain_fit_confidence": "low"
+ },
+ "WLTH": {
+  "physical_anchor": "none — robo-advisor/digital brokerage app, no physical product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Automated investing/cash-management fintech app — software-only financial service, no robotics link",
+  "true_competitors": ["SCHW", "SOFI", "HOOD", "IBKR", "MS", "LPLA"],
+  "chain_fit_confidence": "low"
+ },
+ "WOLF": {
+  "physical_anchor": "Manufactures silicon-carbide (SiC) semiconductor wafers and power devices at its own fabs, used in EV, industrial and grid power electronics",
+  "chains": [],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "SiC power-semiconductor wafer/device maker for EV and industrial power electronics — a real physical chipmaker, but power-electronics silicon, not quantum hardware (no qubits, cryogenics, or photonics)",
+  "true_competitors": ["ON", "STM", "IFX.DE", "ROHM", "NVTS", "POWI"],
+  "chain_fit_confidence": "low"
+ },
+ "WRD": {
+  "physical_anchor": "Designs, builds and operates autonomous-driving vehicles (robotaxis, robobuses, robovans) with in-house sensor and compute stacks",
+  "chains": ["robotics_automation"],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Autonomous-vehicle (robotaxi/robobus) developer and operator — physical-AI fleet deployment, pre-scale humanoid-adjacent mobility play",
+  "true_competitors": ["PONY", "BIDU", "AUR", "MBLY", "TSLA", "GOOGL"],
+  "chain_fit_confidence": "medium"
+ },
+ "XE": {
+  "physical_anchor": "Designing and building the Xe-100 small modular nuclear reactor plus a TRISO-X advanced-fuel fabrication facility (Oak Ridge, TN)",
+  "chains": ["power_for_ai", "uranium_fuel_cycle"],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.05,
+  "value_chain_position": "SMR reactor developer AND advanced (TRISO) nuclear fuel fabricator — dated-milestone lane-b name spanning the generation-equipment and fuel-fabrication layers of two chains",
+  "true_competitors": ["OKLO", "SMR", "BWXT", "LEU", "CCJ", "GEV"],
+  "chain_fit_confidence": "high"
+ },
+ "XIFR": {
+  "physical_anchor": "Owns and operates contracted wind, solar and natural-gas pipeline/transport infrastructure that physically delivers electricity and gas capacity",
+  "chains": ["power_for_ai"],
+  "business_model": "producer",
+  "commodity_revenue_share": 0.15,
+  "value_chain_position": "Contracted renewable-generation + gas-pipeline IPP (ex-NextEra Energy Partners) selling firm PPA output — mostly-contracted, not nuclear-levered like the chain's anchor names",
+  "true_competitors": ["NEE", "CWEN", "BEP", "AY", "ORA", "AES"],
+  "chain_fit_confidence": "medium"
+ },
+ "XNDU": {
+  "physical_anchor": "Builds photonic quantum-computing hardware — chip-based photonic quantum processors and quantum networking nodes",
+  "chains": ["quantum"],
+  "business_model": "developer",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Photonic qubit-hardware platform developer — pre-revenue quantum computing/networking toll-taker at the hardware-platform layer",
+  "true_competitors": ["IONQ", "RGTI", "QBTS", "IBM", "GOOGL", "HON"],
+  "chain_fit_confidence": "high"
+ },
+ "XRAY": {
+  "physical_anchor": "Manufactures dental equipment (CAD/CAM milling units, imaging systems) and consumable dental materials",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Dental equipment and consumables maker (imaging, CAD/CAM milling, implants) — a genuine physical-hardware producer, but dental-office equipment, not factory/warehouse/motion-control/surgical robotics",
+  "true_competitors": ["ALGN", "NVST", "PDCO", "SOLV", "STMN", "DHR"],
+  "chain_fit_confidence": "low"
+ },
+ "ZS": {
+  "physical_anchor": "none — cloud security (zero-trust/SSE) SaaS platform, no physical product",
+  "chains": [],
+  "business_model": "equipment_services",
+  "commodity_revenue_share": 0.0,
+  "value_chain_position": "Cloud/zero-trust cybersecurity SaaS provider — software-only, no physical hardware link to any chain",
+  "true_competitors": ["PANW", "CRWD", "FTNT", "NET", "OKTA", "S"],
+  "chain_fit_confidence": "low"
+ }
+}

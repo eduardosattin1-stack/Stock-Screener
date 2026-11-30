@@ -1,0 +1,21 @@
+{
+ "symbol": "QBTS",
+ "physical_anchor": "Builds superconducting annealing quantum processors (Advantage systems) and the dilution-refrigerator-cooled cryogenic stack, sold on-prem and via cloud QCaaS",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.95,
+ "value_chain_position": "Qubit hardware platform (annealing + developing gate-model); sells QCaaS access and system sales",
+ "true_competitors": [
+  "IONQ",
+  "RGTI",
+  "QNT",
+  "IBM",
+  "GOOGL",
+  "PSIQ",
+  "OXIG",
+  "IQM"
+ ],
+ "chain_fit_confidence": "high"
+}

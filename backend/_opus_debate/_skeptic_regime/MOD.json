@@ -1,0 +1,22 @@
+{
+  "symbol": "MOD",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Crash anatomy verified (FMP EOD): $125.45 on 2026-11-03 -> $98.56 on 11-04 -> $91.39 on 11-05 (-27% in two sessions), on the Q2 FY27 miss (adj EPS $1.35 vs $1.55 consensus), a second data-centre margin shortfall and the post-midterm data-center pause scare; the stock was already down from ~$190 (2026-10-06). The cause is part cyclical sentiment, part a still-open cost pass-through problem on fixed-capacity contracts: management gave no date for margin recovery and only long-dated FY2029 targets (19-21% adj EBITDA margin) at the 2026-11-18 Investor Day. The thesis survives because demand did not reset (data-centre sales +95%, >$1B quarterly orders), but margin recovery is unproven, not just delayed.",
+    "Cash burn is worse than the trailing view: Q2 FY27 operating cash flow was -$98.5M (receivables -$136.7M, inventory -$89.1M) and FCF -$140.6M, funded by +$195.7M of net debt issuance. Net debt (~$560M after the $156M spin cash) will rise further if FY27 H2 working capital keeps building and the new $500M buyback is used, so the bear-case net debt is a floor, not a ceiling.",
+    "Share count: FMP market cap $6.976B / $131.13 = ~53.2M shares vs 53.9M in the record. Bear arithmetic (520 x 9 - 560) / 53.2 = ~$77.4 vs $76.4. Immaterial, no level moved.",
+    "About $25-30 of today's $131.13 is takeover premium from an unconfirmed Bloomberg report (close $106.10 on 2026-11-12, $135.66 on 11-13); the company has not confirmed talks and a foreign buyer faces a CFIUS review. Any entry-discount test should use the ~$106 ex-premium anchor, not just the live price.",
+    "No hidden disqualifier found: no guidance withdrawal (FY27 continuing-business guide $3.1-3.2B sales, $470-500M adj EBITDA), no auditor/CFO change (CFO Lucareli still on the Q2 call); the data-centre president role was filled (Mahan, Form 4 dated 2026-11-02). Recent insider activity is awards and option-exercise sales (e.g. CHRO sale at $180.30 on 2026-09-10), no purchases."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-11-03 Modine Q2 FY2027 results release (PRNewswire) and the 10-Q cash-flow data filed 2026-11-04 (FMP): OCF -$98.5M, capex -$42.1M, FCF -$140.6M, net debt issuance +$195.7M, cash $150.9M",
+    "2026-11-04 Q2 FY2027 earnings call (CEO Brinker, CFO Lucareli): supply-chain, tariff and supplier-price costs 'larger and lingering longer'; core revenue outlook raised; no margin recovery date given",
+    "2026-11-18 Modexus Investor Day release + $500M buyback authorisation (PRNewswire): 40-55% revenue CAGR, 19-21% adj EBITDA margin target for FY2029",
+    "FMP EOD prices 2026-11-03..11-24 and quote 2026-11-24 ($131.13, 52w high $323.25, mkt cap $6.976B); Bloomberg-sourced Samsung talks report 2026-11-12 after hours ($106.10 -> $135.66)"
+  ]
+}

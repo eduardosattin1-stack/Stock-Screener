@@ -1,0 +1,20 @@
+{
+ "symbol": "ECG",
+ "physical_anchor": "Electrical and mechanical contractor building transmission, distribution and datacenter electrical infrastructure",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Grid and datacenter EPC layer: installs power distribution and mechanical systems",
+ "true_competitors": [
+  "PWR",
+  "MTZ",
+  "EME",
+  "IESC",
+  "PRIM",
+  "FIX",
+  "STRL"
+ ],
+ "chain_fit_confidence": "medium"
+}

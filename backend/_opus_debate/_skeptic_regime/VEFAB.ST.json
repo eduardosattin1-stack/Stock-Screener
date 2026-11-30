@@ -1,0 +1,19 @@
+{
+  "symbol": "VEFAB.ST",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal-erosion screen not overturned: no primary-source evidence of rising returns. VEF's reported net assets fell from $761.7m (31 Dec 2021) to $401.7m (30 Sep 2026), -47%, and from $433.8m (31 Dec 2025) to $401.7m (-7.4%) in the first nine months of 2026, i.e. before the post-25 Oct 2026 Brazil shock. The ~60% Brazil-weighted book (Creditas >50% of NAV) is still carried on a Dec-2025 round mark while listed Brazilian fintech peers and the real have de-rated hard (STNE $7.48 vs $18.19 high, INTR $3.81 vs $10.36, EWZ $29.30 vs $43.90 high, USD/BRL 5.95 vs 4.88 low). So the 'discount to NAV' anchor is built on a stale pre-event mark, and the only catalyst (exits funding buybacks) is SOFT_EXTENDED with one partial realisation ($14.6m Juspay, Q1 2026) in a year. A holding company compounding NAV below its cost of capital, with no cash return path, can stay at a 60% discount; the cheapness is priced, not edge.",
+  "corrections": [
+    "Base case leans on reported NAV ($401.7m, 30 Sep 2026 = ~SEK 4.06/share at USD/SEK 10.27 and ~1.017bn shares); the Creditas component is an 11-month-old transaction mark that predates the Brazil de-rating, so the base anchor is stale (expected markdown in the FY report due ~20 Jan 2027).",
+    "Bear arithmetic verified: haircut NAV ~$245m x 10.27 / ~1.017bn shares = SEK 2.47, x 0.5 = SEK 1.24 - consistent with record bear_px; net debt ~$3.9m (cash $20.2m vs borrowings $24.1m at 30 Sep 2026) verified."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "VEF AB Q3 2026 interim balance sheet (30 Sep 2026, via FMP statements): total equity/NAV $401.665m, cash $20.236m, short-term debt $24.110m; Q2 2026 NAV $406.081m",
+    "VEF AB annual balance sheets (via FMP statements): NAV $761.728m (FY2021), $381.831m (FY2022), $442.229m (FY2023), $352.961m (FY2024), $433.820m (FY2025)",
+    "FMP quotes 2026-11-25: VEFAB.ST SEK 1.544 (52w 1.538-2.50, mkt cap SEK 1.570bn); USD/SEK 10.275; USD/BRL 5.955; STNE $7.48 (52w high $18.19); INTR $3.81 (52w high $10.36); EWZ $29.30 (52w high $43.90)",
+    "VEF Q3 2026 report/call 21 Oct 2026 (per forensic dossier): no exit proceeds in Q3; bonds replaced by SEK 150m RCF; buybacks unfunded; 'nothing's real until we have the exit and the cash'"
+  ]
+}

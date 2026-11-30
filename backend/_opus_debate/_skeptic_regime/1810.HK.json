@@ -1,0 +1,28 @@
+{
+  "symbol": "1810.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Load-bearing balance-sheet inputs verify against the 2026-06-30 interim balance sheet: cash + short-term investments RMB 125.84B, total debt RMB 39.27B (net cash RMB 86.6B), long-term investments RMB 173.6B. Q2 2026 P&L also verifies: revenue RMB 108.46B, gross profit RMB 21.52B (19.8%), operating income RMB 2.24B, other income RMB 9.28B, net income RMB 9.42B. TTM FCF verifies at about -RMB 3.15B (Q3-25 -2.44, Q4-25 +0.84, Q1-26 -3.89, Q2-26 +2.34). Inventory build of RMB 26.1B (Q4-25) and RMB 9.5B (Q2-26) verifies. No stale anchor or false number found in the bear inputs.",
+    "Share-count footnote: the adverse SOTP divides by about 25.9B shares (RMB 370B / RMB 14.3). Q2 2026 diluted weighted shares are 26.51B (basic 25.72B). On diluted shares the adverse case is RMB 13.96 x 1.171 = about HK$16.35, not HK$16.8. Minor; does not change thesis arithmetic.",
+    "Thesis weakness (not a kill): every bear datapoint is real and the earnings floor has not yet been shown to stop falling (Q2 operating income RMB 2.24B vs Q1 RMB 2.92B; reported profit carried by RMB 9.28B of non-operating marks). The record's own base of HK$27.6 is only about 15.6% above HK$23.88 while the adverse case is about 30-32% below, so the edge is thin and the cheapness is largely priced (stock -56% from the HK$54.8 52-week high). Catalyst is SOFT_EXTENDED (Q3 2026 print / EV H2 deliveries), not hard.",
+    "Hidden disqualifier check: India SFO recommended a detailed probe (Reuters 2026-09-09) - a real but sub-scale regulatory tail relative to a RMB 86.6B net cash balance; no covenant, dilution or preferred-stack issue found (minority interest RMB 0.12B, no preferred)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 16.8,
+      "to": 16.35,
+      "basis": "FMP income statement Q2 2026 (period end 2026-06-30): diluted weighted shares 26.51B; adverse SOTP RMB 370B / 26.51B = RMB 13.96 x 1.171 HKD/RMB = HK$16.35"
+    }
+  ],
+  "evidence": [
+    "Xiaomi interim balance sheet 2026-06-30 (FMP balance-sheet-statement Q2 2026): cash+STI RMB 125.84B, total debt RMB 39.27B, LT investments RMB 173.65B, inventory RMB 84.87B",
+    "Xiaomi Q2 2026 income statement (FMP, period 2026-06-30): revenue RMB 108.46B, operating income RMB 2.24B, other income RMB 9.28B, net income RMB 9.42B, diluted shares 26.51B",
+    "Xiaomi quarterly cash-flow statements Q3-2025..Q2-2026 (FMP): FCF -2.44 / +0.84 / -3.89 / +2.34 RMB B = TTM about -RMB 3.15B; inventory change -26.07B (Q4-25), -9.5B (Q2-26)",
+    "Reuters 2026-08-18 'Xiaomi's Q2 profit slides 42.6% on component cost pressure'; Reuters 2026-09-09 India SFO recommends detailed probe; FMP quote 2026-10-05 HK$23.88 (52w range 21.3-54.8)"
+  ]
+}

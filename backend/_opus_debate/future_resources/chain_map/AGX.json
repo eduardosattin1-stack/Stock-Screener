@@ -1,0 +1,21 @@
+{
+ "symbol": "AGX",
+ "physical_anchor": "Builds gas-fired and other power plants as EPC contractor (Gemma Power)",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.8,
+ "value_chain_position": "Grid and generation EPC; builds the plants that serve datacenter load",
+ "true_competitors": [
+  "PWR",
+  "MTZ",
+  "PRIM",
+  "EME",
+  "FIX",
+  "STRL",
+  "ACM",
+  "FLR"
+ ],
+ "chain_fit_confidence": "high"
+}

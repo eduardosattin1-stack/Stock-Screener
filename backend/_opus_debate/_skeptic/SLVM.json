@@ -1,0 +1,21 @@
+{
+  "symbol": "SLVM",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No single fact kills the seat: net debt ($841M at 2026-06-30), reported EBITDA (TTM ~$363M: 148+114+46+55) and share count (39.8M) all verify against the 10-Qs. But the record's cash picture is wrong in the thesis's favour: trailing-four-quarter free cash flow is about MINUS $11M (Q3-25 +33, Q4-25 +38, Q1-26 -59, Q2-26 -23 = OCF 38 - capex 61), not the ~$99M the bear text cites. The $0.45/qtr dividend (~$72M/yr) was funded by $102M of new borrowing in H1-2026 (+67M Q1, +35M Q2). The base FV of $40 implies EV ~$2.43B = 6.7x trailing EBITDA (or ~5.4x the 2025 adjusted $448M) for a secular-decline uncoated-freesheet producer with negative FCF and rising leverage, so it is a recovery bet that rests entirely on the unreported H2 bridge; the Q3 print on 2026-11-06 is binary for the anchor.",
+  "corrections": [
+    "Trailing FCF is ~-$11M (not ~+$99M); TTM FCF margin is negative, so the 30x P/FCF figure is meaningless - the stock has no current FCF yield support.",
+    "The dividend is currently debt-funded: $36M paid in H1-2026 while net debt issuance was +$102M and FCF was -$82M.",
+    "Live price moved from $30.92 (record as_of 2026-10-12) to $33.25 (FMP quote 2026-11-03); upside to the $40 base is ~20%, not ~29%.",
+    "Q2-2026 balance sheet shows PP&E falling $1,507M -> $1,172M with other non-current assets rising $109M -> $474M (a ~$335-365M reclassification, total assets flat); the nature (possibly forest land / held-for-sale) is unexplained in the record and should be read in the Q2 10-Q notes before any forest-land value is counted."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "SLVM 10-Q filed 2026-08-07 (FMP balance sheet 2026-06-30): total debt $964M, cash $123M, net debt $841M; PP&E $1,172M vs $1,507M at 2026-03-31; other non-current assets $474M vs $109M.",
+    "SLVM 10-Q cash-flow statements (FMP, Q3-2025..Q2-2026): OCF 87/94/-10/38, capex 54/56/49/61 -> TTM FCF ~-$11M; net debt issuance +$67M (Q1-26) and +$35M (Q2-26); dividends $18M/qtr.",
+    "SLVM income statements (FMP, filed 2025-11-07, 2026-02-20, 2026-05-08, 2026-08-07): EBITDA 148/114/46/55 ($363M TTM); Q2-26 net loss -$11M, EPS -$0.28 on 39.8M shares.",
+    "Business Wire 2026-09-14: dividend $0.45/share declared for Q4-2026 (unchanged); FMP quote 2026-11-03: $33.25, 52-wk range $30.40-$56.80; Q3-2026 results due 2026-11-06 (dossier, from company release schedule)."
+  ]
+}

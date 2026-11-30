@@ -1,0 +1,17 @@
+{
+ "symbol": "2333.HK",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": "No load-bearing number failed verification. Q3 2026 (period 2026-09-30): cash + short-term investments RMB 55.10B vs total debt RMB 52.66B (short-term debt/bills RMB 50.76B) = net cash RMB 2.44B (~RMB 0.28/share on 8.56B shares) - matches; inventory RMB 40.15B (Q2 33.80B) - matches; Q3 OCF -RMB 0.27B, capex RMB 2.17B, FCF -RMB 2.44B - matches; Q4 2025 FCF RMB 14.44B confirms the trailing cash figure is one seasonal quarter, so any fair value leaning on trailing FCF is a STALE ANCHOR and must be carried on earnings instead. Minor: the bear case calls EPS RMB 0.55 'below this year's depressed run-rate' - TTM attributable profit is ~RMB 4.83B (Q4-25 1.02 + Q1 0.94 + Q2 1.51 + Q3 1.36) = EPS ~RMB 0.565 and 9M-annualised ~RMB 0.59, so 0.55 is roughly AT run-rate, not meaningfully below; bear_px HK$4.85 arithmetic (0.55x7+0.28 = RMB 4.13 / 0.848) holds. Thesis attack that did NOT kill: earnings base is still shrinking (Q3 net profit -41% y/y, 9M -56%), ROIC ~7% is likely below cost of equity, domestic Tank/NEV volumes falling and the subsidy receivable is unquantified - but at HK$5.785 the stock is at its 52-week low (-63% from HK$15.74), ~8.6x trailing depressed EPS and ~0.48x book (equity RMB 87.8B), with gross margin recovering to 17.3% in Q3 from 15.4% in Q2; the cheapness is largely priced fear, not a hidden falsehood. Other receivables fell RMB 9.25B -> 5.33B Q2->Q3, which is consistent with (not proof of) partial subsidy collection. No litigation, dilution or regulatory action found (FMP news empty since 2026-10-01). Catalyst remains SOFT (subsidy timing / Q4 print) - treat as soft, not hard.",
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP balance-sheet-statement 2333.HK Q3 2026 (period end 2026-09-30): cash+STI RMB 55.10B, totalDebt RMB 52.66B, inventory RMB 40.15B, equity RMB 87.82B",
+  "FMP cashflow-statement 2333.HK Q3 2026 (2026-09-30): OCF -RMB 0.265B, capex -RMB 2.17B, FCF -RMB 2.44B; Q4 2025 (2025-12-31) FCF RMB 14.44B",
+  "FMP income-statement 2333.HK quarterly Q3-2025..Q3-2026: Q3-26 net income RMB 1.36B vs Q3-25 RMB 2.30B; gross margin 17.3% Q3-26 vs 15.4% Q2-26",
+  "FMP quote 2333.HK 2026-11-16: HK$5.785, 52-wk range HK$5.73-15.74, 200d avg HK$10.02"
+ ],
+ "carried_from_book": "regime"
+}

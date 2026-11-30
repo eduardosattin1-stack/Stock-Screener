@@ -1,0 +1,19 @@
+{
+  "symbol": "BWY.L",
+  "verdict": "REFUTED",
+  "kill_fact": "MOAT: no primary-source evidence of durable pricing power, and returns are still well below the cost of capital. FY26 (YE 2026-07-31) statutory ROE was 5.5% and ROIC 5.7% (FMP key-metrics; net income GBP193.4m on ~GBP3.52bn tangible equity). That is lower than the record's quoted ROE of 6-7% and ROIC of 7.4%. Gross margin was 15.7% (GBP497.8m / GBP3,162.2m), down from 16.4% in FY25 and 20.2% in FY23. At the FY26 results (Oct-2026) management guided FY27 gross margin lower again, on lower volumes (9,000-9,400 vs 9,695), more incentives and >10% low-margin bulk sales. So FY27 returns fall back from an already sub-10% level. The small FY24-FY26 recovery in ROE (3.8% -> 4.4% -> 5.5%) was bought with volume and incentives, not price, and reverses on guidance. A 0.72-0.75x book multiple on a ~5.5% and falling ROE (10% cost of equity) is a fair price, not an edge. The 2,650p base (~0.85x book) implicitly needs ~8.5% ROE, which no primary guidance supports before FY28 at the earliest, and only if mortgage rates fall.",
+  "corrections": [
+    "Record cites ROE ~6-7% and ROIC ~7.4%. FY26 statutory ROE is 5.5% and ROIC is 5.7% (FMP FY26 key-metrics). Underlying ROE (PBT GBP306m before building-safety and other adjusting items) is ~6%, so 6-7% overstates even the underlying figure.",
+    "The moat screen's 'returns falling' label is backward-looking wrong: FY24-26 returns rose slightly. It is forward-correct, though, because FY27 guidance (lower volume and lower gross margin) cuts returns again. The kill rests on returns being below the cost of capital with no pricing power, not on a past decline."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Bellway FY26 income statement, YE 2026-07-31 (FMP statements/income-statement): revenue GBP3,162.2m, gross profit GBP497.8m (15.7%), PBT GBP270.2m, net income GBP193.4m, diluted EPS 165p; FY25 gross margin 16.4%, FY23 20.2%",
+    "Bellway FY26 key metrics, YE 2026-07-31 (FMP statements/key-metrics): ROE 5.49%, ROIC 5.66%, ROCE 7.9%; FY24 ROE 3.77%, FY25 ROE 4.43%; tangible asset value GBP3,520.8m; net cash position (EV < market cap)",
+    "Bellway FY26 results call, 2026-10-13 (per forensic dossier transcript review): FY27 volumes guided to 9,000-9,400 homes; FY27 gross margin guided to reduce further, recovery to 'begin' only from FY28; CEO: recovery needs 'lower mortgage rates'",
+    "FMP quote 2026-11-02: 2,292p, market cap ~GBP2.54bn, i.e. ~0.72x tangible NAV (~3,150p/share on ~111m shares)"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "symbol": "IESC",
+ "physical_anchor": "Electrical contracting and infrastructure installation for datacenters, utilities and solar; builds the physical power and distribution plant",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.45,
+ "value_chain_position": "Grid/datacenter EPC and electrical installation layer",
+ "true_competitors": [
+  "PWR",
+  "EME",
+  "FIX",
+  "MTZ",
+  "STRL",
+  "MYRG",
+  "PRIM",
+  "AGX"
+ ],
+ "chain_fit_confidence": "medium"
+}

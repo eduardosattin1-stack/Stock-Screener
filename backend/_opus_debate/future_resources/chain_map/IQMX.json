@@ -1,0 +1,18 @@
+{
+ "symbol": "IQMX",
+ "physical_anchor": "Designs and manufactures superconducting quantum computers delivered on-premise to supercomputing data centers and research labs.",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Qubit-hardware platform — builds and sells on-premise superconducting quantum computers with full hardware access.",
+ "true_competitors": [
+  "IONQ",
+  "RGTI",
+  "QBTS",
+  "INFQ",
+  "QUBT"
+ ],
+ "chain_fit_confidence": "high"
+}

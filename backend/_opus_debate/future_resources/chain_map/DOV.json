@@ -1,0 +1,19 @@
+{
+ "symbol": "DOV",
+ "physical_anchor": "Manufactures precision pumps, thermal-connector/liquid-cooling components, and fueling/industrial equipment.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Diversified industrial equipment maker whose thermal-connector and liquid-cooling components sell into the datacenter cooling buildout — one segment among many end markets (fueling, biopharma, refrigeration).",
+ "true_competitors": [
+  "PH",
+  "ROP",
+  "IR",
+  "IEX",
+  "VRT",
+  "XYL"
+ ],
+ "chain_fit_confidence": "medium"
+}

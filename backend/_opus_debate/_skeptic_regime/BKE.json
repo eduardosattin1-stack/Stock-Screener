@@ -1,0 +1,14 @@
+{
+  "symbol": "BKE",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": "No kill_fact found; every load-bearing bear number verifies against primary sources, so the cautious conviction-3 value posture survives skeptical attack. One labeling correction: the January 2026 payout was NOT a $3.35 special. The board (2025-12-08 8-K) declared a $3.00/sh SPECIAL cash dividend PLUS a $0.35/sh regular quarterly, both payable 2026-01-29 = $3.35 combined. The record's bear_thesis, sop_bear and catalyst_status treat $3.35 as the special ('raised to $3.35 from $2.85') and the valley/positioning layers assume ~$6/sh of cash is 'committed each January to the special dividend.' Reality: only ~$3.00/sh (~$150M) exits as the special each January, roughly half the ~$6.30/sh cash pile, so the 'no structural floor' claim is modestly overstated and cuts, if anything, slightly FOR the long, not against it. Footnote-level; the thesis arithmetic (bear_px $33 on 8x faded ~$3.90-4.00 EPS, no cash credit) is intact. Second minor context: the +2.4% June comp is real but sits against YTD (22-wk) comps still +4.0% and June total net sales +5.2% to $112.0M on new-store contribution, so deceleration is confirmed but distress is not.",
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "evidence": [
+    "Buckle June 2026 net sales release / 8-K, 2026-07-09: comparable-store sales +2.4% for the 5-week period ended 2026-07-04; net sales +5.2% to $112.0M; YTD (22-wk) comps +4.0%, net sales +5.6% to $493.1M, confirming comp deceleration to +2.4% (corporate.buckle.com IR / sahmcapital / stocktitan).",
+    "Buckle Q1 FY2026 8-K (bke20260529-8kexhibit) / Businesswire 2026-05-29: net income $46.9M, diluted EPS $0.92 vs $0.70; net sales +6.1% to $288.7M; comps +5.1%; a $19.1M net interchange-litigation settlement recorded as a reduction to Selling Expenses. Clean of the ~$0.28 after-tax settlement, EPS approx $0.64, down ~9% on positive comps, verifying the earnings-quality kill point.",
+    "SEC Form 4 filings 2026: Kari G. Smith (EVP Stores) sold 30,000 sh @ $54.57 on 2026-04-10; Michelle Hoffman (SVP Sales) sold 16,200 sh @ $54.80 on 2026-04-10; Bill L. Fairfield (Director) sold 2,500 sh @ $44.44 on 2026-06-08 near the 52-wk low, a stream of open-market SELLS with zero open-market buys, confirming the insider-supply/zero-conviction signal.",
+    "Buckle 8-K dividend declaration (bke202603248-k), board meeting 2025-12-08: $3.00/sh SPECIAL cash dividend + $0.35/sh quarterly, both payable 2026-01-29, record 2026-01-15, confirming the special-dividend pattern is real, board-discretionary and non-binding (catalyst is SOFT) and correcting the '$3.35 special' label. Live IBKR quote 2026-07-21: $43.25, 52-wk low $40.73, high $57.24."
+  ]
+}

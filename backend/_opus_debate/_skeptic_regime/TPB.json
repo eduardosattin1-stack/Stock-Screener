@@ -1,0 +1,19 @@
+{
+  "symbol": "TPB",
+  "verdict": "REFUTED",
+  "kill_fact": "There is no value edge to underwrite: the record's own base fair value ($59) sits at the $58.07 price, while the profit base it rests on is shrinking and increasingly not the shareholders'. The FMP-filed Q2 2026 10-Q (filed 2026-08-04) shows net income from continuing operations of $10.3M but only $3.6M ($0.18 diluted) attributable to TPB, so about $6.7M (65%) went to the ALP joint-venture partner. SG&A was $77.0M on $143.0M of sales, and 2026 adjusted EBITDA is guided to $70-80M against about $118M in 2025. At about 20.2M diluted shares, the ~$1.18B market value plus ~$42M net debt is roughly 16x the midpoint of guided 2026 EBITDA, before any deduction for the partner's share. CEO Purdy resigned effective Oct 1 (TPB press release, 2026-09-21), and FRE/ALP still have no dated FDA marketing authorization. That leaves a soft, undated catalyst on a business priced at fair value with a falling earnings run-rate. A value-lane seat needs a margin of safety, and this one has none.",
+  "corrections": [
+    "Load-bearing bear numbers verify against the Q2 2026 filing: net debt about $42.4M (debt $294.1M + leases $16.5M - cash $268.3M), Q2 diluted EPS $0.18, and about $6.7M of net income going to the minority holder (continuing net income $10.3M - attributable $3.6M). No numeric correction is needed.",
+    "Book minority interest on the balance sheet is only $23.9M. The bear SoP's ~$150M ALP-partner deduction is an economic estimate rather than a filed figure. It is directionally supported because the partner received 65% of Q2 earnings."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "TPB Form 10-Q Q2 2026 via FMP statements (filed 2026-08-04): revenue $142.96M, SG&A $76.99M, NI from continuing operations $10.30M, NI attributable $3.60M, EPS diluted $0.18, diluted shares 20.16M; cash $268.3M, long-term debt $294.1M, leases $16.5M, minority interest $23.9M",
+    "TPB press release 'Turning Point Brands Announces Executive Leadership Changes' (Business Wire, 2026-09-21): CEO Graham Purdy steps down for personal reasons; Executive Chairman David Glazek becomes CEO effective 2026-10-01",
+    "TPB press release 'Turning Point Brands Announces Second Quarter 2026 Results' (Business Wire, 2026-08-04): net sales +22.6% to $142.9M",
+    "TPB Form 10-Q Q1 2026 via FMP (filed 2026-05-08): NI attributable $11.67M vs $13.94M from continuing operations, showing the minority holder's share rising from Q1 to Q2"
+  ]
+}

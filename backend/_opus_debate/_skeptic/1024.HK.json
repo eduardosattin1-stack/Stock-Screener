@@ -1,0 +1,22 @@
+{
+ "symbol": "1024.HK",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "Q2 2026 revenue growth: FMP's Q2 2026 income statement shows revenue of RMB 35.38bn against RMB 35.05bn in Q2 2025, which is +1.0% year on year, not the +1.4% / RMB 35.5bn the record and dossier cite. The direction (core stalling) is unchanged. Footnote only.",
+  "Kling stake: Reuters (via FMP news, 2026-10-30) reports Beijing Kling completed a fundraising of about RMB 19.8bn (US$2.98bn) on 2026-10-30. That is AFTER the July round on which the record's '68% retained' figure rests. Whether this is the July round closing or new dilution could not be checked against a primary filing (web access was blocked or out of budget this run). The record's bear and base cases give the Kling stake no separate value beyond group earnings in the bear case, so no level moves. Any bull-case value per Kling percentage point should be re-checked against the HKEX announcement before use.",
+  "Q2 2026 free cash flow: FMP's Q2 cash-flow row flips the capex sign and prints free cash flow of +RMB 18.0bn. This is a data artefact; operating cash flow was RMB 5.9bn. Do not cite FMP's Q2 FCF as proof that 'FCF turned positive'.",
+  "Hard catalyst: the Q3 2026 results (board meeting 2026-11-19) are three days out and work as a binary test of the bear triggers: advertising revenue down year on year, adjusted net profit below RMB 3bn, or a step-up in 2027 capex. Seating before the print takes that risk on unpriced."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP balance sheet 1024.HK, 2026-06-30 (Q2 2026): cash and short-term investments RMB 80.61bn; total debt RMB 39.03bn (short-term 16.32 + long-term 14.79 + leases 7.92) = net cash RMB 41.6bn; long-term investments RMB 44.03bn. At CNYHKD 1.1764 (FMP, 2026-11-16) and 4.374bn diluted shares that is HK$11.2 per share, matching the record's downside_floor_px. Bear-case math check: RMB 8.9bn x 5 x 1.1764 / 4.374bn = HK$12.0, matching the record.",
+  "FMP income statement 1024.HK, Q2 2026 vs Q2 2025: revenue RMB 35.38bn vs 35.05bn (+1.0%); net income RMB 3.13bn vs 4.92bn (-36%); D&A RMB 2.61bn vs 1.73bn; gross profit RMB 16.93bn = 47.9% margin vs 55.7%. This confirms the record's profit, margin and depreciation figures.",
+  "FMP cash-flow statement 1024.HK, Q1 2026: long-term net debt issuance RMB 21.41bn; capex RMB 12.1bn; operating cash flow RMB 3.13bn. This confirms the debt-funded capex claim.",
+  "FMP quote 1024.HK, 2026-11-16: HK$25.30, market cap HK$108.8bn, 52-week range 25.26-85.2, so the stock is sitting at its 52-week low. FMP news / Reuters, 2026-10-30: Kling completed a fundraising of about RMB 19.8bn."
+ ],
+ "carried_from_book": "regime"
+}

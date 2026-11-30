@@ -1,0 +1,21 @@
+{
+ "symbol": "AAON",
+ "physical_anchor": "Builds rooftop HVAC and datacenter cooling units",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.3,
+ "value_chain_position": "Datacenter thermal equipment toll-taker; sells cooling units into AI load build-outs, not power generation",
+ "true_competitors": [
+  "TT",
+  "CARR",
+  "LII",
+  "JCI",
+  "VRT",
+  "MOD",
+  "TRANE",
+  "DKIN"
+ ],
+ "chain_fit_confidence": "medium"
+}

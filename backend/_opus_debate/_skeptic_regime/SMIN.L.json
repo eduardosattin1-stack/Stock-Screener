@@ -1,0 +1,19 @@
+{
+  "symbol": "SMIN.L",
+  "verdict": "REFUTED",
+  "kill_fact": "There is no value edge to underwrite: at the live 2,646p (FMP quote 2026-11-10) the record's own base fair value of 2,900p sits only about 9.6% above the price, while its adverse case of 2,200p is about 17% below, so the base-case discount is roughly half the 20%+ entry floor and the downside to the adverse case exceeds the upside to base. The load-bearing inputs verify (net cash GBP 1.76bn at 2026-07-31, about 282m shares after the buyback, continuing headline operating profit GBP 399m, organic growth 1.2% vs a 3-4% guide that was cut), which means the market already pays a fair multiple for a 1-2% grower with two growth misses, a GBP 20m Middle East drag guided through H1 FY27 and an unpriced US asbestos-liability transfer. The moat screen (erosion=CAP, below cost of capital) is not overturned by primary evidence: the only pricing-power proof is a +30bp John Crane margin and a management-defined 23.5% ROCE, a non-GAAP figure that does not establish durable returns above cost of capital on the continuing two-division group. The net cash is earmarked for the GBP 1.5bn structured return and buybacks, so it is not hidden upside.",
+  "corrections": [
+    "Share count about 282m confirmed (FMP market cap GBP 7.470bn / 2,646p = 282.3m), consistent with sop_bear; down from about 295m in October as the buyback ran.",
+    "Net cash GBP 1.761bn at 31 July 2026 (cash GBP 2.956bn less debt GBP 1.195bn) - sop_bear's GBP 1.76bn less ~GBP 0.1bn leakage is consistent; no level moves."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP live quote 2026-11-10: price 2,646p, market cap GBP 7.470bn, 52-week range 2,088-2,885p, 50-day average 2,671p",
+    "FMP balance sheet, FY ended 2026-07-31: cash GBP 2,956m, total debt GBP 1,195m, net cash GBP 1,761m",
+    "Smiths Group FY26 results call 2026-09-22: continuing headline operating profit GBP 399m, margin 20.6%, organic +1.2%, John Crane margin 23.9% (+30bp), ROCE 23.5% (company definition), CFO guides similar ~GBP 20m Middle East drag through H1 FY27, asbestos-liability divestment process launched",
+    "Smiths Group Q3 FY26 trading update 2026-05-21: FY26 organic growth guidance cut from 3-4% to around 2% on Middle East disruption"
+  ]
+}

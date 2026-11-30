@@ -1,0 +1,20 @@
+{
+ "symbol": "TT",
+ "physical_anchor": "Chillers, heat-pump and thermal-management systems including datacenter liquid cooling",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.2,
+ "value_chain_position": "Datacenter cooling equipment adjacent to power chain: sells HVAC and thermal systems",
+ "true_competitors": [
+  "CARR",
+  "JCI",
+  "LII",
+  "VRT",
+  "MTZ",
+  "DAIKY",
+  "ETN"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,22 @@
+{
+  "symbol": "AMAT",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "The crash is a de-rating, not a broken print. AMAT is down ~56% from $739.67 (late Jun-2026) to $322.04 while fundamentals accelerated. FQ4 FY26 (filed 2026-11-12) was a record: revenue $10.41B (+53% y/y), GAAP GM 50.4%, FQ1 FY27 guided to $11.1B. The stock still fell after that print, then took sector hits on 2026-11-24 (-5%) and 2026-11-25 (-6%, MATCH Act China bill). Nothing was withdrawn or guided down, and no customer loss or ruling has been dated. Attack (a), that the crash is deserved, finds no structural company event. The real risk is the cycle and the pending bill, which the record's bear case already prices ($186).",
+    "Trailing-metric check: forward estimates are rising, not falling. FMP consensus FY27 EPS is $19.35 (24 analysts) and FY28 is $24.84, against FY26 GAAP $12.62 and non-GAAP $12.89. Of the 15 broker actions after the print (2026-11-13 to 2026-11-25), all were 'maintain' and none was a downgrade. The quality the screen credits is still there in the newest guidance. Cash conversion is the soft spot: FY26 FCF was $6.196B (OCF $8.868B less capex $2.672B), +8.7% y/y against net income of $10.088B, held back by a -$1.94B working-capital build. The record states this correctly.",
+    "Falling-knife check: the last insider open-market sales were the CEO at $700-736 (2026-06-29/30), the CFO at $479 (2026-08-25), a director at $465 (2026-09-08) and the CAO at $545 (2026-10-02). No Form 4 open-market sales have been filed since the break below ~$450. The insider selling happened at the top, and none has been filed during the washout.",
+    "Minor balance-sheet footnote: on 2026-10-26, one day after FY26 ended, AMAT agreed to raise its BE Semiconductor stake to ~20%. The cash outlay is not in the 2026-10-25 balance sheet, so the record's net cash of +$2.81B will fall by the purchase price once it closes. AMAT has also committed $5B of capex to the EPIC Center (2026-10-12), which will keep pressure on FCF. Both effects are small against a ~$257B market cap (a few dollars per share). Neither is a typed correction, because the purchase price is not in the primary source I read.",
+    "China exposure verified: China was $6.688B of $24.035B revenue in FQ1-FQ3 FY26 (27.8%), which matches the record's ~28%. The MATCH Act is a proposal, not law. A third-party read (TS Lombard, via 2026-11-25 coverage) rates ASML and Tokyo Electron as more exposed than US toolmakers."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-11-12 AMAT FQ4/FY26 results press release (GlobeNewswire) and 10-K-period financials via FMP: revenue $10.41B (+53% y/y), FY26 revenue $34.45B, GAAP EPS $12.62, FY26 OCF $8.868B, capex $2.672B, FCF $6.196B",
+    "FY26 10-Q geographic segments (FMP): China $2.095B / $2.087B / $2.506B in FQ1-FQ3 out of $7.01B / $7.91B / $9.115B total revenue = 27.8%",
+    "SEC Form 4 filings: Dickerson sales 2026-06-29/30 at $700-736; Hill (CFO) 2026-08-25 at $479.25; Sanders (CAO) 2026-10-02 at $544.56; none filed after the break below ~$450",
+    "2026-10-26 AMAT press release: agreement to raise its BE Semiconductor Industries stake to ~20% (closes after the FY26 balance-sheet date)"
+  ]
+}

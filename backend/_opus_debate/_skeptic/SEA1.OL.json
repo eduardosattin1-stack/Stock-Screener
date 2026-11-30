@@ -1,0 +1,20 @@
+{
+  "symbol": "SEA1.OL",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Minor: live quote 25.75 NOK (2026-11-30, FMP) vs the record's 25.40; FMP 52-week low reads 21.00, not 20.45. USD/NOK is now 9.84 (vs 9.6387 used), which lifts dollar-based kroner values by about 2%. Not applied as a typed correction - the record's levels are already conservative and the shift is within rounding of an undisclosed newbuild cost.",
+    "Load-bearing inputs verified against the 30 Sep 2026 balance sheet and Q3 income statement: net debt $269.76m incl. leases (cash $35.2m, borrowings $300.9m, leases $4.1m), short-term debt $69.0m, equity $439.3m, 153.544m shares, no preferred stack, no minorities. TTM EBITDA (operating profit + D&A, Q4-25..Q3-26) about $155m; base fair value 32 NOK = about $499m equity / $769m EV = about 5.0x TTM EBITDA, a mid-cycle OSV multiple, not a stretched anchor.",
+    "Unresolved, not killable from primary data: the four-newbuild programme cost (assumed ~$420m) and the facility size ($315m vs $350m) remain undisclosed; none of the four vessels has a commercial commitment and Sea1 Diamond delivers end-January 2027. This is a genuine thesis risk already carried in the record's 18 NOK adverse case and 11.5 NOK tail, not a hidden disqualifier."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet, Sea1 Offshore Q3 2026 (period end 2026-09-30): cash $35,222k, short-term debt $68,955k, long-term debt $231,904k, leases $4,123k, net debt $269,760k, equity $439,283k, no preferred/minority.",
+    "FMP quarterly income statements Q4 2025-Q3 2026: revenue $68.3m/$72.0m/$80.1m/$79.7m; operating profit + D&A ~$35.4m/$37.5m/$41.5m/$40.3m; weighted shares 153.544m constant (no dilution).",
+    "FMP quote SEA1.OL 2026-11-30: 25.75 NOK, 52w range 21.00-36.35, market cap NOK 3.95bn; FMP USDNOK 2026-11-30: 9.844.",
+    "Company Q3 2026 results notice, 6 Nov 2026 (via forensic dossier): four Cosco newbuilds on schedule, no commercial commitments, Sea1 Diamond delivery end-Jan 2027; firm backlog $572.6m + $502m options; Q4 yard instalments $50m, $25m from newbuild facility."
+  ]
+}

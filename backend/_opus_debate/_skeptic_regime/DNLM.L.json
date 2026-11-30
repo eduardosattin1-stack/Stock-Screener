@@ -1,0 +1,19 @@
+{
+  "symbol": "DNLM.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Net debt bridge: the record subtracts GBP 363.1m of 'borrowings and lease liabilities'. FY2026 (30 Jun 2026) audited balance sheet shows borrowings GBP 115.4m + lease liabilities GBP 268.5m = GBP 383.9m gross, less cash GBP 22.4m = GBP 361.5m net. The GBP 1.6m gap is under 1p a share; no level moves.",
+    "No kill found. The load-bearing figures verify: revenue GBP 1,825.5m (+3.1%), PBT GBP 211.0m flat on FY2025, diluted EPS 77p, lease liabilities GBP 247.5m to GBP 268.5m, about 202.4m diluted shares. Pre-tax return on capital is well above the cost of capital (EBIT GBP 224.9m against roughly GBP 510m of equity plus net debt), so this is not a melting business. The real weakness is valuation, not a disqualifier: at 884p the record's own base of 924p leaves about 4.5% upside, well short of the 20% lane discount (entry about 768p). The catalyst (the FY26 reset on 2026-09-08) has FIRED; FY27 PBT is guided broadly flat and there are no specials before 2029. That is for the Director to weigh. It does not kill the thesis."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 924.0,
+  "corrections_typed": [],
+  "evidence": [
+    "Dunelm FY2026 balance sheet at 2026-06-30 (FMP rendering of the audited statements): borrowings GBP 115.4m, lease liabilities GBP 268.5m (FY2025 GBP 247.5m), cash GBP 22.4m, net debt GBP 361.5m",
+    "Dunelm FY2026 income statement to 2026-06-30 (FMP): revenue GBP 1,825.5m, operating profit GBP 224.9m, PBT GBP 211.0m (FY2025 GBP 211.0m), diluted EPS 77p, 202.416m diluted weighted shares",
+    "FMP LSE quote 2026-11-25: 884p, 52-week range 707p to 1,170p; FMP stock news 2026-10-01 to 2026-11-25 returned no new company items",
+    "Dunelm FY2026 results call 2026-09-08 (per dossier transcript): FY27 PBT guided broadly flat, about GBP 100m of cost removal reinvested, no special dividends before 2029"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "symbol": "AUGO",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source evidence of durable pricing power or company-driven rising returns, so the moat-erosion default stands. Aura is a gold and copper price-taker. Its reported returns follow the metal, not the business: quarterly ROIC went 7.8% (Q1 2025), 2.6% (Q2 2025), 1.8% (Q3 2025), -6.6% (Q4 2025), 9.7% (Q1 2026) and 12.1% (Q2 2026) in the filed statements via FMP, a swing driven by the gold price, not by any franchise. Over the same run all-in sustaining cost rose to US$1,953/oz in Q3 2026, above the company's own 2026 guidance (CEO conceded this on the 2026-11-06 call), and management turned to a zero-based budget and fleet insourcing (2026-10-02), which is cost defence. At US$80.07 (2026-11-10) the price is already above the record's own US$73 base fair value. The record's bear schedule reaches about US$26 on a 25% gold fall with no structural floor beneath it. A commodity-beta name priced above base value, with costs drifting above guidance, has no moat to confirm.",
+  "corrections": [
+    "The deterministic flag 'returns falling' is not borne out by the filed quarters: ROIC has risen from -6.6% (Q4 2025) to 12.1% (Q2 2026). The rise comes from the gold price, though, not from pricing power, so it does not rescue the moat. The kill rests on returns that depend on the metal and on cost drift, not on falling returns.",
+    "Price check: FMP quote on 2026-11-10 is US$80.07 (-8.0% on the day, market cap US$6.71B), against the record's US$80.57. That gap is not material and moves no level.",
+    "The earlier corrections still apply: about US$372M of other non-current liabilities sits beyond the US$210M net debt at 2026-06-30, and the 2026-09-18 US$200M holding-company loan sits alongside a US$60.4M dividend (2026-11-05). Shareholder payouts are now partly debt-funded while Era Dorada capital spending ramps up. These describe the direction of leverage; no level moves."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-08-05 Q2 2026 filed statements via FMP key-metrics: ROIC 12.1% (Q2 2026) vs -6.6% (Q4 2025), 1.8% (Q3 2025); capex/OCF 75%; net debt US$209.7M; tangible equity US$456.5M",
+    "2026-11-06 Q3 2026 earnings call: AISC US$1,953/oz; CEO concedes the company is 'above the guidance' for 2026; 9M production 253k GEO vs 340-390k reiterated range (midpoint needs a record ~112k Q4)",
+    "2026-10-02 company release: mine-fleet insourcing at three mines plus the zero-based budget (Q3 2026 call). This is cost defence, not pricing power",
+    "2026-11-10 FMP quote: US$80.07, 52-week range US$33.91-110.32, 50-day average US$82.55. The price is above the record's US$73 base fair value"
+  ]
+}

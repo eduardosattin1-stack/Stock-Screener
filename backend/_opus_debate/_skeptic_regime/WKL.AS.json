@@ -1,13 +1,20 @@
 {
   "symbol": "WKL.AS",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
-  "kill_fact": "No kill_fact found. The bear's terminal-moat / EPV attack does not break the thesis: the FY2025 Full-Year Report (2026-02-25) shows recurring revenue (83% of mix) growing +7% organic, gross margin stable, ROIC 18.0%, leverage 2.0x within the 1.5-2.5x target, and the buyback shrinking the share count -- i.e., NO covenant breach, NO dilution, NO recurring-revenue rollover, and no litigation/binary disqualifier surfaced. The EPV MoS -53% ('2x fair value') is a no-growth capitalization artifact that structurally penalizes a +7%-organic / 18%-ROIC franchise; it is a conviction cap, not a kill. The only genuinely unresolved bear point -- AI monetization is asserted ('~70% of digital revenue AI-powered') but unquantified, management's own 'early days, can't quantify' -- is unproven, NOT falsified, so it cannot serve as a kill_fact.",
-  "corrections": "Two load-bearing overlay numbers in the thesis disagree with the primary FY2025 filing and must be corrected: (1) NET DEBT is EUR4,024M (EUR4.02B) at 31-Dec-2025 per the Full-Year Report, NOT the EUR4.20B 'LIVE' figure used throughout the SoP -- overstated by ~EUR180M. (2) LEVERAGE is 2.0x at year-end (up from 1.6x), NOT 1.9x as stated -- the result mildly understated the adverse leverage trend. (3) SHARE COUNT: the SoP divides by ~245M shares; the filing reports 231.8M diluted weighted-average and 226.2M shares outstanding at year-end. Using ~245M UNDERSTATED per-share value (the per-share fair values are therefore conservative, not inflated -- correcting to ~227-232M raises bull/bear SoP per-share figures by ~6-8%). Net effect of corrections: equity value rises slightly (lower net debt) and per-share value rises (lower share count); none of these corrections aids the bear, and the leverage tick to 2.0x is the only correction in the bear's favor and is immaterial (still inside target band). Non-recurring book declined only -1% organic for FY25 (17% of mix), milder than the '-11% to -17%' print/on-prem figures the bear extrapolates across the whole non-recurring tail.",
-  "value_conviction_cap": 4,
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Number truth holds: sop_bear net debt EUR 4.07bn (2026-09-30, nine-month trading update 2026-11-04) is consistent with the 2026-06-30 balance sheet (net debt EUR 4.03bn incl. EUR 157m leases); share count 222.4m verifies against FMP market cap EUR 19.43bn / EUR 87.36 on 2026-11-30. Bear level EUR 78 arithmetic is intact.",
+    "FY2025 free cash flow EUR 1.366bn (OCF 1.669bn less capex 0.303bn) vs record ~EUR 1.35bn; 2026 guide EUR 1.30-1.35bn implies flat euro FCF, as the bear states. Buybacks partly debt-funded (FY2025 buybacks EUR 1.096bn vs net debt issuance EUR 0.827bn). No litigation, covenant, dilution or regulatory disqualifier found.",
+    "Strongest residual attack is the moat: Clinical Solutions organic growth slowed 7% (FY2025) to 5% (H1 2026) as AI-native tools (OpenEvidence; Harvey/Legora) gain usage and management declines to disclose UpToDate retention. No dated primary fact shows the moat breaking: 9M 2026 organic growth 6%, recurring +7%, FY2026 guidance reaffirmed 2026-11-04; ROIC ~18%. Catalyst is SOFT_EXTENDED (no hard dated catalyst) - thesis rests on compounding, not an event."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
   "evidence": [
-    "Wolters Kluwer 2025 Full-Year Report, 25-Feb-2026 (globenewswire): net debt EUR4,024M; net-debt/EBITDA 2.0x (2024: 1.6x); adjusted FCF EUR1,348M (+10% cc); diluted adjusted EPS EUR5.29; revenues EUR6,125M; recurring 83% of revenue +7% organic; non-recurring 17%, -1% organic; adjusted operating margin 27.5%; ROIC 18.0%; ~70% of digital revenue AI-powered.",
-    "Wolters Kluwer 2025 Full-Year Report, 25-Feb-2026: 231.8M diluted weighted-average shares, 226.2M shares outstanding at 31-Dec-2025; total dividend EUR2.52/sh (+8%); EUR1.1B buyback in 2025; 2026 guidance ~28% margin, adjusted FCF EUR1,300-1,350M, high-single-digit cc EPS growth, EUR500M buyback.",
-    "Wolters Kluwer 2025 Half-Year Report, 30-Jul-2025 (globenewswire): non-recurring revenue (16% of total) -2% organic, driven by declines in print, professional services and on-premise licenses; 'other non-recurring' (on-prem licenses + implementation) -9% organic in H1-25 vs +1% H1-24, full-year -5% organic -- confirms the secular pressure is confined to the non-recurring tail, not the recurring core.",
-    "Market data (Yahoo Finance / stockanalysis, 17-Jun-2026): WKL.AS ~EUR59.60, 52-wk range EUR55.90-146.60, market cap ~EUR13B, P/E ~10.7 -- confirms the de-rating magnitude but is a price/sentiment input, not evidence of fundamental deterioration."
+    "2026-11-04 Wolters Kluwer nine-month 2026 trading update (company IR): 6% organic growth, net debt EUR 4.07bn, FY2026 guidance reaffirmed",
+    "2026-06-30 half-year balance sheet (FMP statements, company-reported EUR): cash 1.494bn, total debt 5.524bn incl. 157m leases, net debt 4.03bn",
+    "FY2025 cash flow statement (period ended 2025-12-31, company-reported EUR via FMP): OCF 1.669bn, capex 0.303bn, buybacks 1.096bn",
+    "2026-11-30 FMP quote WKL.AS: EUR 87.36, market cap EUR 19.43bn, 52-week range 54.64-93.38"
   ]
 }

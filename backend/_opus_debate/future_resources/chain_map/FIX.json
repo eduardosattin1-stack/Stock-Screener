@@ -1,0 +1,21 @@
+{
+ "symbol": "FIX",
+ "physical_anchor": "Installs mechanical (HVAC, cooling piping) and electrical systems in datacenters and industrial buildings",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.35,
+ "value_chain_position": "Grid and datacenter EPC; builds the cooling and power fit-out",
+ "true_competitors": [
+  "EME",
+  "PWR",
+  "MTZ",
+  "STRL",
+  "IESC",
+  "APG",
+  "DY",
+  "MYRG"
+ ],
+ "chain_fit_confidence": "medium"
+}

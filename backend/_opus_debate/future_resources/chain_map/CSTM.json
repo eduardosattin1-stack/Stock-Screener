@@ -1,0 +1,17 @@
+{
+ "symbol": "CSTM",
+ "physical_anchor": "Casts, rolls and extrudes aluminum sheet, plate and profiles for aerospace, automotive/EV and packaging.",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Aluminum semis converter (rolling/extrusion/recycling) feeding electrification demand (EV battery enclosures, lightweighting) alongside aerospace and packaging — adjacent to, not central to, the copper thesis.",
+ "true_competitors": [
+  "AA",
+  "NHY.OL",
+  "KALU",
+  "CENX"
+ ],
+ "chain_fit_confidence": "medium"
+}

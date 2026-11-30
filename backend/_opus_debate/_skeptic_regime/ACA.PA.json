@@ -1,0 +1,13 @@
+{
+  "symbol": "ACA.PA",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill landed. The deterministic MOAT screen (terminal erosion / earns below cost of capital / net debt EUR351.68B) is a false positive: it applies industrial-DCF logic to a deposit-funded bank. Primary sources show Credit Agricole S.A. earning a 13.7% return on tangible equity in Q1 2026 (above its ~10% cost of equity) with an ACT 2028 target of ROTE >14% - i.e. stable-to-RISING returns, not erosion. The 'net debt' is customer/wholesale funding, not a claim to subtract. The bear thesis itself (cheap-but-no-catalyst, French-macro risk, wait for washout to ~EUR15) verifies against primary filings and survives.",
+  "corrections": "The record repeatedly states the ACT 2028 net income target as 'EUR8.8B group net income by 2028'. The actual plan target unveiled Nov 18 2025 is 'net income Group share ABOVE EUR8.5B in 2028' (alongside ROTE >14% and cost/income <55%). The EUR8.8B figure is overstated by ~EUR0.3B; it feeds the bull EUR24 upside leg, not the bear (EUR15) or base (EUR20.5) arithmetic, which rest on current ~EUR7.1B net income - so the operative bear/base valuation is intact. Q1 2026 confirmatory facts verified: ROTE 13.7%, regional-bank NII +34.3% YoY, cost/income 60.3% (-1.3pp YoY), net income group share EUR1.7B, revenue ~EUR10.0B (+2.8%). Catalyst status FIRED confirmed: ACT 2028 Capital Markets Day fired Nov 18 2025.",
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "evidence": [
+    "Credit Agricole S.A. ACT 2028 strategic plan press release, 2025-11-18 (globenewswire.com / credit-agricole.com): target net income Group share 'above EUR8.5 billion in 2028', ROTE >14%, cost/income <55%, revenue growth >3.5%/yr 2024-2028 - corrects the record's EUR8.8B and confirms the catalyst FIRED on that date.",
+    "Credit Agricole S.A. First quarter 2026 results, 2026-04-30 (globenewswire.com press release / credit-agricole.com pdfPreview 210284): ROTE 13.7%, regional banks' net interest income +34.3% vs Q1 2025, cost/income 60.3% (-1.3pp), net income Group share EUR1.7B (+1.8%), revenues ~EUR10.0B (+2.8%) - confirms above-cost-of-capital, stable-to-rising returns, refuting the terminal-erosion screen.",
+    "Credit Agricole S.A. FY2025 results (Feb 4 2026): record net income Group share EUR7.07B, ROTE 13.5% stable, group CET1 17.4%, dividend EUR1.13 (~6.3% yield at EUR17.83) - fortress capital, no funding cliff, corroborating the bear's 'cheap not distressed' framing."
+  ]
+}

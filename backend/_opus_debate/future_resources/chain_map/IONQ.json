@@ -1,0 +1,21 @@
+{
+ "symbol": "IONQ",
+ "physical_anchor": "Builds trapped-ion quantum computers and networking hardware, with acquired photonics and sensing assets",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.95,
+ "value_chain_position": "Qubit hardware platform with government and enterprise contracts and quantum networking",
+ "true_competitors": [
+  "RGTI",
+  "QBTS",
+  "INFQ",
+  "QUBT",
+  "QNTM",
+  "IBM",
+  "GOOGL",
+  "HON"
+ ],
+ "chain_fit_confidence": "high"
+}

@@ -1,0 +1,19 @@
+{
+ "symbol": "J",
+ "physical_anchor": "Designs and builds physical infrastructure (power, water, data-center and industrial facilities) as an engineering & construction contractor",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Grid EPC & interconnection layer - large diversified engineering & construction firm with a growing data-center/critical-infrastructure practice, alongside water, environmental and government segments",
+ "true_competitors": [
+  "AECOM",
+  "FLR",
+  "KBR",
+  "TTEK",
+  "WSP",
+  "PWR"
+ ],
+ "chain_fit_confidence": "medium"
+}

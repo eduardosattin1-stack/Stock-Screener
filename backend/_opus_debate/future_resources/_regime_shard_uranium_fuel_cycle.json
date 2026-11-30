@@ -1,0 +1,26 @@
+{
+  "chain": "uranium_fuel_cycle",
+  "state": "TAILWIND",
+  "spot": 85.75,
+  "spot_citation": "Trading Economics, 2026-07-10 ($85.75/lb U3O8); cross-check UxC/TradeTech month-end industry average via Cameco uranium-price page: spot $85.00/lb, 2026-06-30",
+  "vs_incentive_pct": 3.9,
+  "incentive_citation": "Greenfield incentive threshold $75-90/lb per 2026 analyst commentary (Discovery Alert, 'US Domestic Uranium Production and Prices: 2026 Market Analysis'); historical benchmark $65/lb. vs_incentive_pct computed vs the $82.50 midpoint of the cited range, labeled as such. Sprott ETFs Uranium Outlook 2026 gives no figure but states 'the incentive price simply isn't there' for restarts at current spot",
+  "one_liner": "Term cycle re-opened: LT $95.50 > spot $85.75 (+12% premium, 18-yr term highs), spot at cited $75-90 incentive band, supply cuts + US policy (Sec-232, DOE $2.7B, Centrus $1B) = forced buyers.",
+  "tripwires_breached": [
+    "uranium_term_cycle: FIRED in TAILWIND direction (flips skeleton NEUTRAL) — term re-opened at term > spot: LT $95.50 vs spot $85.00 (UxC/TradeTech month-end avg via Cameco, 2026-06-30), term price rising every month of 2026 ($89.00 Jan -> $95.50 Jun)"
+  ],
+  "dials": {
+    "spot_usd_lb": "85.75 (Trading Economics, 2026-07-10; +0.88% m/m, +19.5% y/y); UxC/TradeTech month-end avg $85.00 (Cameco price page, 2026-06-30); Jan-2026 spike peaked >$101 then settled $84-87 through Q2 (Investing News Network Q2-2026 review)",
+    "term_usd_lb": "95.50 UxC/TradeTech month-end avg (Cameco price page, 2026-06-30) — up from $89.00 Jan-2026; TradeTech LT indicator $93.00 on 2026-03-31, highest in 18+ years (TradeTech via INN); term broke $90 in Jan-2026, first time since 2008",
+    "term_vs_spot_pct": "+12.4 (term 95.50 / spot 85.00, both Cameco month-end table 2026-06-30) — term premium widening all year, the canonical re-opening tell",
+    "term_contracting_volume": "2025 total ~116 Mlbs U3O8e, Q4-2025 ~72 Mlbs (UxC via Sprott 'Uranium Enters 2026', 2026-01); Q1-2026 long-term activity strengthened (TradeTech via INN); still below ~180 Mlbs annual replacement rate — uncovered requirements compounding",
+    "inventories": "US civilian-operator inventories 126 Mlbs U3O8e end-2024, +11% y/y (EIA Uranium Marketing Annual Report) — near-term utility buffer BUILT; but secondary supply drawn down and UxC cumulative uncovered utility requirements ~3.1 Blbs through 2045 (UxC via Cameco supply-demand page) — structurally short",
+    "futures_curve": "No FMP uranium commodity (confirmed: not in commodities list; doc data-reality note). Curve as reported: 3- and 5-year forwards 'well above the spot price' (Sprott ETFs Uranium Outlook 2026); forward curves indicating $90-100 (Crux Investor, 2026) — upward-sloping, consistent with term>spot",
+    "cot_positioning": "UNAVAILABLE on plan tier for uranium — FMP COT-report-list (Premium) returns 66 symbols with NO uranium/UX contract (verified 2026-07-11); per protocol COT stays narrative-only: no CFTC uranium positioning cited this run",
+    "policy_datelines": "2026-07-10 Centrus signs definitive DOE enrichment contract >$1.0B, expanded from $900M award (ETF Trends via FMP news); 2026-01-14 US Section 232 proclamation on critical minerals incl uranium (Sprott); 2026-01-05 DOE announces $2.7B for domestic enrichment over 10 yrs (Sprott); 2025-12-29 Kazakhstan Subsoil Use Code amendment tightens Kazatomprom control (Sprott); US target: quadruple nuclear capacity by 2050, 10 large reactors under construction by 2030 (Sprott)",
+    "supply_side": "Cameco suspended Cigar Lake ops 2026-07-07 after McClean Lake mill issues, 2026 output guidance unchanged (Zacks via FMP news); Kazatomprom ~10% production cut + does not view current pricing sufficient to return to 100% levels (Crux Investor / Sprott) — chain remains capital-starved, greenfield stalled",
+    "equity_proxy": "SRUUF $19.12 (FMP batch-quote 2026-07-11 pre-open, labeled PROXY per doc), -2.4% vs 200dma $19.61; CCJ $95.99 vs 200dma $104.39; URNM $53.29 vs 200dma $62.15 — equities lag the term-price signal after H1 spot fade from the Jan $101 spike"
+  },
+  "dated_instance_md": "| 2026-07-11 | uranium_fuel_cycle | TAILWIND | spot $85.75/lb (Trading Economics 2026-07-10; UxC/TradeTech m-e avg $85.00 via Cameco 2026-06-30); term $95.50/lb (same, 18-yr high) = +12.4% term premium; incentive $75-90/lb (Discovery Alert 2026 analyst range); 2025 contracting 116 Mlbs, Q4 72 Mlbs (UxC via Sprott); DOE $2.7B enrichment 2026-01-05 + Sec-232 2026-01-14 + Centrus >$1B DOE contract 2026-07-10 | Term cycle re-opened at term>spot with term at 18-yr highs while greenfield supply stays starved and US policy creates forced buyers |",
+  "as_of": "2026-07-11"
+}

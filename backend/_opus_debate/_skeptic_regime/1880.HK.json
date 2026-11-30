@@ -1,0 +1,21 @@
+{
+  "symbol": "1880.HK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Bear-side inputs verify against the 2026-09-30 Q3 statements (FMP): cash RMB 23.40bn vs total debt RMB 10.47bn incl. RMB 4.68bn leases = net cash RMB 12.93bn (~RMB 6.2/share on 2.078bn shares); equity attributable RMB 57.69bn = RMB 27.77/share = ~HKD 32.7 at CNYHKD 1.1767, matching the record's book-value floor.",
+    "TTM net income (Q4-25 0.526 + Q1-26 2.348 + Q2-26 0.758 + Q3-26 0.564 = RMB 4.20bn) = TTM EPS ~RMB 2.02; at HKD 39.94 (= RMB 33.9) the trailing P/E is ~16.8x, consistent with the record's '16x'. Ex net cash the operating business trades ~13.7x TTM, so the base HKD 46 (~16x ex-cash) is not stretched.",
+    "Sequential deterioration is real: Q3-26 revenue RMB 11.16bn and net income RMB 0.56bn vs Q1-26 RMB 16.91bn / RMB 2.35bn (seasonality plus Hainan deceleration). The bear's 'excess cash ~RMB 4.0/share' is conservative vs RMB 6.2 gross net cash (5.8bn minority interest and lease/working-capital needs justify the haircut) - footnote only.",
+    "Strongest bear point is the moat (lost Pudong share, Wangfujing at Beijing Capital T2, island-wide Hainan tax-free reducing CTG's cost edge) - this narrows the franchise and caps the multiple but does not break a 15% base upside with a net-cash floor near book; no litigation, dilution, covenant or regulatory disqualifier found in FMP data (FMP stock-news returned no items; web search budget exhausted this run)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance-sheet-statement 1880.HK, period Q3 FY2026 (2026-09-30): cash RMB 23,395.6m, total debt RMB 10,465.8m (leases 4,679.8m), net debt -12,929.8m, stockholders' equity RMB 57,694.5m, minority interest 5,819.4m",
+    "FMP income-statement 1880.HK quarterly: Q4-2025 NI RMB 526.3m; Q1-2026 rev 16,906m NI 2,348m; Q2-2026 rev 10,749m NI 758m; Q3-2026 (2026-09-30) rev 11,164m NI 563.5m; 2,077.8m weighted shares",
+    "FMP quote 1880.HK 2026-11-30: price HKD 39.94, 52w range 38.38-107, 200d avg 55.67; CNYHKD 1.1767",
+    "Dossier backend/_opus_debate/dossiers/1880.HK.md citing 10jqka 2026-02-25 (A-share limit-down on Pudong concession loss) and Moodie Davitt 2026-11-02 (Q3 Hainan +7%, airport -15%)"
+  ]
+}

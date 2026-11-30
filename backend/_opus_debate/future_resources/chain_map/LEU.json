@@ -1,0 +1,21 @@
+{
+ "symbol": "LEU",
+ "physical_anchor": "Operates the Piketon, Ohio centrifuge enrichment plant (HALEU/LEU SWU) and sells LEU and SWU to utilities",
+ "chains": [
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.85,
+ "value_chain_position": "Conversion and enrichment layer; sells SWU and enriched uranium fuel, one of few non-Russian/non-Urenco Western enrichers",
+ "true_competitors": [
+  "Urenco",
+  "Orano",
+  "TENEX/Rosatom",
+  "CNNC",
+  "CCJ",
+  "BWXT",
+  "SLX.AX",
+  "NXE"
+ ],
+ "chain_fit_confidence": "high"
+}

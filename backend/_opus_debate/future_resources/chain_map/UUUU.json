@@ -1,0 +1,21 @@
+{
+ "symbol": "UUUU",
+ "physical_anchor": "Produces U3O8 at White Mesa Mill and separates monazite into NdPr oxide and heavy rare earths",
+ "chains": [
+  "uranium_fuel_cycle",
+  "rare_earth_strategic"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.8,
+ "value_chain_position": "Mining plus separation and refining across both chains",
+ "true_competitors": [
+  "CCJ",
+  "UEC",
+  "MP",
+  "LYC.AX",
+  "NEO.TO",
+  "ILU.AX",
+  "IPX.AX"
+ ],
+ "chain_fit_confidence": "high"
+}

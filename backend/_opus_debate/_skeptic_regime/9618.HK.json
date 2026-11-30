@@ -1,0 +1,19 @@
+{
+  "symbol": "9618.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "Moat screen not cleared: no primary-source evidence of returns above cost of capital. Group operating income summed over the last four filed quarters (Q4-2025 -5.85B, Q1-2026 3.78B, Q2-2026 4.13B, Q3-2026 5.15B RMB) is about RMB 7.2B on about RMB 1.32T revenue, a 0.55% operating margin. TTM ROIC is about 1.9% and ROCE about 2.5% per FMP on the filed statements, below any plausible cost of capital. Returns also fell from 2024: 2025 net income was RMB 19.1B against RMB 41.4B. The record-high retail gross margin (20.1% in Q3-2026, 18 straight quarters of gains) is real, but it comes in a PDD/Alibaba/Douyin price war and depends on mix (3P and ads). It does not reach group returns, because capex runs at 4.1x D&A and new fronts keep opening (CECONOMY closed 2026-11-12, physical-AI R&D the CFO says will pressure margins). The SoP prices retail at a stand-alone multiple that the group has never passed to shareholders. Without dated proof that returns are rising durably above cost of capital, the cheapness reads as a structural holding-company discount, not edge.",
+  "corrections": [
+    "Load-bearing figures in the bear case verify against the Q3-2026 filing (2026-11-17): revenue RMB 309.6B (+3.5% y/y vs 299.1B), GAAP operating income RMB 5.15B vs -1.05B, diluted ADS 1,408M (about 2,816M ordinary shares, consistent with the RMB 53/share bear arithmetic). No numeric level moved.",
+    "Record says ROIC about 3.9%. FMP TTM ROIC on filed statements is about 1.9%, which strengthens the bear case but does not change any valuation level."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "JD.com Q3-2026 results / 6-K filed 2026-11-17 (via FMP income-statement): revenue RMB 309,593M, operating income RMB 5,154M, diluted weighted shares 1,408.0M ADS",
+    "JD.com Q4-2025 results filed 2026-04-16 (via FMP): operating loss RMB -5,849M; Q1-2026 (filed 2026-05-12) operating income RMB 3,784M; Q2-2026 (filed 2026-08-13) RMB 4,131M",
+    "FMP key-metrics-ttm on filed statements as of 2026-11-25: ROIC 1.89%, ROCE 2.52%, capex/D&A 4.11x, average payables RMB 214.1B (the cash pile is supplier float)",
+    "JD.com Q3-2026 earnings call 2026-11-17 (dossier): CFO says physical-AI spending 'may put some pressure on margins'; no break-even date for food delivery; CECONOMY takeover completed 2026-11-12"
+  ]
+}

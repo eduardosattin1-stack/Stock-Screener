@@ -1,0 +1,20 @@
+{
+  "symbol": "TPR",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Minor: diluted share count of 204.5M is the Q1 FY27 weighted-average diluted figure; the share count implied by the live market cap ($25.33B / $128.92) is about 196.5M basic, so the count is already shrinking from buybacks. The record's per-share levels are slightly conservative, not inflated. No level moved.",
+    "Net debt including leases is confirmed at $3.45B (total debt $4.229B including $1.672B of capitalized leases, less $0.782B cash and short-term investments). Ex-lease net debt is about $1.78B against quarterly operating income of $424M and $13M interest, so the thin $344M equity is buyback-driven, not distress."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "bear_attack_summary": "(a) Stale anchor: no. The fair value is built on Q1 FY27 (quarter ended 2026-09-26, filed 2026-11-05), the latest filing, and Stuart Weitzman is already divested. (b) Number truth: equity $344M, net debt including leases $3.45B, diluted shares 204.5M, Q1 revenue $1.894B and operating income $424M all check out against the 10-Q data. (c) Thesis weakness: the price-over-units mix (handbag AUR up low double digits, units up low single digits) and the continuing Kate Spade decline (-10%) are real late-cycle warning signs and justify the $97.60 adverse case, but they are not a kill. ROIC of about 15% is above the cost of capital, and the stock trades below its 200-day average ($137) after a sector-wide sell-off. (d) Hidden disqualifier: none found. There is no new litigation, covenant, dilution or regulatory action in the 2026-11-05 to 2026-11-25 news. The CEO sold 27,762 shares on 2026-11-11 at $132.46 and still holds 758,841 shares directly, which reads as routine selling, not a red flag. Catalyst FIRED: the 2026-11-05 beat-and-raise has already happened, so any further upside depends on execution rather than a pending event.",
+  "evidence": [
+    "2026-11-05 TPR 10-Q (quarter ended 2026-09-26), via FMP: total stockholders' equity $344M; total debt $4,229M including capital leases $1,672M; cash $599M plus short-term investments $183M; revenue $1,894M; operating income $424M; interest $13M; diluted EPS $1.76; diluted weighted shares 204.5M",
+    "2026-11-24 FMP live quote: $128.92, market cap $25.33B, 52-week range $104.50-$164.80, 200-day average $137.01",
+    "2026-11-11 Form 4 (as reported 2026-11-15): CEO Joanne Crevoiserat sold 27,762 shares at an average $132.46 and directly holds 758,841 shares afterwards",
+    "2026-11-06 Q1 FY27 results coverage: revenue and EPS beat, FY27 outlook raised; no disqualifying disclosure in the 2026-11-05 to 2026-11-25 news"
+  ]
+}

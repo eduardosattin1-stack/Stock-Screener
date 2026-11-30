@@ -1,0 +1,16 @@
+{
+  "symbol": "TXT.WA",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No load-bearing number moved. The FMP statements match the record: TTM EPS PLN 4.66 (1.32+1.13+1.11+1.10), September-2026 quarter net profit PLN 33.97m against PLN 28.63m a year earlier (+18.7%), revenue PLN 85.75m against PLN 82.81m (+3.5%), 25.75m shares, no buyback dilution. Gross cash is PLN 130.2m against PLN 3.8m of lease debt, so net cash is about PLN 4.9 a share before deducting PLN 55.6m of other current liabilities, which likely include declared but unpaid dividend installments. The record's PLN 2.9 a share of net cash is therefore conservative but defensible, and the PLN 32 adverse case stands. Attacks that did not kill the thesis: (a) stale anchor: no. The fair value uses TTM to 2026-09-30 after the post-grandfathering quarter, and the record already treats the June-quarter MRR step as one-off. (c) terminal moat: real erosion (small-customer counts falling, sales team cut by 2026-10, MRR flat in dollars for two years). At about 9x TTM earnings with a near-10% yield, though, that erosion is priced in, and the record's own adverse case models a 3-5% yearly decline. (d) hidden disqualifier: none found. The IP Box tax relief (effective tax about 6.5% in the latest quarter: 2.345m on 36.3m) is a policy risk already in the adverse case. FMP returned no news items. The catalyst is correctly labelled SOFT_EXTENDED, not hard.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement, quarter ended 2026-09-30 (FY2027 Q2): revenue PLN 85.75m, operating income PLN 35.90m, net income PLN 33.97m, EPS 1.32, 25.75m shares; prior-year quarter 2025-09-30 net income PLN 28.63m",
+    "FMP balance sheet 2026-09-30: cash PLN 130.2m, total debt PLN 3.8m (leases), deferred revenue PLN 72.2m current + 3.2m non-current, other current liabilities PLN 55.6m",
+    "FMP quote 2026-11-30: PLN 42.76, 52-week range 35.50-54.80, market cap PLN 1.10bn",
+    "Company Q2 FY2026/27 results call 2026-10-05 (via dossier): MRR down 2.3% q/q, US sales team laid off, payments received USD 23.61m (+6.2% y/y)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "symbol": "WDC",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "What caused the crash: the fall from $462.56 (2026-10-01) to a $263.78 low (2026-11-06) did not come from a company report. The 2026-10-22 FQ1-27 results beat and raised guidance (revenue +55%, non-GAAP gross margin 58.1%, operating margin 49.1%, Dec-quarter guide about +69% y/y). The stock fell in a sector-wide de-rating: Kioxia's cautious outlook (2026-11-02) and the post-midterm AI and memory sell-off (2026-11-04/05, WDC's worst week since 2001 even though it had raised guidance). No primary source shows a demand reset, lost market share or a guidance cut, so there is no evidence for a structural kill. The real risk is shared with the sector: 88% of revenue is cloud, so the stock depends on AI capital spending. The record's $150 bear case already prices that in.",
+    "Washout check: the stock is still unsettled. It bounced 8-11% on 11-06 and 11-09, then fell 3.7% to $279.06 on 2026-11-10, and the 50-day average is $403. Some funds sold in their Q3 13F filings. That points to volatility, not a thesis break.",
+    "Sandisk-stake overlay: the FQ1-27 balance sheet (period ended 2026-10-02) shows zero long-term investments. The stake value cannot be confirmed as a separate line and may already have been sold. The effect is at most about $3 a share, below the rounding of the $150 bear case. No price level was moved.",
+    "Hidden-disqualifier check: net cash is about $0.5B ($1.314B cash against $0.789B debt), so there is no covenant risk. Guidance was not withdrawn and no CFO or auditor change was found. Levi & Korsinsky announced a fiduciary-duty 'investigation' on 2026-11-09. That is a standard plaintiff-firm solicitation after a price drop, not a filed claim, so it is a footnote.",
+    "Trailing-metric check: the forward guide is above the trailing numbers, so the quality metrics are not stale after the drop. The weak point is the peak in price per terabyte (+28% y/y) while cost per terabyte falls less than 10%. The record's bear case already haircuts that."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-10-22 WDC 8-K / Business Wire 'WD Reports Fiscal First Quarter 2027 Financial Results': revenue +55% y/y, non-GAAP GM 58.1%, op margin 49.1%, EPS $4.64",
+    "2026-10-23 WDC 10-Q (FQ1-27, period ended 2026-10-02) via FMP balance sheet: cash $1.314B, total debt $0.789B, long-term investments $0",
+    "FMP quote 2026-11-10: $279.06 (-3.7%), 50-day avg $403.36, 52-week high $799.87, market cap $104.5B; FMP EOD 2026-10-01 $462.56 -> 2026-11-06 low $263.78",
+    "2026-11-09 PRNewswire, Levi & Korsinsky fiduciary-duty investigation notice (a solicitation, no filed complaint); 2026-11-07 24/7 Wall St: worst week since 2001 despite raised guidance"
+  ]
+}

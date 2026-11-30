@@ -1,0 +1,17 @@
+{
+ "symbol": "SKYT",
+ "physical_anchor": "Operates a U.S. semiconductor wafer fab that manufactures custom/trusted-foundry chips, including superconducting circuits fabricated for external quantum-computing customers (e.g. SEEQC)",
+ "chains": [
+  "quantum"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.05,
+ "value_chain_position": "Cryogenics & control electronics layer — a trusted-foundry toll-taker whose fab capacity is used, among other customers, to manufacture superconducting quantum-hardware wafers.",
+ "true_competitors": [
+  "GFS",
+  "TSM",
+  "TSEM",
+  "XFAB.PA"
+ ],
+ "chain_fit_confidence": "medium"
+}

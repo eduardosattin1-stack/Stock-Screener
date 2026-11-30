@@ -1,0 +1,20 @@
+{
+ "symbol": "CGNX",
+ "physical_anchor": "Makes machine-vision cameras, sensors and barcode readers deployed on factory and logistics lines",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Machine vision and sensing layer; sells vision systems into factory automation and logistics",
+ "true_competitors": [
+  "KEYS",
+  "TDY",
+  "6861.T",
+  "ZBRA",
+  "ROK",
+  "SICK",
+  "BASLER.DE"
+ ],
+ "chain_fit_confidence": "high"
+}

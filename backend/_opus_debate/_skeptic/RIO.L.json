@@ -1,0 +1,22 @@
+{
+ "symbol": "RIO.L",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "52-week low is 5,159p per the live FMP quote on 2026-11-03, not the 5,054p cited in bear_thesis and sop_bear. The adverse 4,690p level has NOT traded in the last 52 weeks, so 'the bear range has actually traded' overstates it.",
+  "Net debt: FMP's 30-Jun-2026 balance sheet (filed 2026-07-29) gives total debt $22.85B less cash and short-term investments $9.51B = $13.94B, against the record's $13.4B. That is consistent with Rio's own reported definition, which adjusts for hedges and derivatives. The gap is about 25p per share on the adverse SoP, so no level was moved. Minorities of $6.24B match the record's $6.27B.",
+  "Iron ore is worse than the bear text says: UBS on 2026-10-06 put iron ore near $91/t, with FOB prices at more than 10-year lows. Shares have fallen from a 9,117p high to 6,196p, below the 50-day (7,104p) and 200-day (7,192p) averages. The bear's 'materially lower realised price' leg is live now, not hypothetical.",
+  "New spending since the record: $1.9B committed to the Kangwinan bauxite project on 2026-10-22, plus a roughly $1B second Argentina lithium plant under evaluation (CEO, 2026-10-29). Both raise capex and lithium exposure before Arcadium has earned back its cost."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "2026-07-29 Rio Tinto H1-2026 balance sheet (FMP, filed 2026-07-29): total debt $22.852B, cash and short-term investments $9.507B, minority interest $6.239B",
+  "2026-10-13 Rio Tinto Q3-2026 production results (Business Wire release): 2026 guidance unchanged; Oyu Tolgoi copper +29% YTD at a ~450kt annualised rate; Simandou at a ~10Mtpa run-rate",
+  "2026-10-22 Rio Tinto release (Business Wire): $1.9B investment in the Kangwinan bauxite project, first production 2029",
+  "2026-11-03 FMP live quote RIO.L: 6,196p; 52-week range 5,159-9,117p"
+ ],
+ "carried_from_book": "regime"
+}

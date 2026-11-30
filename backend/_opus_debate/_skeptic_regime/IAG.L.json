@@ -1,0 +1,20 @@
+{
+  "symbol": "IAG.L",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "The moat screen flags IAG.L as earning below its cost of capital. The primary record says otherwise. FMP FY financials show ROIC of 13.0% for 2025, 11.8% for 2024 and 13.3% for 2023, which is above a ~9-10% airline WACC. On the Q3-2026 call (2026-11-06), management said full-year fuel cost recovery should exceed 80% across the group and 100% at British Airways. North Atlantic unit revenue rose 11% on flat capacity and BA business revenue rose ~14%. That is primary evidence of pricing power in the Heathrow premium franchise. The erosion flag fits intra-Europe/Vueling and Aer Lingus (Ryanair adding +15% Dublin capacity next summer), but not the group.",
+    "Each bear figure checks out against the Q3-2026 call (2026-11-06): operating profit fell from EUR 2,053m to EUR 1,726m (-15.9%); the 9M margin is 13.5%; non-fuel CASK rose 3.4% (about 0.5% underlying); capacity was flat against ~1% guided. The bear case's downturn net debt of EUR 5.5bn is conservative. Reported net debt is EUR 4.2bn at Q3-2026, down from EUR 5.9bn at FY2025. Leverage should rise seasonally by year-end. bear_px of 265p follows from the record's own schedule, so no level moves.",
+    "Not a kill but a sizing concern: at 450.7p (FMP quote, 2026-11-10) the price is only ~8% below the 490p base, which leaves a thin margin of safety. The catalyst is SOFT_EXTENDED, not hard. Nothing hidden disqualifies the name: no covenant, dilution or regulatory action was found. The HMRC VAT dispute on Loyalty is about GBP 19m a quarter. The EUR 1.5bn buyback is being completed and free cash flow of about EUR 3bn is guided for 2026."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "IAG Q3-2026 results call transcript (2026-11-06, via FMP): operating profit EUR 1,726m vs EUR 2,053m, 17.7% margin; 9M margin 13.5%; fuel recovery >80% group / >100% BA; North Atlantic PRASK +11%; net debt EUR 4.2bn (H1 EUR 4.7bn, FY25 EUR 5.9bn); 2026 FCF near EUR 3bn guide",
+    "FMP key-metrics FY2025/FY2024/FY2023 (filed accounts): ROIC 13.0% / 11.8% / 13.3%; net debt/EBITDA 0.92x FY2025",
+    "FMP balance sheet Q2-2026 (H1 interim, 2026-06-30): total debt EUR 13.87bn, cash EUR 9.23bn, net debt EUR 4.64bn; weighted shares 4.42bn",
+    "FMP quote IAG.L 2026-11-10: 450.7p, 52w range 332.7-492.9p, market cap GBP 19.6bn"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "symbol": "3969.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "The sum-of-the-parts per-share translation is arithmetically wrong and it is the only thing creating upside. Every level in the record converts a whole-company RMB equity value into HK$ using an implied share base of roughly 8.9-9.0 billion shares, but CRSC's total issued share capital is 10,589,819,000 shares (总股本 1,058,981.90万股, 2025 annual results announcement, 2026-02-27; corroborated by EPS RMB 0.34 on RMB 3.686bn attributable profit). Redoing the record's OWN schedule on the true share count at CNYHKD 1.1623 (2026-08-10): adverse equity RMB 22-26bn = HK$2.41-2.85 (mid 2.63, not 3.20); base equity RMB 31-33bn = HK$3.40-3.62 (mid 3.51, not 4.15); favorable equity RMB 41-45bn = HK$4.50-4.94 (mid 4.72, not 5.25). Against the HK$3.27 anchor price this turns the asserted '25-35% upside vs 5-10% downside, roughly 2:1' into +7% upside vs -20% downside, i.e. materially worse than 1:1. The value finalist case rests entirely on a mistranslation, not on a mispricing.",
+  "corrections": "(1) SHARE-COUNT / FX TRANSLATION (load-bearing, kills the asymmetry): all three valuation levels re-derived on 10,589,819,000 shares at CNYHKD 1.1623 - bear_px 3.20 -> 2.63, base_fv_px 4.15 -> 3.51, bull_px 5.25 -> 4.72. The record's own inputs (RMB 22-26bn / 31-33bn / 41-45bn equity) are left untouched; only the per-share conversion is fixed. Note the record's own NAV/share figure implies it had the correct 10.59bn count elsewhere, so this is an internal inconsistency, not a disputed input. (2) CASH-FLOW FIGURE IS WRONG IN SIGN, NOT JUST MAGNITUDE: the bear text cites 'trailing free cash flow of about RMB 662 million'. FY2025 operating cash flow was NEGATIVE - per-share operating cash flow RMB -0.12, -124.72% year on year, versus +RMB 5.24bn in FY2024 (2025 annual report, filed 2026-03-24) - so FY2025 free cash flow after ~RMB 0.75bn capex was roughly RMB -2bn. (3) THE 'FORTRESS NET CASH' IS SHRINKING AND DEBT-FUNDED: the RMB 7.88bn net cash at 2026-03-31 verifies exactly (cash RMB 20,852.2m less total debt RMB 12,970.9m), but it is down from RMB 17.09bn at 2024-12-31 - a RMB 9.2bn deterioration in five quarters driven by total debt rising RMB 5,482.2m -> 12,970.9m. FY2025 saw RMB 4.58bn of net new long-term borrowing against RMB 1.75bn of dividends paid on negative operating cash flow. The 60-70% net-cash credit in the base case is therefore generous, and the 'covered dividend' was not covered by cash in FY2025. (4) Multiple check: at HK$3.27 on 10.59bn shares the equity is ~HK$34.6bn = ~RMB 29.8bn against RMB 3.686bn of attributable profit = ~8.1x earnings, not the ~6x asserted in the bear text (~6x is the ex-cash EV multiple, not the P/E).",
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 3.51,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 3.2,
+      "to": 2.63,
+      "basis": "Record's own adverse equity value RMB 22-26bn (mid RMB 24bn) divided by the confirmed 10,589,819,000 total issued shares (2025 annual results announcement, 2026-02-27) = RMB 2.267/sh, converted at CNYHKD 1.1623 (2026-08-10) = HK$2.63; the record's HK$3.0-3.4 implies only ~8.4bn shares."
+    },
+    {
+      "field": "base_fv_px",
+      "from": 4.15,
+      "to": 3.51,
+      "basis": "Record's own base equity value RMB 31-33bn (mid RMB 32bn) / 10,589,819,000 shares = RMB 3.022/sh x CNYHKD 1.1623 (2026-08-10) = HK$3.51; the record's HK$4.0-4.3 implies ~8.9bn shares. Leaves the record's 7-7.5x profit multiple and 60-70% net-cash credit unchanged."
+    },
+    {
+      "field": "bull_px",
+      "from": 5.25,
+      "to": 4.72,
+      "basis": "Record's own favorable equity value RMB 41-45bn (mid RMB 43bn) / 10,589,819,000 shares = RMB 4.061/sh x CNYHKD 1.1623 (2026-08-10) = HK$4.72; the record's HK$5.0-5.5 implies ~8.9bn shares."
+    }
+  ],
+  "evidence": [
+    "2026-02-27 - China Railway Signal & Communication FY2025 results announcement (688009.SH / 03969.HK): total issued share capital 1,058,981.90 wan shares = 10,589,819,000 shares; FY2025 revenue RMB 34,676.95m; attributable net profit RMB 3,661.04m (final annual report: RMB 3,686m); basic EPS RMB 0.34. https://stock.stockstar.com/notice/SN2026022700031421.shtml",
+    "2026-03-24 - CRSC 2025 Annual Report (688009.SH / 03969.HK), filed with SSE/HKEX: FY2025 operating cash flow per share RMB -0.12, down 124.72% year on year (FY2024 operating cash flow +RMB 5.24bn); net asset value per share RMB 4.47. https://pdf.dfcfw.com/pdf/H2_AN202603241820729379_1.pdf",
+    "2026-03-31 (Q1 FY2026 balance sheet, reported CNY) - cash and equivalents RMB 20,852.2m, total debt RMB 12,970.9m, net cash RMB 7,881.3m, total equity attributable RMB 47,724.9m; versus 2024-12-31 total debt RMB 5,482.2m and net cash RMB 17,094.8m (FY2025 net new long-term borrowing RMB 4,577.7m, dividends paid RMB 1,753.7m).",
+    "2026-08-10 - market data: 3969.HK last HK$3.27 (52w range HK$3.08-3.95, 50d 3.29, 200d 3.48); CNYHKD 1.1623."
+  ]
+}

@@ -1,0 +1,592 @@
+[
+ {
+  "symbol": "RYAM",
+  "name": "Rayonier Advanced Materials Inc.",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 327397928,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 81022000,
+   "ttm_ocf": 98348999,
+   "ttm_capex": -17326999,
+   "ttm_ebitda": -57857000,
+   "ttm_revenue": 1495123000,
+   "rev_yoy": 0.0162,
+   "cash_sti": 61139000,
+   "balance_date": "2026-09-26",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 6861349.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "S",
+  "name": "SentinelOne, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 8212416000,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 38323000,
+   "ttm_ocf": 57333000,
+   "ttm_capex": -19010000,
+   "ttm_ebitda": -211264000,
+   "ttm_revenue": 1098704000,
+   "rev_yoy": 0.2109,
+   "cash_sti": 655248000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 210321960,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SABR",
+  "name": "Sabre Corporation",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 674327197,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -79819000,
+   "ttm_ocf": 14142000,
+   "ttm_capex": -93961000,
+   "ttm_ebitda": 147420000,
+   "ttm_revenue": 2877238000,
+   "rev_yoy": -0.0057,
+   "cash_sti": 588340000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 6651583.0,
+   "runway_months": 88.5,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 6078002.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SAIL",
+  "name": "SailPoint, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 12548636968,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 182045000,
+   "ttm_ocf": 200646000,
+   "ttm_capex": -18601000,
+   "ttm_ebitda": -2935000,
+   "ttm_revenue": 1165544000,
+   "rev_yoy": 0.2013,
+   "cash_sti": 309850000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 121955261.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SCL",
+  "name": "Stepan Co",
+  "sector": "Basic Materials",
+  "industry": "Chemicals - Specialty",
+  "mcap": 1483663912,
+  "lane": "b",
+  "chains_hint": [
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -65867000,
+   "ttm_ocf": 131564000,
+   "ttm_capex": -197431000,
+   "ttm_ebitda": 160913000,
+   "ttm_revenue": 2534658000,
+   "rev_yoy": 0.1002,
+   "cash_sti": 98092000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 5488917.0,
+   "runway_months": 17.9,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 8916539.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.7214859765042188
+  }
+ },
+ {
+  "symbol": "SDGR",
+  "name": "Schrödinger, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 1647180864,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -18966000,
+   "ttm_ocf": -14767000,
+   "ttm_capex": -4199000,
+   "ttm_ebitda": -50991000,
+   "ttm_revenue": 269202000,
+   "rev_yoy": 0.0477,
+   "cash_sti": 366358000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1580500.0,
+   "runway_months": 231.8,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 38966607.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SECZ",
+  "name": "Securitize Corp.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 1138211813,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -30725759,
+   "ttm_ocf": -30725757,
+   "ttm_capex": 0,
+   "ttm_ebitda": -38645197,
+   "ttm_revenue": 52524581,
+   "rev_yoy": null,
+   "cash_sti": 313182868,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 2560480.0,
+   "runway_months": 122.3,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 9809250.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SENS",
+  "name": "Senseonics Holdings, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 471660105,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -114021000,
+   "ttm_ocf": -113064000,
+   "ttm_capex": -957000,
+   "ttm_ebitda": -116425000,
+   "ttm_revenue": 60011000,
+   "rev_yoy": 1.0483,
+   "cash_sti": 126303000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 9501750.0,
+   "runway_months": 13.3,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 5070601.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SERV",
+  "name": "Serve Robotics Inc.",
+  "sector": "Industrials",
+  "industry": "Industrial - Machinery",
+  "mcap": 199642181,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -177396000,
+   "ttm_ocf": -153170000,
+   "ttm_capex": -24226000,
+   "ttm_ebitda": -186950000,
+   "ttm_revenue": 9939000,
+   "rev_yoy": 4.1104,
+   "cash_sti": 50765000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 14783000.0,
+   "runway_months": 3.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 5253948.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SGHT",
+  "name": "Sight Sciences, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 626375071,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -16912000,
+   "ttm_ocf": -16921000,
+   "ttm_capex": 9000,
+   "ttm_ebitda": -24396000,
+   "ttm_revenue": 88394000,
+   "rev_yoy": 0.1623,
+   "cash_sti": 77402000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 1409333.0,
+   "runway_months": 54.9,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 6199785.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SGML",
+  "name": "Sigma Lithium Corporation",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 448506200,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": 47648135,
+   "ttm_ocf": 57695854,
+   "ttm_capex": -10047719,
+   "ttm_ebitda": 30671841,
+   "ttm_revenue": 126653038,
+   "rev_yoy": -0.1057,
+   "cash_sti": 21567065,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 5175632.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SIBN",
+  "name": "SI-BONE, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical - Devices",
+  "mcap": 1123766997,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -4194000,
+   "ttm_ocf": 6083000,
+   "ttm_capex": -10277000,
+   "ttm_ebitda": -3907000,
+   "ttm_revenue": 220652000,
+   "rev_yoy": 0.1399,
+   "cash_sti": 146260000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 349500.0,
+   "runway_months": 418.5,
+   "growth_capex_fcf_negative": true,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 21000500.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SIMO",
+  "name": "Silicon Motion Technology Corporation",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 4530304158,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -406746140,
+   "ttm_ocf": -350050274,
+   "ttm_capex": -56695866,
+   "ttm_ebitda": 409513803,
+   "ttm_revenue": 1632635077,
+   "rev_yoy": 1.0451,
+   "cash_sti": 845996118,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 33895512.0,
+   "runway_months": 25.0,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 124669314.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SKE",
+  "name": "Skeena Resources Limited",
+  "sector": "Basic Materials",
+  "industry": "Industrial Materials",
+  "mcap": 3137330680,
+  "lane": "b",
+  "chains_hint": [
+   "copper_electrification",
+   "rare_earth_strategic"
+  ],
+  "gates": {
+   "ttm_fcf": -473410095,
+   "ttm_ocf": -42858284,
+   "ttm_capex": -430551811,
+   "ttm_ebitda": -245009659,
+   "ttm_revenue": 0,
+   "rev_yoy": null,
+   "cash_sti": 84817000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 39450841.0,
+   "runway_months": 2.1,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 15043801.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SLAB",
+  "name": "Silicon Laboratories Inc.",
+  "sector": "Technology",
+  "industry": "Semiconductors",
+  "mcap": 7374914668,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 7096000,
+   "ttm_ocf": 45548000,
+   "ttm_capex": -38452000,
+   "ttm_ebitda": 14185000,
+   "ttm_revenue": 900787000,
+   "rev_yoy": 0.2127,
+   "cash_sti": 439841000,
+   "balance_date": "2026-10-03",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 90325239.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 23943.0625
+  }
+ },
+ {
+  "symbol": "SMCI",
+  "name": "Super Micro Computer, Inc.",
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "mcap": 14911714740,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": -6497701000,
+   "ttm_ocf": -6326384000,
+   "ttm_capex": -171317000,
+   "ttm_ebitda": 4948269000,
+   "ttm_revenue": 53991114000,
+   "rev_yoy": 1.5646,
+   "cash_sti": 6897497000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 541475083.0,
+   "runway_months": 12.7,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": true,
+   "adv_usd": 878266763.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SMR",
+  "name": "NuScale Power Corporation",
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts",
+  "mcap": 983987195,
+  "lane": "b",
+  "chains_hint": [
+   "power_for_ai",
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": -607536000,
+   "ttm_ocf": -605122000,
+   "ttm_capex": -2414000,
+   "ttm_ebitda": -257815000,
+   "ttm_revenue": 2729000,
+   "rev_yoy": -0.9573,
+   "cash_sti": 933391000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 50628000.0,
+   "runway_months": 18.4,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": false,
+   "pass_profit": false,
+   "adv_usd": 90851465.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SMRT",
+  "name": "SmartRent, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 292316640,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 2758000,
+   "ttm_ocf": 4299000,
+   "ttm_capex": -1541000,
+   "ttm_ebitda": -32364000,
+   "ttm_revenue": 156565000,
+   "rev_yoy": 0.0353,
+   "cash_sti": 89215000,
+   "balance_date": "2026-09-30",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 4070720.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SNOW",
+  "name": "Snowflake Inc.",
+  "sector": "Technology",
+  "industry": "Software - Application",
+  "mcap": 95640552000,
+  "lane": "b",
+  "chains_hint": [
+   "robotics_automation"
+  ],
+  "gates": {
+   "ttm_fcf": 1193484000,
+   "ttm_ocf": 1253253000,
+   "ttm_capex": -59769000,
+   "ttm_ebitda": -813419000,
+   "ttm_revenue": 5434647000,
+   "rev_yoy": 0.3204,
+   "cash_sti": 2344695000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": false,
+   "adv_usd": 969126689.0,
+   "royalty_hint": false
+  }
+ },
+ {
+  "symbol": "SNPS",
+  "name": "Synopsys, Inc.",
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "mcap": 79494713494,
+  "lane": "b",
+  "chains_hint": [
+   "quantum"
+  ],
+  "gates": {
+   "ttm_fcf": 2747706000,
+   "ttm_ocf": 2938341000,
+   "ttm_capex": -190635000,
+   "ttm_ebitda": 3716551000,
+   "ttm_revenue": 9416465000,
+   "rev_yoy": 0.4633,
+   "cash_sti": 3607669000,
+   "balance_date": "2026-07-31",
+   "balance_sheet_stale": false,
+   "monthly_burn": 0.0,
+   "runway_months": null,
+   "growth_capex_fcf_negative": false,
+   "pass_cash": true,
+   "pass_profit": true,
+   "adv_usd": 468594361.0,
+   "royalty_hint": false,
+   "funded_solvency": "weak",
+   "net_funded_debt_ebitda": 3.110719941073555
+  }
+ }
+]

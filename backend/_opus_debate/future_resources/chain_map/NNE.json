@@ -1,0 +1,21 @@
+{
+ "symbol": "NNE",
+ "physical_anchor": "Portable microreactors (KRONOS MMR, ZEUS, ODIN) plus HALEU fuel fabrication development; pre-revenue and pre-licence",
+ "chains": [
+  "power_for_ai",
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "SMR/microreactor developer with nascent fuel-fabrication layer; lane B via NRC and DOE datelines",
+ "true_competitors": [
+  "OKLO",
+  "SMR",
+  "LEU",
+  "BWXT",
+  "CCJ",
+  "TLN",
+  "CEG"
+ ],
+ "chain_fit_confidence": "medium"
+}

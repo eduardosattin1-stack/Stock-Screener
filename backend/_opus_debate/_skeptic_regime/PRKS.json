@@ -1,0 +1,28 @@
+{
+  "symbol": "PRKS",
+  "verdict": "REFUTED",
+  "kill_fact": "The crash is earned, not a one-quarter blip: per the 10-Q filed 2026-08-07, H1 2026 EBITDA was $199.7M vs $241.8M in H1 2025 (-17%), Q2 2026 EBITDA $162.9M vs $183.2M (-11%) on revenue -1.4%, with July revenue down ~2% into the key Q3. Trailing-four-quarter reported EBITDA is now ~$493M and still falling, while net debt is $2.388B (cash $19.1M, total debt $2.407B incl. leases at 2026-06-30) after ~$218M of debt-funded buybacks at $36-38. Capitalising a falling ~$490M EBITDA at a mid-cycle 8.5x gives EV ~$4.17B, equity ~$1.78B / 47.1M shares = ~$38 per share, not $44. At $33.17 that is ~13% headroom, below the regime entry-discount floor; the gap to $44 only closes if the non-binding, Hill-Path-controlled real-estate monetisation happens, which is not a dated catalyst.",
+  "corrections": [
+    "Base fair value $44 implies EV ~$4.46B = ~9.0x trailing reported EBITDA (~$493M: Q3-25 $196.6M + Q4-25 $96.8M + Q1-26 $36.8M + Q2-26 $162.9M) for a business whose EBITDA is shrinking 11-17% y/y; re-derived base ~$38 at 8.5x on ~$490M.",
+    "Not a washout: no open-market insider buys since the break; Chief Commercial Officer sold 6,622 sh at $44.20 (2026-08-06) and an officer sold 1,150 sh at $35.71 (2026-09-15); the only other Form 4s are awards. Next print (Q3, 2026-11-05) lands with July already negative.",
+    "Leadership reshuffle 2026-09-22 (new President, new Chief Parks Operating Officer) with the CFO still interim, during the drawdown - operating continuity risk, not a fix.",
+    "Book equity is -$617M (2026-06-30), down from -$557M a quarter earlier, as buybacks outrun earnings; no covenant breach evident, but leverage is rising into a declining EBITDA run-rate."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 38.0,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 44.0,
+      "to": 38.0,
+      "basis": "FMP/10-Q (filed 2026-08-07): TTM reported EBITDA ~$493M and falling (H1-26 -17% y/y); 8.5x x ~$490M = EV ~$4.17B minus net debt $2.388B (2026-06-30) = ~$1.78B / 47.1M shares = ~$38"
+    }
+  ],
+  "evidence": [
+    "PRKS Form 10-Q Q2 2026, filed 2026-08-07 (via FMP statements): revenue $483.3M vs $490.2M; EBITDA $162.9M vs $183.2M; cash $19.1M; total debt $2,406.7M; net debt $2,387.6M; equity -$617.0M",
+    "PRKS Q2 2026 results press release, 2026-08-04 (PRNewswire) and Zacks 2026-08-04: adjusted EPS $1.34 vs $1.62 consensus; attendance down on Easter shift and lower international visitation",
+    "SEC Form 4 filings 2026-08-10 (Finazzo, sale 6,622 sh at $44.20) and 2026-09-17 (Forrester, sale 1,150 sh at $35.71); no open-market purchases since",
+    "PRKS press releases 2026-09-22 (leadership updates: Kyle Miller President, Scott Maupin Chief Parks Operating Officer) and 2026-10-08 (Q3 results on 2026-11-05); FMP quote 2026-10-12 $33.17, 52w high $54.42"
+  ]
+}

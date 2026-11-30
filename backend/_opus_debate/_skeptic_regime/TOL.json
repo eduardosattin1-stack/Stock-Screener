@@ -1,0 +1,14 @@
+{
+  "symbol": "TOL",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "",
+  "corrections": "Book value per share is understated in the sop math. Q2 FY2026 (10-Q, filed 2026-05-29) total stockholders' equity was $8,475M on ~93.5M shares out = ~$90.6 BVPS, NOT the ~$79 used in the bull/bear cross-checks; at $145.89 the stock trades ~1.6x book, not ~1.9x. This modestly cheapens the P/B read and lifts the book-based floor (1.5x book = ~$136, not ~$118), but does NOT break the bear case: the load-bearing downside anchor is trough EPS (~$13) x a 9.5-10x trough multiple = ~$124, which coincides with the verified 52-week low ($121.86, per live quote) and the lowest Street target ($122) and stands independently of book. Second, minor: the 'record revenue grew barely 1%' line is the FY24->FY25 annual figure; the latest quarter's revenue actually FELL ~7.6% YoY ($2,531M Q2 FY26 vs $2,739M Q2 FY25), i.e. the bear understated near-term revenue weakness. Both corrections leave the cautious thesis (fairly-to-richly priced, more downside to ~$122 than upside to ~$160 base FV, earnings and margins contracting, insiders selling, no live hard catalyst) intact.",
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "evidence": [
+    "TOL 10-Q Q2 FY2026 (fiscal period ended 2026-04-30, filed 2026-05-29, FMP): diluted EPS $2.72 vs $3.50 in Q2 FY2025 = -22.3% YoY; revenue $2,531.2M vs $2,739.1M = -7.6% YoY; GAAP gross margin 23.9% vs 25.8% prior-year quarter (incentive-driven compression corroborated).",
+    "TOL balance sheet Q2 FY2026 (10-Q, 2026-04-30, FMP): total debt $2,923M, cash $1,106M, net debt $1,817.9M -- confirms the ~$1.82B net-debt claim exactly; total stockholders' equity $8,475M / ~93.5M shares = ~$90.6 BVPS (corrects the ~$79 figure).",
+    "TOL insider Form 4 filings Jan-Jun 2026 (SEC via FMP): zero open-market purchases; open-market S-Sale dispositions by Yearley (~150k sh at $156-161), Parahus (7,500 at $149.66), McLean (2,313 at $153.43), East (1,000 at $139.70) -- confirms 0 buys vs multiple sells (>160k sh) into strength while price sits ~$146.",
+    "Live quote 2026-08-02 (FMP): TOL $145.89, 52-week low $121.86, 52-week high $168.36 -- confirms the bear floor ($122) coincides with the year low and the lowest Street target."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "symbol": "SLNH",
+ "physical_anchor": "Builds and operates modular data-center sites co-located at renewable-energy generation to consume curtailed/stranded power for compute",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.15,
+ "value_chain_position": "Behind-the-meter datacenter developer/operator - monetizes stranded renewable power via batch compute (BTC mining transitioning to AI/HPC hosting)",
+ "true_competitors": [
+  "CORZ",
+  "RIOT",
+  "MARA",
+  "WULF",
+  "APLD",
+  "CIFR"
+ ],
+ "chain_fit_confidence": "medium"
+}

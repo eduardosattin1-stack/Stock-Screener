@@ -1,0 +1,21 @@
+{
+  "symbol": "HWDN.L",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "STALE-ANCHOR on the balance sheet: the record's ~GBP 380m lease-inclusive net debt is the 13-Jun-2026 figure (cash 332.8m less leases 712.9m), struck BEFORE DIY Kitchens completed on 23-Jun-2026. Post-completion: c.GBP 300m cash paid, the GBP 240m term loan (matures 31-Aug-2029) fully drawn, so cash is ~GBP 273m against 240m debt (ex-lease net cash only ~GBP 33m, before the remaining ~GBP 61m buyback) and lease-inclusive net debt is ~GBP 680m, not 380m. The company still states it remains net cash ex-leases.",
+    "Share count: 12.7m new shares (valued GBP 101.2m) were issued to the DIY Kitchens seller on top of ~540m outstanding, about 2.3% dilution. The bear FCF cross-check (GBP 3.2bn equity) therefore gives ~575p per share on ~555m shares, not ~590p. The primary bear method (50p EPS x 12 = 600p) is unchanged, so bear_px stays at 600p.",
+    "Interest: net interest guidance is now c.GBP 24m for FY2026, including c.GBP 9m from DIY Kitchens. That is a small drag on EPS, but it is consistent with the bear's 'EPS stuck near 50p' case rather than breaking it.",
+    "Thesis attack: neither the NUMBER-TRUTH check nor the hidden-disqualifier check found a kill. H1 2026 underlying EPS was 17.3p (+5.5%) and statutory EPS 16.2p (-1.2%, after GBP 6.4m acquisition costs), both matching the record. I found no litigation, covenant stress or regulatory action. The real weakness is the one the bear already names: the cheapness is modest (~15.5x trailing earnings) and depends on a UK housing-volume recovery. The 2026-11-05 trading update is a soft catalyst, not a hard one. I could not verify the live quote or any post-July news because the FMP and Quartr connectors failed authentication and the web-search budget was exhausted."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 900,
+  "corrections_typed": [],
+  "evidence": [
+    "Howden Joinery Group plc Half Year Report, 24 weeks to 13 June 2026 (RNS, 2026-07-23), balance sheet: cash GBP 332.8m, nil borrowings, lease liabilities GBP 712.9m (current 101.1m + non-current 611.8m) - https://www.investegate.co.uk/announcement/rns/howden-joinery-group--hwdn/half-year-report/9682948",
+    "Same RNS (2026-07-23), post-balance-sheet events: DIY Kitchens completed 2026-06-23, EV GBP 390m, consideration c.GBP 300m cash + 12.7m shares (GBP 101.2m), GBP 240m term loan fully drawn on completion, maturing 2029-08-31; group expects to remain net cash.",
+    "Same RNS (2026-07-23), results and guidance: statutory basic EPS 16.2p (vs 16.4p), underlying 17.3p (+5.5%), GBP 6.4m acquisition costs; FY2026 net interest c.GBP 24m incl c.GBP 9m DIY Kitchens; GBP 100m buyback, c.GBP 39m done by 2026-07-21.",
+    "Howdens corporate site, 2026 half-year results page (2026-07-23) - https://www.howdenjoinerygroupplc.com/media-centre/archive/2026/230726.asp"
+  ]
+}

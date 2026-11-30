@@ -1,0 +1,19 @@
+{
+ "symbol": "NAK",
+ "physical_anchor": "Owns and is permitting the Pebble deposit, a large undeveloped copper-gold-molybdenum porphyry in Alaska.",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Single-asset, pre-production copper-gold-moly developer awaiting federal permitting (repeatedly denied to date) — a real porphyry-copper deposit but a highly speculative, non-producing developer.",
+ "true_competitors": [
+  "HBM",
+  "TGB",
+  "TMQ",
+  "IVN.TO",
+  "SLS.TO",
+  "NGEX.TO"
+ ],
+ "chain_fit_confidence": "medium"
+}

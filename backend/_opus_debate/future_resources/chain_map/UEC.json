@@ -1,0 +1,21 @@
+{
+ "symbol": "UEC",
+ "physical_anchor": "Mines U3O8 by in-situ recovery at Texas and Wyoming hubs and holds physical uranium inventory",
+ "chains": [
+  "uranium_fuel_cycle"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Mining and ISR production; sells U3O8 into utility term contracts",
+ "true_competitors": [
+  "CCJ",
+  "UUUU",
+  "NXE",
+  "DNN",
+  "PDN.AX",
+  "BOE.AX",
+  "KAP.IL",
+  "URG"
+ ],
+ "chain_fit_confidence": "high"
+}

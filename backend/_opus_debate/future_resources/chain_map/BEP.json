@@ -1,0 +1,20 @@
+{
+ "symbol": "BEP",
+ "physical_anchor": "Hydro, wind and solar generating fleet with hyperscaler PPAs (Google, Microsoft)",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.5,
+ "value_chain_position": "Contracted clean-power generation layer selling firm and renewable electrons to datacenters",
+ "true_competitors": [
+  "NEE",
+  "CWEN",
+  "AES",
+  "ORA",
+  "VST",
+  "CEG",
+  "RNW"
+ ],
+ "chain_fit_confidence": "medium"
+}

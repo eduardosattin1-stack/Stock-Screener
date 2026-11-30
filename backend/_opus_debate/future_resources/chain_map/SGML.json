@@ -1,0 +1,21 @@
+{
+ "symbol": "SGML",
+ "physical_anchor": "Mines and processes hard-rock spodumene ore into battery-grade lithium concentrate at its Grota do Cirilo operation in Brazil.",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.9,
+ "value_chain_position": "Upstream hard-rock lithium (spodumene concentrate) miner — the electrification-metals leg of the chain feeding battery-grade lithium converters; not a rare-earth/antimony/gallium/tungsten name so rare_earth_strategic is dropped.",
+ "true_competitors": [
+  "ALB",
+  "SQM",
+  "Arcadium Lithium/ALTM",
+  "Pilbara Minerals (ASX:PLS)",
+  "Mineral Resources (ASX:MIN)",
+  "Piedmont Lithium (PLL)",
+  "Lithium Americas (LAC)",
+  "Ganfeng Lithium (SZ:002460)"
+ ],
+ "chain_fit_confidence": "medium"
+}

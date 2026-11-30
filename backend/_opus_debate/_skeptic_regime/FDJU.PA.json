@@ -1,0 +1,28 @@
+{
+  "symbol": "FDJU.PA",
+  "verdict": "CONFIRMED",
+  "kill_fact": "No hard kill. The strongest finding is on net debt. The company's own H1 2026 release (2026-07-29) reports net financial debt of EUR 1,964m. The record uses EUR 1.79B 'including leases', recomputed from the FMP balance sheet. That understates the liability by at least EUR 174m, about EUR 0.94 a share, at every valuation level. On the corrected base of about EUR 25.3 against EUR 20.81, the discount is about 18%, which is below the 20% REFLATION entry floor. The core facts check out against the IR releases: Q3 revenue down 8%, guidance cut, and the lottery decline is real and accelerating (draw games -10.3% over 9M).",
+  "corrections": [
+    "Net debt: the company reports net financial debt of EUR 1,964m at 2026-06-30 (H1 2026 release, 2026-07-29), against EUR 1.79B in the record (FMP balance-sheet recompute, including leases). If the company's definition excludes leases, the gap is about EUR 240m. This correction uses the smaller company-reported gap of EUR 174m. At about 185M shares that is -EUR 0.94 a share, applied to each level.",
+    "Q3 2026 revenue is verified from primary sources, not only trade press: 9M revenue EUR 2,576m (-5.6%) minus H1 EUR 1,782m gives Q3 of about EUR 794m. Against the implied Q3 2025 of about EUR 863m, that is about -8%. 9M GGR was EUR 6,264m (-2.8%). 9M gaming-tax increases were EUR 62m.",
+    "The lottery is deteriorating faster than H1 showed. 9M lottery GGR fell 3.5% (H1 -2.1%), and draw games fell 10.3%. Management says the jackpot shortfall 'intensified in Q3', and traffic at points of sale is weak because of the French economy.",
+    "Dividend: the bear case says the euro dividend falls with adjusted net income. On 2026-10-21 management confirmed its target of an annual dividend increase, with a payout of at least 75% of adjusted net profit. The near-term euro cut is therefore less likely than the bear case implies. The flip side is that payout cover is thinning: H1 adjusted net profit was EUR 180m, after a EUR 20m exceptional French corporate tax contribution.",
+    "New soft optionality, not a hard catalyst: a review of the Online BU's market portfolio and of non-core assets (Payment and Services BU), with conclusions due 'in early 2027 at the latest' (2026-10-21).",
+    "Not verified from primary sources in this pass: the roughly EUR 135m online write-down and the EUR 16m H1 net loss. The HTML release shows only adjusted figures. Treat both as unconfirmed."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 25.3,
+  "corrections_typed": [
+    {"field": "base_fv_px", "from": 26.2, "to": 25.3, "basis": "FDJ UNITED H1 2026 release (2026-07-29): net financial debt EUR 1,964m vs EUR 1.79B used; +EUR 174m liability / ~185M shares = -EUR 0.94/sh"},
+    {"field": "bear_px", "from": 16.6, "to": 15.7, "basis": "Same net-debt correction on the record's adverse SoP: EV 4.86B - 1.964B = 2.90B / ~185M sh = EUR 15.7 (H1 2026 release, 2026-07-29)"},
+    {"field": "bull_px", "from": 36.3, "to": 35.4, "basis": "Same net-debt correction (+EUR 174m net financial debt per H1 2026 release 2026-07-29) carried through: -EUR 0.94/sh"}
+  ],
+  "evidence": [
+    "FDJ UNITED press release 'Revenue to end-September 2026', 2026-10-21 (fdjunited.com/presse/revenue-to-end-september-2026): 9M GGR EUR 6,264m (-2.8%), revenue EUR 2,576m (-5.6%); lottery GGR -3.5%, draw games -10.3%; Online revenue EUR 619m (-8.2%); gaming-tax increases EUR 62m; 2026 guidance: low-single-digit GGR decline, mid-single-digit revenue decline, recurring EBITDA margin around 23%; annual dividend increase confirmed (payout >= 75%); portfolio and non-core asset review, conclusions early 2027",
+    "FDJ UNITED press release 'Results for the first half of 2026', 2026-07-29 (fdjunited.com/presse/results-for-the-first-half-of-2026): revenue EUR 1,782m (-4.5%), recurring EBITDA EUR 404m (22.7% margin), adjusted net profit EUR 180m incl. EUR 20m exceptional tax contribution, net financial debt EUR 1,964m, Moody's Baa1 confirmed",
+    "FDJ UNITED press release list (fdjunited.com/presse/?type=communique), retrieved 2026-10-26: guidance sequence 2026-02-19, 2026-04-21 (Q1), 2026-07-29 (H1), 2026-10-21 (9M)"
+  ],
+  "reverify": "done",
+  "reverify_note": "2026-10-26 fidelity pass. (a) All three typed corrections are in the valuation block (base 25.3, bear 15.7, bull 35.4, with _orig values kept) and in skeptic_corrections_applied; nothing was reverted or offset. computed{} matches: bear -24.56%, ER +21.58%, rr 0.88. (b) The grade follows from the corrected numbers. The record's '~21.6% clears the 20% floor' uses the pipeline's own upside convention (_post_common: floor_px = base/(1+floor) = 21.08 >= 20.81). My ~18% was a discount-to-FV convention. Either way, IMPAIRED + ON_EVENT still yields B wait-for-proof. The rewritten risk_reward, moderator_conclusion, bull/bear theses and sop_bear all cite EUR 1,964M and the corrected levels. Leftover inconsistency, not a dodge: sop_breakdown and sop_fair_value still show the old EUR 1.79B / 26.2, and sop_bull still shows EUR 1.72B / 36.3. That stale prose should be realigned next week. (c) No new claim was added to rebuild the old conclusion. The 135M write-down that I flagged as unverified was already in the record and was not added in this revision."
+}

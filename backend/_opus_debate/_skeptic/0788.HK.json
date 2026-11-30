@@ -1,0 +1,19 @@
+{
+  "symbol": "0788.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "No primary-source proof of pricing power exists, and the record points the other way. The core carrier business is shrinking faster each period: Q3 2026 operator revenue -8.0% y/y (tower -10.3%), Q3 EBITDA -12.9% to RMB 14.58bn, 9M 2026 EBITDA -12.0% to RMB 44.83bn, and tenancy down to 1.77 (interim report: group 1.78 vs 1.81 a year earlier). The three state carriers are both the only tenants and the controlling shareholders, and they set the price into the end-2027 renewal. Returns sit below the cost of capital (ROIC about 3.9%, ROE about 4.9%), gross margin is eroding (FY2025 GP/revenue 82.9% vs 94.3% in FY2023 on FMP), and reported profit growth comes from depreciation running off, not from economics. The deterministic TERMINAL-EROSION moat screen stands: the moat holds against competitors but not against the customers who own it.",
+  "corrections": [
+    "Q3 2026 balance sheet (FMP, 2026-09-30) is now fully populated. Trade receivables rose again, to RMB 108.7bn from RMB 103.5bn at 2026-06-30, so collections are worsening, not stabilising. Net debt including leases is RMB 93.6bn (total debt RMB 107.4bn less cash RMB 13.8bn), versus the RMB 92bn the record uses. This is footnote-level: it moves the bear EV/EBITDA cross-check by about RMB 0.1 per share, and the record's HK$6.60 adverse level stands.",
+    "Live price HK$9.055 (FMP quote, 2026-11-16), close to the record's HK$9.00 anchor."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "China Tower 2026 interim results announcement, HKEX 2026-08-11 (hkexnews.hk/listedco/listconews/sehk/2026/0811/2026081100154.pdf): H1 carrier revenue -5.0%, group tenancy ratio 1.78 vs 1.81 a year earlier",
+    "China Tower Q3 2026 operating update, reported 2026-10-23 (Light Reading, 'Chinese telcos' Q3 earnings drop on weak demand', plus Webull summary): Q3 operator revenue -8.0%, tower -10.3%, Q3 EBITDA -12.9% to RMB 14.576bn, 9M EBITDA -12.0% to RMB 44.828bn, tenancy 1.77. These are secondary sources; the HKEX Q3 release was not opened directly",
+    "FMP balance sheet, quarter ended 2026-09-30: accounts receivable RMB 108.71bn (RMB 103.52bn at 2026-06-30), total debt RMB 107.36bn, cash RMB 13.80bn, net debt RMB 93.55bn",
+    "FMP income statements FY2023-FY2025: revenue RMB 94.0bn / 97.8bn / 100.4bn, gross profit RMB 88.6bn / 81.2bn / 83.2bn, D&A RMB 49.0bn / 50.2bn / 48.5bn, EBITDA RMB 64.7bn / 66.0bn / 65.6bn"
+  ]
+}

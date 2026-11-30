@@ -1,0 +1,21 @@
+{
+  "symbol": "WING",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "STALE-ANCHOR / CATALYST: the record (as_of 2026-07-13) predates the Q2 2026 print (2026-07-29). Q2 domestic same-store sales fell 7.5% and full-year guidance was cut from 'down low single digits' to a 4% to 6% decline. With first-half comps of about -8.1% (-8.7% Q1, -7.5% Q2), the new guide implies second-half comps of roughly 0% to -4%. The promised 'second-half return to growth' has again been pushed out, so the soft self-help catalyst is weaker and later than the record assumes.",
+    "BEAR NUMBER TRUTH (the correction runs in the thesis's favour): the bear says earnings power is contracting, citing TTM EPS of $4.02 against FY2025's $6.21 and a latest-quarter EPS drop of 67%. That comparison is distorted by a one-time gain in Q1 2025. The recurring run-rate is growing. Q2 2026 diluted EPS was $1.15 against $0.96 a year earlier (+16.9%), and adjusted EBITDA was $66.6M (+12.5%). TTM GAAP EPS is now about $4.21 (1.15+1.08+0.96+1.02). Management still guides to double-digit adjusted EBITDA growth for the rest of the year, on 15-16% unit growth.",
+    "VALUATION LEVELS VERIFY; NO LEVEL MOVED: net debt is $1.145B at 2026-06-27 ($1.2106B long-term debt plus $61.9M leases, less $127.5M cash), matching the record's ~$1.14B. TTM FCF is $128.5M (OCF $189.5M less capex $61.0M) on ~27.2M diluted shares, about $4.72/share. The record's own bear schedule reproduces: 25x $4.21 = $105, and 22x $4.72 = $104. Book equity is negative (-$773M) and TTM buybacks are $179.6M, both as the bear states.",
+    "PRICE CONTEXT: the stock is at $104.69 (FMP quote, 2026-09-29), which is at the record's bear value of $105 and about 25x TTM EPS. It fell from $152.40 at the record's as_of date. The cheapness is not from a broken model: the bear-case arithmetic now equals the market price. But part of the gap to the $130 base comes from a fundamental guide cut that happened after the anchor date, not only from sentiment."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Wingstop Q2 FY2026 earnings call, 2026-07-29 (FMP transcript): 'second quarter same-store sales declining 7.5%'; FY domestic SSS outlook updated to a decline of 4% to 6%; unit growth guide of 15-16% reiterated; adjusted EBITDA +12.5% to $66.6M; diluted EPS $1.15, +16.9%; dividend raised to $0.33.",
+    "Wingstop 10-Q quarterly income statements via FMP (filed 2026-07-29, 2026-04-29, 2026-02-18, 2025-11-04): diluted EPS of $1.15 / $1.08 / $0.96 / $1.02 gives TTM of about $4.21; weighted diluted shares 27.25M.",
+    "Wingstop balance sheet at 2026-06-27 via FMP (10-Q filed 2026-07-29): long-term debt $1,210.6M, lease obligations $61.9M, cash $127.5M, net debt $1,145.0M, stockholders' equity -$773.0M. TTM cash flow: OCF $189.5M, capex $61.0M, FCF $128.5M, buybacks $179.6M.",
+    "FMP quote 2026-09-29: WING $104.69 (52-week range $95.82-$302.80). PRNewswire 2026-09-29: Q3 FY2026 results scheduled for 2026-10-28."
+  ]
+}

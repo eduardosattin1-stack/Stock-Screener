@@ -1,0 +1,20 @@
+{
+ "symbol": "MOD",
+ "physical_anchor": "Datacenter thermal management: chillers, coolant distribution units and heat exchangers sold to hyperscale and colocation builds",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.35,
+ "value_chain_position": "Cooling-equipment toll-taker on datacenter build-out; adjacent to, not inside, the power-delivery layers",
+ "true_competitors": [
+  "VRT",
+  "TT",
+  "JCI",
+  "CARR",
+  "ETN",
+  "Alfa Laval",
+  "Airedale"
+ ],
+ "chain_fit_confidence": "medium"
+}

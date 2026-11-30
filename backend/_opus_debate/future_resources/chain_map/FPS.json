@@ -1,0 +1,21 @@
+{
+ "symbol": "FPS",
+ "physical_anchor": "Manufactures power transformers, switchgear and electrical distribution equipment for datacenters and utilities",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.6,
+ "value_chain_position": "Grid equipment layer; sells transformers and switchgear into long interconnection and datacenter queues",
+ "true_competitors": [
+  "ETN",
+  "VRT",
+  "HUBB",
+  "POWL",
+  "Hitachi Energy",
+  "Siemens Energy",
+  "Schneider Electric",
+  "GEV"
+ ],
+ "chain_fit_confidence": "high"
+}

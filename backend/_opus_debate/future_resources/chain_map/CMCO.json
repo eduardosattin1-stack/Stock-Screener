@@ -1,0 +1,20 @@
+{
+ "symbol": "CMCO",
+ "physical_anchor": "Electric chain hoists, lifting and motion-control/linear-motion systems and automated conveyors sold into factory material handling",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Factory automation / motion control layer; cyclical industrial capex toll-taker for material handling",
+ "true_competitors": [
+  "ROK",
+  "SYM",
+  "ZBRA",
+  "KION",
+  "Daifuku",
+  "Dematic",
+  "Kito"
+ ],
+ "chain_fit_confidence": "medium"
+}

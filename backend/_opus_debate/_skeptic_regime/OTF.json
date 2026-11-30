@@ -1,13 +1,20 @@
 {
   "symbol": "OTF",
-  "verdict": "CONFIRMED",
-  "kill_fact": "",
-  "corrections": "No load-bearing bear number required correction; all verify against the Q1-2026 (March 31, 2026) primary filing. Precision note: non-accruals are 0.1% of fair value / 0.3% of cost (the bear's '10bps' references the fair-value figure and is accurate). Total debt is $6.904B with net debt-to-equity 0.85x (the bear's '$6.90B net debt is funding leverage, subtract in EV' framing is correct; it is NOT distress). First-lien senior secured is 77.7% of the book and total portfolio fair value is $14.07B. The dividend has NOT yet been cut: Q2-2026 was reaffirmed at $0.40 ($0.35 base + $0.05 special) on May 6, 2026 — the cut remains a forward PATH risk, exactly as the bear frames it, not a realized event. The bear's 'sibling Blue Owl funds already cutting' claim is STRONGER than stated and confirmed at primary source: Blue Owl Capital Corp (OBDC) cut its Q2-2026 base dividend from $0.37 to $0.31, an explicit precedent for a platform-wide reset and a direct corroboration of the dividend-overhang thesis.",
-  "value_conviction_cap": 3,
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Spillover: the record says $0.50 of spillover (cited 2026-05-07) is being spent at about $0.06 a quarter. The CFO's figure at 2026-09-30 is about $0.35 a share, helped by realized gains such as SpaceX (Q3 call, 2026-11-05). At the current $0.06 quarterly shortfall, that covers about 6 quarters, which runs past the mid-2027 coverage target. So a 2027 base cut is less near than the bear case implies; the dividend risk only bites if deployment stalls past 2027. The direction of the bear case still holds.",
+    "Litigation date: the OTF II merger class action was first filed by Girard Sharp on 2026-10-07. The 2026-11-04 and 2026-11-06 Kahn Swick & Foti notices are follow-on solicitations, not a new filing. It is a merger-disclosure claim, not a credit event, so the overhang is the same but older than the record says.",
+    "Credit drift is slightly worse than the record says: 3-to-5 rated names rose to about 9% of fair value from 7.6% in Q2, and non-accruals now span three companies with one added in Q3 (1.8% at cost / 1.1% at fair value). The bear arithmetic checks against the 2026-09-30 NAV of $16.62: a 6.7% markdown gives $15.50, and 0.50x of that is $7.75, consistent with bear_px of $7.80. Net funding of about $60M ($395M funded vs about $335M repaid) and leverage of 0.94x are confirmed. Management needs about $1.2B of net deployment to reach coverage by mid-2027. No level moves."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
   "evidence": [
-    "Blue Owl Technology Finance Corp. IR financial results, quarter ended March 31, 2026 (released May 6, 2026): NAV $16.49/sh (down from $17.33 in Q4-2025), GAAP NII $0.37/sh, adjusted NII $0.29/sh vs $0.40 dividend declared ($0.35 base + $0.05 special), non-accruals 0.1% fair value / 0.3% cost, total debt $6,904.3M, net debt/equity 0.85x, $50.2M repurchased with ~$250M remaining of the $300M authorization, total portfolio fair value $14,068.2M, 77.7% first-lien senior secured.",
-    "OTF Form 8-K / Exhibit 99.1 press release, SEC EDGAR CIK 0001747777, accession 000174777726000020 (FY2026) — corroborates the same Q1-2026 NAV, NII, dividend and buyback figures as the IR release.",
-    "Blue Owl Capital Corp (OBDC) Form 8-K, SEC EDGAR CIK 0001655888, accession 000165588826000034 (FY2026): Board declared a Q2-2026 BASE dividend of $0.31/sh, reduced from the prior $0.37/sh, citing declining base rates and spread compression — primary-source confirmation that a sibling Blue Owl BDC has already cut its base dividend, validating the bear's platform dividend-reset overhang.",
-    "Market price ~$11.13 as of June 12, 2026 (multiple market data sources) against NAV $16.49 = ~0.67x NAV / ~33% discount — confirming the discount magnitude is real and wide, but per the regime book-independence mandate it is largely shared software/AI-capex beta plus an earned distribution discount, not idiosyncratic alpha."
+    "2026-11-04 OTF Q3-2026 results release (PRNewswire): GAAP/adjusted NII $0.29 vs $0.30; NAV $16.62 vs $16.48; net debt-to-equity 0.94x; non-accruals 1.8% cost / 1.1% FV vs 0.6% / 0.1%; $441M commitments, $334M repayments; $55M buyback; $900M new debt raised",
+    "2026-11-05 OTF Q3-2026 earnings call (FMP transcript): spillover about $0.35/share at quarter end; coverage of the $0.35 base dividend expected by mid-2027, needing about $1.2B of net deployment and leverage near 1.15x; 3-to-5 rated names about 9% of FV; 2028 maturities about 16% of FV; IREN $180M fixed-rate GPU slice",
+    "2026-10-07 GlobeNewswire / Girard Sharp: securities class action filed for former OTF II holders over the 2025-03-24 merger (2026-11-04 Kahn Swick & Foti notice on BusinessWire is a follow-on)",
+    "2026-11-10 FMP quote: OTF $9.735, 52-week range $8.76-$15.00"
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "symbol": "WFRD",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Load-bearing balance-sheet inputs verify: Q3-2026 10-Q (filed 2026-10-21) shows cash $1,161M vs total debt $1,628M incl. $148M leases = net debt $467M; diluted shares 72.2M (market cap $6.196B / $85.50 = ~72.5M). The 2026-10-30 redemption of $236M 8.625% notes used cash on hand, so net debt is unchanged; no correction to the valuation levels.",
+    "Earnings-quality footnote: the Q3-2026 GAAP EPS of $1.66 (cited as a ~37% beat) rode a ~3% effective tax rate ($4M tax on $129M pretax); Q1 and Q4-2025 also booked tax benefits. At a normal ~25% rate Q3 EPS would be about $1.25, roughly in line with consensus. The EV/EBITDA-based fair value is unaffected, but the 'beat' should not be read as operating upside.",
+    "GAAP EBITDA over the trailing four quarters is about $837M (227+173+192+245) against the ~$1.0B adjusted figure, a recurring ~$160M/yr gap from add-backs (restructuring, conflict and portfolio charges). The base case's ~8x multiple on adjusted EBITDA is about 9.5x on GAAP EBITDA, so the bear's $63 (5.5x on $0.92B) is the more conservative anchor if those charges keep recurring.",
+    "Catalysts stay SOFT: the Venezuela (Eni Junin-5, 2026-10-28) and Equinor/NCS offshore completions items are real awards, but neither is sized as contracted 2027 revenue, and management has explicitly not built in a Middle East recovery."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "WFRD 10-Q balance sheet 2026-09-30 (filed 2026-10-21, via FMP): cash $1,161M, total debt $1,628M incl. leases $148M, net debt $467M",
+    "WFRD Q3-2026 income statement (filed 2026-10-21, via FMP): revenue $1,143M, pretax $129M, tax $4M, diluted EPS $1.66, diluted shares 72.2M; trailing-4Q GAAP EBITDA ~$837M",
+    "Weatherford press release 2026-10-30 (GlobeNewswire): redemption of all $236M 8.625% Senior Notes due 2030 at par using cash on hand",
+    "Weatherford press releases 2026-10-28 (Eni Junin-5, Venezuela) and 2026-10-08 (Equinor two-year extension + Statfjord/Oseberg completions award)"
+  ]
+}

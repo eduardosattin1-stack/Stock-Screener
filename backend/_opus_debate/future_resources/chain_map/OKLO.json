@@ -1,0 +1,21 @@
+{
+ "symbol": "OKLO",
+ "physical_anchor": "Aurora fast-spectrum liquid-metal-cooled microreactor powerhouses (pre-revenue, NRC COL stage) plus fuel recycling plans",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "SMR developer: owner-operator of small reactors selling power to datacenter and industrial offtakers",
+ "true_competitors": [
+  "SMR",
+  "NNE",
+  "BWXT",
+  "CEG",
+  "TLN",
+  "VST",
+  "TerraPower",
+  "X-energy"
+ ],
+ "chain_fit_confidence": "high"
+}

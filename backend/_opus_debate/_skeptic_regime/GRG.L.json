@@ -1,0 +1,16 @@
+{
+  "symbol": "GRG.L",
+  "verdict": "REFUTED",
+  "kill_fact": "No value edge at the current price: the record's own base fair value (2,050p) sits about 12% BELOW the live 2,318p (FMP quote 2026-11-09), and the price is ~32% above its 200-day average (1,750p) and ~4% off the 52-week high (2,416p). The load-bearing numbers verify against the FY2025 accounts (diluted EPS 119p vs 150p in 2024, net income GBP122.2m, ~102.5m diluted shares, operating profit GBP183.7m down from GBP209.4m), so the recovery is from a depressed base and is already priced at ~16.5x forward on ~140p. Upcoming items are cost/risk not upside: ~GBP60m factory-closure cost with savings only from 2028-29, management-flagged 2027 inflation pressure on a wage-heavy model, and a 20-year CFO departing at year-end 2026. Catalyst is already FIRED (Q3 guidance raise 2026-09-30); the factory decision due late Nov-2026 is a cost event, not a re-rating trigger.",
+  "corrections": [],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP quote GRG.L 2026-11-09: price 2,318p, 52w range 1,407-2,416p, 50d avg 2,040p, 200d avg 1,750p, market cap GBP2.36bn",
+    "FMP income statement FY2025 (period end 2025-12-31): revenue GBP2,151.2m, operating income GBP183.7m (FY2024 GBP209.4m), net income GBP122.2m (FY2024 GBP153.4m), diluted EPS 1.19 GBP (FY2024 1.50), diluted shares 102.48m",
+    "Greggs Q3 trading update 2026-09-30 (as cited in dossier GRG.L.md, not independently re-fetched): proposed closure of four factories, ~GBP60m cost, ~GBP20m annual savings from 2028-29, decision expected end-Nov 2026; 'signs of greater inflationary pressures in 2027'; small net cash",
+    "Greggs FY2025 results call 2026-03-02 (dossier): CFO concedes like-for-like sales broadly in line with the market; ROCE fell to 16%"
+  ]
+}

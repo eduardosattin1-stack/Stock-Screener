@@ -1,6 +1,6 @@
 # MMT.PA - Groupe M6 (Metropole Television) - forensic dossier
 
-As of 2026-11-09. Price used: 11.28 euros (Euronext Paris, MMT.PA, FMP live quote 2026-11-09). Sources: full-year 2025 call (2026-02-17), first-half 2026 call (2026-07-28), third-quarter 2026 revenue release (2026-11-03, as reported by abcbourse and Zonebourse/Bourse Direct), prior committee record dated 2026-10-12.
+As of 2026-11-30 (continuing coverage; refreshed from the 2026-11-09 dossier). Price used: 11.00 euros (Euronext Paris, MMT.PA, FMP live quote 2026-11-30). Sources: full-year 2025 call (2026-02-17), first-half 2026 call (2026-07-28), third-quarter 2026 revenue release (2026-11-03, as reported by abcbourse and Zonebourse/Bourse Direct), prior committee record dated 2026-10-12.
 
 ## 1. NARRATIVE ARC
 
@@ -39,6 +39,6 @@ Green: real and repeated share gains; streaming growing about 22-27%; net cash o
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-A well-run, low-debt share-winner in a structurally shrinking market. Capital allocation is shareholder-friendly in form (high payout) but the payout exceeds current earnings and is undecided until full-year results on 2027-02-23. The latest dated numbers (2026-11-03) confirm the operating claims and do not change the earnings arithmetic. At 11.28 euros the price sits above any fair value this committee can build from declining earnings power.
+A well-run, low-debt share-winner in a structurally shrinking market. Capital allocation is shareholder-friendly in form (high payout) but the payout exceeds current earnings and is undecided until full-year results on 2027-02-23. The latest dated numbers (2026-11-03) confirm the operating claims and do not change the earnings arithmetic. At 11.00 euros (2026-11-30) the price still sits above any fair value this committee can build from declining earnings power. No new company disclosure was found between 2026-11-09 and 2026-11-30 (FMP stock news empty; web search surfaced only the 2026-11-03 third-quarter coverage). Since 2026-11-09 the stock has eased 2.5% from 11.28 to 11.00 euros while TF1 fell about 5% (6.48 to 6.145), ITV about 8% (66.9 to 61.55 pence) and ProSiebenSat.1 about 22% (3.23 to 2.51 euros): a sector-wide pullback in which M6 held up best.
 
 CREDIBILITY_SCORE: 3 | TRAJECTORY: PIVOTING

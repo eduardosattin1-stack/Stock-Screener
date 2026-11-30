@@ -1,0 +1,20 @@
+{
+  "symbol": "GLW",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Minor: the adverse SoP divides by ~880M diluted shares; the 10-Q for the quarter to 2026-09-30 shows 871M weighted diluted shares, which moves the bear level only from ~$60.8 to ~$61.4 - inside the record's rounding to $60, so no typed correction.",
+    "Context, not a correction: customer prepayments are visible on the 2026-09-30 balance sheet as $2.70B of deferred revenue ($501M current + $2.20B non-current). This supports the bear point that part of trailing free cash flow is advance cash that unwinds as committed volume ships. Treat FCF-based value anchors as flattered by up to that amount.",
+    "Context: Q3 2026 GAAP revenue was $4.855B and GAAP diluted EPS was $0.78, against core $5.08B and $0.91. The core-to-GAAP gap the bear case cites is confirmed in the filing."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "GLW 10-Q, quarter ended 2026-09-30 (filed 2026-10-29), via FMP statements: total debt $9.171B incl. $971M leases, cash $2.537B, net debt $6.634B; deferred revenue $501M current + $2.200B non-current; minority interest $617M.",
+    "GLW 10-Q Q3 2026 income statement (filed 2026-10-29), via FMP: revenue $4.855B, GAAP net income $680M, diluted EPS $0.78 on 871M weighted diluted shares.",
+    "FMP quote for 2026-11-24: $101.88 (-5.9% that day), 52-week range $80.27-$271.78, 50-day average $134.86, 200-day average $156.39. This confirms a sector-wide de-rating with no company-specific miss.",
+    "FMP stock news 2026-11-01 to 2026-11-24: no new litigation, covenant, guidance cut or equity issuance beyond the existing $2B at-the-market programme. Sell-side and press coverage is upgrades on the dip (e.g. Seeking Alpha 2026-11-17 and 2026-11-19)."
+  ]
+}

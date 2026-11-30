@@ -1,0 +1,34 @@
+{
+  "symbol": "RDDT",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "The bear case says management 'guided' total DAUq down a low double-digit percent in Q4 2026. The Q3 2026 call (2026-10-29) frames it as a conditional extrapolation, not guidance: 'if this rate of decline continues, current trends would suggest that total DAUqs could fall ... by a low double-digit percentage'. On the same call management said logged-in and app DAU grew sequentially in Q3. So the bear's own confirm signal (logged-in DAU down quarter on quarter) had not fired as of the last print.",
+    "Share count: the bear SOP divides by ~202M (Q3 weighted diluted, 201.86M per the 10-Q). The CFO gave fully diluted shares outstanding as 206.3M at Q3. Re-cutting the bear's own schedule on 206.3M: ads $8.4B = $40.7, licensing $0.6B = $2.9, net cash $3.03B = $14.7, total ~$58 (was $60). Downside floor (net cash per share) is ~$14.7 (was $15).",
+    "These verify as stated: Q4 2026 revenue guide $1.00-1.03B (38-42% growth), Q3 revenue $895M (+53%), Q3 effective tax rate ~2% under a full US valuation allowance, cash and marketable securities $3.03B with $31M of lease debt only, Q3 buyback ~$100M at just under $150, and CEO comments that search referral declines continued after the call (2026-11-12). A plaintiff-firm 'investigation' (Kirby McInerney, 2026-11-17) is a solicitation, not a filed action. It is not a disqualifier for now.",
+    "Thesis check: at $93.83 the market cap is ~$18.1B and EV is ~$15.1B. Q3 GAAP operating income was $262M, ~$1.05B annualised before any 2027 growth, so the stock already prices a large part of the bear's AI-search erosion. The cheapness is not obviously a value trap, but the bear case is live and unresolved until the Q4 2026 print (logged-in DAU, revenue vs the $1.00B low end) and the licensing renewals (OpenAI/Google; 'active discussions', no update)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 60.0,
+      "to": 58.0,
+      "basis": "Q3 2026 call 2026-10-29: fully diluted shares 206.3M (not ~202M). Bear schedule ($8.4B ads + $0.6B licensing + $3.03B net cash) / 206.3M = ~$58."
+    },
+    {
+      "field": "downside_floor_px",
+      "from": 15.0,
+      "to": 14.7,
+      "basis": "Q3 2026 10-Q (filed 2026-10-30): cash + marketable securities $3.033B, lease debt $31M; / 206.3M fully diluted shares (Q3 call 2026-10-29) = ~$14.7."
+    }
+  ],
+  "evidence": [
+    "Reddit Q3 2026 10-Q (filed 2026-10-30, via FMP): revenue $894.96M, operating income $261.6M, tax $5.8M on $289.0M pre-tax, cash + short-term investments $3.033B, total debt $31.4M (leases), weighted diluted shares 201.86M",
+    "Reddit Q3 2026 earnings call (2026-10-29): Q4 revenue guide $1.00-1.03B; DAUq 'could fall ... low double-digit percentage' only 'if this rate of decline continues'; logged-in and app DAU grew sequentially; fully diluted shares 206.3M; ~$100M buyback at just under $150",
+    "CEO Steve Huffman interview, Yahoo Finance Invest 2026 (2026-11-12): search referral decline continued after the call; logged-in experience test in the US this quarter",
+    "FMP quote 2026-11-30: $93.83, market cap $18.12B, 52-week range $84.60-$263.50"
+  ]
+}

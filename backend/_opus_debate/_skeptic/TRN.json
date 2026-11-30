@@ -1,0 +1,27 @@
+{
+  "symbol": "TRN",
+  "verdict": "REFUTED",
+  "kill_fact": "The $32.5 base fair value cannot be defended from primary sources. On the record's own sum-of-parts schedule (Rail Products ~$0.60B, investments ~$0.25B, corporate costs -$0.45B, net debt $5.07B, 81.6M shares), $32.5 a share needs the ~$5.7B owned fleet valued at about 1.28x book. The primary evidence on leasing pricing points the other way. The future lease rate differential fell from 18.3% (Q2-2025) to 1.2% (Q1-2026) and was only 3.5% in Q2-2026, and the 10-year Treasury is near 5.3%. The moat screen also flags returns below the cost of capital: excluding the non-cash Napier Park gains, core earnings run about $1.2-1.5 a share. The Napier Park step gains ($194M in Q4-25, $132M in Q2-26) do show the fleet is worth more than book. That supports a modest premium, not 1.28x. At 1.15x book the same schedule gives about $23 a share, below the $25.52 price, so the seat has no margin of safety. Separately, the 2026-09-30 UTLX antidumping and countervailing duty petition (ITC 701-TA-809 / 731-TA-1810) is a live threat to the Mexican tank-car business that the base case does not price in.",
+  "corrections": [
+    "Base fair value repriced from $32.5 to $23.0. The sum-of-parts fleet multiple is set to 1.15x book (5.7B x 1.15 = 6.56B; + Rail Products 0.60B + investments 0.25B - corporate 0.45B = EV 6.96B; - net debt 5.07B = 1.89B / 81.6M shares = ~$23). The base case implicitly needed ~1.28x book.",
+    "In the dissenting models, the DCF-FCFF and Owner Earnings inputs are wrong for this business because they treat growth fleet capex as maintenance spending. That error is not enough to rescue $32.5: valuing the lessor on its assets still clears the price only with a fleet premium that today's 1.2-3.5% lease-rate differential does not support.",
+    "Catalyst is SOFT_EXTENDED. The manufacturing recovery has slipped for five quarters, and holding FY26 guidance depends on an H2 delivery ramp ahead of the 2026-10-29 Q3 print."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 23.0,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 32.5,
+      "to": 23.0,
+      "basis": "Record's own sum-of-parts with the owned fleet at 1.15x book instead of the ~1.28x implied by $32.5. Fleet premium supported by the Napier Park gains (8-K 2026-07-30) but capped by the lease rate differential falling to 3.5% (Q2-26 call 2026-07-30). Net debt $5.07B and 81.6M shares unchanged. Arithmetic: (6.56+0.60+0.25-0.45-5.07)B/81.6M = $23.0."
+    }
+  ],
+  "evidence": [
+    "Trinity Q2-2026 results and earnings call, 2026-07-30 (Business Wire / 8-K; earningswhispers transcript): LTV 69.1% on net book value; $132M non-cash Napier Park gain; lease rate differential 3.5%; cash $156M; committed liquidity $1.0B.",
+    "Trinity Q1-2026 8-K exhibit 99.2 conference call, sec.gov 2026-04-30 (Archives/edgar/data/0000099780/000009978026000035): lease rate differential 1.2%, renewal success 60%.",
+    "USITC notice Investigation Nos. 701-TA-809 and 731-TA-1810 (Preliminary), 2026-10-01 (usitc.gov), plus Federal Register 2026-20349: UTLX petition of 2026-09-30 on railway tank cars from Mexico.",
+    "Trinity Industries statement on the AD/CVD petition, 2026-10-05: will fully defend; cites its Monclova, Mexico tank-car production."
+  ]
+}

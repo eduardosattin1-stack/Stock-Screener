@@ -1,0 +1,22 @@
+{
+ "symbol": "LBRT",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "No load-bearing number moved. Every bear input verifies against the Q3 2026 10-Q data (filed 2026-10-22): cash $118.97M (from $555.4M), Q3 capex $626.0M, Q3 FCF -$403.1M, TTM FCF -$652.5M (Q4-25 -10.0 / Q1-26 -148.6 / Q2-26 -90.8 / Q3-26 -403.1), total debt $1,603.5M incl. $313.0M leases, net debt $1,484.6M, long-term debt $1,278.7M (the zero-coupon converts). Share count ~163.2M (mkt cap $1.833B / $11.23), so bear SoP $1.23B equity = ~$7.5/sh holds.",
+  "Unresolved risk, NOT typed (cannot verify Q4 capex): the bear SoP uses 2026-09-30 net debt. With $119M cash and capex still running, year-end net debt is likely higher; every extra $100M of Q4 burn takes ~$0.60/sh off the $7.50 bear. Liquidity now hinges on the revolver or new capital before the power ESA is signed.",
+  "Catalyst is correctly labelled SOFT_EXTENDED: the ~500 MW ESA with the unnamed AI lab is 'targeted' for December 2026, not signed; no press release since 2026-10-21 announces it (FMP press-release feed checked 2026-11-25). Do not treat it as hard.",
+  "Accounts payable jumped from $417.3M to $739.1M in Q3 (accrued expenses line went from $256.9M to 0, so ~$65M net stretch); Q3 OCF of $222.9M was flattered by +$86.4M working capital. Footnote-level, but Q3 OCF overstates the run-rate."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "catalyst",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "LBRT 10-Q Q3 2026 balance sheet and cash-flow statement, filed 2026-10-22 (via FMP statements): cash $118,973K, capex -$625,957K, FCF -$403,091K, total debt $1,603,534K, leases $312,962K, net debt $1,484,561K, accounts payable $739,148K",
+  "Liberty Energy Q3 2026 results press release, Business Wire 2026-10-21: revenue $1.2B (+26% y/y), net loss $39M (-$0.24/sh), adjusted EPS $0.06, adjusted EBITDA $142M",
+  "Liberty Energy dividend press release, Business Wire 2026-10-20: quarterly dividend $0.10, payable 2026-12-18, funded while TTM FCF is about -$652M",
+  "FMP quote 2026-11-24 close: $11.23, 52-week range $10.62-$34.48, market cap $1.833B; Zacks 2026-11-20: shares down 20.7% since the Q3 report, no ESA signing announced"
+ ],
+ "carried_from_book": "regime"
+}

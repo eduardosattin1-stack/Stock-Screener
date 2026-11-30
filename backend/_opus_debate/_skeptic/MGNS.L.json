@@ -1,0 +1,22 @@
+{
+ "symbol": "MGNS.L",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "Price check: 4,314p (FMP quote, 2026-11-30) against the record's 4,312p - no change to any level or ratio.",
+  "The balance-sheet inputs match the 30 June 2026 half-year balance sheet: cash 491.6m, total debt 141.5m (97.5m current plus 44.0m non-current leases). Cash less the non-lease debt is about 418m, which matches the record's net cash. The 1,186.2m of other current liabilities and 90.3m of deferred revenue the bear cites also match. The 150m customer-advance unwind in the adverse case is a judgement call, not a filed figure. It can be argued either way; it does not change the thesis.",
+  "The adverse-case arithmetic holds: 630 + 270 + 247 + 425 + 117 - 175 + 190 = 1,704m, less 68m leases and 34m building safety = 1,602m, divided by 49.1m diluted shares = about 3,263p. Shares in issue are about 48.63m after the November buybacks, so the per-share levels are slightly understated (by about 1%, immaterial).",
+  "NOT VERIFIED this run: FMP has no transcript, press releases or news for MGNS.L after 2026-10-15. Two claims stay open: the second model's 57.7m building-safety provision (the record deducts 34m net), and the Partnership Housing downgrade on 5 November 2026. Even the full 57.7m would cost about 48p a share, well inside the bear-to-base range. Neither breaks the thesis. The cheapness is a cyclical-peak discount (Fit Out margins at a record, consensus EPS about -7%). It is already priced into the adverse case, and we found no hidden disqualifier: no debt covenants (the company has net cash), no dilution (a buyback is running), and no litigation or regulatory action on file."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP balance sheet, half-year to 2026-06-30 (MGNS.L): cash 491.6m GBP, total debt 141.5m incl. 44.0m non-current leases, net debt -350.1m, other current liabilities 1,186.2m, deferred revenue 90.3m, equity 773.3m.",
+  "FMP quote 2026-11-30: 4,314p, 52-week range 3,794-5,730p, 50-day average 4,179p, 200-day average 4,450p, market value about 2.04bn GBP.",
+  "FMP search-stock-news and search-press-releases for MGNS.L (queried 2026-11-30): no items returned after 2026-10-15, so no new disqualifying event was found in licensed feeds.",
+  "Company RNS trading update, 2026-11-05 (as summarised in dossier MGNS.L.md): full year slightly ahead of expectations, Partnership Housing below expectations, buyback of up to 75m launched."
+ ],
+ "carried_from_book": "regime"
+}

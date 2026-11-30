@@ -1,0 +1,21 @@
+{
+ "symbol": "HBM",
+ "physical_anchor": "Mines and concentrates copper (Constancia, Snow Lake, Copper World development) plus zinc, gold and silver byproduct",
+ "chains": [
+  "copper_electrification"
+ ],
+ "business_model": "producer",
+ "commodity_revenue_share": 0.7,
+ "value_chain_position": "Mid-tier copper producer selling concentrate; with Copper World as brownfield growth",
+ "true_competitors": [
+  "FCX",
+  "SCCO",
+  "TECK",
+  "ERO",
+  "CS.TO",
+  "LUN.TO",
+  "FM.TO",
+  "ANTO.L"
+ ],
+ "chain_fit_confidence": "high"
+}

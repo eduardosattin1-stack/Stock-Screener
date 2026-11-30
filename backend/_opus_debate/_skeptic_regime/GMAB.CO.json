@@ -1,0 +1,21 @@
+{
+  "symbol": "GMAB.CO",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "The LiGeR-HN1 overall-survival result (HR 0.50, 95% CI 0.37-0.67) is from the FIRST INTERIM analysis assessed by the IDMC (company announcement 2026-10-28), not a final analysis. Treat the petosemtamab first-line label as a regulatory-review risk, not a de-risked asset.",
+    "Darzalex royalty end-date, previously flagged as unverified, now verifies against the primary filing: Genmab's FY2024 annual report (SEC Form 6-K exhibit 99.1, filed 2025) states daratumumab patents expire in the US in 2029, Europe in 2031 and Japan begin to expire in 2030, and that Genmab expects royalties to begin to decline materially in 2029. A binding arbitration also found Genmab is NOT entitled to royalties on J&J's separate subcutaneous patent portfolio. This matches the record's adverse assumption (royalty ends near the end of the decade), so no level moves; it confirms the cash-flow cliff is roughly 2029-2031 and the three launches must ramp before then.",
+    "Load-bearing bear figures verify against the Q3 2026 filing (filed 2026-11-05): net debt $3.338B (cash $1.86B, total debt $5.198B incl. $206M leases), operating income $441M, interest expense $111M against $25M interest income. Implied ordinary share count about 61.5M is consistent with the record's $22.7B equity to about $369/share to about 2,420 DKK bridge.",
+    "Catalyst is FIRED and the stock trades at 3,581 DKK (FMP 2026-11-10), near the top of its 52-week range (1,512-3,947). Upside to base about 21% against about 32% downside to bear: a thin value-lane asymmetry after the binary resolved, but a sizing and entry judgement, not a kill fact."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Genmab FY2024 annual report, SEC Form 6-K ex99.1 (sec.gov/Archives/edgar/data/1434265/000155837025000831): daratumumab patents expire US 2029, EU 2031, Japan from 2030; royalties expected to decline materially from 2029; arbitration denied royalties on J&J subcutaneous patents; tiered royalty 12-20% of net sales.",
+    "FMP GMAB Q3 2026 balance sheet and income statement (period 2026-09-30, filed 2026-11-05): cash $1,860M, total debt $5,198M, net debt $3,338M; operating income $441M, interest expense $111M.",
+    "Genmab company announcement 2026-10-28 (GlobeNewswire): Phase 3 LiGeR-HN1 met both primary endpoints at FIRST INTERIM analysis, OS HR 0.50 (95% CI 0.37-0.67).",
+    "FMP quote GMAB.CO 2026-11-10: 3,581 DKK (-80 on the day)."
+  ]
+}

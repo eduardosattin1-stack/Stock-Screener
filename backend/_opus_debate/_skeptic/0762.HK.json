@@ -1,0 +1,28 @@
+{
+  "symbol": "0762.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Adverse level is set above its own arithmetic: the record's sop_bear schedule (RMB12bn x 7 = RMB84bn + 70% of RMB44.1bn net cash = RMB31bn; RMB115bn / 30.6bn shares = RMB3.76) converts at the live CNYHKD 1.176 to HK$4.42, yet bear_px is held at the prior committee's HK$4.62. Corrected bear_px to HK$4.42.",
+    "Price has drifted to HK$5.36 (FMP quote 2026-11-30, near the HK$5.11 52-week low, 50-day avg HK$5.46, 200-day HK$6.57) from the HK$5.51 used in risk_reward; the pipeline recomputes the ratios.",
+    "Load-bearing inputs VERIFY: net cash RMB44.1bn at 2026-06-30 (cash + short-term investments RMB75.44bn vs total debt incl. leases RMB31.34bn); Q3-2026 attributable profit RMB3.81bn, so 9M = RMB9.47bn + RMB3.81bn = RMB13.28bn, -33.6% vs RMB20.0bn 9M-2025; diluted shares ~30.6bn. The H2 'narrowing' has not shown up in Q3; the bear's RMB12bn profit assumption is below the 2026 run-rate (9M RMB13.3bn plus a seasonally small Q4), so the bear is conservative, not optimistic.",
+    "No hidden disqualifier found: no FMP news of litigation, regulatory action or dilution since 2026-10-01. The real thesis risk remains the one the bear already names - the interim dividend cancelled 2026-08-18 means net cash and FCF are not owner-controlled; the March-2027 final dividend is the soft, policy-set catalyst (correctly tagged SOFT_EXTENDED)."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 6.80,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 4.62,
+      "to": 4.42,
+      "basis": "Record's own sop_bear schedule: (RMB12bn x 7 + 0.7 x RMB44.1bn net cash at 2026-06-30 per interim balance sheet) / 30.6bn shares = RMB3.76 x CNYHKD 1.176 (FMP 2026-11-30) = HK$4.42"
+    }
+  ],
+  "evidence": [
+    "FMP balance sheet 0762.HK period 2026-06-30 (interim, HKEX 2026-08-18 announcement 2026081800335): cash+ST investments RMB75.437bn, total debt RMB31.341bn -> net cash RMB44.1bn",
+    "FMP income statement 0762.HK Q3-2026 (period to 2026-09-30, from the 2026-10-29 nine-month key data): net income RMB3.812bn, weighted diluted shares 30.598bn; H1 attributable profit RMB9.47bn (-34.6%) per HKEX interim 2026-08-18",
+    "The Standard 2026-10-29: China Unicom profit drops 33.6% for first three quarters (9M-2025 base RMB20.0bn, +5.1% per the 2025 3Q release)",
+    "FMP quote 0762.HK 2026-11-30: HK$5.36, 52w range 5.11-9.21, market cap HK$164.0bn; FMP CNYHKD 1.1762"
+  ]
+}

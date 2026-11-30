@@ -1,0 +1,19 @@
+{
+ "symbol": "LFUS",
+ "physical_anchor": "Manufactures circuit-protection components (fuses), power semiconductors and sensors used in electrical/electronic systems for automotive, industrial, EV-charging, data-center and grid-adjacent power-distribution equipment.",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.0,
+ "value_chain_position": "Grid/electrical-equipment component layer -- supplies circuit-protection, power semiconductors and sensors into power-distribution, EV-charging and datacenter electrical systems.",
+ "true_competitors": [
+  "Eaton (ETN)",
+  "Vishay Intertechnology (VSH)",
+  "Amphenol (APH)",
+  "TE Connectivity (TEL)",
+  "Sensata Technologies (ST)",
+  "Bel Fuse (BELFA)"
+ ],
+ "chain_fit_confidence": "medium"
+}

@@ -1,0 +1,21 @@
+{
+ "symbol": "MYRG",
+ "physical_anchor": "Builds high-voltage transmission lines, substations and distribution networks for utilities and commercial/industrial sites",
+ "chains": [
+  "power_for_ai"
+ ],
+ "business_model": "equipment_services",
+ "commodity_revenue_share": 0.4,
+ "value_chain_position": "Grid EPC and interconnection layer: electrical contractor for transmission, distribution and datacenter power",
+ "true_competitors": [
+  "PWR",
+  "MTZ",
+  "EME",
+  "IESC",
+  "PRIM",
+  "DY",
+  "ACM",
+  "FIX"
+ ],
+ "chain_fit_confidence": "high"
+}

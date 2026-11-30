@@ -1,0 +1,21 @@
+{
+ "symbol": "PONY",
+ "physical_anchor": "Robotaxi autonomous-driving stack (sensors, compute, fleet operations) deployed on partner-built vehicles",
+ "chains": [
+  "robotics_automation"
+ ],
+ "business_model": "developer",
+ "commodity_revenue_share": 0.8,
+ "value_chain_position": "Humanoid/physical-AI developer layer: sells robotaxi and robotruck driving services and licensing",
+ "true_competitors": [
+  "WRD",
+  "BIDU",
+  "WAYMO",
+  "MBLY",
+  "TSLA",
+  "AUR",
+  "KDK",
+  "NVDA"
+ ],
+ "chain_fit_confidence": "medium"
+}

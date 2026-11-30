@@ -1,0 +1,23 @@
+{
+ "symbol": "UPBD",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "MOAT screen overstated: the deterministic flag says returns falling and gross margin eroding, but the Q3 2026 10-Q (filed 2026-10-30) shows gross margin of 50.6% ($580.2M / $1,146.2M), up from 48.3% in Q3 2025 ($563.1M / $1,164.7M). GAAP operating income was $71.2M vs $52.8M (+35% y/y) and GAAP diluted EPS $0.58 vs $0.22. Returns are RISING off a trough. This comes from tighter underwriting (charge-offs 8.7%), not proven pricing power. The long-run gross-margin decline (61.6% in 2019 to about 50%) is a mix shift toward Acima, not a current erosion.",
+  "Returns are still near or below the cost of capital. Rough check: TTM GAAP operating income about $260M (Q4-25 $57.2M + Q1 $77.4M + Q2 $54.3M + Q3 $71.2M), taxed at about 26%, gives about $192M against roughly $2.26B of invested capital (equity $750M + debt incl. leases $1,631M - cash $125M). That is about 8.5%, under a plausible 10%+ cost of capital for a levered subprime lessor. The moat is narrow and cyclical, but it is not terminal-eroding.",
+  "Volume is still shrinking: revenue -1.6% y/y in Q3 2026, Acima GMV -11%, and Q4 GMV guided only to flat. The attorney-general settlement amount is still undisclosed (only described as 'substantial legal payments' inside the ~$250M FY2026 FCF guide). A data-breach claims investigation was announced 2026-10-01. These are real but already listed in the bear case. None is a hidden disqualifier.",
+  "The load-bearing numbers verify against the Q3 2026 10-Q: net debt $1.506B including leases ($1.631B total debt incl. $283M leases - $125M cash) and $1.222B excluding leases; basic weighted shares 58.28M, diluted 58.77M (record uses 58.5M, immaterial); market cap $1.33B at $22.84. No level moves.",
+  "Note: the price ran +10.3% to $22.84 on 2026-11-02, near the 52-week high of $23.98. That leaves about 23% to the $28 base. The margin of safety is thinner than when the thesis was formed, but this is a pricing point, not a fact error."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "UPBD 10-Q Q3 2026 (filed 2026-10-30; FMP statements): revenue $1,146.2M vs $1,164.7M Q3-25; gross profit $580.2M vs $563.1M; operating income $71.2M vs $52.8M; diluted EPS $0.58 vs $0.22",
+  "UPBD 10-Q balance sheet 2026-09-30 (FMP): total debt $1,630.7M incl. $283.2M lease obligations, cash $125.1M, net debt $1,505.6M, equity $750.1M",
+  "Upbound Q3 2026 results press release, Business Wire 2026-10-29, and Q3 2026 earnings call 2026-10-29: Q3 beat, FY FCF guide ~$250M after 'substantial legal payments', settlement size undisclosed",
+  "GlobeNewswire 2026-10-01: Ademi LLP data-breach claims investigation (Rent-A-Center/Acima/Brigit)"
+ ],
+ "carried_from_book": "regime"
+}
