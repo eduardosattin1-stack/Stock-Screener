@@ -199,6 +199,20 @@ earnings / cash-flow baskets held in about 2 of 167 entries. Results: `_opus_deb
   A real but modest gain - the larger defects (financials in non-financial baskets, debt/minorities,
   European by-nature gross profit) are untouched. Test: `backend/tests/test_basket_agreement.py`.
 
+### Value-book trim-out, ledger fills, manual runs (2026-11-30, Bruno)
+
+- **Trim-out (value Director rubric, rule 1b).** A held seat at or above its trim line (`trim_line_hit`,
+  price >= 85% of fair value) is trimmed out when a replacement is graded buy-now on a full debate <=21
+  days old, sits >=15 points deeper in `sop_mos_pct`, and breaks no sector / theme / cluster limit counted
+  after the seat leaves. Smallest discount out first, at most 2 per run, no replacement = KEEP. This is a
+  membership rule on the real-money book: change the numbers only on Bruno's call.
+- **Director ledger carries the tracker's fills.** `write_director_ledger` prints each held seat's buy
+  price, date, last mark and return, and resolves a pending order whose gate is already met (the tracker
+  only books a fill at publish, after the Director has written).
+- **The weekly run is manual.** The in-app `speculair-opus-weekly` task is disabled; its SKILL.md is the
+  runbook. `_run_state.json` records prepped / debated / published and a published run releases the lock.
+  `_opus_debate/_debate_requests.json` queues names for one full debate outside the screen.
+
 ## Other standing notes
 
 - `apply_macro_tilt` / `regime_composite_floor` in `macro_regime.py` are imported but
