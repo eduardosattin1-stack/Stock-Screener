@@ -123,11 +123,25 @@ def classify(g_base, c_base, price, g_letter, skA):
     return "confirmed", [f"its value is {gap * 100:+.0f}% from ours" if gap is not None else "values agree"]
 
 
+def _week_model(week_dir, picks, default="gemini-4-argon"):
+    """The model the second committee says it ran as (most common run.json value this week). The
+    label was hardcoded until Week 49, which ran as gemini-4-carbon and was published as argon."""
+    seen = {}
+    for p in picks.get("picks") or []:
+        try:
+            m = json.loads((week_dir / p["symbol"] / "gemini" / "run.json").read_text(encoding="utf-8-sig")).get("model")
+        except Exception:
+            m = None
+        if isinstance(m, str) and m.strip():
+            seen[m.strip()] = seen.get(m.strip(), 0) + 1
+    return max(seen, key=seen.get) if seen else default
+
+
 def pickup(week_dir, push=True):
     picks = json.load(open(week_dir / "picks.json", encoding="utf-8"))
     quad = json.load(open(D / "macro_regime.json", encoding="utf-8")).get("quadrant")
     out = {"week": picks["week"], "generated_at": datetime.now().isoformat(timespec="seconds"),
-           "model": "gemini-4-argon", "method": "blind second debate + two-way skeptic, graded with our rules",
+           "model": _week_model(week_dir, picks), "method": "blind second debate + two-way skeptic, graded with our rules",
            "scope": picks.get("scope") or "seats", "picks": {}}
     # which names we hold: the universe export keeps this map OUT of the week folder (blindness)
     try:
