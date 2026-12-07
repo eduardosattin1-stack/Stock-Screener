@@ -1019,42 +1019,27 @@ def _ttm_block(sym: str) -> str:
                            params={"symbol": sym, "period": "quarter", "limit": 8, "apikey": key}, timeout=20).json()
     except Exception:
         return ""
-    if not (isinstance(cf, list) and isinstance(inc, list) and len(cf) >= 4 and len(inc) >= 4):
-        return ""
-
-    def _n(d, *ks):
-        for k in ks:
-            v = d.get(k) if isinstance(d, dict) else None
-            if isinstance(v, (int, float)) and not isinstance(v, bool):
-                return v
-        return None
-
-    fcfs = [_n(q, "freeCashFlow") for q in cf[:4]]
-    if any(v is None for v in fcfs):
-        fcfs = [(_n(q, "operatingCashFlow") or 0) + (_n(q, "capitalExpenditure") or 0) for q in cf[:4]]
-    ttm_fcf = sum(v for v in fcfs if isinstance(v, (int, float))) if fcfs else None
-    epss = [_n(q, "epsDiluted", "epsdiluted", "eps") for q in inc[:4]]
-    ttm_eps = sum(epss) if all(isinstance(v, (int, float)) for v in epss) else None
-    q0 = _n(inc[0], "epsDiluted", "epsdiluted", "eps")
-    q4 = _n(inc[4], "epsDiluted", "epsdiluted", "eps") if len(inc) >= 5 else None
-    yoy = ((q0 - q4) / abs(q4) * 100) if (isinstance(q0, (int, float)) and isinstance(q4, (int, float)) and q4) else None
+    # 2026-12-07: half-year reporters (see _numeric_core.trailing_window) used to get two years summed here
+    from _numeric_core import trailing_facts
+    f = trailing_facts(inc, cf)
 
     def _a(v):
         a = abs(v)
         return f"{v/1e9:.2f}B" if a >= 1e9 else (f"{v/1e6:.0f}M" if a >= 1e6 else f"{v:.0f}")
 
     parts = []
-    if isinstance(ttm_fcf, (int, float)):
-        parts.append(f"TTM FCF {_a(ttm_fcf)}")
-    if isinstance(ttm_eps, (int, float)):
-        parts.append(f"TTM diluted EPS {ttm_eps:.2f}")
-    if isinstance(yoy, (int, float)):
-        parts.append(f"latest-Q EPS YoY {yoy:+.0f}%")
+    if f["fcf"] is not None:
+        parts.append(f"TTM FCF {_a(f['fcf'])}")
+    if f["eps"] is not None:
+        parts.append(f"TTM diluted EPS {f['eps']:.2f}")
+    if f["eps_yoy_pct"] is not None:
+        parts.append(f"latest-Q EPS YoY {f['eps_yoy_pct']:+.0f}%")
     if not parts:
         return ""
-    asof = (cf[0].get("date") if isinstance(cf[0], dict) else "") or ""
-    return ("\n\n=== TTM / LATEST QUARTER (FMP, as of " + asof + " — USE THESE OVER THE "
-            "FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\n" + " | ".join(parts))
+    note = ("" if f["freq"] == "quarterly" else
+            f" | reports {f['freq']}: 'latest-Q' here means the latest {'half-year' if f['freq'] == 'half-yearly' else 'year'}")
+    return ("\n\n=== TTM / LATEST QUARTER (FMP, as of " + f["asof"] + " — USE THESE OVER THE "
+            "FISCAL-YEAR-ANNUAL FCF/EPS ABOVE WHEN THEY DIFFER) ===\n" + " | ".join(parts) + note)
 
 
 def _live_corrections(sym: str) -> str:

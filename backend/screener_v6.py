@@ -6840,7 +6840,7 @@ SPINOFF_LOOKBACK_D = 450
 # added (+5.8% median verified discount, 8 valued) were no better than the names it dropped (+4.8%, 35
 # valued, including WIE.VI +27%, ITV.L +22%, TKA.VI +21%), the debate pool shrank from 182 to 167 unique
 # names, and JET2.L went from 5 baskets to 8 because its relative ranks are cheap too. Ranking cannot
-# repair a corrupted input; that needs the input fixed (half-year TTM, debt and minority deductions).
+# repair a corrupted input; that needs the input fixed (debt and minority deductions, one-offs).
 
 
 def _agreeing_models(s, exclude: str = None) -> int:

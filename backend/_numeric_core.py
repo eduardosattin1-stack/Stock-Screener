@@ -150,6 +150,76 @@ THIN_FLOOR_PCT = 0.15   # downside-to-floor below this fraction of live price ->
 TINY_FLOOR_PCT = 0.05   # below this fraction -> TINY_FLOOR (the tighter, more severe flag)
 
 
+# ── Trailing twelve months from vendor "quarterly" rows (2026-12-07) ─────────────────────────────
+# FMP's period=quarter returns HALF-YEARS for companies that report twice a year (Hong Kong, London,
+# Paris...: rows labelled Q2 / Q4 only). Summing "the last 4 quarters" therefore summed TWO YEARS:
+# Geely's debate was told trailing EPS 2.99 (true 1.54) and FCF 72.0B (true 47.1B), and the "year-on-year"
+# change compared against two years earlier. The spacing of the period-end dates decides.
+def trailing_window(rows):
+    """Newest-first vendor rows -> {"n", "freq", "rows", "prior"} or None.
+    n = rows that make up the last 12 months (4 quarters, 2 half-years or 1 year), prior = the same
+    number of rows for the year before ([] when incomplete). None when the spacing is irregular
+    (a missing period, a change of reporting calendar): no figure is better than a wrong one."""
+    from datetime import date
+    seen, out = set(), []
+    for r in rows if isinstance(rows, list) else []:
+        d = str((r or {}).get("date") or "")[:10] if isinstance(r, dict) else ""
+        try:
+            dd = date.fromisoformat(d)
+        except ValueError:
+            continue
+        if dd not in seen:
+            seen.add(dd)
+            out.append((dd, r))
+    out.sort(key=lambda x: x[0], reverse=True)
+    gaps = [(out[i][0] - out[i + 1][0]).days for i in range(len(out) - 1)]
+    for freq, n, lo, hi in (("quarterly", 4, 70, 125), ("half-yearly", 2, 150, 215), ("annual", 1, 330, 400)):
+        need = min(n, max(len(out) - 1, 0))          # the gap behind each summed row gives its length
+        if len(out) >= n and need >= max(n - 1, 1) and all(lo <= g <= hi for g in gaps[:need]):
+            prior = out[n:2 * n]
+            ok = len(prior) == n and all(lo <= g <= hi for g in gaps[n:2 * n - 1])
+            return {"n": n, "freq": freq, "rows": [r for _, r in out[:n]],
+                    "prior": [r for _, r in prior] if ok else [],
+                    "year_ago": (out[n][1] if len(out) > n and 350 <= (out[0][0] - out[n][0]).days <= 380 else None)}
+    return None
+
+
+def trailing_facts(inc, cf):
+    """{"fcf", "eps", "eps_yoy_pct", "freq", "asof"} from newest-first income / cash-flow rows; any
+    figure that cannot be built honestly is None. A cash-flow row with zero operating AND zero free
+    cash flow is the vendor's "no data" (JD Logistics read as trailing FCF 0), not a real zero."""
+    def num(d, *ks):
+        for k in ks:
+            v = d.get(k) if isinstance(d, dict) else None
+            if isinstance(v, (int, float)) and not isinstance(v, bool):
+                return v
+        return None
+    out = {"fcf": None, "eps": None, "eps_yoy_pct": None, "freq": None, "asof": ""}
+    w = trailing_window(inc)
+    if w:
+        out["freq"] = w["freq"]
+        out["asof"] = str(w["rows"][0].get("date") or "")[:10]
+        eps = [num(r, "epsDiluted", "epsdiluted", "eps") for r in w["rows"]]
+        if all(v is not None for v in eps):
+            out["eps"] = sum(eps)
+        e0, e1 = eps[0], num(w["year_ago"], "epsDiluted", "epsdiluted", "eps")
+        if e0 is not None and e1:
+            out["eps_yoy_pct"] = (e0 - e1) / abs(e1) * 100
+    c = trailing_window(cf)
+    if c:
+        vals = []
+        for r in c["rows"]:
+            ocf, f = num(r, "operatingCashFlow"), num(r, "freeCashFlow")
+            if f is None and ocf is not None:
+                f = ocf + (num(r, "capitalExpenditure") or 0)
+            vals.append(None if f is None or (not ocf and not f) else f)
+        if all(v is not None for v in vals):
+            out["fcf"] = sum(vals)
+        out["freq"] = out["freq"] or c["freq"]
+        out["asof"] = str(c["rows"][0].get("date") or "")[:10] or out["asof"]
+    return out
+
+
 # ── Live quotes ───────────────────────────────────────────────────────────────────────────────────
 DEFAULT_FMP_BASE = "https://financialmodelingprep.com/stable"
 

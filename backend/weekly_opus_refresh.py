@@ -314,60 +314,6 @@ VALUE_SIGNAL_METHS = DEEP_VAL | {"convergence", "ev_gp", "value_drawdown", "negl
 # A defined-but-unused constant implying live loading was worse than none.)
 
 
-def _ttm_cash_block(sym):
-    """PATCH (2026-06-05): the screener metrics feed FISCAL-YEAR-ANNUAL FCF/EPS, which anchors
-    the debate to stale cash even when the latest quarter inflected (the CON defect). Pull the
-    last 4 quarters from FMP and surface TTM FCF + TTM diluted EPS + latest-quarter EPS YoY,
-    flagged as overriding the annual figures. Returns '' on any failure (degrade gracefully)."""
-    key = E.get_key("FMP_API_KEY")
-    if not key:
-        return ""
-    base = "https://financialmodelingprep.com/stable"
-    try:
-        cf = requests.get(base + "/cash-flow-statement",
-                          params={"symbol": sym, "period": "quarter", "limit": 5, "apikey": key}, timeout=20).json()
-        inc = requests.get(base + "/income-statement",
-                           params={"symbol": sym, "period": "quarter", "limit": 8, "apikey": key}, timeout=20).json()
-    except Exception:
-        return ""
-    if not (isinstance(cf, list) and isinstance(inc, list) and len(cf) >= 4 and len(inc) >= 4):
-        return ""
-
-    def num(d, *ks):
-        for k in ks:
-            v = d.get(k) if isinstance(d, dict) else None
-            if isinstance(v, (int, float)) and not isinstance(v, bool):
-                return v
-        return None
-
-    fcfs = [num(q, "freeCashFlow") for q in cf[:4]]
-    if any(v is None for v in fcfs):  # fallback: OCF + capex (capex stored negative)
-        fcfs = [(num(q, "operatingCashFlow") or 0) + (num(q, "capitalExpenditure") or 0) for q in cf[:4]]
-    ttm_fcf = sum(v for v in fcfs if isinstance(v, (int, float))) if fcfs else None
-    epss = [num(q, "epsDiluted", "epsdiluted", "eps") for q in inc[:4]]
-    ttm_eps = sum(epss) if all(isinstance(v, (int, float)) for v in epss) else None
-    q0 = num(inc[0], "epsDiluted", "epsdiluted", "eps")
-    q4 = num(inc[4], "epsDiluted", "epsdiluted", "eps") if len(inc) >= 5 else None
-    yoy = ((q0 - q4) / abs(q4) * 100) if (isinstance(q0, (int, float)) and isinstance(q4, (int, float)) and q4) else None
-
-    def amt(v):
-        a = abs(v)
-        return f"{v/1e9:.2f}B" if a >= 1e9 else (f"{v/1e6:.0f}M" if a >= 1e6 else f"{v:.0f}")
-
-    parts = []
-    if isinstance(ttm_fcf, (int, float)):
-        parts.append(f"TTM FCF {amt(ttm_fcf)}")
-    if isinstance(ttm_eps, (int, float)):
-        parts.append(f"TTM diluted EPS {ttm_eps:.2f}")
-    if isinstance(yoy, (int, float)):
-        parts.append(f"latest-Q EPS YoY {yoy:+.0f}%")
-    if not parts:
-        return ""
-    asof = (cf[0].get("date") if isinstance(cf[0], dict) else "") or ""
-    return ("=== TTM / LATEST QUARTER (FMP, as of " + asof + " - USE THESE OVER THE FISCAL-YEAR-ANNUAL "
-            "FCF/EPS ABOVE WHEN THEY DIFFER) ===\n" + " | ".join(parts))
-
-
 def _fmp_segments(sym):
     """Best-effort FMP product-segmentation -> compact 'Segment: revenue (share%)' block for segment SoP.
     Returns '' on any failure (degrade gracefully, like the transcript fetch)."""
@@ -2294,7 +2240,7 @@ def fr_universe():
             cache = json.load(open(cache_p, encoding="utf-8"))
         except Exception:
             cache = {}
-    month = _dt.now().strftime("%Y-%m")
+    month = _dt.now().strftime("%Y-%m") + "|ttm2"       # ttm2: refetch figures cached with the half-year bug
 
     def gates_for(sym):
         ck = f"{sym}|{month}"
@@ -2307,9 +2253,10 @@ def fr_universe():
         try:
             cf = requests.get(base + "/cash-flow-statement",
                               params={"symbol": sym, "period": "quarter", "limit": 5, "apikey": key}, timeout=20).json()
-            if isinstance(cf, list) and len(cf) >= 4:
+            _w = _numeric_core.trailing_window(cf)     # 4 quarters or 2 half-years (2026-12-07)
+            if _w:
                 ocfs, capexs, fcfs = [], [], []
-                for q in cf[:4]:
+                for q in _w["rows"]:
                     ocf = q.get("operatingCashFlow")
                     cap = q.get("capitalExpenditure")
                     v = q.get("freeCashFlow")
@@ -2324,11 +2271,12 @@ def fr_universe():
         try:
             qs = requests.get(base + "/income-statement",
                               params={"symbol": sym, "period": "quarter", "limit": 8, "apikey": key}, timeout=20).json()
-            if isinstance(qs, list) and len(qs) >= 4:
-                g["ttm_revenue"] = sum(q.get("revenue") or 0 for q in qs[:4])
-                g["ttm_ebitda"] = sum(q.get("ebitda") or 0 for q in qs[:4])
-                if len(qs) >= 8:
-                    pri4 = sum(q.get("revenue") or 0 for q in qs[4:8])
+            _w = _numeric_core.trailing_window(qs)
+            if _w:
+                g["ttm_revenue"] = sum(q.get("revenue") or 0 for q in _w["rows"])
+                g["ttm_ebitda"] = sum(q.get("ebitda") or 0 for q in _w["rows"])
+                if _w["prior"]:
+                    pri4 = sum(q.get("revenue") or 0 for q in _w["prior"])
                     if pri4 > 0:
                         g["rev_yoy"] = round(g["ttm_revenue"] / pri4 - 1, 4)
         except Exception:
@@ -3775,7 +3723,7 @@ def book_universe(bk):
             cache = json.load(open(cache_p, encoding="utf-8"))
         except Exception:
             cache = {}
-    month = _dt.now().strftime("%Y-%m")
+    month = _dt.now().strftime("%Y-%m") + "|ttm2"       # ttm2: refetch figures cached with the half-year bug
 
     def gates_for(sym):
         ck = f"{sym}|{month}"
@@ -3788,9 +3736,10 @@ def book_universe(bk):
         try:
             cf = requests.get(base + "/cash-flow-statement",
                               params={"symbol": sym, "period": "quarter", "limit": 5, "apikey": key}, timeout=20).json()
-            if isinstance(cf, list) and len(cf) >= 4:
+            _w = _numeric_core.trailing_window(cf)     # 4 quarters or 2 half-years (2026-12-07)
+            if _w:
                 ocfs, capexs, fcfs = [], [], []
-                for q in cf[:4]:
+                for q in _w["rows"]:
                     ocf = q.get("operatingCashFlow")
                     cap = q.get("capitalExpenditure")
                     v = q.get("freeCashFlow")
@@ -3805,11 +3754,12 @@ def book_universe(bk):
         try:
             qs = requests.get(base + "/income-statement",
                               params={"symbol": sym, "period": "quarter", "limit": 8, "apikey": key}, timeout=20).json()
-            if isinstance(qs, list) and len(qs) >= 4:
-                g["ttm_revenue"] = sum(q.get("revenue") or 0 for q in qs[:4])
-                g["ttm_ebitda"] = sum(q.get("ebitda") or 0 for q in qs[:4])
-                if len(qs) >= 8:
-                    pri4 = sum(q.get("revenue") or 0 for q in qs[4:8])
+            _w = _numeric_core.trailing_window(qs)
+            if _w:
+                g["ttm_revenue"] = sum(q.get("revenue") or 0 for q in _w["rows"])
+                g["ttm_ebitda"] = sum(q.get("ebitda") or 0 for q in _w["rows"])
+                if _w["prior"]:
+                    pri4 = sum(q.get("revenue") or 0 for q in _w["prior"])
                     if pri4 > 0:
                         g["rev_yoy"] = round(g["ttm_revenue"] / pri4 - 1, 4)
         except Exception:

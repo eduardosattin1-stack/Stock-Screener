@@ -207,8 +207,14 @@ earnings / cash-flow baskets held in about 2 of 167 entries. Results: `_opus_deb
   discount) were no better than its removals (+4.8%), the pool shrank 182 -> 167 and JET2.L went from 5
   baskets to 8; the second correlated worse (+0.31-0.34) than plain agreement (+0.44). Financials and
   insurers were NOT excluded: on 313 independently valued names they are no worse than operating companies.
-  Ranking cannot repair a corrupted input - the open work is the inputs (half-year TTM, debt / lease /
-  minority deductions, one-off earnings, duplicate listings), one fix at a time, each with a replay.
+  Ranking cannot repair a corrupted input - the open work is the inputs (debt / lease / minority
+  deductions, one-off earnings, duplicate listings), one fix at a time, each with a replay.
+- **Half-year reporters (2026-12-07).** The second model blamed the baskets' JET2.L / Geely values on summing
+  four "quarters" of a half-year reporter. Not so: screener_v6 uses ANNUAL statements only. The bug was in the
+  DEBATE input: `_ttm_block` summed 4 vendor rows = two years for 54 of 220 names (Geely trailing EPS 2.99 vs
+  1.50). Every trailing figure now goes through `_numeric_core.trailing_window` (period-end spacing decides 4
+  quarters / 2 half-years / 1 year; irregular spacing = no figure; all-zero cash-flow rows = no data). Never
+  sum `rows[:4]` again. Test: `backend/tests/test_trailing_window.py`.
 
 ### Value-book trim-out, ledger fills, manual runs (2026-11-30, Bruno)
 
