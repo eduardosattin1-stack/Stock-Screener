@@ -199,6 +199,17 @@ earnings / cash-flow baskets held in about 2 of 167 entries. Results: `_opus_deb
   A real but modest gain - the larger defects (financials in non-financial baskets, debt/minorities,
   European by-nature gross profit) are untouched. Test: `backend/tests/test_basket_agreement.py`.
 
+- 2026-12-07, after the second model's audit of the live scan: spin-offs are now dropped from EVERY basket
+  (CTVA had stayed in `acquirers_multiple` and `ev_gp`), and each pick publishes `agree_rank`, the number it
+  was ranked on. **Tried and rejected, do not re-add without a new replay:** ranking on "independent votes"
+  (cash-flow family counted once + the relative-value ranks) and ranking on a conservative cross-family fair
+  value. The first looked better on a rank correlation but in a replay its additions (+5.8% median verified
+  discount) were no better than its removals (+4.8%), the pool shrank 182 -> 167 and JET2.L went from 5
+  baskets to 8; the second correlated worse (+0.31-0.34) than plain agreement (+0.44). Financials and
+  insurers were NOT excluded: on 313 independently valued names they are no worse than operating companies.
+  Ranking cannot repair a corrupted input - the open work is the inputs (half-year TTM, debt / lease /
+  minority deductions, one-off earnings, duplicate listings), one fix at a time, each with a replay.
+
 ### Value-book trim-out, ledger fills, manual runs (2026-11-30, Bruno)
 
 - **Trim-out (value Director rubric, rule 1b).** A held seat at or above its trim line (`trim_line_hit`,

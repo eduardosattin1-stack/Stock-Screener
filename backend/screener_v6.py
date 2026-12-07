@@ -6832,6 +6832,15 @@ AGREE_MODELS = ("dcf_fcff_mos", "rd_capitalized_dcf_mos", "owner_earnings_mos", 
 AGREEMENT_RANKED = {"dcf_fcff", "rd_capitalized_dcf", "owner_earnings", "epv",
                     "graham_revised", "iv15_deep_value"}
 SPINOFF_LOOKBACK_D = 450
+# TRIED AND REJECTED 2026-12-07 - do not re-add without a new replay. The second model's audit showed the
+# four cash-flow models share inputs, so "methods agree" lets one bad input vote several times (JET2.L:
+# 7 methods on a fair value 9x its price). Counting the cash-flow family ONCE plus the three relative-value
+# ranks looked better on a rank correlation (313 independently valued names: top 60 at +12.3% vs +5.8%),
+# but a replay of the 2026-11-21 scan through the real basket builder did not hold up: the names it
+# added (+5.8% median verified discount, 8 valued) were no better than the names it dropped (+4.8%, 35
+# valued, including WIE.VI +27%, ITV.L +22%, TKA.VI +21%), the debate pool shrank from 182 to 167 unique
+# names, and JET2.L went from 5 baskets to 8 because its relative ranks are cheap too. Ranking cannot
+# repair a corrupted input; that needs the input fixed (half-year TTM, debt and minority deductions).
 
 
 def _agreeing_models(s, exclude: str = None) -> int:
@@ -7170,20 +7179,17 @@ def save_methodology_picks(all_results: list[Stock], no_gcs: bool):
     def _hyst_boost(k):
         return HYST_FRAC * _MOS_AMPLITUDE.get(k, 0.50)  # absolute methods: 0.10*0.50 = 0.05 (unchanged)
 
-    # 2026-11-28 spin-off check: only names that could enter an agreement-ranked basket (any of those
-    # methods positive) are looked up, one FMP call each.
-    _spin_pool = [s.symbol for s in all_results
-                  if not _excluded_from_baskets(s)
-                  and any((getattr(s, f, -1.0) or -1.0) > 0 for f in
-                          ("dcf_fcff_mos", "rd_capitalized_dcf_mos", "owner_earnings_mos", "epv_mos",
-                           "graham_revised_mos", "iv15_deep_value_mos"))]
+    # Spin-off check, one FMP call per name. 2026-12-07: EVERY basket, not only the six earnings / cash-flow
+    # ones - CTVA was dropped from those on 2026-11-29 but stayed in acquirers_multiple and ev_gp, where its
+    # pre-spin operating profit was still being set against the post-spin price.
+    _spin_pool = [s.symbol for s in all_results if not _excluded_from_baskets(s)]
     recent_spinoffs = _recent_spinoffs(_spin_pool)
     log.info(f"spin-off check: {len(_spin_pool)} names looked up, {len(recent_spinoffs)} with a spin-off in "
              f"{SPINOFF_LOOKBACK_D}d: {dict(sorted(recent_spinoffs.items()))}")
     for _s in all_results:
         _d = recent_spinoffs.get(_s.symbol)
         _s.recent_spinoff = _d or ""
-    gate_drops = {k: {"implausible": [], "spinoff": []} for k in AGREEMENT_RANKED}
+    gate_drops = {k: {"implausible": [], "spinoff": []} for k in methodology_fields}
 
     for key, (mos_field, fv_field) in methodology_fields.items():
         # Build set of currently-held symbols for this methodology
@@ -7269,19 +7275,22 @@ def save_methodology_picks(all_results: list[Stock], no_gcs: bool):
                         # rank by the composite agreement score (set in the consensus
                         # block above), not raw MoS; MoS-unit hysteresis doesn't apply.
                         s._temp_mos = getattr(s, "_conv_score", mos_val)
+                    # a spin-off inside the lookback leaves pre-spin figures against a post-spin price:
+                    # out of every basket (2026-12-07; was the six agreement-ranked baskets only)
+                    if getattr(s, "recent_spinoff", ""):
+                        gate_drops[key]["spinoff"].append(s.symbol)
+                        continue
                     if key in AGREEMENT_RANKED:
-                        # 2026-11-28 plausibility + agreement (see PLAUSIBLE_MOS_MAX): a spin-off inside
-                        # the lookback leaves pre-spin cash flows against a post-spin price - out.
-                        if getattr(s, "recent_spinoff", ""):
-                            gate_drops[key]["spinoff"].append(s.symbol)
-                            continue
                         n_other = _agreeing_models(s, exclude=mos_field)
                         # a fair value above 3x the price stands only if two OTHER methods agree
                         if eff_mos > PLAUSIBLE_MOS_MAX and n_other < 2:
                             gate_drops[key]["implausible"].append(s.symbol)
                             continue
-                        n_agree = n_other + (1 if eff_mos >= AGREE_MOS_MIN else 0)
-                        s._agree_rank = min(n_agree, AGREE_RANK_CAP)
+                        # the basket's own method counts only when its discount is itself plausible
+                        # (2026-12-07: it used to count at any size, so the published number and the
+                        # ranking number disagreed)
+                        own_ok = AGREE_MOS_MIN <= eff_mos <= PLAUSIBLE_MOS_MAX and key != "graham_revised"
+                        s._agree_rank = min(n_other + (1 if own_ok else 0), AGREE_RANK_CAP)
                         s._temp_mos = min(s._temp_mos, PLAUSIBLE_MOS_MAX + boost)
                     candidates.append(s)
 
@@ -7292,6 +7301,8 @@ def save_methodology_picks(all_results: list[Stock], no_gcs: bool):
                      f"implausible (>3x, <2 other methods agree) and {len(gate_drops[key]['spinoff'])} "
                      f"recent spin-off(s) {gate_drops[key]['spinoff']}")
         else:
+            if gate_drops[key]["spinoff"]:
+                log.info(f"  {key}: dropped recent spin-off(s) {gate_drops[key]['spinoff']}")
             candidates.sort(key=lambda x: x._temp_mos, reverse=True)
 
         # Phase 10d: MoS > 0 floor before taking top-N (see _apply_mos_floor —
@@ -7430,6 +7441,8 @@ def save_methodology_picks(all_results: list[Stock], no_gcs: bool):
                 # 2026-11-28: how many methods see a plausible 10-67% discount (the basket's ranking key
                 # in the six earnings / cash-flow baskets); null for the other baskets
                 "methods_agree": (_agreeing_models(s) if key in AGREEMENT_RANKED else None),
+                # 2026-12-07: the number the basket was actually ranked on (capped at AGREE_RANK_CAP)
+                "agree_rank": (getattr(s, "_agree_rank", None) if key in AGREEMENT_RANKED else None),
                 "sector": s.sector or "Unknown",
                 # G1 — travels into methodology_picks.json → debate → Director:
                 "cycle_flag": getattr(s, "cycle_flag", "NORMAL"),

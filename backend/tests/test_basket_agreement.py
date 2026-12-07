@@ -58,6 +58,13 @@ check("the basket loop drops an implausible claim without two other methods",
       "eff_mos > PLAUSIBLE_MOS_MAX and n_other < 2" in src)
 check("the basket loop drops a recent spin-off", 'getattr(s, "recent_spinoff", "")' in src)
 check("each pick publishes its agreement count", '"methods_agree":' in src)
+check("each pick publishes the number it was ranked on", '"agree_rank":' in src)
+i_spin = src.index('if getattr(s, "recent_spinoff", "")')
+i_rank = src.index("if key in AGREEMENT_RANKED:", i_spin)
+check("the spin-off drop sits outside the agreement-ranked block, so it covers every basket", i_spin < i_rank)
+check("the spin-off lookup covers every basket-eligible name",
+      "_spin_pool = [s.symbol for s in all_results if not _excluded_from_baskets(s)]" in src)
+check("the rejected independent-votes ranking is not in the code", "_independent_votes" not in src)
 
 print("\nALL PASS" if not FAILS else f"\n{len(FAILS)} FAILED")
 sys.exit(1 if FAILS else 0)
