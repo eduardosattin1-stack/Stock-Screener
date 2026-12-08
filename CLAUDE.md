@@ -230,6 +230,20 @@ earnings / cash-flow baskets held in about 2 of 167 entries. Results: `_opus_deb
   runbook. `_run_state.json` records prepped / debated / published and a published run releases the lock.
   `_opus_debate/_debate_requests.json` queues names for one full debate outside the screen.
 
+### Basket 13 runs inside the weekly run (2026-12-08, Bruno)
+
+- One prompt: `basket13-redebate`, `basket13-daily-mark` and `catalyst-watch-regime-refresh` are disabled;
+  their steps are STEP 0B / 1B / 3D / 3E of the `speculair-opus-weekly` runbook. `backend/_basket13_weekly.py
+  plan` says what is due: prices + open seats every run, market brief and new candidates every 13 days, the
+  ~3,000-name sweep every 27 days (always last, after every book is published).
+- **`CATALYST_WATCH_REGIME.md` is read by EVERY stock debate** (BRIEF, seat updates, Director), not only by
+  Basket 13. Do not drop the brief refresh; the light form keeps the blind tripwire auditor and a refuter.
+- A new seat's event must fall within `_basket13_inject.MAX_MILESTONE_DAYS` (183). It replaced "within 2026",
+  which would have blocked every new seat from January.
+- `_basket13_weekly.py score` measures closed picks from FIRST purchase (the 2026-07-28 re-founding restamped
+  open seats). On 2026-12-08: 22 closed, 13 made money, average -0.9%, -3.1 points against SPY. At 40 closed
+  picks Bruno decides keep or retire. Test: `backend/tests/test_basket13_weekly.py`.
+
 ## Other standing notes
 
 - `apply_macro_tilt` / `regime_composite_floor` in `macro_regime.py` are imported but

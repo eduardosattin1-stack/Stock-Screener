@@ -87,9 +87,9 @@ MAX_WATCHLIST_PER_DRIVER = 5   # • per-driver diversity cap on the on-deck wat
 # expressed defined-risk (see validate) — that is now the Director's only downside lever.
 RISK_TO_FLOOR_PCT  = 1.5     # informational: weight_pct * (live-floor)/live per ratio name
 BINARY_PREMIUM_PCT = 2.0     # informational: premium-at-risk per binary seat
-MAX_MILESTONE_YEAR = 2026    # • 2026-07-20 (Bruno): fast-return sleeve — a NEW seat's dated
-                             #   milestone must resolve within 2026; 2027+ stories (e.g. LBTYK's
-                             #   maybe-2027 spin) are passes, not seats. Applies to NEW picks only.
+MAX_MILESTONE_DAYS = 183     # • 2026-12-08 (Bruno): fast-return sleeve — a NEW seat's dated milestone
+                             #   must land within six months. Replaces "within 2026" (2026-07-20), which
+                             #   would have blocked every new seat from January. NEW picks only.
 TOL = 1e-3                   # float tolerance on cap checks
 
 HEADER = ("Basket 13 catalyst sleeve — append-only event-resolution tracker. Positions RESOLVE, "
@@ -358,6 +358,20 @@ def build_watchlist(t, director, passed, bysym, cro_by, stamp_date):
 
 
 # --------------------------------------------------------------- cap validation
+def _milestone_date(text):
+    """Earliest date a dated_milestone can mean: "2027-03-31", "2027-03", "2027-Q2", "2027-H2",
+    "2027-mid", "2027". None when it does not start with a year (undated = not judged here)."""
+    m = re.match(r"\s*(20\d\d)(?:-(\d\d)(?:-(\d\d))?(?!\d))?[\s-]*(Q[1-4]|H[12]|mid|late)?", text or "", re.I)
+    if not m:
+        return None
+    y, mo, d, part = m.groups()
+    month = int(mo) if mo else {"Q2": 4, "Q3": 7, "Q4": 10, "H2": 7, "MID": 6, "LATE": 10}.get((part or "").upper(), 1)
+    try:
+        return datetime.date(int(y), month, int(d or 1))
+    except ValueError:
+        return None
+
+
 def validate(picks, bysym, live_px=None, held_syms=None):
     """Deterministic hard-cap assertion on the Director output. Returns a list of violations.
     live_px: {SYM: stamped/limit price} — caps are checked at the price the book actually
@@ -428,12 +442,12 @@ def validate(picks, bysym, live_px=None, held_syms=None):
                               f"pre-equal-weight; w={w}, live={live}, floor={floor})")
         if staging and exp != "equity":
             v.append(f"{p['symbol']} STAGING must be equity, got '{exp}' — no options on an undated catalyst")
-        # FAST-RETURN HORIZON (2026-07-20, Bruno): new seats must resolve within MAX_MILESTONE_YEAR.
-        # Lenient parse — dated_milestone formats vary ("2026-09-30", "2026-mid", "2027-03-31").
+        # FAST-RETURN HORIZON: a new seat's milestone must land within MAX_MILESTONE_DAYS.
         dm = str(c.get("dated_milestone") or "")
-        m_yr = re.match(r"\s*(\d{4})", dm)
-        if m_yr and int(m_yr.group(1)) > MAX_MILESTONE_YEAR:
-            v.append(f"{p['symbol']} HORIZON: milestone {dm} beyond {MAX_MILESTONE_YEAR} — fast-return sleeve")
+        ms = _milestone_date(dm)
+        if ms and (ms - datetime.date.today()).days > MAX_MILESTONE_DAYS:
+            v.append(f"{p['symbol']} HORIZON: milestone {dm} is more than {MAX_MILESTONE_DAYS} days away "
+                     f"— fast-return sleeve")
         # WEEKLY-DIAGNOSIS ENTRY GATE (2026-07-01): the weekly full-stack catalyst debate + skeptic
         # runs over this whole book — consuming it here would have BLOCKED ~27 NAV-pts of dead seats
         # (GDOT Skeptic-REFUTED at 14%, AQST SOFT->FIRED-adjacent at 4.5%, UNF trading-through).
