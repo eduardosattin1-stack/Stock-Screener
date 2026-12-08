@@ -1,94 +1,80 @@
-# BioCryst Pharmaceuticals (BCRX) - Forensic Interrogator Dossier
+# BioCryst Pharmaceuticals (BCRX) - Forensic Dossier
 
-**Transcripts reviewed:** 2026-11-04 (Q3 2026, primary), with the Q3 2025 to Q2 2026 calls in the transcript file as context
-**Price used:** $7.58 (FMP live quote, 2026-11-30), US dollars, Nasdaq listing
-**Prepared:** 2026-11-30 (continuing coverage; last full debate 2026-11-25)
-**New dated items since 2026-11-25:** no company press release (FMP press-release feed, last item 2026-11-13). New for this file is a blind second opinion (Week 48, 2026-11-26) that attacked our numbers; the checks against the primary sources are in section 2b.
+**Calls reviewed:** Q3 2025 to Q3 2026 (latest 2026-11-04). **Price used:** $7.54, Nasdaq, US dollars (FMP quote, last close before 2026-12-07). **Prepared:** 2026-12-07, continuing coverage from 2026-11-30.
 
----
+**The takeaway:** the business is performing as promised, and the chief executive's latest conference remarks (reported 2026-12-06) were slightly better than expected. But checking our own figures against the quarterly filing removes $0.37 a share of value, and our previous file left out a rival pill with strong pivotal data.
 
-## 1. Narrative arc
+## 1. NARRATIVE ARC
 
-The takeaway: BioCryst has turned from a one-drug growth story into a profitable, leveraged single-franchise company that is buying its next product rather than inventing it. The shape of the story moved a long way over five quarters, and management says so openly.
+BioCryst has moved from a one-drug growth story to a profitable, indebted company that buys its next products instead of inventing them.
 
-- **November 2025 - self-funding growth.** ORLADEYO, the only oral once-daily preventive treatment for hereditary angioedema (HAE, a rare genetic disease causing dangerous swelling attacks), was "on our way to $1 billion at peak"; the European business had been sold and old debt repaid.
-- **February 2026 - the target got a formula** (about 150 net new paying patients a year to reach $1 billion in 2029), and navenibart, a long-acting injectable bought with Astria Therapeutics for about $700 million, was introduced with "high confidence" in its pivotal trial.
-- **May-August 2026 - the pivot.** Internal discovery shut, the Birmingham site closed, a new chief executive (Gayer) and research head, and "financial discipline" replaced "momentum". Cost guidance was cut twice.
-- **November 2026 - execution on a thinner engine.** The Q3 call (2026-11-04) is competent: pellet forms for children (launched August 2026) and for adults who cannot swallow capsules (approved 2026-10-21) are encouraging. But the $1 billion-in-2029 target was not repeated. At Jefferies (2026-11-19) the message was revenue near the top of guidance plus more in-licensing of rare-disease assets.
+- **November 2025:** ORLADEYO, a once-daily capsule that prevents attacks of hereditary angioedema (HAE, a rare genetic swelling disease), was "well on our way to $1 billion at peak". Europe had been sold and the old loan repaid.
+- **February 2026:** the target gained a formula, about 150 net new patients a year to reach $1 billion in 2029. Astria and its long-acting injection navenibart had just been bought.
+- **May to August 2026:** a children's-product manufacturing delay appeared and was resolved. Internal drug discovery was shut and the Birmingham site is closing.
+- **November 2026:** the call was about execution, costs and outside deals. The portion of the call in our file does not repeat the $1 billion target. Our transcripts omit the middle of each call, so this is an observation, not proof that it was dropped.
 
-## 2. Claims versus financials (forensic)
+## 2. CLAIMS vs FINANCIALS (forensic)
 
-| Claim | Said | What the numbers show | Verdict |
-|---|---|---|---|
-| ORLADEYO +20% year on year in Q3 | 2026-11-04 | $174.8 million, but $17-19 million was the new pharmacy, CareMed, stocking its shelves; underlying about $157 million, roughly +7-8% | True but flattered |
-| 2026 ORLADEYO guidance $625-645 million "still right" | 2026-11-04 | Nine months $481.0 million; implied Q4 $144-164 million | Honest; the stocking was absorbed, not added |
-| Revenue at the upper end of the range | 2026-11-19 (Jefferies) | Implies about $640-645 million for the year and a Q4 near $160-164 million, roughly flat on the underlying Q3 run-rate | Small positive; consistent with high-single-digit underlying growth, not a re-acceleration |
-| Strong profitability and cash | every quarter | Q3 GAAP operating profit $53.3 million, non-GAAP $86.5 million; operating cash flow $33.0 million lagged because stocking is a receivable | Real, lumpy |
-| "Balance sheet never stronger" | 2026-08-05 | Cash and investments $375.0 million (2026-09-30), but borrowings $817.3 million including the royalty financing, leases $10.9 million, equity negative $397.4 million; inclusive net obligations about $453 million | Cash stronger, balance sheet weaker |
-| Scan "deep value" (5x free cash flow, 30% net margin) | scan | Built on the 2025 European sale and a licensing upfront; trailing $350 million free cash flow is mostly one-off | Artifact; clean free cash flow is about $200 million |
-| Cost discipline is structural | 2026-08-05, 2026-11-04 | Operating-cost guidance cut to $415-425 million; $30-35 million of annual savings; stock pay down about 30% | Corroborated |
+| Claim | What the numbers show | Verdict |
+|---|---|---|
+| ORLADEYO grew 20% in Q3 2026 | $174.8 million, including an "upper-teens" millions benefit from a new pharmacy stocking its shelves. Without it, about $157 million against $145.3 million, or roughly 8% | True, but flattered |
+| 2026 sales near the high end of $625-645 million (2026-11-19, repeated in the report of 2026-12-06) | Nine months were $481.4 million, so a year near $645 million needs about $164 million in Q4 | Credible; a small positive |
+| Strong profitability | Q3 operating profit was $53.3 million as reported and $86.5 million on the company's adjusted basis, which leaves out $14.2 million of stock pay and $19.0 million of restructuring | Real, with a gap worth watching |
+| "Our balance sheet has never been in a stronger position" (August 2026) | Cash and investments $375.0 million; loan and royalty obligations $817.3 million; leases $10.9 million; equity negative $397.4 million | Cash is stronger, leverage is not lower |
+| Costs are falling | Adjusted cost guidance went from $450-470 million to $415-425 million during 2026; site closure saves $30-35 million a year | Corroborated |
 
-Return on invested capital of 1.3% and return on equity of 20.6% are both artefacts of negative equity and a $718 million acquired-research write-off; ignore both. The Altman-Z of about -3.2 reflects leverage, not operating distress: cash interest of about $34 million a year is covered several times.
+The screen's 5 times free cash flow is misleading: trailing free cash flow of $350 million includes the 2025 sale of Europe and the 2026 navenibart licence payment.
 
+### Checks of the second opinion against the Q3 2026 10-Q (filed 2026-11-04)
 
-## 2b. Second-opinion checks (primary sources, 2026-11-30)
+- **European navenibart payment: the second opinion is right.** Note 12 states an upfront payment of $70.0 million. We had used the $55.7 million recognised as Q2 revenue. The remainder was also received and sits in cash.
+- **Stock pay: right in substance.** Q3 expense was $14.2 million, about $57 million a year. We charged only $45 million. Because our $300 million ORLADEYO cost line already carries the shared overhead, the full $57 million belongs there too.
+- **A further $87.5 million of 2027 pipeline spending: the spending is real, the extra deduction is not.** The filing shows Q3 direct spending of $18.0 million on navenibart and $3.8 million on BCX17725, about $87 million annualised. Our values for those two programs are already net of the cost of developing them, so deducting it again would count it twice.
 
-- **Stock pay is a real cost our segment profit left out.** Q3 2026 10-Q cash-flow statement (filed 2026-11-04): stock-based compensation $14.2 million (Q2 $14.7 million, Q1 $16.0 million), about $57 million a year - not the $70 million the second opinion claims, but our ORLADEYO segment profit was built on non-GAAP costs that exclude it. Corrected.
-- **Navenibart Europe is already partly in our cash.** Press release 2026-05-04: European commercial rights licensed to Neopharmed Gentili; the Q2 call confirms $55.7 million recognized from the upfront, and deferred revenue of $22.1 million on the 2026-09-30 balance sheet is consistent with a larger total (the $70 million total is not confirmed in a source we could open). That cash sits in the net-obligation figure, while our navenibart value was anchored to the global purchase price. Corrected by $55.7 million; Europe royalties and milestones remain with BioCryst.
-- **Adverse-case arithmetic was wrong.** $635 million x 98% less $300 million of spending is $322 million, not the $360 million our adverse case carried. Corrected.
-- **Total cost guidance $415-425 million is true (Q3 release 2026-11-04)** but the gap to our $300 million ORLADEYO spending is mainly the navenibart pivotal trial, whose remaining cost is already netted in an asset anchored to what a buyer paid for it before the trial was run. We do not deduct it a second time.
-- Cash and investments $375.0 million and total debt including leases $828.2 million (balance sheet 2026-09-30) confirm net obligations of about $453 million.
+## 3. TONE & CONFIDENCE TRAJECTORY
 
-Net effect: base value $9.18 a share, down from $10.50; the business has not changed, our arithmetic has.
+**Stable, after declining from a promotional peak.** Language went from "well on our way to $1 billion" (Q3 2025), to precise patient targets (Q4 2025), to "disciplined" spending (Q1 and Q2 2026), to "strong execution during a time of strategic evolution" (Q3 2026). The latest conference remarks were firmer on demand, described as among the strongest in about a year and a half.
 
-## 3. Tone and confidence trajectory
+## 4. GUIDANCE CREDIBILITY
 
-Declining, then stable at a lower and more honest level. From promotional ("well on our way to $1 billion") in late 2025, to peak specificity in February 2026, to efficiency language from August 2026, to measured and careful on 2026-11-04 ("strong execution during a time of strategic evolution"). The Jefferies remarks (2026-11-19) keep that tone: upper end of guidance, discipline, and outside assets. Specificity has moved from the long-term peak to the cost base, a classic substitution.
+**High for the year ahead, medium beyond it.** 2025 ORLADEYO sales of $601.8 million edged past the raised $590-600 million range. The 2026 sales range has held all year while cost guidance improved twice. The earnings record, 4 beats in 7 quarters, does not suggest deliberate low-balling. The 2029 target remains unproven, and underlying growth has slowed from 21% in Q1 to 10% in Q2 and about 8% in Q3.
 
-## 4. Guidance credibility
+## 5. ANALYST PRESSURE POINTS
 
-High on the near term, low on the long term. 2025 ORLADEYO guidance was met ($601 million against $590-600 million); 2026 cost guidance was cut twice with named actions; 2026 drug guidance has been held at every opportunity and is now pointed at its upper end. The earnings-beat record (4 of 7 quarters) shows no sandbagging. The long-term $1 billion-by-2029 target has quietly left the script without being withdrawn.
+- **Why not raise guidance after the stocking benefit?** JPMorgan asked whether $650-655 million was fair. Management held the range.
+- **New competitors.** Management says newer injections mostly take patients from other injections. It also says patients who leave ORLADEYO now choose those newer drugs more often.
+- **A second oral preventive.** RBC raised this in August, before the data. Pharvaris announced positive pivotal results for its oral drug deucrictibant on 2026-09-08, with filings planned from the first half of 2027. A 2026-11-20 Seeking Alpha summary puts the attack reduction at 83% against placebo. At Jefferies (2026-11-19) the chief executive argued that patients who stay on ORLADEYO already do very well.
 
-## 5. Analyst pressure points
+## 6. RED FLAGS / GREEN FLAGS
 
-- **Quality of the Q3 beat:** JPMorgan asked whether $650-655 million was now right; management declined. The Jefferies comment (upper end, not above) confirms the stocking was not added to the year.
-- **Competition, asked every quarter (RBC):** patients leaving ORLADEYO now go to more places (HAEGARDA, DAWNZERA) rather than mainly TAKHZYRO.
-- **Paid-patient rate:** 82-83% exiting Q3 against an 85% goal; management's strongest ground.
-- **Not asked, and should be:** Intellia's one-time gene-editing treatment for HAE has a fixed FDA decision date of 2027-03-10; nobody raised it on the Q3 call. Nor the cost of the in-licensing strategy against $817 million of borrowings.
+**Red flags**
+- ORLADEYO's main distinction, being the oral option, could end around 2028. Management's February 2026 argument that satisfied patients will not switch protects existing patients better than new starts.
+- About 40% of new patients stop within a year, so sales depend on a steady flow of new starts.
+- Intellia's one-time gene-editing treatment has an FDA decision date of 2027-03-10.
+- Insiders made 10 open-market sales (487,876 shares) and no purchases. Director share awards dated 2026-11-30 replaced cash fees and are not purchases.
+- The $400 million loan carries a floating rate, 4.5 points over the benchmark.
 
-## 6. Red flags / green flags
+**Green flags**
+- Gross margin near 98%, and commercial spending of about $145 million a year expected to stay roughly flat through the navenibart launch.
+- Children's pellets are ahead of plan: 47 prescriptions by 2026-07-31.
+- No loan principal is due until January 2031.
+- Royalties stop on direct sales above $550 million a year. The OMERS royalty ends at $232.5 million of payments, of which $128.2 million had been paid or was payable by 2026-09-30.
+- The generic-drug lawsuit is stayed until 2031; the challenged patents expire in 2040.
 
-Red flags
-- Underlying ORLADEYO growth slowed from about +21% (Q1 2026) to +10% (Q2) to roughly +8% ex-stocking (Q3).
-- The $1 billion-in-2029 target has been dropped without being withdrawn.
-- Equity negative $397.4 million; inclusive net obligations about $453 million against a single marketed drug.
-- Insiders: 0 open-market buys against 11 sales (557,876 shares).
-- Thin, stale street coverage: one target in the last quarter, RBC $11 (2026-09-10), down from $14.
-- More acquisitions signalled (Jefferies, 2026-11-19): capital may go to outside assets before debt reduction.
+## 7. HIDDEN SIGNALS
 
-Green flags
-- 98% gross margin, kept through the 2021-22 inflation (91.6% to 95.4%).
-- Cost discipline verified; non-GAAP operating profit $86.5 million in Q3.
-- Net obligations falling about $30 million a quarter.
-- Pellet forms widen the patient pool; real-world evidence at ACAAI (2026-11-13) shows fewer attack-related medical visits after switching to ORLADEYO, useful for payer access.
-- Navenibart pivotal trial fully enrolled ahead of plan; top-line data guided for Q3 2027.
-- Pharmacy switch completed without disruption; revenue tracking to the top of the range.
+- Management now expects its share of treated patients, 22-23%, to level off in the mid-20s. That describes a plateau, not a long growth runway.
+- The bar for the Netherton syndrome data due by year-end is modest: a 25-30% improvement on the skin-severity score, in an open-label study of up to 12 patients.
+- The urge to buy outside assets is growing while the first acquisition is still unproven.
 
-## 7. Hidden signals
+## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-- "Strategic evolution" covers a new chief executive, research shut, a site closed, a business sold, a company bought and a pharmacy switched within twelve months: a company that concluded its old plan would not get there.
-- Competitive language has narrowed from "growth not affected" to "new injectables compete mainly with existing injectables": the moat is being redrawn around the oral niche.
-- The early Netherton syndrome readout (year-end 2026) is pre-hedged ("review the data in totality"); expect a modest result.
-- The finance chief leads with costs and cash; management sees 2027 as a margin year, not a growth year.
+**Trajectory: turning.** The company is using a maturing drug to pay for a second one that reports pivotal data in Q3 2027.
 
-## 8. Capital-allocation verdict (for the director)
+**The most important thing to weigh:** how long ORLADEYO's profits last once a second preventive pill arrives. Our base case pays seven times 2027 profit. At six times, the shares are worth about $7.67, close to today's price.
 
-**Trajectory: pivoting.** A profitable, high-margin rare-disease franchise being re-engineered mid-flight: internal discovery off, acquired late-stage assets on, funded by about $380 million of extra debt, first proof point (navenibart data) in Q3 2027.
+**Moat: narrow and narrowing.** It rests on patents and on satisfied patients staying put. Margins are intact, but growth is slowing and the oral niche faces its first direct challenger. The reported 1.3% return on invested capital is too distorted by one-off items to settle the question.
 
-**Moat: narrow and narrowing.** Orphan exclusivity and patents into the late 2030s plus switching costs on a chronic daily pill; margin stable, but the growth rate of the protected revenue has halved twice in three quarters and competitors keep arriving.
+**Structural threat: material, not terminal.** Pressure on prices for costly specialty drugs, a better pill and a one-time treatment all point the same way. The low multiple is partly fear and partly a fair price for a drug with a visible peak.
 
-**Secular threat: material, not terminal.** Reimbursement compression in high-cost specialty drugs, in its sharpest form a one-time cure (Intellia, FDA date 2027-03-10) that attacks the lifetime value of every chronic preventive, ORLADEYO and navenibart alike. Uptake of gene editing in a manageable, non-fatal disease is likely slow.
-
-**Cheapness:** mostly a fear-print. On clean 2027 earnings of about $0.75-0.80 a share the stock trades near 10 times, with a funded late-stage asset. Sizing should respect the leverage and single-product concentration.
-
-CREDIBILITY_SCORE: 4 | TRAJECTORY: PIVOTING
+CREDIBILITY_SCORE: 4 | TRAJECTORY: PIVOTING | MOAT: NARROW | MOAT_TREND: ERODING | SECULAR_THREAT: material

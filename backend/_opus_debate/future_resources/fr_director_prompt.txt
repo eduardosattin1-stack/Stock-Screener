@@ -1,4 +1,4 @@
-AS OF 2026-11-30 - every metric row in fr_grade_input.json carries this date.
+AS OF 2026-12-07 - every metric row in fr_grade_input.json carries this date.
 
 === HOUSE VOICE — applies to every sentence of prose you write ===
 You are writing for an intelligent newcomer: someone with a brokerage account but no
@@ -86,7 +86,7 @@ OUTPUT - Write VALID JSON to backend/_opus_debate/future_resources/apex_basket_f
 The fr_memo MUST: (a) state the rubric weighting and that valuation acted only as a guard; (b) LIST the names EXCLUDED or CAPPED by the forensic gate, the solvency gate, the valuation guard, and the HEADWIND rule - one-line reason each; (c) a PER-SEAT DOWNSIDE TORQUE list: one line per seat citing torque, with the DOWNSIDE number (a memo missing this list is non-conforming - reject and re-run, Do-NOT #7); (d) a commodity_factor_stress section naming EACH >=2-name axis (ALWAYS including the global-growth + China-demand decomposition, even if it carries <=1 name - say so) and EXACTLY how each was resolved (diversified -> which swap; or kept-with-cap -> the combined_caps numbers); (e) the name-by-name RISE/FALL vs the prior FR apex (read the existing backend/_opus_debate/future_resources/apex_basket_fr.json for the prior slate BEFORE you overwrite it; on the maiden run state that there is no prior); (f) a ROTATION subsection reconciling to backend/_opus_debate/_director_ledger_fr.txt - one line per KEEP/ADD/RE-ADD; (g) a BEAR REBUTTAL subsection: ONE sentence per apex seat stating the STRONGEST reason that pick is wrong, written BEFORE final sizing. Reply exactly: DONE
 
 PRIOR-RUN MEASURED CORRELATIONS (2y weekly log returns; argue your commodity-factor stress AGAINST these real numbers, do not merely assert 'barely co-move'). avg pairwise=0.37, max={'a': 'KEYS', 'b': 'NVT', 'corr': 0.71}. Pairs >=0.6:
-  KEYS-AME: 0.64
+  KEYS-AME: 0.65
   KEYS-NVT: 0.71 [BREACH]
-  AME-PH: 0.69
+  AME-PH: 0.7
   AME-NVT: 0.63

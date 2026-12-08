@@ -3,26 +3,20 @@
   "verdict": "CONFIRMED_WITH_CORRECTIONS",
   "kill_fact": null,
   "corrections": [
-    "Investment income run-rate is understated in the adverse case: Q3 2026 pre-tax investment income was $93.3M (about $373M annualized on $7.23B invested), not about $325M. With a 98% combined ratio on about $6.2B of earned premium (+$124M), +$373M investment income, -$40M interest (Q3 interest expense $10.2M), at about 20% tax that is about $366M, or $6.60 per share. At 9.5x that is about $63; cross-checked against 1.1x a stressed book of about $50 (about $55), the midpoint is about $61, not $58.",
-    "Debt fell to $569M at 2026-09-30 from $944M at 2026-06-30 (10-Q balance sheet). Leverage is lower than a mid-year anchor would imply, and there is no preferred stack.",
-    "Load-bearing figures VERIFY against the 2026-11-03 Q3 release: combined ratio 90.2% vs 87.0%, operating EPS $3.49 (9M $10.52), net loss -$0.25 driven by a $207M after-tax realized investment loss, cat losses $23M. Book value $2,804.8M / 55.389M shares = $50.64 per share. The underlying margin turn the bear thesis describes is real, but it is a cyclical normalization, not a broken thesis.",
-    "NOT independently verified: the status of the Eaton subrogation recoverable (about $562M per the dossier's reading of the 2026-06-30 10-Q). The web-search budget was exhausted, so no Mercury-specific settlement could be confirmed. The recoverable is booked but not yet collected, so a settlement below about 55% would hit book value directly, which is a live downside risk to the $50.64 book anchor."
+    "The adverse case is not a floor. A 98% combined ratio (claims plus expenses as a share of premiums) is close to Mercury's ordinary record, not a stress. Computed from its annual income statements, the ratio was 99.4% in 2019, 93.1% in 2020, 105.4% in 2023 and 96.3% in 2025 (a year that included the January fires). At the 2019 margin, the record's own method gives about $5.40 per share, or about $51 at 9.5x earnings. The $61 level is left unchanged because this is a judgement about the cycle, not a wrong input.",
+    "The stressed book value of $50 in the adverse case contains almost no stress: reported book value was $50.64 per share at 2026-09-30. Collecting 45% instead of 55% on the Eaton fire would take off about $1.47 per share after tax ($562M / 0.55 x 10 points = $102M before tax). The effect on the $61 level is under $2.",
+    "Eaton recovery now verified in the 10-Q: $562.0M is booked as a reduction of reserves, at about 55% of estimated Eaton losses. Edison settled with one insurer at 52% and with two others at an average of 55%, so the 55% assumption sits at the top of the disclosed settlements. At 52% the cost is about $31M before tax, or about $0.44 per share. The 10-Q also says Edison has not admitted that its equipment caused the fire.",
+    "The weaker underlying margin is real and checks out approximately. From the release, the third-quarter loss ratio of 65.8%, less 1.5 points of catastrophes, plus 3.8 points of reserve releases, gives about 68.1%, against the record's 68.3%. The nine-month figure is about 64.5% once the $65M of adverse prior-year catastrophe development is not counted twice. One quarter may include catch-up for earlier months, so it does not by itself prove a 97% run rate.",
+    "Not independently verified: the 5.7% California car-insurance filing and its July 2027 date, the claim-cost commentary, the bond duration and the $200M catastrophe retention. The management discussion was cut off in the available copy of the 10-Q, and the web-search budget was used up. No Mercury filing after 2026-11-10 appears in the FMP filing list, and no company news explains the fall since mid-November."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
-  "corrections_typed": [
-    {
-      "field": "bear_px",
-      "from": 58.0,
-      "to": 61.0,
-      "basis": "Q3 2026 release (2026-11-03): pre-tax investment income $93.3M/qtr, about $373M/yr vs about $325M assumed; (124+373-40)*0.80/55.389M sh = $6.60 EPS x9.5 = ~$63, blended with 1.1x stressed $50 book (~$55) = ~$61"
-    }
-  ],
+  "corrections_typed": [],
   "evidence": [
-    "2026-11-03 Mercury General Q3 2026 results release (PRNewswire / company IR): combined ratio 90.2% vs 87.0%, operating EPS $3.49 vs $3.86, 9M operating EPS $10.52, net loss -$0.25 per share, after-tax realized investment loss $206.9M, net premiums earned +9.6% to $1,545.4M",
-    "2026-11-03 Form 10-Q (period 2026-09-30, via FMP statements): total equity $2,804.8M, 55.389M shares (BVPS $50.64), long-term debt $569.0M (vs $943.8M at 2026-06-30), cash plus investments $8.53B, Q3 interest expense $10.2M",
-    "2026-08-04 Form 10-Q (period 2026-06-30, via FMP statements): equity $2,836.0M, debt $962.1M; Q2 2026 net income $263.5M (EPS $4.76)",
-    "FMP quote 2026-11-16: price $85.73, 52-week range $81.65-$113.06, 50-day average $99.23 (the post-results sell-off is confirmed)"
+    "2026-11-03 Form 10-Q (period 2026-09-30, sec.gov, notes to the accounts): Eaton subrogation $562.0M at about 55% of losses; other Edison settlements at 52% and an average of 55%; net Palisades and Eaton losses $456.4M against $380.4M at 2025-12-31; $525M of notes due 2036 issued, $375M redeemed 2026-07-13, $50M drawn on the credit facility; no pending legal or regulatory matter expected to be material",
+    "2026-11-03 Mercury General third-quarter release (PRNewswire): loss ratio 65.8%, expense ratio 24.4%, combined ratio 90.2% against 87.0%; catastrophe losses $23M; favorable reserve development about $58M; investment income $93.3M before tax; operating EPS $3.49; book value $50.64 per share",
+    "Balance sheet at 2026-09-30 (10-Q filed 2026-11-03, via FMP): equity $2,804.8M, notes payable $569.0M, no preferred stock; 55.389M shares",
+    "Annual income statements 2019-2025 (10-K data via FMP, latest filed 2026-02-17): 2025 premiums earned $5,505.6M, losses $3,963.0M, acquisition costs $942.9M, other operating costs $394.2M, a combined ratio of 96.3%"
   ]
 }

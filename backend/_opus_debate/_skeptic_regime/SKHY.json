@@ -1,1 +1,35 @@
-{"symbol":"SKHY", "verdict":"SKIPPED_LOW_CONVICTION"}
+{
+  "symbol": "SKHY",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No fact breaks the record, but the net cash is out of date. The 98.7 trillion won is the 30 September figure. Since then the company has spent about 11.2 trillion won finishing its 40 trillion buyback, and 14.1 trillion won is owed as a dividend to holders of record on 30 November. Someone buying now does not receive that dividend. Net cash for a new buyer is about 73.4 trillion won, or $7.90 per ADS, not $10.60. Base value falls from $124 to about $122.",
+  "corrections": "1) Net cash per ADS is about $7.90, not $10.60. The share count also falls, from 711.1 million at 30 September to about 705.2 million, which adds back about 0.6% to the rest of the value. Net effect: base $124 to $122, downside $70 to $68, favourable case $229 to $228. 2) The price has moved. On 7 December the ADS traded near $124.30, down about 6% on the day, against $132.32 in the record. Press reports tie the fall in Micron the same day to a Bernstein downgrade citing softer memory prices. The price is still slightly above the corrected base value, so there is no discount. 3) The premium over Seoul was about 32% on 7 December (Seoul close 1,234,000 won, 1,313 won to the dollar), against 39% in the record. If it closed fully, a holder would lose about 24%. The two markets close at different times, so this is approximate. 4) Checked and left unchanged: the balance sheet shows 84.0 trillion won of long-term investments at 30 September, far more than the 15 trillion (downside) and 30 trillion (base) the record uses. Kioxia shares have fallen 44% since that date (18,095 to 10,140 yen), and the 14.1% indirect interest in the 20 November filing is worth about 18.7 trillion won before tax. I could not find a breakdown of the rest, so the cautious figures stand. 5) Not priced: about 10 trillion won of the new 20 trillion buyback is for staff and executive pay, worth about $1.10 per ADS if it is not already in the cash-flow forecasts. 6) The US price-fixing ruling was checked only through a plaintiff law firm's notice, not the court record. Web search was unavailable for this check.",
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 122,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 124,
+      "to": 122,
+      "basis": "6-K filed 2026-11-16: net cash 98.7T won less 11.2T (40.0T buyback completed 21 Oct, 28.8T paid by 30 Sep) less 14.1T dividend (record date 30 Nov) = 73.4T / 7.052bn ADS / 1,313 = $7.93; other value $113.40 x 7.093/7.052 = $114.07; total $122.00"
+    },
+    {
+      "field": "bear_px",
+      "from": 70,
+      "to": 68,
+      "basis": "Same 6-K filed 2026-11-16 net cash and share count: $7.93 + ($70 - $10.60) x 7.093/7.052 = $67.70, rounded to $68"
+    },
+    {
+      "field": "bull_px",
+      "from": 229,
+      "to": 228,
+      "basis": "Same 6-K filed 2026-11-16 net cash and share count: $7.93 + ($229 - $10.60) x 7.093/7.052 = $227.60, rounded to $228"
+    }
+  ],
+  "evidence": [
+    "SK hynix 6-K (third-quarter report), filed 2026-11-16: 711,116,596 shares outstanding at 30 September; 23,693,272 shares bought for about 40.0 trillion won by 21 October and cancelled 5 November; long-term investment assets 83,998,379 million won. https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm",
+    "SK hynix 6-K (dividend decision), filed 2026-10-28: 20,000 won per share, 14,103,466,480,000 won in total, record date 30 November 2026, payment within one month. https://www.sec.gov/Archives/edgar/data/2120882/000119312526435015/d236994d6k.htm",
+    "SK hynix third-quarter 2026 earnings call, 2026-10-27 (FMP transcript): revenue 104.6 trillion won, operating profit 83.3 trillion (80% margin), net cash 98.7 trillion, 2027 capital spending to increase significantly. FMP cash-flow statement to 30 September 2026: free cash flow 41.2 trillion won, receivables up 24.1 trillion, share repurchases 28.8 trillion.",
+    "SK hynix 6-K, filed 2026-11-20: conversion of its BCPE Pangea Cayman2 bonds, scheduled for 4 December, gives an indirect interest of about 14.1% in Kioxia. https://www.sec.gov/Archives/edgar/data/2120882/000119312526469266/d79768d6k.htm"
+  ]
+}

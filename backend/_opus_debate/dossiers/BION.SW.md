@@ -1,49 +1,52 @@
 # BB Biotech AG (BION.SW): a deep dive on management and the setup
 
-*As of 2026-11-10. No earnings-call transcript was available from FMP for this listing. This review uses the company's Q3 2026 interim release (23 October 2026), the Q2 2026 release (24 July 2026), the dividend and buyback policy announced in February and March 2026, and the screener's financial trajectory. Quotes are limited to what those releases state. Price used: CHF 54.20 on SIX (FMP live quote, 2026-11-10).*
+*As of 2026-12-07. FMP holds no earnings-call transcript for this listing, and web search was unavailable during this review. The sources are the company's own website (daily net asset value, portfolio list, calendar, dividend policy, and its 30 October 2026 summary of the third quarter), FMP statements and prices, and press releases from the companies it owns. Share price used: CHF 60.50 on the Swiss exchange (FMP live quote, 2026-12-07). Details of earlier quarters come from this committee's 2026-11-10 review.*
 
 ## 1. NARRATIVE ARC
-BB Biotech is a listed investment company, a closed-end fund (a fund with a fixed number of shares that trade on an exchange, so the share price can differ from the value of the holdings). It holds a concentrated portfolio of about 40 listed biotech companies and carries no borrowing. Its "revenue" and "net income" are mostly gains and losses on the portfolio. That explains the swings in the screener's figures: a loss of CHF 405 million in 2021, a profit of CHF 578 million in 2025, a net margin of 750% and a 31% fall in "revenue". None of these is an operating signal.
+BB Biotech is a closed-end fund: a fund with a fixed number of shares that trade on an exchange, so the share price can differ from the value of what it owns. It holds more than 40 biotech companies, most of them listed, and has no debt. Its "revenue" and "profit" are mainly gains and losses on those holdings, so the screener's margins and growth rates say nothing about an operating business.
 
-Over the past four quarters the story has moved from defence to rebuilding:
-- **Early 2026:** the sector was recovering. The board changed the payout. The old rule (a dividend of about 5% of the share price) was replaced from financial year 2026 by a target yield of 3 to 5%, set each year. Alongside it came a buyback programme announced in February 2026, reported as up to 10% of shares over three years. The last approved dividend was CHF 2.25, approved at the March 2026 annual meeting.
-- **Q2 2026 (24 July):** the release was headed "strong NAV outperformance driven by disciplined stock selection". NAV is net asset value, the market value of the holdings less liabilities. Even so, the discount (how far the share price sits below NAV) widened from 6.9% in March to 12.9% in June.
-- **Q3 2026 (23 October):** the release was headed "positive returns, clinical progress and active portfolio redeployment". NAV rose 5.6% in Swiss francs (CHF), behind the Nasdaq Biotechnology Index (NBI), which rose 12.0%. The team said it found "selective opportunities following the September correction". It opened 12 new positions, exited 8, and reinvested about CHF 280 million of takeover proceeds from Crinetics and Nuvalent.
+- **Early 2026: a reset on payouts.** A dividend target of 3-5% of the share price replaced the old rule of about 5%. The last dividend was CHF 2.25, paid in March 2026.
+- **Second quarter 2026: stock selection.** The company credited its picks for beating the index.
+- **Third quarter 2026: takeovers and recycling.** Net asset value (NAV, the market value of the holdings less liabilities) rose 5.6% in Swiss francs. The buyouts of Crinetics and Nuvalent brought in about CHF 280 million, and the fund opened 12 positions and closed 8.
+- **Since then: a sharp rise.** NAV reached CHF 71.00 a share on 4 December 2026, from about CHF 59.1 at the end of September, a gain of about 20%. Sanofi agreed on 24 November to buy Insmed (4.5% of the portfolio at the end of September) for $175 a share in cash. Argenx (7.4%) rose about 16% on 2 December after a successful late-stage trial in a nerve disease.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 | Claim | Evidence | Read |
 |---|---|---|
-| Stock selection beats the benchmark | Q2 2026 beat the NBI; Q3 2026 trailed it, NAV +5.6% against NBI +12.0% | Mixed. The claim of outperformance does not hold for every quarter. |
-| Strong balance sheet | Net cash of CHF 3.30B at 2026-09-30 per the recomputed balance sheet. The "cash" is mostly the portfolio itself. No borrowing is disclosed. | Holds. There is no debt risk. |
-| Shareholder returns | A 3–5% target yield plus a buyback of up to 10% over three years | Holds. The Q3 release does not report buyback progress. |
-| 9-month 2026 profit | CHF 605 million (against CHF 106 million in 9M 2025); Q3 CHF 175 million | Consistent with NAV of CHF 3,259.5 million at 2026-09-30. |
+| Stock selection adds value | NAV against the Nasdaq Biotechnology Index, to 4 December 2026: one month +15.9% against +11.5%; this year +47.8% against +47.0%; three years +101.5% against +94.5%; five years +67.0% against +64.3% | Partly supported. The past month was strong, but over five years the edge is small. |
+| No debt | Zero borrowings at 2026-09-30; equity of CHF 3,259.5 million | Supported. |
+| Shareholder returns | Dividends every year since 2013. Share capital fell from CHF 11.08 million to CHF 11.03 million during 2026, which is about 0.45% of the shares | The dividend is dependable. The share count has barely shrunk. |
+| Nine-month 2026 profit of CHF 605 million | FMP's three quarters sum to CHF 604.8 million | Supported. These are portfolio gains, not recurring earnings. |
 
-NAV per share at 2026-09-30 was not printed in the release. From CHF 3,259.5 million of NAV and about 55.2 million shares (market value CHF 2.99B ÷ CHF 54.20), it works out to about CHF 59. The reported 12.2% discount implies a share price of about CHF 52 that day, which cross-checks with the CHF 51.60 the screener recorded.
+One trap in the data: the "net cash of CHF 3.30 billion" in the screener is the share portfolio. Actual cash was CHF 168 million, and it is already counted in NAV.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
-**Stable.** The language is measured and process-led. The company states: "Sustained NAV performance relative to the benchmark remains the measure of investment progress over time." The team now talks about rebuilding positions after takeover proceeds rather than about defending them. Tone did not change when Q3 trailed the index.
+**Stable.** Third-quarter commentary was measured. The company called biotech valuations "widely dispersed" after the September correction and spoke of selective opportunities. With no call transcripts, tone cannot be tracked quarter by quarter.
 
 ## 4. GUIDANCE CREDIBILITY
-A fund gives no earnings guidance. Its promises are about capital return, and these have been kept: dividends have been paid every year and the payout policy was stated in advance. **Reliability: High** on capital return. Its record against the benchmark varies from quarter to quarter.
+A fund gives no earnings guidance, so the test is whether it does what it says on payouts and reporting. It does: the dividend rule is published, NAV is updated daily and reporting dates are set a year ahead. **Reliability: High.** That covers process, not future returns.
 
 ## 5. ANALYST PRESSURE POINTS
-- **The discount.** It sat between 7% and 13% in 2026, after years at a premium before 2022. The buyback is the board's answer. It has not yet narrowed the discount much: 12.9% in June, 12.2% in September.
-- **Concentration in large-cap biotech.** The top five holdings are Amgen 9.4%, Gilead 8.3%, Vertex 7.8%, Argenx 7.4% and Regeneron 5.7%. NAV moves closely with the sector index.
-- **The cut in the dividend floor**, from about 5% to a 3–5% range, lowers the income support for the share price.
+- **The discount is not closing.** The shares stood 6.9% below NAV in March, 12.9% in June, 12.2% in September and 14.1% on 4 December 2026. NAV has risen faster than the share price this year (+47.8% against +42.8%).
+- **The five-year gap.** Over five years the share price returned 6.8% while NAV returned 67.0%. Holders lost most of the portfolio's gain because a large premium turned into a discount.
+- **Milestones expected this quarter.** BridgeBio's BBP-418 was approved (announced 23 November). The US regulator's decision date for Vertex's povetacicept moved back by up to three months from 30 November. We did not find a confirmed decision on Gilead's anito-cel.
 
 ## 6. RED FLAGS / GREEN FLAGS
-- 🔴 Q3 2026 NAV trailed the NBI by about 6 percentage points.
-- 🔴 The discount widened through mid-2026 despite the buyback.
-- 🔴 The target dividend yield was lowered from about 5% to 3–5% (decided FY2026).
-- 🟢 No leverage. Takeover proceeds (Crinetics, Nuvalent) were recycled in Q3 2026.
-- 🟢 Holdings face dated regulatory decisions in Q4 2026: Vertex's povetacicept, BridgeBio's BBP-418 and Gilead's anito-cel. Vaxcyte has reported positive Phase III results.
+- 🔴 The discount is wider on 4 December 2026 than at any of the three 2026 quarter-ends.
+- 🔴 The shares are near a 52-week high (CHF 61.10) after rising about 18% in a month.
+- 🔴 The buyback has been too small to matter so far.
+- 🟢 No debt, so a sector fall cannot force sales to repay lenders.
+- 🟢 Takeovers keep turning holdings into cash: five completed in 2026 by the third-quarter summary, with Insmed now pending.
+- 🟢 NAV has beaten the index over one month and three years.
 
 ## 7. HIDDEN SIGNALS
-Q3 brought heavy turnover (12 positions in, 8 out), including a private holding (Soufflé Therapeutics). The fund is adding more early-stage risk while it keeps a large-cap core. The board's shift from a fixed 5% yield to a range shows it prefers buybacks, which add value only while the shares trade at a discount.
+The third-quarter purchases mix established drug sellers (Biogen, Incyte, Axsome) with earlier-stage companies (Kodiak, Summit, Bicara) and a small private stake in Soufflé Therapeutics. Currency also matters: the dollar has gained about 2% against the franc since the end of September, which lifted NAV in francs and could reverse. We found no management share dealings on the pages we could read.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
-**Trajectory: STABLE.** The most important point for the director: this is a biotech sector position wrapped in a fund. The only edge specific to the name is the discount, and at about 10–12% it is the normal discount for this kind of vehicle, not a mispricing. Any return comes from the biotech index plus or minus stock selection.
+**Trajectory: stable.** The point to weigh first: even if the discount vanished completely, the shares would rise only about 17% to the latest NAV. Anything beyond that needs biotech shares to keep rising.
 
-**Moat.** A fund has no economic moat in the operating sense. The manager's experience and the scale of the portfolio do not protect returns above its cost of capital, and the screener shows return on invested capital of 4.3%. **Moat: none; stable.** **Secular threat:** none to the vehicle itself. The biotech sector faces drug-pricing policy risk, but that is cyclical and political rather than a terminal threat to the business. The cheapness is a fund discount, not a value trap and not a fear-driven mispricing.
+**Moat.** A fund that owns other companies' shares has no competitive barrier of its own. Investors can buy similar exposure through an index fund. The manager's skill is real but modest in the five-year record.
+
+**Long-term threat.** We see no structural force that would shrink the fund's value permanently. Drug-price policy is a risk to the holdings, but a political and cyclical one. The gap to NAV is an ordinary fund discount, neither a value trap nor a panic price.
 
 CREDIBILITY_SCORE: 4 | TRAJECTORY: STABLE | MOAT: NONE | MOAT_TREND: STABLE | SECULAR_THREAT: none

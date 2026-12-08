@@ -1,170 +1,111 @@
 # Olema Oncology (OLMA): the event, interrogated
 
-Reviewed 30 November 2026. Olema is a single-event company, so this note interrogates the event
-rather than a franchise. It updates our 25 November review. Nothing about the event has changed
-since then; the price has, again. The shares closed at $8.47 on 27 November 2026, up about 21% from
-$7.02 on 20 November across four sessions, with no company news in between. (Correction to our
-earlier notes: the board's $7.15 is the 19 November close; 21 November was a Saturday.)
+Reviewed 7 December 2026. Olema (renamed from Olema Pharmaceuticals on 12 November 2026) is a single-event company, so this note tests the event rather than a franchise.
 
-**What I checked, and where it came from**
+**Bottom line.** The event is real, has not happened, and is funded. It is guided to January to March 2027, with no day named. Management is now firmer on timing than at any point this year. The problem is price: the shares closed at $9.60 on 4 December 2026, up about 37% from $7.02 on 20 November. Our probability-weighted value is about $7.70, and the cash backstop is about $2.45.
 
-- Re-verified today (30 November 2026): the company's press-release feed - the last release is still
-  the 18 November preclinical KAT6A-degrader poster, nothing since; daily closes 17 to 27 November
-  2026 and a live quote ($8.47, 50-day average about $7.70, 200-day about $12.29, market value about
-  $742m on 87.6m common shares); the public trial registry entry NCT06016738, read through the
-  registry's data feed today (unchanged since 13 August 2026); the December 2026 San Antonio Breast
-  Cancer Symposium schedule (8 to 11 December, three combination posters, announced 4 November
-  2026); and the rival giredestrant adjuvant decision, due today, 30 November 2026, with no outcome
-  published at the time of this check.
-- Carried from our 22 and 25 November reads and not re-checked today: the third-quarter 2026 release
-  (10 November) and quarterly filing (cash, losses, liabilities, share count, Novartis terms);
-  management's comments at UBS (17 November) and Jefferies (18 November); the 16 November 2026 FDA
-  approval of giredestrant with everolimus; the published rival trial results.
+**What was checked today**
 
-**Bottom line.** The event is real, it has not happened, and it still has no date - only a guided
-quarter, January to March 2027, which has slipped once. The balance sheet reaches the answer without
-selling shares. But the most likely favourable answer is worth less than today's price, and the
-price has now risen about 21% in four sessions on nothing new.
+- Price history to 4 December, and the September-quarter balance sheet, income and cash-flow statements (data feed of the 10 November filing).
+- The trial registry entry, NCT06016738.
+- Published reports of management's remarks at Citi (1 December) and Piper Sandler (2 December), the company's symposium announcement (4 November), and rival approvals.
+- Pooled analyses of rival trials.
+
+**What was not checked.** The SEC site refused our request, so the quarterly filing's text (including the credit-facility terms) was not read directly. The full Citi transcript on Seeking Alpha was also closed to us; quotes come from Investing.com's version. The undated rival wild-type results marked "carried" come from our earlier reviews.
+
+**Corrections to our 30 November note**
+
+- Giredestrant's approval for early breast cancer was not still pending: the FDA granted it on 23 November 2026.
+- The share-price rise was not a move "on no news". It began the day of that approval and during a sharp biotech rally (the XBI biotech fund rose about 17% from 20 November to 4 December).
+- We said the readout had moved four times. The earlier changes mostly narrowed a 2026 window; there has been one clear delay, from autumn 2026 to the first quarter of 2027, announced in August.
+- We said every drug of this type had won in mutated tumours. Amcenestrant did not (AMEERA-3, hazard ratio 0.90).
 
 ---
 
 ## 1. NARRATIVE ARC
 
-Olema has told one story for three years: palazestrant, a once-daily tablet for the most common
-form of advanced breast cancer - tumours driven by oestrogen that do not over-produce the HER2
-protein - works on its own in a broader group of patients than its rivals do.
+Olema's story has been steady: palazestrant, a once-daily tablet that blocks and degrades the oestrogen receptor, should work in a broader group of breast-cancer patients than its rivals.
 
-The pivotal trial, OPERA-01, enrolled 510 patients whose disease worsened after earlier hormone
-therapy and a CDK4/6 inhibitor (a widely used pill that slows cancer-cell division). It measures
-progression-free survival, meaning the time until the cancer grows or the patient dies, judged by
-reviewers who do not know which treatment each patient received.
+The pivotal trial, OPERA-01, enrolled a little over 500 patients whose cancer worsened after hormone therapy and a CDK4/6 inhibitor (a pill that slows cancer-cell division). It compares palazestrant with standard hormone therapy on progression-free survival, meaning the time until the cancer grows or the patient dies. Reviewers do not know which treatment each patient received.
 
-The trial tests two patient groups separately. An ESR1 mutation is a gene change, present in
-roughly 40% of these patients, that lets tumours escape older hormone therapy; "wild-type" means
-the mutation is absent. Management said at UBS on 17 November that the two groups are tested
-independently ("You meet the critical value with either, and that's a positive trial") and at
-Jefferies on 18 November that there are more wild-type patients than mutated ones, with extra
-statistical power in that group. That design is a real advantage: two of three rival trials failed
-because they had to clear one bar across everyone at once.
+Patients are tested in two separate groups. About 40% carry an ESR1 mutation, a gene change that helps tumours escape older hormone therapy. The rest are "wild-type", meaning the mutation is absent. A win in either group counts as a positive trial.
 
-Timing: early-2025 guidance said 2026; it then became the second half of 2026, then autumn 2026,
-and on 10 August 2026 the first quarter of 2027. The third-quarter release on 10 November 2026 says
-"On track to announce top-line data from the pivotal Phase 3 OPERA-01 trial in the first quarter of
-2027", reaffirmed at UBS and Jefferies. No venue or day has been named.
-
----
+What has changed is the surroundings. Two large first-line trials of rival drugs missed their goals in 2026: giredestrant in persevERA and camizestrant in SERENA-4. That weakens the read-across to Olema's own first-line trial, OPERA-02. Management now says it may add patients to that trial.
 
 ## 2. CLAIMS vs EVIDENCE (forensic)
 
-| Management claim | What the evidence shows | Verdict |
+| Management claim | What the evidence shows | Assessment |
 | --- | --- | --- |
-| Top-line data in the first quarter of 2027 (10 November release; reaffirmed 17 and 18 November) | Registry, read 30 November 2026: active, not recruiting; primary completion 31 October 2026, an estimate; last update posted 13 August 2026; status last verified August 2025. No data cut-off confirmed publicly. | Credible, unconfirmable. A guided quarter, not a date. |
-| The trial is powered to detect a meaningful benefit in either group | Power detects an effect that exists; it cannot create one. In wild-type tumours the class record is close to nil (below). | True, and not the question that matters. |
-| Phase 2 showed about 5.5 months of progression-free survival in wild-type patients | Single-arm study, no control group; control arms in this setting range from about 2 to 5.5 months. | Unverifiable as a comparison. |
-| The analysis plan supports the two-endpoint design | "We have not disclosed the analysis plan" (UBS, 17 November). The split of the statistical allowance between groups is not public. | Not checkable. |
-| Cash funds the company through mid-2028 | $413.8m of cash and marketable securities at 30 September 2026; third-quarter net loss $73.6m against $42.2m a year earlier; about 101.2m economic shares (87.6m common plus 13.6m pre-funded warrants, shares already paid for that cost almost nothing to exercise); about $3m of debt and $72.2m of total liabilities. True cash cost about $65m a quarter. | Verified (carried). No share sale needed before the answer. |
+| Results in the first quarter of 2027; "it won't change again" (Citi, 1 December) | Enrolment is complete. The registry lists primary completion as 31 October 2026, still an estimate, last updated 13 August. No data cut-off has been announced. | Credible, but a quarter rather than a date |
+| Either patient group can make the trial positive | The registry confirms the two groups are assessed separately | Verified; a real design advantage |
+| Wild-type patients went about 5.5 months in phase 2 | That study had no control group. In evERA, the control group's wild-type patients also went 5.5 months | Not evidence of an advantage |
+| Cash lasts into the second half of 2028 | $413.8m of cash and securities at 30 September; $47m used in operations in the third quarter, helped by $19m of working-capital timing | Funded well past the result; the far end is management's estimate |
 
-**The claim the investment has to argue past.** Palazestrant must help patients without an ESR1
-mutation. The class record there:
+**The wild-type record is the crux.** A hazard ratio below 1 means a lower risk of the cancer growing; 1.0 means no difference.
 
-- acelERA (giredestrant alone): missed, hazard ratio 0.81, p = 0.18. A hazard ratio of 0.81 means an
-  estimated 19% lower risk of the cancer growing; p = 0.18 means that is well within chance.
-- EMBER-3 (imlunestrant alone): hazard ratio 1.0 in wild-type tumours - no benefit at all.
-- VERITAC-2 (vepdegestrant): missed across everyone; approved only in mutated tumours.
-- evERA (giredestrant with everolimus, a two-drug regimen): 5.72 versus 5.52 months in wild-type
-  tumours, hazard ratio 0.84, not significant.
+| Evidence in wild-type tumours | Hazard ratio | Conclusive? |
+| --- | --- | --- |
+| Pooled analysis of randomised trials (PMC13581930) | 0.91 (0.78 to 1.06) | No |
+| EMERALD, elacestrant | 0.86 (0.63 to 1.19) | No |
+| evERA, giredestrant plus everolimus | 0.84 (0.59 to 1.18) | No; not designed to test this group |
+| acelERA, giredestrant (carried) | 0.81 | No |
+| EMBER-3, imlunestrant (carried) | 1.0 | No benefit |
 
-Four attempts, zero wins, one of them by a stronger regimen than a single pill.
+In mutated tumours the pooled figure is 0.62 (0.53 to 0.72), a clear benefit.
 
----
+**What that implies.** Olema has not disclosed its statistical plan, so this is our own illustration. It assumes about 230 wild-type events, 150 mutated events and a 2.5% error allowance for each group. If palazestrant matches the pooled wild-type effect, it would win there about 6% of the time. At a hazard ratio of 0.80 the chance is about 29%, and at 0.70 about 68%. In mutated tumours, matching the class gives about 76%.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
 
-Confident and newly specific about trial mechanics in November, after a flat delivery of the August
-slip. Management concedes that a win in wild-type tumours alone is "biologically unlikely" and
-frames the trial as three ways to win. The company is showing combination data - palazestrant with
-everolimus and with atirmociclib, and OP-3136 with fulvestrant - at San Antonio (8 to 11 December
-2026), a strategy it spent two years saying it did not need.
+Stable, and firmer on timing. In November the company said it was "on track". By 1 December the chief executive ruled out another change. He also explained that the single data lock waits for both patient groups to reach their required number of events.
 
----
+Management is candid on the hard question. It calls repeating 5.5 months in wild-type patients "a significant finding", which concedes that the class has not done it.
 
-## 4. GUIDANCE CREDIBILITY: Medium
+## 4. GUIDANCE CREDIBILITY
 
-One formal slip on a read-out that triggers when a pre-set number of patients' disease has
-progressed, which a sponsor cannot schedule - and the timing has moved four times since early 2025.
-Reaffirmed three times since the last move. Balance-sheet guidance is accurate. What holds this at
-medium: nothing outside the company corroborates the window; the registry has not moved since August.
-
----
+Medium. Enrolment finished and the first-quarter target has held since August. Against that, the autumn 2026 target was missed, and the result depends on events the company cannot schedule.
 
 ## 5. ANALYST PRESSURE POINTS
 
-Analysts keep asking what counts as a win in wild-type tumours; management answers in relative terms
-("some prolongation") rather than a number, while for mutated tumours it is specific (about two
-months of improvement). Management sizes the wild-type opportunity at about $3bn a year and has never
-publicly sized the mutated-only outcome - the more likely favourable result. Sell-side consensus
-target about $40.60 (13 firms, 11 buy; 11 November 2026) fits only the broad win.
+- **The statistical plan.** The split of the error allowance, the required event counts and the assumed benefit all remain undisclosed.
+- **What counts as a good result.** At Piper Sandler, management said a 1.7-month gain in mutated disease could support approval, but that about four months is needed to stand out to nearly every doctor. A statistical win could still be a weak commercial product.
+- **The first-line trial.** More patients would mean more cost and more time.
 
----
+## 6. RED FLAGS / GREEN FLAGS
 
-## 6. RED FLAGS AND GREEN FLAGS
+**Red flags**
 
-**Concerning**
+- The mutated niche is crowded: elacestrant, imlunestrant, vepdegestrant (May 2026), camizestrant in an earlier setting (September 2026) and giredestrant with everolimus (16 November 2026). Palazestrant would arrive around 2028 as roughly the sixth option.
+- Giredestrant's early-stage approval means more future patients may already have used a similar drug before they relapse.
+- The third-quarter net loss was $73.6m, against $42.2m a year earlier.
+- A principal of BVF, which holds about 9.8%, left the board on 14 October 2026. The company said there was no disagreement. The departure may give BVF more freedom to trade, though that is our inference.
 
-- 16 November 2026: the FDA approved giredestrant (Wilserdly) with everolimus for ESR1-mutated
-  advanced breast cancer (10.0 versus 5.5 months in mutated tumours, hazard ratio 0.38) - the fourth
-  approved oral option in that niche after elacestrant, imlunestrant and vepdegestrant. A mutated-only
-  palazestrant launching around 2028 would be the fifth.
-- That approval is the exact pairing of Olema's 9 December poster (palazestrant with everolimus),
-  now measured against an approved regimen.
-- Giredestrant's adjuvant decision (treatment after surgery to prevent recurrence) is due today,
-  30 November 2026; lidERA cut the risk of recurrence or death by 30% (hazard ratio 0.70). Not
-  Olema's setting, but it widens the rival's footprint and its prescriber familiarity.
-- Spending accelerates into the event: third-quarter loss up 74% year on year; total liabilities up
-  to $72.2m from $56.0m in one quarter.
-- A Novartis change-of-control clause requires repayment of a pro-rata share of about $275m tied to
-  ribociclib supplied for the second trial - a tax on any later takeover.
-- The quarterly filing concedes substantial doubt about continuing as a going concern over the long
-  term - a statement about life after a failure, not before the result.
-- The price rose about 21% in four sessions (20 to 27 November) on no company news; the asymmetry
-  worsened while nothing about the event changed.
+**Green flags**
 
-**Positive**
-
-- Reaches the answer unaided: $413.8m of cash and securities, no near-term financing need.
-- Two independent endpoints rather than one combined hurdle; the harder half is the larger and
-  better-powered half.
-- Every pill in this class that tested mutated tumours has won there; palazestrant's phase 2 figure
-  in that group (about 7 months) is at the better end.
-- A second asset: OP-3136, a KAT6 inhibitor with a Bayer prostate-cancer collaboration.
-
----
+- No need to sell shares before the result, and almost no debt ($3.4m including leases).
+- Two independent chances to win.
+- Full enrolment and firmer timing.
+- OP-3136, a second drug that targets the KAT6 enzyme, gives some value outside palazestrant.
 
 ## 7. HIDDEN SIGNALS
 
-The pitch has moved from the molecule to the statistics - independent endpoints, extra power, three
-ways to win. That is what a sponsor emphasises when the molecule's differentiating claim is unproven
-and the read-out is close. BVF Partners holds roughly 9.8% and its board seat was vacated effective
-14 October 2026, freeing it to trade around the event. Monthly inducement option grants (new hires in
-September, October and November) show a company staffing up for a launch it has not earned yet.
-
----
+- Commercial hiring has begun and the company plans to launch alone in the United States. That shows confidence, and it raises spending before the answer is known.
+- Management said a wild-type-only win would count statistically but doubted it would make biological sense. A wild-type win therefore probably needs a strong drug effect across both groups.
+- No open-market insider purchases appear in the most recent filings we saw. A director sold 25,000 shares in July at about $11.60.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-Trajectory: stable. Management is funded, has reaffirmed its window, and has a better trial design
-than its rivals. Nothing about the company is deteriorating; the price of the question is.
+Stable. The single most important point is that this is not a simple win-or-lose event. There are three outcomes: a broad win (about $20 a share), a win only in mutated tumours (about $6) and failure (about $2.45). The most likely one is worth less than today's price.
 
-The single most important thing to weigh: the most likely favourable outcome - a win confined to
-mutated tumours, which the class has achieved every time it tried - lands as the fifth approved oral
-option and is worth about $5.50 a share, roughly 35% below today's $8.47. The outcome that justifies
-the price is a win in wild-type tumours, which the class has never achieved. The verified floor is
-about $2.45 a share of net cash at a first-quarter 2027 result, some 71% below the price. The
-catalyst is real but undated within a quarter, and has slipped once.
+**The downside price.** Cash and securities of $413.8m, less about $94m of spending to a mid-quarter result, less $72.2m of liabilities, leaves about $248m. Divided by 101.1m shares (the reported weighted count, which exceeds the 87.6m common shares because it includes pre-funded warrants), that is about $2.45. It is an estimate of net cash, not a guaranteed price, and failed biotechs can trade below cash. The $6.50 floor on our watch board is a chart level near the October low, not a backstop.
 
-There is no economic moat: the company earns and sells nothing. The structural pressure is
-competitive - oral hormone pills converging on a crowded, mutation-restricted niche while
-antibody-drug conjugates (treatments that carry chemotherapy directly to tumour cells) push into the
-same patients - and it weighs materially on a 2028 single-pill launch.
+**Durability.** There is no economic moat: no product, no revenue, and several approved rivals. The structural risk is material, because similar drugs are moving into earlier treatment.
 
-CREDIBILITY_SCORE: 3 | TRAJECTORY: STABLE | MOAT: NONE | MOAT_TREND: ERODING | SECULAR_THREAT: material
+**Next dates**
+
+- 9 December: OP-3136 poster, San Antonio Breast Cancer Symposium.
+- 10 December: palazestrant with everolimus, including results split by mutation status.
+- 11 December: palazestrant with atirmociclib. Management also expects full SERENA-4 data that day.
+- January to March 2027: OPERA-01 result.
+
+CREDIBILITY_SCORE: 3 | TRAJECTORY: STABLE | MOAT: NONE | MOAT_TREND: STABLE | SECULAR_THREAT: material

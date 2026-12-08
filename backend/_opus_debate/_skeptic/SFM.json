@@ -3,26 +3,28 @@
  "verdict": "CONFIRMED_WITH_CORRECTIONS",
  "kill_fact": null,
  "corrections": [
-  "Share count: the bear schedule divides by about 91M shares; FMP market cap $4.738B / $51.37 = about 92.2M basic, and Q3 2026 weighted diluted shares were 93.67M (10-Q filed 2026-10-28). Per-share levels are overstated by about 1-3%; bear re-derived $3.62B / 92.2M = about $39. Thesis arithmetic intact.",
-  "Base-case anchor is the weak point, not a kill: the $64 base needs a 2027 operating margin near 5.5% (dossier: 5.5% -> $60-65), but management committed only to 'above 5%', and its own ~$605M FY2026 EBIT outlook less Q1-Q3 reported EBIT ($216M + $174M + $153M = $543M) implies Q4 2026 EBIT of only ~$62M, roughly 2.8% of sales. The trailing 7.3% margin includes the peak Q1 and must not be used as the anchor. Traffic (-3.3% transactions in Q3) is described by the CFO as 'not cyclical'. The catalyst (2027 guide with Q4 results, FMP-estimated 2027-02-18, not company-confirmed) is soft.",
-  "Verified clean: net cash ex-leases about $110M (cash $228.7M vs borrowings $118.6M, 2026-09-27 balance sheet); capitalized leases $2.117B; no preferred, no minority interest. No litigation, covenant, dilution or regulatory disqualifier found. Insider activity is routine option-exercise sales by the outgoing CEO."
+  "Share count: the base schedule divides $5.78B by about 90M shares, which counts future buybacks without deducting the cash they cost. On today's about 92.2M shares the same schedule gives about $62.7, not $64. The bear level ($39) was already put on 92.2M shares on 2026-11-30.",
+  "The 'above 5%' operating margin is weaker than a commitment. Prepared remarks on 2026-10-28 said 'we expect'; asked whether it was a floor, the CFO said 'we would hope that would be the floor', and gave no 2027 comp. Our stress test: the last four quarters earned 7.3% ($667M on $9.11B); a full year of the guided Q4 deleverage (about 260 basis points) gives about 4.7%, below that floor and near the bear case. Against that, the CFO said Q4 is seasonally the weakest quarter and not indicative of Q1-Q3 2027.",
+  "Sensitivity on the record's own base sales ($9.85B) and blended multiple (10.7x): a 5.0% margin gives about $58 a share and 4.7% gives about $55, against a $51.57 price on 2026-12-07. The thesis survives, but with little margin of safety, and lower multiples would remove it. Flat 2027 comps are also a hope: Q4 is guided to -2% to -4%.",
+  "Litigation: the 2026-11-30 check said none was found. That was wrong. A securities class action is on file (Singh Family Revocable Trust v. Sprouts, D. Ariz. 2:25-cv-04416, filed 2025-11-24, class period 2025-06-04 to 2025-10-29; the CEO and CFO are named). No ruling or certification was found and the current docket was not checked. Unproven and unsized; not treated as a disqualifier.",
+  "Checked and intact: cash $228.7M against borrowings $118.6M; leases $2.117B; no preferred or minority interest. No SFM filing after 2026-11-06 is listed and no company news since the last check. No lawsuit tying Sprouts to the cyclospora outbreak was found. The catalyst (2027 guidance, which management places in February) is soft.",
+  "Limits of this check: SEC.gov blocked direct access, so 10-Q figures come from FMP's copy of the filing and the 10-Q legal and covenant notes were not read. The record's sop_breakdown was also read, beyond the bear-only fields, to re-derive the base level; the bull thesis was not read."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [
   {
-   "field": "bear_px",
-   "from": 40.0,
-   "to": 39.0,
-   "basis": "Record's own bear EV+net cash $3.62B / ~92.2M shares (FMP market cap $4.738B at $51.37, 2026-11-30; Q3 2026 10-Q diluted weighted 93.67M) = $39.3, vs $40 on 91M shares."
+   "field": "base_fv_px",
+   "from": 64.0,
+   "to": 62.7,
+   "basis": "Record's own base equity value $5.78B / about 92.2M current shares (FMP market cap $4.756B at $51.569, 2026-12-07; Q3 2026 10-Q filed 2026-10-28 diluted weighted 93.67M) = $62.7, vs $64 on about 90M shares with no buyback cash deducted."
   }
  ],
  "evidence": [
-  "SFM Q3 2026 10-Q / FMP balance sheet, period 2026-09-27, filed 2026-10-28: cash $228.7M, long-term debt $118.6M, lease obligations $2.117B, equity $1.529B.",
-  "SFM Q3 2026 income statement (filed 2026-10-28): revenue $2.305B, operating income $152.8M; Q1 2026 $216.5M, Q2 2026 $174.2M; diluted weighted shares 93.67M.",
-  "SFM Q3 2026 earnings call transcript 2026-10-28: transactions -3.3%, pressure 'not cyclical', FY EPS outlook ~$4.80, Q4 comps -2% to -4%, ~90bp gross-margin and ~170bp expense deleverage, operating margin to remain 'above 5%'.",
-  "FMP quote 2026-11-30: price $51.37, market cap $4.738B, 52-week range $46.38-$94.89."
- ],
- "carried_from_book": "regime"
+  "SFM 10-Q for the period ended 2026-09-27, filed 2026-10-28 (via FMP statements): cash $228.7M, long-term debt $118.6M, leases $2.117B; Q3 revenue $2.305B, operating income $152.8M, diluted weighted shares 93.67M.",
+  "SFM quarterly filings (via FMP): operating income Q4 2025 $124.0M, Q1 2026 $216.5M, Q2 2026 $174.2M, Q3 2026 $152.8M = $667M on $9.11B revenue.",
+  "SFM Q3 2026 earnings call, 2026-10-28 (FMP transcript): comp transactions -3.3%; 52-week EBIT about $605M and EPS about $4.80; Q4 comps -2% to -4%, about 90bp gross-margin and 170bp SG&A deleverage; 5% margin 'we would hope that would be the floor'.",
+  "D. Ariz. No. 2:25-cv-04416-JJT, filed 2025-11-24 (web search summary of plaintiff-firm notices and case pages; docket not read)."
+ ]
 }

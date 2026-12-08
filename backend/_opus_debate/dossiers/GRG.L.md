@@ -1,50 +1,60 @@
 # Greggs plc (GRG.L) - deep dive on management and the setup
-*Coverage continued 2026-11-09. Inputs: full-year 2025 results call (2026-03-02), interim 2026 results call (2026-07-28), the screener's multi-year financials, and the dated third-quarter trading update (2026-09-30). Prices in pence on the London listing; last close 2,318p (2026-11-09).*
+*Full review, 2026-12-07. Sources: the full-year 2025 call (March 2026), the interim 2026 call (July 2026), the company's third-quarter release (2026-09-30, read in full), reported half-year accounts, and the regulatory news list to 2026-12-07. Only two call transcripts were available, so the history is short. Prices are in pence on the London listing; the price used is 2,276p. Web search was unavailable for this review, so press coverage and current broker targets were not checked.*
 
 ## 1. NARRATIVE ARC
-The story moved from defence to recovery across the two calls. In March 2026 (full-year 2025) the tone was "we continue to make progress despite the challenging market conditions": sales up just under 7%, underlying operating profit down 4% and pre-tax profit down 9.4%, return on capital employed (ROCE, operating profit divided by the capital tied up in the business) down to 16%, and a heavy capital-spending year behind them. The promise was that capital spending had peaked in 2025 and that "operating cash generation remains robust and will build further," creating "significant capacity for additional returns to shareholders."
+The story has moved from absorbing pain to harvesting cash, but the harvest has a delay in the middle.
 
-By July 2026 (interims) the emphasis was delivery: total sales +7.2%, like-for-like (same-shop) sales +2.1%, pre-tax profit £76m, up 19.7% on a heat-wave-hit 2025 and slightly ahead of 2024, operating cash flow +18.3%, and "we are now returning to a phase of strong free cash generation as capital intensity reduces." New threads appeared: grocery (Tesco and Iceland Bake-at-Home), a first overseas test (Tenerife airport with Lagardere), smaller shop formats, and AI-driven back-office productivity. A thread that quietly faded: the March talk of a "relatively flat year" for profit; by September 30 management guided to a "modestly improved" outcome versus the roughly £188m operating-profit guide.
+- **March 2026:** "we continue to make progress despite the challenging market conditions." Sales grew almost 7% in 2025 while pre-tax profit fell 9.4% on the company's underlying measure. Management guided to a relatively flat 2026.
+- **July 2026:** "a strong financial performance in a market that remains tough." First-half pre-tax profit rose 19.7% to £76m, and capital spending guidance for 2026 was cut from £200m to £180m after a £287m peak in 2025. Full-year guidance did not move, because about £10m of costs for the new Derby distribution centre land in the second half.
+- **30 September 2026:** same-shop sales accelerated to +3.4% and the company now expects "a modestly improved outcome for 2026." The same release proposed closing four factories and warned of "signs of greater inflationary pressures in 2027."
 
-The September 30 update added the less-advertised half of the margin plan: a proposal to close four factories (Enfield, North Lakes, Kelso, Seaham; about 740 roles), costing about £60m and saving about £20m a year from 2028-29, with a decision expected towards the end of November 2026.
+What was quietly reduced is the pace of openings: from about 120 net new shops to 100-110 in 2026, with "at least 100" a year after that. Management presents this as quality over quantity, and the new-shop return target (25% cash return after two to three years) supports that reading.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
-| Management claim | What the numbers show | Read |
+| Claim | Evidence | Read |
 |---|---|---|
-| "Outperforming the market" on share of visits (8.6%, +0.5pt, Mar-26) | Sales CAGR about 12.5% over three years (revenue £1.23B in 2021 to £2.15B in 2025), but CFO concedes like-for-like "has been broadly in line with the market"; outperformance comes from new shops and channels | Matches, but growth is estate-driven, not traffic-driven |
-| Profit recovery after a flat-to-down 2025 | Net income £153m (2024) to £122m (2025), EPS 150p to 119p (-21%); H1-26 pre-tax £76m, +19.7% | Recovery is real but from a depressed base; 2026 EPS lands roughly back near 2024, not above it |
-| Cash generation "will build further" as capex steps down | Free cash flow margin only 3.4% in 2025, FCF three-year CAGR -21%; price to free cash flow 32.5x | The claim is a forecast, not yet in the reported annual numbers; H1 operating cash +18.3% is the first evidence |
-| ROCE back toward 20% long term | ROCE 16% (2025), screener ROIC 15%, ROE 25.5% | Plausible but unproven; CFO admits recovery is "harder" with negative volumes |
-| Gross margin stable | Gross margin 61.5%, flagged stable; inflation pass-through mixed in 2021-22 (gross margin 64.7% to 61.7%) | Matches; the squeeze shows at the selling-cost line (wages), not gross margin |
-| Balance sheet | Third-quarter update: "small net cash position". The screener's 40.4B "net debt" figure is a data artefact (it is not consistent with a £2.4B market cap and a stated net cash position) and is ignored | Clean, but cash pile from 2024 has been spent |
+| Profit is recovering | First-half operating profit £86.5m against £70.4m; earnings per share 55p against 45p | True, but the comparison was a heat-wave half. First-half pre-tax profit is only slightly above 2024 |
+| Free cash generation is "strong and growing" | Twelve months to June 2026: operating cash £355m, less £188m of investment and £66m of lease principal, leaves about £101m | True, and much better than 2025. But it is about 99p a share, a yield near 4.4%, not the £187m headline, which ignores rent paid through leases and some software spending |
+| Gaining share | Share of visits 8.7% in the year to June, up 0.3 points, while market visits fell just under 2% | True, helped by new shops. Same-shop sales "broadly" follow the market, slightly ahead |
+| Same-shop sales are growing | +2.1% in the first half, +3.4% in the third quarter | Growth is price. The CFO said in July that underlying volume was "volume negative still", in line with a market down about 2% |
+| Return on capital can return to about 20% | 16% in 2025 | Unproven, and later than it sounds: the CFO expects "broad stability over the next couple of years" first |
+| Balance sheet is sound | £16m net cash before leases; £31m cash less £15m drawn on the credit line | Verified. The data feed's £44m of net debt wrongly counts £60m of current lease payments as borrowings. Total lease liabilities are about £454m |
+
+The longer record is the sobering part. Revenue rose from £1.23B in 2021 to £2.15B in 2025, yet earnings per share went only from 114p to 119p.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
-Rising. March 2026 was cautious and defensive ("it's prudent to plan on that basis because then you don't overplan your cost base"; "cautious optimism that we've maybe been a bit too prudent"). July 2026 was confident and specific ("a strong financial performance in a market that remains tough"; heat-wave mitigation explained in operational detail). September 2026 converted that into a guidance raise. The language shifted from cost recovery to cash return and efficiency, with the factory consolidation the first concrete restructuring step in years.
+Rising. March was openly cautious ("it's prudent to plan on that basis because then you don't overplan your cost base"). July was specific and operational, explaining how labour is now flexed three weeks ahead of hot weather. September turned that into a higher outlook. The tone on 2027 is noticeably cooler than the tone on 2026.
 
 ## 4. GUIDANCE CREDIBILITY
-High. March 2026 guided to a relatively flat profit year with cost inflation near 3% and a stronger first half; the first half delivered +19.7% pre-tax, and September guidance moved up with full-year cost inflation nearer 2%. Screener beat rate 4 of 5 quarters (80%). The pattern is mild sandbagging: Greggs plans "on a cautious, prudent basis." One caution: 2025 included a self-identified historical VAT understatement booked as an exceptional item, small but worth noting.
+High. The March guide of about 3% cost inflation came in nearer 2%; the capital budget is being underspent; and a flat-profit guide became a modestly better one. Management plans conservatively. That cuts both ways: when this team says 2027 will not show "a huge amount of progress", it deserves to be believed.
 
 ## 5. ANALYST PRESSURE POINTS
-- Negative traffic: analysts (Andrew Wade, Mar-26) pushed on whether ROCE can recover with "negative volumes on negative volumes"; the answer conceded it is harder. Q3 like-for-like of +3.4% eases but does not settle this.
-- Like-for-like versus market: the CFO walked back the earlier outperformance framing by changing the benchmark line; a subtle soft spot.
-- Lease-driven finance costs: rising imputed interest on re-geared leases is explained as "not real money," but it is real cash rent rising.
-- CFO succession: Richard Hutton leaves after 20 years; Ben Waldron becomes CFO on 2027-01-01. 2027 wage inflation ("signs of greater inflationary pressures in 2027," 2026-09-30) is the open question nobody has quantified.
+- **Can returns recover while volumes shrink?** Asked in March; the CFO answered "it makes it harder, doesn't it?"
+- **The second-half bridge.** An analyst worked out that guidance implied a profit decline of about £10m in the second half of 2026; the CFO agreed "that's broadly it", before September's improvement.
+- **2027 costs.** A full year of Derby overlaps with the start of Kettering. Earlier guidance was about 0.4 points of margin for each site over a couple of years, most of it absorbed in 2027.
+- **Franchise softness.** First-half same-shop growth was 1.3%, attributed to one partner's restructuring.
 
 ## 6. RED FLAGS / GREEN FLAGS
-- Red: EPS -21% in 2025 and EPS five-year CAGR only about 1%; a decade of growth has not compounded per-share earnings.
-- Red: free cash flow three-year CAGR -21% and FCF margin 3.4%; cash payoff is still promised, not banked.
-- Red: wage-heavy small-box model faces renewed 2027 wage inflation; inflation resilience in 2021-22 was mixed.
-- Red: long-serving CFO departs at year-end 2026.
-- Green: H1-26 operating cash +18.3%, capital spending past its peak, guidance raised 2026-09-30.
-- Green: market share of visits rising (8.6%), value reputation intact, multichannel growth (franchise, grocery).
-- Green: factory consolidation shows willingness to cut cost structurally (about £20m a year from 2028-29).
+**Red**
+- Volumes in existing shops were still falling at the July update.
+- Distribution-centre costs, higher input inflation and a 3.9% minimum-wage rise all arrive in 2027.
+- Finance costs are rising as leases renew at higher rates (£11.3m in the first half against £8.2m). Management calls this accounting rather than "real money"; the rent is still a genuine cost.
+- The CFO of 20 years leaves at year-end.
+
+**Green**
+- Same-shop sales accelerated in the third quarter without an autumn price rise being planned.
+- Capital projects are coming in under budget.
+- New shops take less than the expected 5% of sales from existing ones, and 62% of new catchments have no Greggs within a mile.
+- Any cash above about 3% of sales is earmarked for shareholders.
 
 ## 7. HIDDEN SIGNALS
-The vocabulary shifted from "investment programme" to "capital intensity reduces" and "returns to shareholders": the capital allocation story is turning toward cash return, which typically precedes a buyback or special dividend. The decision to move the pay award to April, aligned with the National Living Wage, shows cost management becoming more tactical. AI is framed as pace and productivity, not a margin promise, which is honest. The incoming CFO inherits the cash-return narrative; whether he endorses or tempers it at the March 2027 full-year results is the next tell.
+Management said in July that it would consider buybacks "with the share price having been where it has been." The shares closed at 1,690p on 28 July and trade at 2,276p now, so that argument is weaker and the traditional special dividend looks more likely. The dividend itself is being held, not raised, until earnings cover it twice. Two director filings on 25 November were exercises of 94 staff-scheme shares each, not a sign of insider buying.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
-Trajectory: strengthening. The one thing to weigh before sizing: the rebound is now in the price. The shares have run from about 1,790p (late September) to 2,318p after the guidance raise, about 92% of the way up their 52-week range and roughly 16-17 times forward earnings, above the base value this committee set. The business is getting better; the stock is no longer cheap.
+The trajectory is strengthening. The most important thing to weigh is timing: 2026 is the good-news year, 2027 is the cost-absorption year, and the payoff starts in 2028. At about 17 times 2027 consensus earnings, the market is already paying for the payoff.
 
-Moat: a scale-cost moat (vertical integration of baking and distribution, about 2,600 shops, sector-leading value reputation), narrow rather than wide. ROIC of about 15% is good but fell from the high teens/low twenties as the investment cycle loaded capital; management credibly frames this as cyclical (capital deployed ahead of returns) rather than erosion, and gross margin is stable, so the trend is stable. Secular threat: manageable. Delivery aggregators and grocery competition pressure the food-to-go category, and AI is a cost tool here rather than a displacement force. The past cheapness looked like a fear-print on a cyclical profit dip, not a structurally shrinking base.
+**Moat:** narrow. It rests on scale and cost, through in-house baking and distribution for 2,796 shops, plus a leading value reputation. Returns fell from about 20% to 16% as capital was spent ahead of use. Gross margin held at about 62% in the first half of 2026, so this looks like an investment cycle rather than erosion. Continued volume decline into 2028 would change that view.
+
+**Long-term threat:** manageable. Appetite-suppressing drugs, dietary change and supermarket meal deals are real but, in management's words, dietary trends are "a relatively small factor." The base is not structurally shrinking. Equally, at this price there is no cheapness to explain.
 
 CREDIBILITY_SCORE: 4 | TRAJECTORY: STRENGTHENING | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: manageable

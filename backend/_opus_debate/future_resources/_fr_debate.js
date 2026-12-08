@@ -5,7 +5,7 @@ export const meta = {
 }
 const DIR = 'backend/_opus_debate/future_resources'
 const RES = DIR + '/results'
-const SYMS = ["AXTI"]               // have a bundled FMP transcript (read local file)
+const SYMS = ["CENX", "EMR"]               // have a bundled FMP transcript (read local file)
 const ONLINE_SYMS = [] // no FMP transcript - agent fetches the latest one online
 
 // -- PHASE 1 - DEBATE: Interrogator -> Architect (bull/bear + Sum-of-Parts) -> web verification -> CRO. --

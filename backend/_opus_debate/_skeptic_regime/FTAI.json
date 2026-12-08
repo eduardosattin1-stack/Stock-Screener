@@ -1,1 +1,23 @@
-{"symbol": "FTAI", "verdict": "SKIPPED_LOW_CONVICTION"}
+{
+  "symbol": "FTAI",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact found. The strongest attack is on power. FTAI owns only 49% of J&F Power Systems, the joint venture with China's Jereh that signed the $1.465 billion data-center order, and the 10-Q says it has significant influence but not control. The $234 million management called customer deposits reached FTAI as an advance from that joint venture and must be worked off in turbine deliveries. This makes the China exposure deeper than a packaging supplier, but it does not break the thesis: the engine business earned $282.4 million of segment EBITDA in Q3 2026, and 2026 and 2027 guidance was reaffirmed on 2026-10-29.",
+  "corrections": "1) Power structure: Jereh is not just a packaging partner. FTAI holds 49% of the seller, J&F Power Systems, under the equity method, for a $2.5 million investment. FTAI sells turbines to J&F and books a share of J&F's profit. 2) Customer concentration is missing from the bear case: three Aerospace Products customers made up 37%, 14% and 14% of revenue in Q3 2026, and two made up 27% and 20% over nine months. The partnerships FTAI manages were about 14% of segment revenue in Q3 and 21% over nine months, so the 37% customer is not those partnerships' total. 3) Adjusted EBITDA changed definition. It now adds back power development cost: $22.0 million in Q3 and $41.5 million over nine months. The implied upward revisions to Q1 ($7.4 million) and Q2 ($12.1 million) add up exactly to the first-half development cost of $19.5 million. Without the add-back, Q3 was about $326 million, up about 10% on the year rather than 17%. Segment guidance is not affected. 4) The buyback is now funded with long-term debt: $1.0 billion of 7.125% notes due 2034, issued 2026-11-06, which repaid the credit line drawn for the buyback and redeem $500 million of 5.50% notes due 2028. Against the 2028 notes alone, that is about $44 million more interest a year. 5) The downside bridge leaves out about $65 million of preferred shares and $30 million of October buybacks, and rounds the $234 million advance down to $0.2 billion. Corrected, the downside is about $103, not $105. The same preferred and buyback items would take at most about $1 off the base value; the base schedule was not reviewed, so it is left unchanged. Confirmed as stated: nine-month operating cash use of about $333 million, investing inflow of $757.7 million (including $988.2 million of asset sales and $175.7 million of sales to the 2025 partnership), inventory of $1.93 billion and equity of $433 million. Note 13 shows no material litigation, and the company reports covenant compliance. Not verified: the text of the executive order on Chinese grid equipment, so management's view that on-site power is exempt remains its own reading. An investor meeting is set for 2026-12-10.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 105,
+      "to": 103,
+      "basis": "10-Q filed 2026-11-02: debt principal $3,496M less cash $386M = $3,111M; plus $500M ASR, $30M October buybacks, $65M Series D preferred (2.6M shares at $25) and $234M J&F advance = $3,940M; ($14,350M - $3,940M) / 101M shares = $103"
+    }
+  ],
+  "evidence": [
+    "FTAI 10-Q for 2026-09-30, filed 2026-11-02, Notes 2, 10, 13 and 14: J&F Power Systems 49% equity-method interest and $234.0M contract liability; customers at 37%, 14% and 14% of Q3 revenue; affiliate MRE revenue $129.4M in Q3 and $533.4M over nine months; $30.0M of October buybacks. https://www.sec.gov/Archives/edgar/data/1590364/000162828026068648/ftai-20260930.htm",
+    "FTAI Q3 2026 earnings release, 8-K exhibit filed 2026-10-29: Aerospace Products EBITDA $282.4M, Aviation Leasing $104.0M, Adjusted EBITDA $348.3M including a $22.0M add-back for power development. https://www.sec.gov/Archives/edgar/data/1590364/000159036426000092/ftai9302026earningsrelease.htm",
+    "FTAI 8-K filed 2026-11-09: $1.0B of 7.125% senior notes due 2034 issued 2026-11-06; proceeds repay the revolver that funded the share repurchase and redeem $500M of 5.50% notes due 2028. https://www.sec.gov/Archives/edgar/data/1590364/000114036126042548/ef20085046_8k.htm",
+    "FTAI earnings calls (FMP transcripts): 2026-07-30, J&F signed the $1.465B hyperscaler order and FTAI will sell turbines to the joint venture; 2026-10-29, 2026 and 2027 segment guidance reaffirmed and the executive order discussed."
+  ]
+}

@@ -1,5 +1,23 @@
 {
- "symbol": "YELP",
- "verdict": "SKIPPED_LOW_CONVICTION",
- "carried_from_book": "regime"
+  "symbol": "YELP",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact found. The strongest attack is that earnings are shrinking faster than sales: the Q4 2026 adjusted EBITDA outlook is $57-62M against $86M in Q4 2025 (about -31% at the midpoint), and full-year adjusted EBITDA is guided to $320-325M against $369M in 2025. It does not break the thesis: the company is still profitable and cash-generative, has $120M cash against a $75M credit-line balance, and has beaten the top of its EBITDA outlook by $16-17M in each of the last two quarters.",
+  "corrections": "(1) The record says total revenue declined 'for the first time in Q3 2026'. Wrong: Q4 2025 revenue also fell 1% to $360M, so Q3 2026 is the second decline in four quarters and the Q4 outlook of $347-352M would be the third in five. (2) The adverse case is too high. Its cross-check uses ~$140M of owner cash flow (free cash flow after stock pay) in a declining case, but current-year owner cash flow at a normal tax charge is only about $127M: guided EBITDA $322M, less stock pay ~$99M, capital spending ~$57M and tax ~$39M. Reported free cash flow is flattered by low cash tax ($16.0M paid in nine months against $40.7M expensed). With EBITDA 10% lower, owner cash flow is about $115M; at the record's own 6x, plus net cash and half the deferred tax asset, that is about $14 a share, not $16. (3) Trailing stock pay is about $110M, not the $90-100M in the dossier; the current pace is lower ($23M in Q3). (4) New since the Q3 call: an 18 November 8-K announced a cut of nearly 5% of full-time staff with $14-16M of charges over Q4 2026 and Q1 2027; most savings are to be reinvested, so they should not be counted as profit. The 2026 outlook was reaffirmed. (The 8-K's existence is confirmed; its contents were read only in secondary reports.) (5) The expected ~$30M Q4 tax benefit is a one-off and must be excluded from Q4 earnings. Verified: net cash $23M after leases, 54.5M shares outstanding, trailing free cash flow $262M, Q3 services ads -2%, restaurants/retail ads -13%, ad clicks -8%. The base value was not re-derived, because its schedule is outside the bear-side fields. Not checked in the filing: the 10-Q legal-proceedings note (SEC site refused access); a web search found California wage-and-hour suits and a Texas attorney-general case, none shown to be material.",
+  "correction_severity": "material",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 16.0,
+      "to": 14.0,
+      "basis": "10-Q for 2026-09-30 (filed 2026-11-06) and 2026-11-05 outlook: declining-case EBITDA 290 (guided 322 less 10%) - stock pay 80 - capex 57 - tax 38 (27% of 290-80-70 D&A) = 115M; x6 (record's multiple) = 690 + net cash 23 + half of 84M deferred tax asset 42 = 755M / 54.5M shares = $13.9. EBITDA -10%, 27% tax and half-credit for the tax asset are skeptic assumptions."
+    }
+  ],
+  "evidence": [
+    "Yelp 10-Q for the quarter ended 2026-09-30, filed 2026-11-06 (as-reported data via FMP): cash $119.8M, credit line $75.0M, lease liabilities $21.6M, 54.472M shares, nine-month stock pay $79.3M, income tax paid $16.0M vs expense $40.7M, deferred tax asset $84.5M",
+    "Yelp Q3 2026 earnings call, 2026-11-05 (FMP transcript): revenue -1% to $371M, services ads -2% to $238M, RR&O ads -13% to $99M, ad clicks -8%, Q4 outlook revenue $347-352M and adjusted EBITDA $57-62M, ~$30M one-off Q4 tax benefit",
+    "Yelp Q4 2025 earnings call, 2026-02-12 (FMP transcript): Q4 2025 revenue -1% to $360M, adjusted EBITDA $86M; 2025 adjusted EBITDA $369M",
+    "Yelp 8-K filed 2026-11-18 (listed on SEC EDGAR, accession 0001345016-26-000077; contents via AI Weekly 2026-11-19, secondary): nearly 5% staff cut, $14-16M charges, 2026 outlook reaffirmed"
+  ]
 }

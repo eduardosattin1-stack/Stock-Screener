@@ -3,20 +3,29 @@
  "verdict": "CONFIRMED_WITH_CORRECTIONS",
  "kill_fact": null,
  "corrections": [
-  "Live price is 61.35p (FMP quote 2026-11-30, near the 61.0p 52-week low), not 61.55p; the risk/reward arithmetic is unchanged (about 10p down to 51p, about 16p up to 77p).",
-  "Inputs to the 51p adverse case check out against the reported balance sheet: net debt 652M GBP at 2026-06-30 (total debt 916M incl. 94M leases, cash 264M). The FMP market cap of 2,212M GBP at 61.35p gives about 3.61B shares, so the 950M GBP committed return is about 26p a share and the adverse equity of about 1.85B GBP is about 51p. The ongoing 100M GBP buyback adds net debt before any deal proceeds arrive, already reflected in the bear case.",
-  "Not independently re-verified this session (web search budget exhausted; FMP has no ITV press releases or news): the Sky deal terms (1.2B cash + Love Productions at 0.2B + up to 0.2B contingent), the 2026-11-04 public interest intervention notice with CMA/Ofcom reports due 2027-01-27, and the 2026-11-11 trading update (Q3 advertising -8% vs -5% guided, Q4 -5% to -10%). These rest on the dossier's dated citations (gov.uk CMA case page, Sky 2026-07-06 statement, 2026-11-11 trading update). The catalyst is correctly labelled SOFT_EXTENDED: completion depends on a politically supervised review, not a hard dated event.",
-  "No stale anchor: the earnings base used (FY2025 revenue 3.51B GBP, EPS 0.059 GBP, falling from 0.10 in FY2024) is the latest annual, and the bear uses a lower Studios EBITA (about 270M vs 297M in FY2025), which is conservative given the margin slide to 11% in H1 2026."
+  "Adverse case is 48p, not 51p. The record divides by about 3.6B shares (a count after the buyback) but deducts June 2026 net debt of 652M GBP (before the buyback was paid for). The 100M GBP buyback is now complete: 145.2M shares at an average 68.28p = about 99M GBP spent, 3,648M shares left. 1.85B less 0.099B = 1.751B GBP, divided by 3.648B = 48p.",
+  "Risk/reward is now about even, not 1.5 to 1. At 62.95p (FMP quote 2026-12-07) the downside to 48p is about 15p and the upside to the 77p fair value is about 14p. The record had 10.5p down against 15.5p up from 61.55p.",
+  "The cash still to come is about 23p a share, not 26p. The buyback was an early payment of part of the 950M GBP return (interim results call, 2026-07-31), so about 850M GBP remains on 3,648M shares. ITV's own figure for the full 950M was 25p.",
+  "Love Productions adds little net value. Coverage of ITV's 2026-07-06 announcement says ITV Studios will carry about 25M GBP a year of stranded costs, broadly offset by Love's profit (24M GBP EBITDA). Any valuation that adds Love at 0.2B GBP without deducting those costs is about 5p too high. Reuters also cites analysts with a far larger stranded-cost figure (about 200M GBP), not reconciled here.",
+  "One bear point is overstated. Management said on 2026-07-31 that if the deal goes to a second-phase CMA review, completion is likely in the second half of 2027. The current timetable therefore already allows for a second phase; a referral alone does not push completion into 2028. A block, or heavy remedies, remains the real risk.",
+  "Independent cross-check of the 77p fair value, built without the bull case: Studios EBITA of about 285M GBP (13% margin, low end of guidance) at 8x to 9x, plus 1.045B GBP net cash proceeds, Love offset by stranded costs, no contingent payment, less 652M net debt and 99M buyback, on 3,648M shares = about 70p to 78p if the deal completes, before any discount for time or for the deal failing. 77p is inside that range but near the top, so base_fv_px is left unchanged; it has no cushion for deal risk.",
+  "Not verified: pension treatment, long-stop date, break fee and shareholder-vote conditions. The full text of the 2026-07-06 announcement could not be opened."
  ],
- "correction_severity": "minor",
+ "correction_severity": "material",
  "kill_scope": "catalyst",
  "revised_fv_px": null,
- "corrections_typed": [],
- "evidence": [
-  "FMP balance sheet, ITV.L, period ending 2026-06-30: total debt 916M GBP (incl. 94M non-current leases), cash 264M GBP, net debt 652M GBP; 2025-12-31 net debt 574M GBP",
-  "FMP income statement, ITV.L FY2025 (2025-12-31): revenue 3,511M GBP, net income 220M GBP, EPS 0.0589 GBP (FY2024 EPS 0.10); weighted shares 3,736M",
-  "FMP quote, ITV.L, 2026-11-30: price 61.35p, market cap 2,212M GBP, 52-week range 61.0p to 87.35p, 200-day average 74.3p",
-  "Dossier backend/_opus_debate/dossiers/ITV.L.md citing the 2026-11-04 public interest intervention notice (gov.uk CMA case page), Sky's 2026-07-06 deal statement and ITV's 2026-11-11 nine-month trading update (not re-fetched this session)"
+ "corrections_typed": [
+  {
+   "field": "bear_px",
+   "from": 51.0,
+   "to": 48.0,
+   "basis": "ITV buyback announcement (trades 23-26 Nov 2026): programme complete, 145.2M shares at 68.28p = 99M GBP, 3,648M shares left; (1.85B - 0.099B) / 3.648B = 48p, because the record used post-buyback shares with pre-buyback June net debt of 652M"
+  }
  ],
- "carried_from_book": "regime"
+ "evidence": [
+  "ITV RNS Transaction in Own Shares, trades 23-26 Nov 2026 (investegate 9899769, read via page summary): 145,233,153 shares repurchased since 2026-07-31 at 68.28p average, programme complete, 3,647,956,066 shares in issue excluding treasury",
+  "gov.uk CMA case page Sky / ITV merger inquiry, last updated 2026-11-04: intervention notice issued 2026-11-04, CMA and Ofcom to report by 5pm 2027-01-27, case open at Phase 1",
+  "ITV interim results call 2026-07-31 (FMP transcript): net debt 652M GBP; Studios EBITA 97M at 11% margin; buyback is an early return of part of the 950M; a phase-two review would likely mean completion in H2 2027",
+  "ITV announcement 2026-07-06 (investegate 9652927 page summary plus press coverage): 1.2B GBP cash, Love Productions at 200M, up to 200M contingent on 2027 advertising; separation costs 185M gross / 155M net; net cash proceeds about 1.05B; return about 950M or 25p a share; stranded costs about 25M a year"
+ ]
 }

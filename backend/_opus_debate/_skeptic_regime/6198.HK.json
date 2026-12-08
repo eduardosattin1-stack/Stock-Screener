@@ -1,20 +1,21 @@
 {
   "symbol": "6198.HK",
-  "verdict": "CONFIRMED",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
   "kill_fact": null,
   "corrections": [
-    "Minor: 9M 2026 attributable profit verifies at RMB4.13B (Q1 1.362 + Q2 1.382 + Q3 1.386), not ~4.15B; still ~1% below 9M 2025, so the flat-earnings bear point stands but does not break the value case.",
-    "Minor: net cash at 2026-09-30 is RMB11.48B including leases (cash+ST inv RMB16.49B vs total debt RMB5.00B); share count 6.4911B unchanged all of 2026 (no dilution). The FMP Q4-2025 share count of 4.07B is a feed artifact, not a real event.",
-    "Thesis weakness noted, not a kill: catalyst is SOFT_EXTENDED (no dated hard catalyst); upside to HK$9.4 relies on a re-rating of a flat-EPS state-owned port whose net cash minorities may never receive. Bear level HK$6.3 (~0.73x book of ~HK$8.66/share, ~6.8x TTM EPS ~HK$0.92) is consistent with the verified balance sheet."
+    "Sanctions, now confirmed as live: the 70%-owned subsidiary Qingdao Port Haiye Dongjiakou Oil Products is still on the US sanctions list in the file last modified 2026-12-02. The dossier had left this open. A similarly named company, Qingdao Haiye Oil Terminal, was added on 2026-05-01. It is not named in the 2025 annual report or the 2026 half-year report, so we found no evidence that it belongs to the group, but it shows US enforcement in Qingdao oil terminals is widening. The company does not publish the sanctioned subsidiary's profit, and it is not among the three material part-owned subsidiaries in the 2025 annual report. The parent's book investment in it is RMB 0.30 billion. No price level moved.",
+    "Tax: the half-rate income tax relief on the loading business of the same oil subsidiary and of the Dongjiakou liquid chemical terminal is in its last year in 2026. Their tax rate rises from 2027. The bear case does not mention this. The chemical terminal earned RMB 71 million in 2025; the oil subsidiary's profit is not disclosed, so the total cost cannot be sized exactly.",
+    "Our 2026-11-03 check was wrong to correct nine-month profit to RMB 4.13 billion. The company's own third-quarter report shows RMB 4.149 billion, down 0.76%. The Hong Kong line of the data feed is slightly distorted. Trailing twelve-month profit of about RMB 5.24 billion is confirmed.",
+    "Weakness, not a kill: there is no hard catalyst. The 2026-12-29 shareholder meeting votes on the ore-terminal purchase, the new 2027-2029 deposit agreement with the parent's finance company and the parent's request for more time on its competition promise. These are governance tests, not value triggers. At HK$8.095 the price is near its 52-week high of HK$8.27, and the downside to HK$6.30 is larger than the upside to HK$9.40."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "FMP income statements Q1-Q3 2026 (periods ending 2026-03-31/06-30/09-30): attributable net income RMB1.362B/1.382B/1.386B; Q3 revenue RMB5.02B; weighted shares 6.4911B each quarter.",
-    "FMP balance sheet 2026-09-30: cash+short-term investments RMB16.485B, total debt RMB5.000B (incl. RMB0.613B leases), stockholders' equity RMB47.66B, no preferred stock.",
-    "FMP quote 2026-11-03: HK$7.62, 52-week range HK$6.25-8.27, market cap ~HK$63.4B.",
-    "FMP stock news search 2026-11-03: no litigation, regulatory, dilution or covenant items returned for 6198.HK."
+    "Company third-quarter report, 2026-10-30 (Shanghai filing text via Sina Finance): nine-month attributable profit RMB 4,148.8 million (-0.76%), excluding one-off items RMB 4,106.0 million (+2.97%); joint-venture and associate income RMB 677.3 million against RMB 1,196.8 million; operating cash flow RMB 5,506.4 million; 6,491.1 million shares.",
+    "Company half-year report, 2026-08-29 (same source): RMB 13.14 billion of RMB 15.35 billion cash held at the parent group's finance company; dry-bulk profit down 47.0% to RMB 161 million; liquid-bulk profit RMB 1,001 million, down 6.3%, or up 8.2% without a prior-year gain; no major litigation; 2026 is the last half-rate tax year for the two liquid terminals.",
+    "US Treasury OFAC: sanctions list file last modified 2026-12-02, entry 54427 (Qingdao Port Haiye Dongjiakou Oil Products, order 13846), plus the recent-actions notices of 2025-08-21 and 2026-05-01 (Qingdao Haiye Oil Terminal).",
+    "Company papers for the 2026-12-29 shareholder meeting (posted 2026-12-08, Shanghai filing text via Sina Finance): RMB 1,917.7 million floor price for 70% of the Dongjiakou ore terminal; asset-based appraisal 43.62% above book. Price and exchange rate from FMP, 2026-12-07: HK$8.095, RMB 1 = HK$1.1747. Web search was unavailable for this check. To test the numbers we also read the record's base valuation schedule and base and bull price levels, which are outside the bear-only fields."
   ]
 }

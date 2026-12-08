@@ -1,0 +1,16 @@
+{
+ "symbol": "ANET",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": "None found. The strongest attack is supply risk. Arista holds $3.21B of inventory and has $9.3B of non-cancellable purchases due within 12 months. That is about $12.5B, against roughly $6.9B of 2027 cost of goods implied by guidance ($18.5B revenue, 63% gross margin). Management has about two quarters of visibility. This is a real cyclical risk at about 32 times 2027 earnings, but no filing shows an order cut or a write-down, so it does not break the thesis.",
+ "corrections": "(1) The gap between earnings and cash is overstated. The 83% rise in net income is the GAAP figure ($1,560.4M against $853.0M) and includes $135.8M of 'other' income, which the 10-Q attributes to gains on strategic investments. Operating income rose 68%, and adjusted earnings per share rose 55.8%. Free cash flow still fell 11%, to $1.10B. (2) Of the $11.4B of purchase commitments, $9.3B is due within 12 months and $2.1B later. The later part is not near-term stock, but the near-term part alone already exceeds a year of cost of goods. (3) The slip in deferred revenue is small: $6.84B against $6.87B. Total contracted revenue is $8.6B, including $943.5M of binding agreements mainly for future shipments, so this is weak evidence of an order slowdown. Management did not split growth between new orders and older ones. (4) NVIDIA at about 8 times earnings is a poor comparison now: press reports on 2026-12-07 say it missed its 10-Q deadline amid an investigation. Broadcom, at about 16.5 times fiscal 2027 earnings, is the cleaner one. (5) The bear arithmetic checks out: the parts sum to about $107 against the stated $105. It has no inventory write-down, but each $1B written off costs only about $0.62 a share after tax. No valuation level moves. Limits: web search was unavailable, so news was checked only through FMP headlines since 2026-12-04 for NVIDIA, Microsoft and Meta. Those showed AI-slowdown worries but no announced cut to 2027 spending by Microsoft or Meta. The record's base-case build-up was not re-derived.",
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Arista 10-Q for the quarter ended 2026-09-30 (SEC, accepted 2026-11-03), https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm : non-cancellable purchase commitments $11.4B ($9.3B within 12 months, $2.1B later); inventory $3,209.8M; contingent-loss provisions not significant; 1,263.4M shares outstanding",
+  "Same 10-Q: other income $273.1M, of which interest $137.3M and other $135.8M; remaining contracted revenue $8.6B, including $943.5M of binding customer agreements; two customers were 26% and 16% of 2025 revenue",
+  "Arista Q3 2026 earnings call, 2026-11-03 (FMP transcript): 2027 revenue growth guided to 38-40% (about $18.5B), gross margin 62-64%, operating margin about 49%; about two quarters of visibility; year-end deferred revenue expected above last year's",
+  "Financial statements and quotes via FMP (read 2026-12-07): Q3 2026 free cash flow $1,100.2M against $1,238.1M a year earlier; cash and securities $14.36B, no debt; ANET $196.05; consensus 2027 earnings per share $6.06"
+ ]
+}

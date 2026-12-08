@@ -1,20 +1,30 @@
 {
   "symbol": "CMCSA",
   "verdict": "REFUTED",
-  "kill_fact": "Terminal moat erosion with no primary-source proof of durable pricing power: the 2026-10-22 Q3 8-K shows Connectivity & Platforms EBITDA $7.59B (-4.4% y/y), residential connectivity EBITDA -5.8%, and domestic broadband customer losses widening to 144k from 91k a year earlier, with management conceding fixed wireless 'continues to take share' and fiber 'irrational pricing'. TTM ROIC is 6.1% (FMP key-metrics TTM, Q3-2026 filing) - below a ~7-8% cost of capital - so the ~5x EV/EBITDA cheapness is a structurally melting, sub-cost-of-capital core priced as such, not an edge. The only re-rating lever (NBCU+Sky spin) is SOFT: 'mid-2027', no Form 10 on EDGAR, no debt split, buybacks suspended.",
+  "kill_fact": "Moat erosion, with no primary-source proof of durable pricing power or rising returns. The Q3-2026 10-Q (filed 2026-10-22) shows residential connectivity EBITDA of $6.11B, down 5.8% in the quarter, and $18.99B over nine months, down 6.6%. The release the same day attributes lower broadband revenue to lower average rates, so price and customer count are falling together: broadband losses widened to 144k from 91k a year earlier. Management says fixed wireless 'continues to take share'. Return on invested capital is falling, not rising: 8.6% in 2024, 6.4% in 2025, 6.1% over the last twelve months (FMP, from filings), below an estimated cost of capital of about 7%. The roughly 5x EV/EBITDA price therefore reflects a shrinking core. The NBCUniversal/Sky spin-off is a soft catalyst: guided to mid-2027, with no terms, no debt split and buybacks paused since 2026-07-01.",
   "corrections": [
-    "ROIC is 6.1% TTM per the Q3-2026 filing-based metrics, not the 6.8% the record cites (worse, footnote-level).",
-    "Load-bearing balance-sheet numbers VERIFY: total debt $87.37B, cash $7.60B, net debt $79.77B at 2026-09-30; implied share count ~3.54B (mkt cap $89.88B / $25.38). Bear SOP arithmetic (~$80B equity / 3.54B = ~$22.6) holds; no level moved.",
-    "Live price is $25.38 (close 2026-11-24), not $24.51."
+    "MATERIAL - the bear case starts from too much profit. It uses about $34B of Connectivity & Platforms EBITDA 'after continued 4-5% decline', but the 10-Q shows $23.46B for nine months of 2026 ($18,992M residential + $4,471M business), or about $31.3B annualized, before any further decline. One more year at -4.5% gives about $29.9B. Keeping every other bear input, the sum of the parts is about $18 a share, not $22.5. The earlier skeptic pass (2026-11-25) checked the division but missed this input.",
+    "The base value of $32 was NOT re-derived, because this pass is blind to the base schedule. The Director should check whether it uses the same overstated connectivity figure. For scale: $32 needs about $193B of enterprise value, or 5.8x the dossier's $33.5B 2026 EBITDA estimate, against about 5.0x trailing today.",
+    "The bear claim that free-mobile-line conversion 'has never been quantified' is wrong: on the 2026-10-22 call the CFO said 70% of free lines are now converting to paying relationships.",
+    "Evidence against this verdict, stated for balance: the Connectivity & Platforms EBITDA decline narrowed by 140 basis points from Q2 to -4.4%, the broadband ARPU decline also narrowed, management expects slight further improvement in Q4, and business services EBITDA grew 1.7%. These are slower declines, not pricing power.",
+    "ROIC is 6.1% over the last twelve months, not 6.8%. The buyback pause dates from 2026-07-01, not November.",
+    "Verified: total debt $87.37B, cash $7.60B, net debt $79.77B at 2026-09-30; 3.551B shares at 2026-10-15 (Class A + B). Price $25.00 intraday on 2026-12-07. No coverage of today's UBS conference remarks was found, so they are not reflected here."
   ],
-  "correction_severity": "minor",
+  "correction_severity": "material",
   "kill_scope": "moat",
   "revised_fv_px": null,
-  "corrections_typed": [],
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 20.0,
+      "to": 18.0,
+      "basis": "Comcast 10-Q filed 2026-10-22: 9M-2026 Connectivity & Platforms EBITDA $23.463B = ~$31.3B annualized, x 0.955 = $29.9B (record used ~$34B). $29.9B x 3.75 = $112B + parks $21B + media/studios $25B - corporate $6B = $152B EV; less $79.8B net debt and $8B separation costs = $64B / 3.551B shares = ~$18."
+    }
+  ],
   "evidence": [
-    "Comcast Q3-2026 earnings release / 8-K, 2026-10-22: Connectivity & Platforms EBITDA $7.59B (-4.4%), residential -5.8%, broadband net losses 144k vs 91k prior year; buybacks suspended through the separation; FCF $4.2B (-14.8%).",
-    "Comcast 10-Q balance sheet 2026-09-30 (filed 2026-10-22, via FMP): total debt $87.366B, cash $7.596B, net debt $79.770B; TTM ROIC 6.1%, net debt/EBITDA 2.37x.",
-    "SEC EDGAR full-text search through 2026-11-25: no Form 10 for the NBCUniversal/Sky separation announced 2026-06-29; timing only 'mid-2027' guidance (per dossier dated 2026-11-25).",
-    "Comcast press release 2026-11-23 (Business Wire): CFO at UBS conference 2026-12-07 - next read, no new capital-allocation disclosure yet."
+    "Comcast 10-Q for 2026-09-30, filed 2026-10-22 (segment note, via FMP): Q3 EBITDA residential connectivity $6,110M vs $6,484M, business services $1,478M vs $1,454M, theme parks $780M vs $940M; nine-month residential $18,992M vs $20,332M; net debt $79.77B.",
+    "Comcast Q3-2026 earnings release, 2026-10-22 (Business Wire copy): Connectivity & Platforms EBITDA $7,588M (-4.4%); domestic broadband net losses 144k vs 91k; broadband revenue lower due to lower average rates; share repurchases suspended through the separation.",
+    "Comcast Q3-2026 earnings call, 2026-10-22 (FMP transcript): fixed wireless 'continues to take share'; convergence ARPA -0.5%; 70% of free lines converting to paid; Q4 charge of over $1B; Q3 cash-flow timing benefit expected to reverse in Q4; separation on track for the middle of 2027.",
+    "FMP key metrics computed from Comcast filings: ROIC 8.6% (FY2024), 6.4% (FY2025), 6.1% (twelve months to 2026-09-30)."
   ]
 }

@@ -3,20 +3,22 @@
  "verdict": "CONFIRMED",
  "kill_fact": null,
  "corrections": [
-  "No load-bearing number moved. Share count re-checks: FMP quote 2026-11-30 market cap 1,140.5m at 16.48 euros = 69.2m shares, matching the record.",
-  "Net debt in the adverse case (240m) matches the FMP balance sheet at 2026-09-30 exactly (debt 987.2m less cash 747.2m = 240.1m); the company-reported net financial liabilities of about 137m net in 129m of long-term financial investments, so the adverse case uses the stricter figure. Adverse arithmetic re-computes: parts 1,257m less 240 net debt, 80 minority, 33 pensions, 50 tax/restructuring = 854m / 69.2m = 12.34 euros, consistent with the typed 12.30.",
-  "HOMAG minority: the balance sheet carries only 18.3m of minority interest against 80m in the adverse case; 80m is the conservative choice (guaranteed dividend under the 2015 domination agreement) and is kept.",
-  "Bear attack does not kill: negative nine-month FCF (guide -150m to 0), book-to-bill 0.74x in Q3 / 0.89x over nine months, two BBS impairments and the undisclosed tax-audit provision are real but already inside the record's own adverse case, and the price (16.48) sits near the 52-week low of 15.22 and below book equity of 1,227m. No litigation, covenant, dilution or regulatory disqualifier surfaced; FMP returned no stock news for 12-30 Nov 2026. The open risk is the 9-10 Dec 2026 Capital Markets Day resetting 2030 targets lower and Q4 large orders slipping into 2027 - a timing risk, not a broken thesis.",
-  "Not verified this turn against the company IR PDF: segment margins and the FY2026 FCF guide come from the 2026-11-12 Q3 call transcript summarised in the dossier."
+  "No number in the record moved. The company's own release of 2026-11-12 matches the bear case line by line: third-quarter Automotive orders 327.8m against sales 598.2m (0.55 times; 0.82 over nine months), backlog 3,438.5m (-3.9%), group operating profit before one-offs 61.3m (-11.1%), Woodworking nine-month profit 43.6m (-17.9%), Industrial Automation 0.9m against 24.2m, one-offs 148.8m, nine-month free cash flow -22.6m.",
+  "The fair value is not built on pre-disposal figures. The divisional figures are on the current three-division structure, and net debt is dated 2026-09-30, after the environmental business was sold. Debt of 987.2m less cash of 747.2m gives 240.1m, against 137.3m of company-defined net financial debt. The gap of about 103m is consistent with leases, which the record says it includes. The previous skeptic note attributed that gap to long-term investments; nothing supports that.",
+  "The adverse case adds up: 756 + 300 + 280 + 15 - 150 = 1,201m; less 240, 80, 33 and 200 = 648m; divided by 69.2m shares = 9.36 euros, against 9.40 typed.",
+  "Is it really cheap? Only moderately. At 16.60 euros, equity of 1,149m plus 240m net debt, 80m HOMAG minority and 33m pensions is about 1,502m, or 7.3 times 2026 operating profit before one-offs of about 205m (5.0% of 4.1bn sales). The 21.20 fair value implies about 8.9 times that profit, or about 7.7 times if the 30m of BBS savings arrive in full. It therefore depends on those savings and has little slack. That is a limit on the upside, not a break in the thesis.",
+  "The largest near-term risk is orders. The bottom of the 2026 order range (3,800m) needs at least 1,126.5m in the fourth quarter, against 802.1m in the third. The chief executive expects the lower half of the range and most prepayments next year. The Capital Markets Day on 9-10 December 2026 sets new targets to 2030; it is a soft event and could disappoint.",
+  "No litigation, covenant, dilution or regulatory disqualifier was found in the sources read. The roughly 50m tax-audit payment is disclosed, contested, and falls inside the cash-flow range the adverse case already uses. Coverage was limited: FMP returned no news and web search was unavailable. The 80m HOMAG minority and 33m pension deductions were not checked against a filing."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "FMP balance-sheet-statement DUE.DE quarter ended 2026-09-30: totalDebt 987.2m, cash 747.2m, netDebt 240.1m, longTermInvestments 129.3m, totalStockholdersEquity 1,227.3m, minorityInterest 18.3m",
-  "FMP quote DUE.DE 2026-11-30: price 16.48 EUR, marketCap 1,140.5m (implies 69.2m shares), yearLow 15.22, yearHigh 25.10, 200-day average 18.71",
-  "Duerr Q3 2026 earnings call 2026-11-12 (via dossier DUE.DE.md dated 2026-11-30): Q3 orders 802m vs sales 1,079m (0.74x), nine-month FCF negative, FY2026 FCF guide -150m to 0 confirmed, new CFO from mid-November, Capital Markets Day 9-10 Dec 2026"
+  "Duerr AG release 2026-11-12, 'Growth in the third quarter, strong final quarter expected' (durr-group.com, news 144020): group and divisional tables, backlog 3,438.5m, net financial status -137.3m, free cash flow -22.6m, 2026 guidance confirmed (orders 3,800-4,200m, sales 3,900-4,300m, margin 5.0-6.5%, free cash flow -150m to 0)",
+  "Duerr Q3 2026 earnings call 2026-11-12 (FMP transcript): orders likely in the lower half of the range, sales near the middle, margin toward the lower end; one-time tax-audit payment of roughly 50m in Q4, to be challenged; BBS savings target 30m a year; Capital Markets Day 9-10 December 2026",
+  "FMP balance sheet, quarter ended 2026-09-30: total debt 987.2m, cash 747.2m, net debt 240.1m, shareholders' equity 1,227.3m, minority interest 18.3m; income statement: 69.2m weighted shares",
+  "FMP quote 2026-12-07: 16.60 euros, market value 1,148.8m, 52-week range 15.22-25.10"
  ],
  "carried_from_book": "regime"
 }

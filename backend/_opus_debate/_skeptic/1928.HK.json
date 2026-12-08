@@ -1,0 +1,35 @@
+{
+  "symbol": "1928.HK",
+  "verdict": "REFUTED",
+  "kill_fact": "The fair value is built on property EBITDA, which leaves out about US$186M a year of real cash cost. Sands China's 2026 interim report shows corporate expense of US$93M for the half, of which US$64M is the 1.5% royalty paid to its parent, Las Vegas Sands. The record also has the third-quarter luck backwards: management said on 2026-10-21 that with normal hold EBITDA would have been US$11M LOWER (US$518M, not US$529M), so luck helped the quarter. Corrected run-rate EBITDA is US$518M x 4 less US$186M = about US$1.89B. At the record's implied 9x, less US$5.85B of net debt, the base value is about HK$10.78 against a price of HK$10.23 (2026-12-07). That is about a 5% discount, far short of the 20% the record says it clears.",
+  "corrections": "(1) Corporate expense and parent royalty: US$93M in the first half of 2026 (US$78M a year earlier), not deducted anywhere in the bear schedule and not in property EBITDA. Keeping 9x after this cost is not harsh: Galaxy, which carries net cash of HK$34.4B, trades near 8.9x its annualised luck-adjusted third-quarter group EBITDA and 7.4x its trailing twelve months. (2) Hold sign: the bear thesis says about US$11M of the third-quarter fall was bad luck; luck was a US$11M benefit (US$2M benefit a year earlier), so the whole US$72M fall, and slightly more, is cost and promotion. (3) Newer fact: Macau gaming revenue fell 11% in November 2026 to MOP18.77B, the sixth monthly fall in a row and worse than broker forecasts of a 6-7% drop; October was down about 10%. CLSA now expects 2027 to fall 3.4%. No extra cut to EBITDA is taken for this, so HK$10.78 is not a worst case. (4) Dividend cover: trade press reports that Sands China raised its planned spending to US$750M a year for 2027 and 2028, from US$600M (the company slide itself was not read). On about US$2.07B of property EBITDA, less US$0.19B corporate cost, about US$0.33B interest, US$0.75B capital spending and about US$0.06B of licence payments, free cash flow is about US$0.75B, not US$1.2B. The HK$1.00 dividend costs US$1.03B, so it would be partly paid with debt. (5) Not deducted above, but debt-like: a gaming licence liability of US$394M at 2026-06-30. What checked out: third-quarter EBITDA of US$529M against US$601M, net income of US$191M (-29.8%), 8,093M shares, the 6.40% and 6.70% notes, and net debt of about US$5.58B at 2026-06-30 including leases. The US$5.85B figure is reasonable after the October dividend. The company was within its debt covenants at 2026-06-30.",
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 10.78,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 12.6,
+      "to": 10.78,
+      "basis": "LVS Q3 call 2026-10-21 (hold-normal Macao EBITDA US$518M x 4 = 2.072B) less corporate expense US$93M x 2 (SCL interim report, H1 2026) = 1.886B; x 9 (multiple implied by the record's HK$12.60) = 16.97B - 5.85B net debt = 11.12B / 8.093B shares x 7.84"
+    },
+    {
+      "field": "bear_px",
+      "from": 6.54,
+      "to": 5.28,
+      "basis": "Record's bear EBITDA US$1.80B less US$0.186B corporate expense (SCL interim report, H1 2026 US$93M annualised) = 1.614B x 7 = 11.30B - 5.85B net debt = 5.45B / 8.093B shares x 7.84"
+    },
+    {
+      "field": "bull_px",
+      "from": 18.55,
+      "to": 16.75,
+      "basis": "HK$18.55 implies enterprise value of US$25.0B, read as 10x (inferred, bull case not opened); less US$0.186B corporate expense (SCL interim report, H1 2026 annualised) x 10 = 23.14B - 5.85B net debt = 17.29B / 8.093B shares x 7.84"
+    }
+  ],
+  "evidence": [
+    "Sands China Interim Report 2026 (HKEX, filed 2026-08-24, https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082400464.pdf): corporate expenses US$93M, royalty fees to LVS US$64M, adjusted property EBITDA excludes corporate expense, borrowings US$6,433M including leases, cash US$851M, gaming licence liability US$394M, 8,093,380 thousand shares",
+    "Las Vegas Sands Q3 2026 earnings call, 2026-10-21 (FMP transcript): Macao EBITDA US$529M; with expected hold it would have been US$11M lower, or US$518M",
+    "Las Vegas Sands Form 8-K exhibit 99.1, 2026-10-21 (https://www.sec.gov/Archives/edgar/data/0001300514/000130051426000099/lvs_ex991x09302026.htm): Macao adjusted property EBITDA US$529M vs US$601M, hold adjustment US$(11)M vs US$(2)M, SCL net income US$191M vs US$272M, Macao capital spending US$154M",
+    "DICJ (Macau gaming regulator) November 2026 gaming revenue, published 2026-12-01, as reported by casino.org and SCCG (regulator page not read directly): MOP18.77B, -11% year on year, sixth straight fall; January-November +0.5%"
+  ]
+}

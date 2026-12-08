@@ -3,20 +3,20 @@
   "verdict": "CONFIRMED_WITH_CORRECTIONS",
   "kill_fact": null,
   "corrections": [
-    "Feed data error, not a thesis number: the screener's TTM diluted EPS 11.41 and TTM FCF CHF 174M stack half-years as quarters. True trailing EPS is about CHF 5.96 (H2-25 3.52 + H1-26 2.44). Any multiple or yield read off the screener TTM fields is roughly 2x wrong; the record's own levels use ~CHF 6.0-6.1 2026 EPS and are unaffected.",
-    "FMP's FY2025 revenue is CHF 1,201.5M against the company's reported CHF 1,207.6M. Footnote-level; EPS 5.78 and group profit CHF 61.3M verify exactly.",
-    "Thesis weakness, not a kill: the record's own numbers have the bear case (CHF 105, -21%) about twice as far away as base fair value (CHF 145, +9%). Base FV implies about 23.8x 2026E EPS of ~6.10, against installer peers at about 10-16x. The cheapness is a de-rating from the April 2026 peak (yearHigh 192.4), not a mispriced asset. Organic sales were flat to slightly down in H1 2026 despite five bolt-ons. The edge is thin, and sizing should treat this as a dividend compounder near fair value rather than as a discount.",
-    "No hidden disqualifier found: the 2026 release list shows no profit warning, litigation or management change. The 23 Jun 2026 capital increase was about 0.4% dilution for anplaq; FMP market cap / price gives ~10.66M shares, consistent with 10,661,614.",
-    "H1 2026 line items (sales 587.3M, EPS 2.44, net cash 1.5M) were not independently re-read from the interim PDF in this pass; the web-search budget was exhausted. They rest on the forensic dossier's reading of the 7 Sep 2026 interim report. The headline 'further increase' is confirmed on burkhalter.ch."
+    "The open revenue question in the dossier is resolved from the interim report. FMP's first-half 2026 revenue of CHF 517.8M is 'net revenue from goods and services', down 7.4% from 559.0M. The reported sales of CHF 587.3M add a CHF 69.5M increase in work in progress, against 27.8M a year earlier. So flat sales relied on a much larger build in unfinished work. This is an earnings-quality flag, not a kill: net work in progress on the balance sheet rose about CHF 27.8M (32.1M to 59.9M), the cash-flow drag from inventories and work in progress was smaller than a year earlier (26.4M against 29.0M), and operating cash flow rose to 22.9M from 20.7M.",
+    "The 'organic sales probably slipped' claim can now be sized. The five first-half acquisitions have combined annual sales of about CHF 18.7M. Time-weighted by purchase date they added roughly CHF 5M, so sales without them fell about 0.8 to 0.9%. This is our estimate; the company does not disclose organic growth.",
+    "First-half EPS growth of 8.0% was helped by tax. Pre-tax profit rose 5.2%; the tax rate was 15.9% against 18.1%. At last year's first-half rate EPS would be about CHF 2.38, up about 5%. The 2025 full-year rate was about 16.4%, so the lower rate is not clearly abnormal and no fair-value level moves.",
+    "Thesis weakness, not a kill: at CHF 138.20 the base value of CHF 145 is 5% higher and the adverse value of CHF 105 is 24% lower. The base value is about 23.7 times the CHF 6.12 EPS forecast for 2026. There is no discount at this price, and the next results are a soft catalyst.",
+    "No hidden disqualifier found in the company's 2026 release list or the interim report: no profit warning, and the only event after the balance sheet date was the small AZ systems purchase. The web-search allowance was used up, so press coverage was not checked. Peer multiples were not re-verified in this pass."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "FMP income-statement FY2025 (period end 2025-12-31): net income CHF 61.34M, EPS 5.78, weighted shares 10.62M; FY2024 EPS 5.39 (+7.2% y/y confirmed).",
-    "FMP quote 2026-11-10: BRKN.SW CHF 133.40, market cap CHF 1.422B (~10.66M shares), 52w range 116.6-192.4, 200d avg 149.66.",
-    "burkhalter.ch media releases (fetched 2026-11-10): 7 Sep 2026 'Half-year results for 2026 show a further increase'; 23 Jun 2026 capital increase; 2026 acquisitions Elektro Gasser, Enplan, Caotec, Progressio/anplaq, AZ systems, Plasco, BZ-Depannage; no profit warning, litigation or management-change release.",
-    "Burkhalter Interim Report 2026 (published 7 Sep 2026), per forensic dossier dossiers/BRKN.SW.md: H1 sales CHF 587.3M vs 586.8M, EPS 2.44, net cash CHF 1.5M at 30 Jun 2026, CHF 447.9M goodwill offset against equity under Swiss GAAP FER."
+    "Burkhalter Interim Report 2026 (approved 4 Sep 2026, published 7 Sep 2026), read directly: net revenue CHF 517.771M vs 559.014M; change in work in progress 69.519M vs 27.750M; EBIT 31.066M vs 29.521M; tax 4.887M vs 5.304M; EPS 2.44 vs 2.26; cash 38.012M against bank and financial debt of 36.554M; goodwill offset in equity 447.867M; 10,661,614 shares; dividend paid 55.230M.",
+    "Burkhalter ad hoc release, 7 Sep 2026: sales CHF 587.3M vs 586.8M (+0.1%), EBIT +5.2%, EPS +8.0%; outlook for a moderate EPS increase in 2026 confirmed.",
+    "burkhalter.ch media releases page, fetched 2026-12-07: newest 2026 release is the Plasco AG acquisition of 1 Oct 2026; no profit warning listed.",
+    "FMP quote and statements, fetched 2026-12-07: price CHF 138.20, market cap CHF 1.473B, 52-week range 116.6 to 192.4; second-half 2025 EPS 3.52, so trailing EPS is 5.96; second-half 2025 working-capital release CHF 42.8M."
   ]
 }

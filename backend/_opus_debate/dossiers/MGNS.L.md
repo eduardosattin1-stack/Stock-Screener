@@ -1,68 +1,72 @@
 # Morgan Sindall Group (MGNS.L) - deep dive on management and the setup
 
-As of 30 November 2026. Prices are in pence (GBp) on the London listing.
+As of 7 December 2026. Share prices are in pence (GBp) on the London listing; company figures are in pounds.
 
-Source note: no earnings-call transcript is available for this name (FMP holds none for MGNS.L). This dossier therefore reads management's words from its own regulatory announcements - the half-year results of 23 July 2026, the trading and outlook update of 5 November 2026, the buyback launch the same day and the weekly buyback notices through 30 November 2026 - and tests them against the screener financials and FMP's balance sheet. The full text of the half-year announcement could not be read this run (only summaries of it were reachable, and the web-search allowance ran out), so the half-year divisional tables, provisions note and capital-employed figures are not quoted here. Nothing below is a quotation from a call.
+Source note: FMP holds no earnings-call transcript for this company, so nothing below is taken from a call. Management's words come from its regulatory announcements, read through Investegate's summaries, the company's investor page and Construction Enquirer's reports. The half-year report itself is a PDF that could not be read this run, so its provisions and capital-employed notes are not quoted. The web-search allowance was used up; pages were opened directly instead.
 
 ## 1. NARRATIVE ARC
 
-The story has moved from "recovery and discipline" to "record results and surplus capital".
+The story has moved from recovery to record profits, and the weak spot has moved to housing.
 
-- 2021-2022: profits dipped (net income 98 million pounds in 2021 to 61 million in 2022, EPS 2.04 to 1.30 pounds) as building-safety charges and cost inflation hit. The narrative then was resilience and the cash balance.
-- 2023-2025: a steady climb - revenue 4.12 to 5.02 billion pounds, net income 118 to 175 million, EPS 2.50 to 3.55 pounds. The Fit Out division (office interior refurbishment) became the profit engine, earning 139.9 million pounds of operating profit in 2025 according to the 5 November 2026 update.
-- 23 July 2026 half year: management called it "record first half results" - adjusted profit before tax up 21% to 116 million pounds on revenue up 8% to 2,562 million, order book 12.2 billion pounds, net cash 418 million pounds at 30 June, interim dividend up 10% to 55p, and raised medium-term targets for Fit Out and Construction.
-- 5 November 2026 trading update: the full year is now "slightly ahead" of previous expectations; Fit Out slightly ahead of last year's 139.9 million; Construction set for materially higher double-digit profit growth (2025: 39 million) at the upper end of its 3.5-4.0% margin range as revenue moves toward 1.5 billion; Infrastructure double-digit growth (2025: 37.2 million) toward about 1 billion of revenue; Partnership Housing (affordable and mixed-tenure housebuilding with councils and housing associations) now below previous expectations on weak consumer confidence and affordability; Mixed Use a loss similar to last year's 5.3 million. Alongside it, a buyback of up to 75 million pounds.
+- 2021-2022: net income fell from 98 million to 61 million pounds. Balance-sheet strength was the comfort.
+- 2023-2025: a steady climb. Revenue rose from 4.12 to 5.02 billion and earnings per share from 2.50 to 3.55 pounds. Fit Out (office interiors and refurbishment) became the profit engine, earning 139.9 million in 2025.
+- 23 July 2026, half-year results: profit before tax up about 21-22% to 116 million on revenue up 8% to 2.56 billion. The secured order book was 12.2 billion, or 19.5 billion including work where the group is preferred bidder. Fit Out and Construction targets were raised.
+- 5 November 2026, trading update: full year "slightly ahead" of earlier expectations, 2027 in line with expectations, and a 75 million pound share buyback. Partnership Housing (the Lovell business, which builds homes with councils and housing associations) will fall short of earlier expectations.
+- 26 November 2026: Construction Enquirer reported that Lovell's managing director, Steve Coleby, had left after more than eight years. Pat Boyle, who ran the successful Construction division, replaces him, and Sean Bowles takes over Construction.
 
-What was dropped or softened: Partnership Housing used to be the long-run growth story (capital-light regeneration); in November it became the division needing "self-help and capital efficiency". What was added: explicit return of surplus cash.
+Housing used to be the long-run growth story. It is now the repair job.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 
-| Management claim | Evidence in the numbers | Read |
+| Claim | Evidence | Read |
 |---|---|---|
-| Record profits, compounding growth | Revenue CAGR about 11.6% over three years; EPS 3-yr CAGR about 40%; latest-quarter EPS up about 61% year on year | Matches |
-| Strong, genuine net cash | FMP balance sheet 30 June 2026: cash 491.6m, total debt 141.5m (incl. 44m leases) = 350m net cash after leases; company figure 418m before leases; daily average net cash 400m for 1 Jan-4 Nov 2026 (362m a year earlier) | Matches. 51m of the average sits in joint operations or is held for designated suppliers, so the freely usable figure is lower |
-| Cash conversion is real | Trailing FCF 341m; FCF up about 72% in 2025; P/FCF about 11x | Mostly matches, but a contractor's cash is partly customers' money: other current liabilities of 1,186m and deferred revenue of 90m at 30 June are advances and accruals that unwind if volumes fall |
-| Surplus capital to return | 75m buyback launched 5 Nov; shares in issue 48.63m after the 23-27 Nov purchases (35,000 shares at an average 4,283p) | Matches; pace is modest (about 7,000 shares a day) |
-| Margins sustainable | Gross margin 12.2% "stable"; net margin 3.5%; margin is 1.74 standard deviations above its historical peak | Story is richer than history: margins are at a record, and consensus forward EPS growth is about -6.9% |
+| Record profits | First-half net income 87.1m against 73.0m a year earlier; diluted earnings per share 177p against 149p, up 19% | Matches |
+| Fit Out is strong | First-half operating profit 69.1m on 996m of revenue, a margin of about 6.9% and nearly 60% of first-half profit | Matches, but the group leans heavily on it |
+| Construction margins are rising | First-half profit 24.4m, up 47%, on revenue of 742m; margin 3.3% against 2.6% | Matches. The full-year guide needs a stronger second half |
+| Cash pile is large | Net cash 418m at 30 June; daily average 400m from 1 January to 4 November, of which 51m is restricted; lowest point 273m | Real, but the low point is a better guide to spare cash than the half-year balance |
+| Profits turn into cash | Trailing twelve-month free cash flow 191m, against net income of 189m | Matches over a year. The first half alone was an outflow of 18m, the same seasonal pattern as the prior year (19m outflow) |
+| Housing is under control | Lovell first-half revenue down 14% to 347m, profit flat at 13.2m; full year downgraded; its managing director gone | Story is poorer than it was in July |
 
-The screener's trailing EPS of 6.93 pounds is a data-vendor artefact (half-years double-counted); the real trailing statutory diluted EPS is about 3.82 pounds (2.05 in the second half of 2025 plus 1.77 in the first half of 2026).
+The earlier version of this dossier quoted trailing free cash flow of 341 million pounds. That was a data error for companies that report every six months; the correct figure is 191 million.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
 
-Rising. July: "record first half", targets raised. November: "slightly ahead", confident 2027 will be "in line with current expectations", and cash handed back. The one defensive turn is Partnership Housing, where the language moved to self-help and capital efficiency - an honest flag rather than an evasion, and it was quantified as a profit shortfall.
+Rising for the group, declining for housing. July's message was record results and higher targets. November's was "strong trading momentum" for the group, with "self-help measures" supporting 2027. That second phrase is defensive, and it refers to a year that consensus already expects to be weaker.
 
 ## 4. GUIDANCE CREDIBILITY
 
-High. Morgan Sindall has upgraded or reaffirmed through 2025-2026 and the reported numbers followed (2025 Fit Out 139.9m after successive upgrades; 2026 now guided slightly ahead). The screener shows only 2 of 5 quarters beating consensus, but UK half-yearly reporters are poorly covered by quarterly-estimate feeds, so that rate says little. Reliability: High.
+High. The 2026 outlook was raised again in November, after Fit Out and Construction targets had already gone up in July. The exception is Partnership Housing, which missed its earlier expectation. The screener's record of two beats in five periods says little, because quarterly estimate feeds cover half-yearly UK reporters poorly.
 
 ## 5. ANALYST PRESSURE POINTS
 
-No call transcript, so this is inferred from what management chose to address:
-- How long Fit Out's record margins last (office refurbishment demand is cyclical and London-heavy).
-- Partnership Housing returns while UK housing affordability is stretched.
-- Building-safety (cladding) remediation liabilities - a second model claims 57.7m of provisions against the 34m our record carries; not verifiable this run.
-- How much of the cash pile is truly surplus once customer advances are netted out.
+There is no call to draw on, so these are the questions the numbers raise:
+
+- How far does Fit Out profit fall when office refurbishment cools? Consensus has group earnings per share falling about 7% in 2027, from 379p to 353p.
+- How much capital can come out of Lovell, and at what loss if sales stay slow?
+- How large are the building-safety and contract provisions? A second model says 71.4 million net against the 34 million we deduct. We could not check it.
+- How much cash is truly surplus, given a low point of 273 million?
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-- Red: Fit Out margins at a record and the division is about half of group profit - the main normalisation risk.
-- Red: Partnership Housing downgraded on 5 November 2026.
-- Red: consensus forward EPS growth about -6.9% - the market already expects a step down.
-- Red: some cash is restricted (51m) and some is customers' money.
-- Green: net cash, a funded buyback and a rising dividend (55p interim, up 10%).
-- Green: Construction and Infrastructure both growing double digits at the top of their margin ranges (5 November 2026).
-- Green: a director's family reinvested the interim dividend in shares (12 November 2026, about 13,000 pounds - small, but a buy, not a sale).
+- 🔴 Fit Out supplied nearly 60% of first-half 2026 profit at a high margin.
+- 🔴 Lovell was downgraded on 5 November 2026 and its managing director has left; the London regional head is also reported to have gone.
+- 🔴 The Construction division loses its leader to the housing repair just as its margin approaches target.
+- 🔴 Cash fell as low as 273 million during 2026.
+- 🟢 Construction and Infrastructure are both guided to double-digit profit growth, near the top of their margin ranges.
+- 🟢 The accounting regulator, the Financial Reporting Council, was reported on 19 November 2026 to have praised how the company explains contract income. That is useful comfort in an industry where contract accounting is the usual source of nasty surprises.
+- 🟢 The buyback is running: 34,000 shares bought between 30 November and 4 December at an average of 4,297p, leaving 48.59 million in issue.
+- 🟢 New work keeps arriving, including a first-wave role on Universal's Bedford theme park (15 September 2026).
 
 ## 7. HIDDEN SIGNALS
 
-- "Surplus capital" is new vocabulary: the board now treats the balance sheet as over-capitalised, which matters for per-share compounding.
-- Partnership Housing's shift to "capital efficiency" suggests management will pull capital out of a lower-return line rather than chase volume - good for returns, not for growth.
-- The buyback is small relative to cash, which says management still wants a large cushion for a contractor's working-capital swings.
+- Moving the Construction chief to Lovell shows the board sees housing as a real problem rather than a soft patch. New leaders often take a fresh look at land and work-in-progress values, so a write-down at the full-year results is possible. None has been announced.
+- The buyback pace is gentle, about 1.5 million pounds a week. Management still wants a thick cash cushion.
+- One shareholder's stake edged above 6% on 1 December 2026. The change was tiny (5.999% to 6.007%) and carries no message.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-Trajectory: strengthening. The single thing to weigh before sizing: how much of today's profit is a Fit Out peak. At normalised Fit Out profit of about 120 million pounds (versus about 142 million this year) the shares look fair-to-modestly cheap; at peak earnings they look cheap. The price already discounts some normalisation.
+Trajectory: strengthening overall, with housing the exception. The most important thing to weigh is how much of today's profit is a Fit Out peak. If Fit Out settles near 120 million pounds a year, against about 142 million this year, the shares are worth roughly 4,900p. That is a modest gap to today's 4,342p, not a wide one.
 
-Moat: narrow but real, from scale and reputation - framework positions with public-sector clients, a long record in office fit-out, and a balance sheet clients trust (net cash is a competitive asset for a contractor). Returns are high and rising (ROIC about 14%, ROE about 19.5%), so the moat is not eroding, but construction is a low-barrier industry with thin margins, so it is not wide. No structural force threatens the terminal value: UK public capital spending, refurbishment and housing regeneration are cyclical, not secular, risks. The cheapness, such as it is, is a cyclical-peak discount, not a value trap.
+The moat is narrow but real. It rests on scale, reputation, places on public-sector frameworks and a balance sheet that clients trust after rivals such as ISG collapsed. Return on invested capital of about 14% and rising group margins say it is not eroding. Construction remains a thin-margin business with low barriers to entry, so it is not wide. No structural force threatens the long-run value; the risks are the office refurbishment cycle, public budgets and housing demand. The low multiple reflects fear of a cyclical peak, not a shrinking business.
 
 CREDIBILITY_SCORE: 4 | TRAJECTORY: STRENGTHENING | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: manageable

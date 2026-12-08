@@ -1,40 +1,57 @@
-# DBC.WA - Firma Oponiarska Debica S.A. (Tire Company Debica) - a deep dive on management and the setup
-As of 2026-11-09. Price 88.90 PLN (FMP quote, Warsaw listing DBC.WA, 2026-11-09). Market value about PLN 1.23B on 13.8M shares.
+# DBC.WA - Firma Oponiarska Debica S.A. - a deep dive on management and the setup
 
-Sources: FMP quarterly and annual statements (through Q2 2026, quarter ended 2026-06-30); Warsaw exchange current reports (ESPI) as carried by Bankier.pl: the 2026-09-16 loan agreement with Goodyear S.A., the 2026-10-29 preliminary nine-month 2026 estimate, the 2026-11-04 notice of articles-of-association changes, and the dividend calendar. No earnings-call transcript exists for this name (Polish majority-owned subsidiaries rarely hold calls) and the web-search budget for this run was exhausted, so there are no management quotes here - none are invented.
+As of 2026-12-07. Price 88.90 PLN (FMP quote, Warsaw listing). Market value about 1.23B PLN on 13.80M shares.
 
-## 1. What the company actually is
-Debica is Poland's largest tyre plant and an 87.25%-owned subsidiary of Goodyear S.A. (Luxembourg), itself owned by The Goodyear Tire & Rubber Company. In substance it is a captive contract manufacturer: the large majority of its output is sold to Goodyear group companies at prices Goodyear sets (transfer pricing, the internal prices one group company charges another). That is why gross margin is only about 5-7% of sales - the plant earns a cost-plus return, not a brand margin. Minority shareholders (12.75% free float, thin trading of about 2,500 shares a day) own a slice of a cash-rich factory whose profit is set by its parent.
+**Sources and limits.** Debica holds no earnings calls that we could find, and FMP lists no transcript. This file rests on the full third-quarter report (published 2026-11-19, dated 18 November), company notices and press interviews carried by Bankier.pl, FMP statements, and the parent Goodyear's third-quarter call (2026-11-05) and announcements. Web search was unavailable in this run, so broker targets could not be checked; none are cited.
 
-## 2. Financial trajectory (PLN)
-- Revenue: 2.34B (2021), 3.28B (2022), 2.99B (2023), 2.52B (2024), 2.91B (2025). Nine months of 2026: 2.13B (2026-10-29 estimate) vs about 2.28B a year earlier - down about 7%.
-- Net income: 43M, 73M, 284M (2023, inflated by one-offs), 78M, 125M (2025, EPS 9.06). Nine months 2026: 67.2M estimate, implying Q3 2026 of only about 9.8M against 40.7M in Q3 2025 - a fall of roughly three-quarters.
-- Quarterly gross margin: 6.5% (Q1 25), 6.5% (Q2 25), 6.5% (Q3 25), 2.0% (Q4 25), 5.9% (Q1 26), 3.9% (Q2 26). The trend is down in 2026.
-- Free cash flow (operating cash flow minus capital spending) was negative in every year 2021-2025: -41M, -189M, -21M, -318M (2024, a heavy capacity programme of 538M capex), -33M.
-- Balance sheet (2026-06-30): equity 1.40B (about 101 PLN per share, so the stock trades near 0.88 times book value), no bank debt, leases 6M. Cash 110M plus intercompany loans to Goodyear S.A.
+## 1. NARRATIVE ARC
+Debica is Goodyear's largest European factory and 87.25% owned by Goodyear S.A. In the first nine months of 2026, 95.1% of sales went to Goodyear companies, up from 92.7% a year earlier. Sales to outside customers fell 37% to 104M PLN. The company is becoming even more of a captive manufacturer.
 
-## 3. Cross-check of the narrative against the numbers
-Management's only stated reason for the 2026 slide (2026-10-29 estimate) is lower prices realised on sales to related parties and a difficult macro backdrop. That is consistent with the numbers: volumes and revenue fell only mid-single-digits, but profit fell much more, which is what a cut in the transfer price looks like. The point for an outside owner: the profit line is a parent decision, not a market outcome, and in 2026 the parent chose to keep more of the margin itself.
+The story told in September 2026 was benign: prices to the parent fell because raw materials got cheaper. By November that explanation no longer covered the quarter. Raw-material cost per tyre rose 11.5% from the second to the third quarter, total production cost per tyre rose 7.8%, and profit shrank anyway.
 
-## 4. Capital allocation and related-party exposure
-- Debica lends its spare cash to its parent. On 2026-09-16 it signed a new PLN 150M one-year loan to Goodyear S.A. (WIBOR 1Y + 0.45%, 4.37% at signing, matures 2027-09-17, guaranteed by The Goodyear Tire & Rubber Company), rolling an earlier 150M loan; total loans to Goodyear are PLN 600M of principal - about 43 PLN per share, or roughly half the share price.
-- These loans earn a thin margin over WIBOR and are an unsecured-in-practice exposure to a parent group whose credit is below investment grade, backed by the parent's own guarantee. They are liquid in name (early repayment can be requested) but in practice a minority cannot force recall.
-- Dividends: 6.79 PLN per share for 2025 (about 94M, a 7.6% yield at today's price), payable 2026-12-17 per the exchange calendar. Equity fell from 1.47B to 1.40B in Q2 2026 despite a profit, consistent with the dividend already booked as a liability; it has not yet been paid.
-- 2026-11-04: amendments to the articles of association were registered (content not verified in this run).
+## 2. CLAIMS vs FINANCIALS (forensic)
 
-## 5. Forensic quality
-Clean in the narrow sense: no debt, no dilution (share count 13.80M for years), timely preliminary estimates. The accounting quality concern is structural, not fraud: reported profit is set by intercompany pricing, and cash is recycled to the parent. Persistent negative free cash flow alongside a growing loan book to the parent means the cash on the balance sheet has been sustained by working-capital swings and earlier profits rather than by today's operations.
+| Claim | Evidence | Read |
+|---|---|---|
+| Lower related-party prices reflect cheaper materials (H1 commentary, 2026-09-24) | Nine-month unit production cost fell only 1.2%, yet gross margin on sales to Goodyear halved, from 6.5% to 3.3% | Incomplete: prices fell by more than costs |
+| "Stable financial position and solid operating fundamentals", in translation (chief executive, 2026-09-24) | No bank debt and equity of 1.41B PLN; but nine-month operating profit fell from 131.6M to 69.3M PLN, and the third quarter alone made about 9M | True of the balance sheet, not of profits |
+| Output and jobs should be stable or grow (supervisory board chair, 2026-10-24) | Third-quarter revenue rose 0.3% from a year earlier | Consistent so far |
+| Related-party dealings are on market terms (Q3 report) | Third-quarter net profit of 9.8M PLN against 40.7M a year earlier | Cannot be tested from outside |
 
-## 6. Governance and the minority
-Goodyear controls the board and pricing. Goodyear is mid-way through its own cost and asset programme; a buy-out of the 12.75% minority would be cheap for it, but nothing has been announced and no date or terms exist. That possibility is a real but undated option, not a catalyst.
+The most revealing line is a footnote. At the end of September Debica had set aside 11.6M PLN owed to a related party, mainly to adjust product prices "to the level of the contractual operating margin" (our translation). In plain terms, a contract with the parent sets the profit margin, and Debica has to hand back anything above it.
 
-## 7. What would change the picture
-- Full Q3 2026 report on 2026-11-19: confirms whether the Q3 collapse is pricing (recoverable when the parent resets) or volume (structural).
-- FY2026 results (around March 2027) and any 2027 transfer-price reset.
-- Any squeeze-out or tender by Goodyear.
-- Any change in the size or terms of the parent loans.
+**Cash flow has improved, with a caveat.** Nine-month operating cash flow was 183.2M PLN and payments for plant were 116.1M, leaving about 67M of free cash. Of that, 59.2M came from working capital (mostly owing suppliers more). Without it, the plant roughly broke even on cash. Free cash flow was negative in every year from 2021 to 2025.
 
-## 8. Bottom line
-A cash-backed, below-book tyre plant whose earnings and cash deployment are controlled by a stretched parent. Roughly 51 PLN per share of the 88.90 price is financial assets (loans to Goodyear plus cash, including the pending dividend); the remaining ~38 PLN buys a factory that is earning less each quarter in 2026. The value is real but the minority has no lever to unlock it.
+## 3. TONE & CONFIDENCE TRAJECTORY
+Declining. The commentary is short and defensive: a "demanding" market in September, a "persistently difficult" economy in October and November. No profit forecast has been published for 2026.
 
-CREDIBILITY_SCORE: 3 | TRAJECTORY: DETERIORATING | MOAT: NONE
+## 4. GUIDANCE CREDIBILITY
+Medium. There is no guidance to test, but early estimates are reliable: the 67.2M PLN nine-month estimate on 2026-10-29 was followed by 67.3M on 2026-11-19. Disclosure is prompt and accurate. What is missing is any explanation of the pricing formula.
+
+## 5. ANALYST PRESSURE POINTS
+With no calls, nobody questions management in public. The questions we would ask are: what is the contractual margin, when does it reset, and why does a company with a free float lend its spare cash to its parent? Two Polish pension funds (Nationale-Nederlanden and PKO BP Bankowy) act together with 5.94% of the votes, which makes them the only organised minority voice.
+
+## 6. RED FLAGS / GREEN FLAGS
+**Red flags**
+- **Exposure to one weakening counterparty.** Goodyear companies owe Debica 602.1M PLN in loans and 580.4M in trade receivables. Net of the 260.6M Debica owes them, that is about 922M PLN, or 67 PLN per share: three-quarters of the share price.
+- **The parent has deteriorated.** Goodyear lost $238M in the third quarter, burned about $1.2B of free cash in nine months and carries $6.6B of net debt. Its chief executive left on 2026-11-09. Its shares closed at $3.49 on 2026-12-04, valuing it at about $1.0B.
+- **The parent's loan grew.** Loans to Goodyear rose 15M PLN in nine months.
+
+**Green flags**
+- No bank debt, no share issuance, no material litigation, and no reported loan default.
+- Goodyear reports about $4.5B of available liquidity, so near-term repayment is not in obvious doubt.
+- Goodyear says it is concentrating on its lower-cost Eastern European plants, which favours Debica over its Western sister sites.
+
+## 7. HIDDEN SIGNALS
+**The dividend has already gone.** The right to the 6.79 PLN dividend was fixed on 2026-09-21. The shares went ex-dividend on 2026-09-18, falling from 105.20 to 97.40 PLN that day. Payment is due 2026-12-17, but a buyer today does not receive it. Our 2026-11-09 review treated the share price as still including it; that was wrong. The 93.7M PLN owed must be deducted from the company's cash, leaving about 14M on the 30 September balance.
+
+The November change to the articles updates the list of permitted activities. It is not evidence of a buy-out or a new strategy.
+
+Goodyear's board is reviewing its "business mix and footprint" (2026-11-09), with no timetable. That could lead to a minority buy-out or to a harder squeeze on plant margins. Neither is announced.
+
+## 8. CAPITAL-ALLOCATION VERDICT (for the director)
+Deteriorating. The single most important point: buying Debica is mostly lending to Goodyear, with a factory attached whose margin Goodyear's contract sets.
+
+There is no economic moat. The plant has a cost advantage within Goodyear's network, but the parent captures it. Margins are falling, from 6.5% to 3.8% gross over nine months. Asian imports are a real but manageable long-term threat. The low price-to-book ratio reflects weak minority rights and parent credit risk more than a market mistake.
+
+CREDIBILITY_SCORE: 3 | TRAJECTORY: DETERIORATING | MOAT: NONE | MOAT_TREND: ERODING | SECULAR_THREAT: manageable

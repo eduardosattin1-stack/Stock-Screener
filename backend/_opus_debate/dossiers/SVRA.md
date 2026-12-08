@@ -1,153 +1,89 @@
 # Savara Inc. (SVRA) - A Deep Dive on Management and the Setup
-### Reviewed 30 November 2026 (re-check of the 25 November review). The approval date passed on 22 November with no decision; ten days on, the wait is still open-ended and nothing new has been disclosed.
+### Reviewed 7 December 2026. The approval date passed on 22 November with no decision. Seventeen days after the company disclosed the miss, there is still no new date.
 
 ---
 
 ## 1. NARRATIVE ARC - where the story stands today
 
-Savara is a one-drug company. Everything rides on MOLBREEVI (molgramostim inhalation solution), an
-inhaled medicine for autoimmune pulmonary alveolar proteinosis, a rare lung disease in which the
-immune system blocks the signal that lets lung cells clear surfactant (the fluid lining the air sacs),
-so it builds up and the lungs stop moving oxygen into the blood. No medicine is approved for it
-anywhere. Today's treatment is whole-lung lavage: washing out a lung with saline under general
-anaesthesia.
+Savara is a one-drug company. Everything rides on MOLBREEVI (molgramostim inhalation solution), an inhaled medicine for autoimmune pulmonary alveolar proteinosis. In this rare lung disease the immune system blocks the signal that lets lung cells clear surfactant (the fluid lining the air sacs), so it builds up and starves the blood of oxygen. Today's standard treatment is whole-lung lavage: washing out a lung with saline under general anaesthesia.
 
-The story has walked toward one regulatory decision for eighteen months and keeps arriving late:
+The story has been walking toward one regulatory decision for more than eighteen months and keeps arriving late:
 
-- March 2025: first application to the U.S. Food and Drug Administration (FDA) submitted.
-- 27 May 2025: the agency refused to even accept the file for review, citing inadequate chemistry,
-  manufacturing and controls data (the dossier proving the drug can be made consistently).
-- December 2025: resubmitted; formally accepted with priority review (a six-month review clock)
-  in February 2026, target date 22 August 2026.
-- 15 April 2026: the agency extended the review by three months, to 22 November 2026, because
-  Savara's own answers to its questions were large enough to count as a major amendment. The
-  company said the agency raised no safety, efficacy or manufacturing concern.
-- 20 November 2026 (verified from the company's Business Wire release): the agency told Savara
-  it "will not meet" the 22 November target date. "The review of the BLA is ongoing." No revised
-  date, no stated reason, and no complete response letter (the formal refusal that lists what
-  must be fixed). The shares fell about 18%, from $5.21 to $4.26.
-- 23 November 2026: a plaintiff law firm announced an "investigation" of possible securities
-  claims, a routine reflex after any biotech drop that carries no information about the drug.
-- 24 November 2026: the shares closed at $4.55, up 7% on no company news, having printed a
-  52-week low of $4.00 on the day of the delay.
-- 25-27 November 2026: no company news; the shares drifted to $4.59 and then $4.66 on 27 November
-  (day range $4.53-$4.73, about 1.7 million shares, light volume against a 50-day average price of
-  $4.80). Still below the pre-delay $5.21.
+- **27 May 2025:** the U.S. Food and Drug Administration (FDA) refused to accept the first application for review, citing manufacturing data. The shares fell from $2.84 to $1.94 that day.
+- **December 2025:** resubmitted, then accepted with priority review and a target date of 22 August 2026.
+- **April 2026:** the review was extended three months to 22 November 2026, because Savara's own answers were large enough to count as a major amendment.
+- **20 November 2026:** the FDA told Savara it would not meet the 22 November date. The company release says the review is ongoing and that the agency has not provided a revised action date. No refusal letter, no stated reason. The shares fell 18%, from $5.21 to $4.26.
+- **Since then:** nothing from the company. Its own press-release feed, read on 7 December, still has the 20 November notice at the top. The SEC filing index shows nothing after a 16 November ownership report, and no current report (8-K) since June.
 
-Our SEC filing check (EDGAR submissions index, re-run 30 November) still shows the 9 November quarterly
-report and a 16 November ownership filing as the latest filings, with no current report (8-K) since
-June; the company press-release feed shows nothing after the 20 November release except the law-firm
-notice. One aggregator article (Investing.com, 29 November) said third-quarter earnings were due
-30 November; that is wrong - the third-quarter report was filed on 9 November - and we ignore it.
-Outside the U.S., the U.K. regulator (MHRA) validated an application in April 2026 under a 150-day
-accelerated review, with the company guiding to a decision in the fourth quarter of 2026, and the
-European Medicines Agency validated one in March 2026, with an opinion guided for the first quarter
-of 2027. Neither has reported an outcome yet. The U.K. guidance now has one month left to run; a
-150-day accelerated review excludes the time the regulator's questions are with the company, so a
-slip into 2027 would not by itself be a warning, but a decision inside December would be strong news.
+The shares closed at $4.47 on Friday 4 December, down 4.5% on the day, with a thin pre-market trade at $4.45 on 7 December.
 
 ## 2. CLAIMS vs EVIDENCE (forensic)
 
-| What is claimed | What the evidence shows | Verdict |
+| What is claimed | What the evidence shows | Our read |
 |---|---|---|
-| The drug works | The pivotal trial, IMPALA-2, enrolled 164 patients (81 drug, 83 placebo), met its primary endpoint on lung gas transfer at week 24, held through week 48, and was published in the New England Journal of Medicine in 2025. The agency asked for no new efficacy study and scheduled no advisory committee. | Supported. Efficacy is not the open question. |
-| The delay is administrative | No refusal, no deficiency named, review "ongoing". The agency has missed or extended many dates in 2025-26 after deep staff cuts. | Plausible, but an inference. The agency gave no reason, and silence is not proof of a benign one. |
-| Manufacturing is fixed | The resubmission rested on validated commercial batches; the April extension came from Savara's answers. Whether the pre-approval inspections of the finished-product site in the U.K. and the active-ingredient supplier passed has never been disclosed. | Unverified. This is exactly the axis that sank the first filing. |
-| The balance sheet can wait | Cash and short-term investments $129.6 million at 30 September 2026 (verified, quarterly report), down from $235.7 million at end-2025. Operating cash used: $105.3 million in nine months (about $35 million a quarter). Third-quarter loss $43.0 million. Long-term debt $30.2 million. Management states at least twelve months of runway. | True, but every quarter of waiting spends a third of the remaining cushion. |
-| Launch is pre-funded | RTW Investments pays $75 million for a tiered 7%-to-1% U.S. royalty, but only "upon approval of MOLBREEVI by the FDA on or before March 31, 2027" (verified, quarterly report). Hercules Capital will lend up to $75 million more after approval: $45 million and then $30 million, each available until the earlier of 120 days after approval or 30 June 2027. | Correct, and conditional. The approval deadlines are now the binding constraint. |
+| The drug works | The pivotal trial enrolled 164 patients, met its main goal on lung gas transfer at week 24, held it through week 48, and was published in the New England Journal of Medicine. No advisory committee was scheduled. | Supported. Efficacy is not the main open question. |
+| The delay is administrative | No refusal and no named deficiency. The agency has missed other dates in 2025-26 after staff cuts. | Plausible, but an inference. No reason has been given. |
+| Manufacturing is fixed | The resubmission answered the 2025 objections. We have found no disclosure of whether the pre-approval plant inspections were passed. | Unverified, and this is the issue that sank the first filing. |
+| The balance sheet can wait | Cash and short-term investments were $129.6 million on 30 September 2026, down from $235.7 million at end-2025, against $30.2 million of debt. | True for now, but the spending is accelerating (see section 3). |
+| The launch is pre-funded | About $150 million of outside money is available on approval: $75 million from RTW Investments for a royalty, and up to $75 million of loans from Hercules Capital. | Correct, but the money carries deadlines. |
 
-## 3. THE FINANCING CLOCK - the fact that reframes the file
+## 3. THE FINANCING CLOCK
 
-Before 20 November the financing deadlines were slack. Now they set the stakes on timing:
+**Spending is faster than the average suggests.** Operating cash use was $33.0 million in the first quarter, $29.7 million in the second and $42.5 million in the third (the last includes about $7 million of working-capital outflow). Earlier reviews used the nine-month average of about $35 million. At that pace cash is about $60 million by the end of March 2027; at the third-quarter pace it is about $45 million. After debt, that leaves $15-30 million, or 6 to 12 cents a share.
 
-- 31 March 2027: if approval has not arrived, the $75 million royalty payment from RTW lapses. That
-  is about seventeen weeks from today (121 days from 30 November).
-- 1 April 2027: a Hercules covenant requiring a minimum unrestricted cash balance switches on if
-  the market value falls below a previously reported threshold (verified, quarterly report). In a
-  refusal or long-delay branch, that adds pressure exactly when cash is thinnest.
-- 30 June 2027: the outside date for both post-approval Hercules tranches.
+**The deadlines, from the 30 September quarterly report:**
 
-So there are now two bad outcomes rather than one: a refusal, and an approval that comes too late to
-be financed cheaply. An approval in April-June 2027 still unlocks most of the Hercules money but
-loses RTW's $75 million (while also keeping the royalty), and a share sale becomes likely.
+- **31 March 2027 (114 days away):** RTW's $75 million is payable only if the FDA approves by this date.
+- **1 April 2027:** a Hercules minimum-cash requirement can switch on if the company's market value is below a set threshold.
+- **30 June 2027:** the last possible date for the post-approval Hercules loans.
+- **The $50 million line:** Hercules holds a first claim on Savara's intellectual property, which relaxes only while the RTW agreement stands and cash stays at or above $50 million. At the third-quarter pace, cash crosses below that line before the end of March.
 
-## 4. THE DOWNSIDE FLOOR - and its honest weakness
+So there are two bad outcomes: a refusal, and an approval that arrives too late to be financed cheaply.
 
-There is no acquirer, no deal-break price, no contractual payout and no asset backstop. The floor is
-an estimate. The one direct precedent is May 2025, when this same file was refused: the shares
-closed near $1.94, about $421 million of market value, of which about $220 million was cash, so the
-market paid roughly $230 million for the drug while it sat in regulatory trouble.
+## 4. THE DOWNSIDE FLOOR - a correction, and the same answer
 
-The cash half of that anchor has thinned. At about $35-40 million a quarter, cash falls to roughly
-$90 million by end-2026 and $55-60 million by end-March 2027, against $30.2 million of debt: about
-$25-30 million of net cash, ten to twelve cents a share. Add the same $230 million for the stalled
-asset and a small credit for European and Japanese rights, divide by about 254 million economic
-shares (205.5 million common at 30 September plus 48.6 million penny warrants, verified), and a
-refusal lands near $1.20, with a range of about $1.00 (manufacturing or inspection failure, a year
-to fix, rescue financing) to $1.90 (a refusal answerable within six months).
+There is no acquirer, no deal-break payment and no asset backstop. The floor is an estimate, anchored on what the market paid for this same drug when it was stalled in May 2025.
 
-From $4.66 (27 November close) that is a loss of about 74%. The safety in this position lives entirely in the
-probability of approval, not in any asset underneath the price.
+We corrected that anchor today. Earlier reviews said the company then held about $220 million of cash. The balance sheet shows $172.5 million on 31 March 2025, with $29.5 million of debt. At $1.94 and about 216 million shares (including penny warrants), the market value was $420 million. Net of cash and debt, the market was paying about $280 million for the drug, not $230 million. That figure already includes the rights outside the U.S., so the separate credit earlier reviews added for them was double counting.
+
+Put together: about $280 million for the drug plus about $20 million of net cash, over 254 million shares, is **about $1.20**. The two errors and the faster spending roughly cancel. The range is about $0.90 (an inspection failure, a year to fix, a rescue share sale) to $1.90 (a refusal that can be answered within six months). From $4.47, the central case is a 73% loss.
 
 ## 5. PRESSURE POINTS - what the sponsor is not answering
 
-- Why the agency missed. The company has not said whether anything was requested; it may not know.
-- Inspections. Never disclosed, before or after the miss.
-- The 31 March 2027 deadline. The 20 November release does not mention it, and there is no
-  disclosure of any talks with RTW to extend it.
-- Share count. Common shares rose from 205.5 million (30 September) to 220.6 million (9 November).
-  That fits penny-warrant exercise, which leaves economic ownership unchanged, but the filings
-  available today do not confirm it.
+- Why the agency missed the date, and whether it asked for anything.
+- Whether the plant inspections have happened and how they went.
+- Whether RTW would extend its 31 March 2027 deadline. The 20 November release is silent on it.
+- The U.K. decision. The company guided to the fourth quarter of 2026, which has 24 days left, and has announced nothing.
 
-## 6. RED AND GREEN FLAGS
+## 6. RED FLAGS / GREEN FLAGS
 
-Red flags:
-- The target date passed on 20 November 2026 with no replacement date: an open-ended wait on a
-  company spending about $35 million a quarter.
-- Third stumble on the same file: refusal to accept it (May 2025), a three-month extension (April
-  2026), a missed date (November 2026).
-- The RTW $75 million lapses after 31 March 2027; a cash covenant can switch on from 1 April 2027.
-- A floor that is an opinion, about 74% below today's price.
-- H.C. Wainwright cut its probability of success to 75% from 85% and its target to $9 from $10 on
-  21 November (kept a buy).
+**Red flags**
+- No target date, on a company that spent $42.5 million last quarter.
+- Third stumble on one application: refused for review, extended, then missed.
+- About $75 million of committed money lapses in 114 days without approval.
+- A floor that is an opinion, about 73% below the price.
 
-Green flags:
-- No refusal. The agency did not reject the drug; it did not act.
-- The clinical case is peer-reviewed and was never questioned; breakthrough, fast-track, orphan and
-  priority-review designations; no advisory committee.
-- Missed dates with no refusal have frequently resolved into approvals during this period of agency
-  understaffing.
-- A U.K. decision under an accelerated review is guided for the fourth quarter of 2026. Because the
-  finished medicine is made in the U.K., a U.K. approval would be meaningful indirect evidence that
-  the manufacturing questions are settled.
-- The company kept hiring its commercial team into the date (seven new hires granted awards on
-  10 November), which argues against a known, hidden deficiency.
-- Covering analysts remain positive: H.C. Wainwright $9, Citizens $10, both buy-equivalent.
+**Green flags**
+- The agency did not refuse the drug. It did not act.
+- Strong, peer-reviewed clinical evidence in a disease with no FDA-approved medicine.
+- A U.K. approval would be useful outside evidence on manufacturing, because the finished medicine is made there.
+- Analysts remain mostly positive: MarketBeat's 5 December tally is six buys and one sell, with an average target of $10.14.
+- Savara was still adding staff just before the date (seven new hires received awards on 10 November).
+
+A plaintiff law firm announced an "investigation" on 23 November. These notices routinely follow sharp share-price falls and say nothing about the drug.
 
 ## 7. HIDDEN SIGNALS
 
-The language has gone from scheduling to patience: the spring releases spoke of launch preparation
-against a date; the 20 November release has no timing language at all. The share price has also
-re-rated part of the way back (from $4.24 on 23 November to $4.55 on 24 November and $4.66 on
-27 November) on no news, which tells us the event-driven sellers have largely left and the remaining holders are leaning on an
-approval arriving within months. That narrows the room for an entry discount.
+The language has moved from scheduling to patience. The August results release spoke of up to $150 million of capital on approval; the 20 November release offers no timing at all. The share price has also stopped recovering: it bounced from $4.24 to $4.68 by 3 December and then gave back nearly half of that move in one session without company news.
 
 ## 8. CAPITAL-ALLOCATION VERDICT
 
-Trajectory: deteriorating, in the file rather than the drug. The science and the market opportunity
-are unchanged; the path narrowed because the date that forced the outcome disappeared and a financing
-deadline took its place.
+The trajectory is deteriorating in the file, not in the drug. We put eventual approval at 73%, of which 50 points arrive by 31 March 2027 and 23 points later. That is our judgement, not a measured figure. A week of silence says little about whether the drug is approvable, so most of this week's change moves odds from "in time" to "late".
 
-The single thing the director must weigh: this is now an undated wait. The odds of eventual approval
-are probably in the low-to-mid seventies (we now use 74%, trimmed from 76% because another week
-passed with no date and no explanation) against roughly 61% implied by $4.66, but the holder cannot size
-against an expiry, pays about $12 million a month of company cash to wait, and owns a floor that is
-an estimate three-quarters below the price.
+The single thing to weigh: this is an undated wait with a dated financing deadline. The holder cannot plan around an event date, and the only fixed dates work against them.
 
-Moat and secular risk: there is no economic moat today because nothing is approved. On approval the
-protection would be regulatory (seven years of U.S. orphan exclusivity plus formulation patents to
-2041 in Europe and Australia), a licence rather than a franchise. The relevant structural force is
-pricing pressure on very expensive rare-disease drugs, which is manageable for the only approved
-therapy in a disease whose alternative is lung washing under anaesthesia.
+There is no economic moat today because nothing is approved. On approval the protection would be regulatory: seven years of U.S. orphan-drug exclusivity. Pricing pressure on very expensive rare-disease drugs is the structural risk, and it looks manageable.
+
+**How this was checked.** The company press-release feed, the SEC filing index and market data were read on 7 December. General web search was unavailable, and the SEC site blocked the full quarterly report, so the RTW and Hercules terms are carried from our 30 November reading of that same report. No newer filing has replaced it.
 
 CREDIBILITY_SCORE: 3 | TRAJECTORY: DETERIORATING | MOAT: NONE | MOAT_TREND: STABLE | SECULAR_THREAT: manageable

@@ -44,12 +44,16 @@
   "trajectory": "STRENGTHENING",
   "source": "opus_fr_mod",
   "transcript_source": "fmp",
-  "numeric_gate": "REJECT",
+  "numeric_gate": "EXCLUDE_ELIGIBILITY",
   "numeric_gate_reasons": [
     "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
-    "G1A_PRICE_MISMATCH(10%)"
+    "G1A_PRICE_DRIFT(5%)"
   ],
   "computed": {
-    "price_drift_pct": 10.2
+    "price_drift_pct": 5.25,
+    "bear_return_pct": -25.24,
+    "floor_distance_pct": 25.24,
+    "rr_ratio": 0.5,
+    "expected_return_pct": 12.73
   }
 }

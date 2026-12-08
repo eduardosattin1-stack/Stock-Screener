@@ -1,0 +1,17 @@
+{
+ "symbol": "ACMR",
+ "verdict": "REFUTED",
+ "kill_fact": "The filings do not prove durable pricing power, which is the bar the moat alert sets. Gross margin was 50.1% in 2024, 44.4% in 2025 and 43.5% over the four quarters to September 2026. The September quarter was 41.5% ($152.4M on $367.7M of sales), below management's own 42-48% target even though revenue rose 37%. Returns have only edged up from a low base. Return on invested capital is 5.0% over the past year on FMP's calculation, against 4.4% in 2025 and 9.2% in 2024. Leaving out the large cash pile and taxing operating profit at 10%, I get about 11.6% against about 10.3% in 2025, which is close to a normal cost of capital, not clearly above it. The improvement comes from operating costs growing more slowly than sales, not from pricing. It has also not produced cash: free cash flow was -$200M over the past year and -$96M in the September quarter.",
+ "corrections": "No valuation level moved. The bear-case figures I checked match the filed accounts: receivables $704.7M against $504.3M at year-end, five customers owing 60.8% of them, customer deposits and deferred revenue $188.1M against $205.2M, free cash flow about -$200M over the past year, and average basic shares up 8.3%. The $22 bear arithmetic also adds up. MINOR: receivables equal about 176 days of third-quarter sales (92-day quarter), not about 170. MINOR, missing from the bear case: shipments of $343.5M were below revenue of $367.7M in the third quarter, so part of the revenue growth came from tools shipped earlier. Two customers made up 37.3% of third-quarter revenue. EVIDENCE AGAINST THIS VERDICT: operating margin after stock pay rose to 15.1% from 10.7% a year earlier, cleaning revenue grew 16%, and management reported a $2.5B backlog, up 88%. If gross margin returns to the target range and receivables turn into cash, the moat finding should be reopened. NOT VERIFIED: the MATCH Act's final text and status. Congress.gov refused access and the web search limit was used up. A Reuters headline of 2026-12-07 says the Dutch trade minister was travelling to the US to lobby against the bill, so it appears to be still undecided. The legal-proceedings and risk-factor sections of the 10-Q were not in the text I could retrieve, so litigation was not checked.",
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "ACM Research Form 10-Q for the quarter ended 2026-09-30, filed 2026-11-06 (accession 0001628280-26-071670): gross profit $152.4M on revenue $367.7M; receivables $746.7M gross, $42.0M allowance, $704.7M net; five customers 60.8% of receivables; two customers 37.3% of Q3 revenue; 65,019,350 Class A and 4,991,808 Class B shares at 2026-11-02.",
+  "Filed quarterly statements Q4 2025 to Q3 2026, read through FMP: gross profit $494.2M on revenue $1,136.3M (43.5%); operating income $164.5M; free cash flow +$19.0M, -$51.7M, -$71.5M and -$95.6M.",
+  "Annual statements for 2024 and 2025 (10-Ks filed 2025-03-03 and 2026-03-02), read through FMP: gross margin 50.1% then 44.4%; operating income $151.0M then $109.4M.",
+  "ACM Research Q3 2026 earnings call, 2026-11-05: the CFO said gross margin was slightly below the long-term target model, citing product mix, foreign exchange and the inventory provision; shipments $343.5M; cash used by operations $70.4M; 2026 capital spending still expected at about $175M."
+ ],
+ "carried_from_book": "regime"
+}

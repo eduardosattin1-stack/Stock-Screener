@@ -1,67 +1,73 @@
 # JD Sports Fashion (JD.L) - a deep dive on management and the setup
 
-*Prepared 2026-11-30. Sources: half-year results calls of 2023-09-21, 2024-10-02, 2025-09-24 and 2026-09-23, the Q3 FY27 trading statement of 2026-11-19 (as reported by FashionUnited and Retail Times, 2026-11-19), and the screener's fiscal-year financials. Prices are in pence on the London listing (JD.L); the live quote used is 84.98p (FMP, 2026-11-30).*
+*Prepared 2026-12-07. Sources: half-year results calls of 2023-09-21, 2024-10-02, 2025-09-24 and 2026-09-23 (the file omits the middle of each call); the company's own half-year results statement (2026-09-23), third-quarter trading statement (2026-11-19) and 2026 annual report, all read directly; and the screener's financials. Prices are in pence on the London listing; the live quote is 84.08p (FMP, 2026-12-07).*
 
-**Bottom line:** JD is a highly cash-generative retailer whose earnings have been sliding for three years while its balance sheet keeps getting stronger. Management is credible on cash and costs and less credible on the top line. The Q3 statement of 19 November 2026 fits the pattern exactly: free cash flow guidance held, profit guidance trimmed at the top, like-for-like sales still negative. The cash is real; the growth is not, for now.
+**Bottom line:** JD turns profit into cash reliably, but that profit is shrinking. This review also corrects a gap in our earlier work: JD must eventually buy out the minority partners in its US business, and it carries that obligation at GBP 774m, about 16p a share. Bank cash alone makes the balance sheet look stronger than it is.
 
 ## 1. NARRATIVE ARC
 
-- **September 2023 (H1 FY24):** a governance and expansion story - new CFO, disposals of fashion brands, minority buy-outs, the pending Courir deal, more than GBP 1bn of profit guided. Growth is the theme.
-- **October 2024 (H1 FY25):** still a growth story - revenue past GBP 5bn in the half, Hibbett just closed. Nike's "stumble" is acknowledged but framed as diversifiable ("if Nike is a little bit off form, we have New Balance and Adidas").
-- **September 2025 (H1 FY26):** the tone turns to discipline. Cash generation and shareholder returns become a named priority; like-for-like sales (sales at stores open in both years) fall 2.5%.
-- **September 2026 (H1 FY27):** fully defensive - "control the controllables" in a "maturing market". Organic sales -0.7%, 106 fewer stores, net cash before leases GBP 168m, up almost GBP 300m in a year.
-- **November 2026 (Q3 FY27, 2026-11-19):** "trading in the quarter was in line with our expectations." Group like-for-like -2.6% (Q2: -3.1%), organic -1.1%. Profit guidance narrowed to GBP 700m-750m from GBP 700m-800m; free cash flow guidance held at GBP 460m-520m; the GBP 200m buyback finished on 2026-11-16.
+- **September 2023:** expansion. Management promised "triple double" growth, more than 200 new JD stores and over GBP 1bn of profit, with GBP 1.3bn of net cash.
+- **October 2024:** still growth, with Hibbett just bought. Nike's "well reported sort of stumble" appears as a headwind that other brands can offset. Net cash is down to GBP 40m.
+- **September 2025:** discipline. Like-for-like sales (stores open in both years) fall 2.5%, and cash generation and shareholder returns become a named priority.
+- **September 2026:** defence. "Control the controllables" in a "maturing market", with 106 fewer stores and organic sales down 0.7%.
+- **November 2026 (trading statement):** like-for-like sales down 2.6%, the top of the profit range cut, cash guidance held.
 
-The growth drivers of 2023-24 have given way to store productivity, apparel mix and buybacks.
+The story has moved from opening stores and buying companies to closing stores and buying back shares. The double-digit growth goal has quietly gone.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 
 | Management claim | What the numbers show | Verdict |
 |---|---|---|
-| "Highly cash-generative business" (every call) | FCF margin 7.9%; net cash before leases swung from GBP 125m net debt to GBP 168m net cash (Aug 2025 to Aug 2026) after GBP 260m of returns; FCF guidance held again on 2026-11-19 | Matches |
-| Market-share gains in North America and Europe | Revenue grew from GBP 10.5bn (FY24) to GBP 12.7bn (FY26), mostly acquired; like-for-like negative in every reported period of 2025-26, including Q3 FY27 (-2.6%) | Richer than the numbers |
-| Gross margin held through trading discipline | Gross margin steady near 47-48% for years; the 2026-09-23 call admits a 50bp underlying hit from price investment | Broadly matches |
-| Cost discipline protecting profit | Net income GBP 539m (FY24) to GBP 490m (FY25) to GBP 436m (FY26); H1 FY27 operating profit -19.5%; FY27 profit range trimmed at the top on 2026-11-19 | Diverges - costs controlled, margins not |
-| Buybacks create value per share | Share count shrinking (about 4.69bn implied by the FMP market cap on 2026-11-30); the GBP 200m programme completed 2026-11-16 | Matches |
+| "High cash generation" | Free cash flow after lease payments was GBP 462m last year; GBP 460m-520m is guided this year | Matches |
+| A strengthening balance sheet | Bank net cash of GBP 168m at 1 August 2026, against net debt of GBP 125m a year earlier. The US buy-out obligation of GBP 774m sits outside that figure | True, but incomplete |
+| Trading discipline on price | First-half reported gross margin fell 20 basis points; the underlying hit from price cuts was 50, partly masked by supplier marketing money | Partly matches |
+| Cost control | Like-for-like operating costs were flat, yet first-half operating profit fell 19.5% at constant currency and the margin fell from 6.2% to 5.0% | Costs held, profit did not |
+| Acquisitions add value | Revenue rose from GBP 10.5bn to GBP 12.7bn in two years while net income fell from GBP 539m to GBP 436m | Diverges |
+| Buybacks help each share | First-half adjusted earnings per share fell 13.7%, less than the 20% fall in adjusted pre-tax profit | Matches |
 
-Note on the screen: the owner-earnings fair value of 261.62p (3x the price) is not credible. It treats pre-lease cash flow as owner earnings and ignores GBP 2.58bn of capitalised leases. On management's after-lease free cash flow (GBP 460m-520m, about 10.4p a share) the yield is about 12% at 85p - cheap, but not a 3x mispricing.
+**The US buy-out.** Minority partners own 20% of Genesis, the holding company for the US business. They can require JD to buy them out in two 10% tranches, with settlement expected in the financial years ending early 2030 and 2031. The price is a multiple of US operating cash profit less debt, capped at GBP 1.46bn. Genesis earned GBP 144m after tax last year, so the 20% share was about GBP 29m. The GBP 774m liability is roughly 27 times that. Deducting only the minority's share of profit, as our earlier record mostly did, therefore understates the cost badly.
+
+**The screen.** Its 261.62p owner-earnings value and 178.8p cash-flow value should be ignored. They count cash before lease principal is repaid, which came to GBP 303m in the first half alone.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
 
-**Rating: declining on growth, stable on cash.** 2023 expansive, 2024 confident with caveats, 2025 defensive, 2026 defensive and specific. In September 2026 the CEO conceded the "heat created by the market leader" is "not today the case" - a direct admission that the Nike product cycle still drives the business. The November 2026 statement blames weather (warm September) and civil unrest in France (October) - exogenous, plausible, but the third quarter in a row with an excuse.
+**Declining on growth, stable on cash.** In 2023 the Chief Executive was "more stressed about not having enough stocks than having too much". In 2024 the Chairman called the business "resilient". In 2025 management said the signs on youth unemployment were "more negative than positive". In 2026 the message is that "cash is king and cash is real", with an admission that heat from the market leader is "not today the case".
 
 ## 4. GUIDANCE CREDIBILITY
 
-Guidance is reset downward when trading turns, then held or narrowed. The FY27 range was set below the prior year, held at the half year, then narrowed to the lower half on 2026-11-19 (midpoint GBP 750m to GBP 725m). The cash guidance has been more reliable than the profit guidance. Earnings beats in 3 of the last 7 quarters (43%). **Reliability: medium.**
+**Medium overall: high on cash, low to medium on profit.** The 2023 promise of more than GBP 1bn was followed by what the Chairman later called a "painful reset in January". This year's range was held in September, then cut at the top in November, from GBP 700m-800m to GBP 700m-750m. Analysts had already got there: company-compiled consensus on 29 October 2026 was GBP 723m. The screener shows earnings beats in 3 of 7 periods. There is no sign of deliberately low guidance.
 
 ## 5. ANALYST PRESSURE POINTS
 
-- **The footwear cycle and Nike:** asked in 2025 and 2026 what it takes for footwear to grow again; the answer stays qualitative, with no dated recovery marker. After the Q3 statement, brokers (Peel Hunt, UBS, reported 2026-11-19) flagged a slower recovery than hoped, and GlobalData called the core JD fascia's recovery slow (JD fascia like-for-like -3.7%).
-- **Inventory and promotions:** management "comfortable", the industry heavy, so the market stays promotional.
-- **North America:** comparable sales improved to -1.3% from -6% in Q2 - the one genuinely better number in the Q3 statement.
+- **When does footwear grow again?** Asked in 2024, 2025 and 2026, and never answered with a date. Footwear organic sales fell 3% in the first half.
+- **The US minority.** Asked in 2023, when the answer was "we are not in hurry". The buy-out was later deferred from 2025-2028 to 2029-2030. That helps near-term cash but does not remove the bill.
+- **Industry stock and discounting.** Management is comfortable with its own stock but says shoppers are waiting for the next discount.
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-- Red: like-for-like sales negative for two years, including Q3 FY27 (-2.6%).
-- Red: three years of falling net income despite revenue up about 20%.
-- Red: profit guidance trimmed on 2026-11-19 (top end GBP 800m to GBP 750m).
-- Red: heavy Nike dependence (about half of revenue by broker estimates), brand heat still weak.
-- Green: free cash flow guidance held three times in a row; net cash before leases rising.
-- Green: North American comparable sales improving (-6% to -1.3%); sporting goods and outdoor like-for-like +5.1%.
-- Green: adjusting items have shrunk to mainly acquired-intangible amortisation; the governance clean-up is done.
+**Red flags**
+- JD North America's first-half operating profit after lease interest fell 51% (September 2026).
+- The core JD chain was weak in the third quarter, with like-for-like sales down 3.7%.
+- The GBP 774m buy-out obligation is not in the headline net cash figure.
+- Goodwill in the complementary chains is flagged as a significant estimate (September 2026).
+
+**Green flags**
+- Third-quarter North American comparable sales were down 1.3%, against down 6.0% in the second quarter, and up 0.7% excluding Finish Line. Later back-to-school demand flatters that.
+- Sporting goods and outdoor like-for-like sales rose 5.1% in the third quarter.
+- Capital spending guidance was lowered to GBP 350m-400m, and the GBP 200m buyback finished on 16 November 2026.
 
 ## 7. HIDDEN SIGNALS
 
-- "Fewer, bigger, better stores" and net store closures in JD and Outdoor signal saturation in mature markets.
-- Capital allocation has moved from acquisitions to buybacks and dividends - fewer high-return reinvestment options.
-- The CFO quotes free cash flow after leases as a headline metric - a more honest measure than in 2023.
+- The company plans to replace like-for-like sales with "comparable sales", which include relocated and enlarged stores. It is a fair measure, but it reads about 0.8 points better.
+- The capital framework now explicitly keeps borrowing room for the US buy-out. Not all future cash is free for buybacks.
+- Mexico is being entered by franchise, which costs less capital and shows more caution than the 2023 playbook.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-**Trajectory: STABLE.** Earnings are drifting lower, but cash, balance sheet and governance keep improving and returns to shareholders are rising.
+**Trajectory: stable.** Cash delivery and governance are sound, offset by falling profit. This is close to deteriorating; a weak Christmas would tip it.
 
-**The single most important thing to weigh:** the shares fell from about 94p to about 85p around and after the 2026-11-19 statement, which trimmed profit guidance and showed no footwear recovery. At about 8 times this year's guided earnings and a 12% after-lease free cash flow yield, JD is cheap in absolute terms, but most of the discount to peers is explained by negative like-for-like sales and Nike dependence, and the footwear recovery has no date.
+**The single most important thing to weigh:** count the US buy-out as debt. On that basis JD costs about 8.3 times after-tax earnings, not the 7.7 times the headline suggests, and the apparent discount to fair value disappears.
 
-**Moat:** narrow - preferred multi-brand wholesale partner of Nike and Adidas, a multi-country estate brands need for reach. ROIC about 8%, gross margin steady, operating margin under pressure: stable, not eroding. **Secular threat:** manageable - brand direct-to-consumer selling was the structural fear, eased by Nike's partial return to wholesale.
+**Moat:** narrow. It rests on scale and preferred access to the big sports brands. Gross margin has held near 47-48%, but return on invested capital is only about 8% and operating margin is falling. We read most of that as the footwear cycle and lower-margin acquisitions, not yet a structural loss. **Structural threat:** manageable. Brands selling direct and shopping moving online both matter, though JD's own online sales grew 5.2% in the first half. The low multiple reflects a real earnings decline more than misplaced fear.
 
 CREDIBILITY_SCORE: 3 | TRAJECTORY: STABLE | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: manageable

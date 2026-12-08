@@ -3,19 +3,19 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "Bear-side inputs verify against the 2026-09-30 Q3 statements (FMP): cash RMB 23.40bn vs total debt RMB 10.47bn incl. RMB 4.68bn leases = net cash RMB 12.93bn (~RMB 6.2/share on 2.078bn shares); equity attributable RMB 57.69bn = RMB 27.77/share = ~HKD 32.7 at CNYHKD 1.1767, matching the record's book-value floor.",
-    "TTM net income (Q4-25 0.526 + Q1-26 2.348 + Q2-26 0.758 + Q3-26 0.564 = RMB 4.20bn) = TTM EPS ~RMB 2.02; at HKD 39.94 (= RMB 33.9) the trailing P/E is ~16.8x, consistent with the record's '16x'. Ex net cash the operating business trades ~13.7x TTM, so the base HKD 46 (~16x ex-cash) is not stretched.",
-    "Sequential deterioration is real: Q3-26 revenue RMB 11.16bn and net income RMB 0.56bn vs Q1-26 RMB 16.91bn / RMB 2.35bn (seasonality plus Hainan deceleration). The bear's 'excess cash ~RMB 4.0/share' is conservative vs RMB 6.2 gross net cash (5.8bn minority interest and lease/working-capital needs justify the haircut) - footnote only.",
-    "Strongest bear point is the moat (lost Pudong share, Wangfujing at Beijing Capital T2, island-wide Hainan tax-free reducing CTG's cost edge) - this narrows the franchise and caps the multiple but does not break a 15% base upside with a net-cash floor near book; no litigation, dilution, covenant or regulatory disqualifier found in FMP data (FMP stock-news returned no items; web search budget exhausted this run)."
+    "The bear's numbers match the company's third-quarter report (2026-10-31). Nine-month profit before tax was RMB 4.549bn against 4.418bn (+3.0%). Outside partners' share swung from a RMB 412m profit to a RMB 61m loss, which supplied about 76% of the RMB 618m rise in net profit. Operating cash flow was RMB 2.07bn (-39%). Attributable equity of RMB 57.72bn on 2,077.8m shares is about HKD 32.7 a share.",
+    "The profit hurdle is higher than the '3% growth' wording suggests. The base value uses 2027 profit of RMB 4.55bn, 3% above a 2026 estimate of about RMB 4.42bn. That estimate needs about RMB 0.75bn in the fourth quarter, against RMB 0.53bn a year earlier (+42%). Trailing-year profit is RMB 4.20bn, so 2027 sits about 8% above it. With no growth from the trailing figure, the same schedule gives about HKD 42 instead of 45, still above HKD 38.88. This is a sensitivity, not a correction: last year's fourth quarter carried an unusually high tax charge (RMB 664m on RMB 876m of pre-tax profit).",
+    "The estimate of RMB 11.3bn in time deposits is supported but not disclosed. Other current assets were RMB 13.12bn at 30 September, and third-quarter cash flow shows about RMB 2.5bn of net investment purchases on top of RMB 9.03bn at 30 June. The RMB 4.6bn set aside for working cash and outside partners is below the partners' book interest of RMB 5.82bn; deducting that full amount instead moves the base value by less than HKD 1. Lease liabilities rose from RMB 1.16bn to RMB 4.68bn since December and are already deducted.",
+    "The strongest bear point is the moat: rivals now hold airport terminals and returns are low (6.46% return on equity over nine months). It limits the multiple but does not break the thesis. The third-quarter report showed no litigation disclosure. Limits of this check: web search was unavailable, FMP returned no news, and the November share return could not be read, so events after 2026-11-13 were checked only by announcement title."
   ],
   "correction_severity": "minor",
   "kill_scope": "moat",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "FMP balance-sheet-statement 1880.HK, period Q3 FY2026 (2026-09-30): cash RMB 23,395.6m, total debt RMB 10,465.8m (leases 4,679.8m), net debt -12,929.8m, stockholders' equity RMB 57,694.5m, minority interest 5,819.4m",
-    "FMP income-statement 1880.HK quarterly: Q4-2025 NI RMB 526.3m; Q1-2026 rev 16,906m NI 2,348m; Q2-2026 rev 10,749m NI 758m; Q3-2026 (2026-09-30) rev 11,164m NI 563.5m; 2,077.8m weighted shares",
-    "FMP quote 1880.HK 2026-11-30: price HKD 39.94, 52w range 38.38-107, 200d avg 55.67; CNYHKD 1.1767",
-    "Dossier backend/_opus_debate/dossiers/1880.HK.md citing 10jqka 2026-02-25 (A-share limit-down on Pudong concession loss) and Moodie Davitt 2026-11-02 (Q3 Hainan +7%, airport -15%)"
+    "Company 2026 third-quarter report, filed 2026-10-31 (601888 filing text on Sina Finance, id=12684888): nine-month revenue RMB 38,821m (-2.61%), profit before tax 4,549.0m, net profit 3,670.1m (+20.25%), outside partners -61.1m vs +411.8m, operating cash flow 2,067.4m; cash 23,407.8m, other current assets 13,116.8m, inventory 19,073.2m, lease liabilities 4,682.2m, outside partners' equity 5,822.5m",
+    "Company dividend notice, 2026-11-13 (601888 filing text on Sina Finance, id=12703799): RMB 0.40 a share on 2,077,796,644 shares = RMB 831.1m, A-share ex-date 2026-11-20",
+    "FMP quarterly statements (secondary source), periods to 2026-09-30: Q4-2025 net profit RMB 526.3m, pre-tax profit 876.4m, tax 663.7m; Q3-2026 investment purchases 3,908.6m less maturities 1,400.0m; total debt including leases 10,465.8m",
+    "FMP quote 2026-12-07 (secondary source): 1880.HK HKD 38.88, 52-week range 37.60-107; CNYHKD 1.1754"
   ]
 }

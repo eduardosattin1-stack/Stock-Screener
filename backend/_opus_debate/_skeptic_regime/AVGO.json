@@ -1,0 +1,22 @@
+{
+  "symbol": "AVGO",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact found. Strongest attack: Broadcom's own 10-Q shows $126.8B of unconditional purchase commitments ($52.7B in fiscal 2027, $73.0B in fiscal 2028), bought ahead of demand that rests largely on two AI labs needing outside finance. The adverse case leaves this out.",
+  "corrections": "(1) OMITTED LIABILITY. The adverse case has fiscal 2028 AI revenue of $75B at a 50% operating margin, which implies roughly $37B of total product cost across the company (our estimate). Broadcom is already bound to buy $73.0B of goods that year, so about $36B would be surplus. The 10-Q warns that custom products may not be resellable. Assuming half is lost, that is $18B, or about $3.6 a share on 4.94B shares; losing all of it would cost about $7. The adverse value moves from $165 to $161. The loss rate is our assumption; the commitment is a filed fact. (2) SOURCE AND WORDING. The $42B of possible lending is in Broadcom's own 10-Q filed 2026-09-09, not only in Anthropic's filing. The customer may issue convertible notes to Broadcom under certain conditions, solely for lease obligations, and none had been issued at 2026-08-02. (3) CONTRACT COVER. Firmly committed customer contracts were $179.2B, with about 25% (near $45B) due within 12 months, software included. That softens the adverse case, but it does not by itself cover the $115B fiscal 2027 AI outlook. Contracts of one year or less are excluded from the figure. (4) EVENT. The 2026-12-09 report date is firm, but the direction is open. Management said it does not intend to update the 2027 and 2028 AI outlook quarterly, so a reaffirmation may not come. (5) PRICE. A pre-market trade on 2026-12-07 was $308.65, against the record's $317.18 close. CHECKED AND HOLDS: $29B and $43B guarantee maximums; net debt $35.4B; 4.94B adjusted share guide; 73% gross margin guide; 15% software recurring revenue growth; no buybacks in the August quarter; no preferred stock outstanding. The fair value is not built on pre-event accounts, since the August quarter is the latest reported. NOT VERIFIED: the Kuo report on Google orders, because the web search limit was reached. The OpenAI revenue shortfall was seen only in press summaries of the Wall Street Journal report. DISCLOSURE: this check was written by Claude, made by Anthropic, a major Broadcom customer.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 165,
+      "to": 161,
+      "basis": "10-Q filed 2026-09-09, Note 10: $73.0B unconditional purchase commitments in fiscal 2028 vs about $37B product cost implied by the adverse case (estimate); $36B surplus x 50% assumed loss = $18B / 4.94B shares = $3.6"
+    }
+  ],
+  "evidence": [
+    "Broadcom 10-Q for the quarter ended 2026-08-02 (accepted 2026-09-09), Notes 2 and 10: purchase commitments $126.8B; backstop maximum about $29B; up to $42B of customer convertible notes, none issued; remaining performance obligations $179.2B. https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+    "Broadcom 8-K filed 2026-10-27, Item 2.03: second backstop, 72.5% of outstanding lease amounts less rack sale value, maximum about $43B undiscounted. https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm",
+    "Broadcom Q3 fiscal 2026 earnings call, 2026-09-02 (FMP transcript): Q4 AI revenue guide $21.7B, gross margin 73%, operating margin 66%, 4.94B shares; AI outlook about $115B for fiscal 2027 and $230B for fiscal 2028, not to be updated quarterly; next report 2026-12-09."
+  ]
+}

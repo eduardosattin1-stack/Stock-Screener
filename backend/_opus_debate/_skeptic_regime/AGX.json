@@ -1,19 +1,22 @@
 {
   "symbol": "AGX",
-  "verdict": "REFUTED",
-  "kill_fact": "The cheapness is not real edge. On the record's own numbers the base fair value ($310) is only about 2% above the live price ($302.61 on FMP, 2026-11-10), against about $123 (41%) of downside to the adverse case ($180), so there is no margin of safety to underwrite. The screen cheapness (price to free cash flow under 10x) comes from customer prepayments, not earnings power: the 10-Q for the quarter ended 2026-07-31 shows $627.0M of deferred revenue against $1,028.4M of cash and investments, so the surplus is about $401M after prepayments (roughly $29 a share). Backlog fell from $3.0B to $2.5B with no large power award since 2025-12, and the only catalyst is a soft 7-15 month award window (SOFT_EXTENDED) that depends on outside developers. FMP press releases from 2026-09-01 to 2026-11-10 show only the Q2 FY27 results (2026-09-02) and the dividend increase (2026-09-09), with no new award. A seat with near-zero upside to base value, earnings near a peak, and a soft catalyst does not clear the value bar.",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact found. The strongest attack is that current profit depends on work not yet signed: the 10-Q expects about 56% of $2.2B of remaining contracted work to become revenue in the next 12 months, roughly $1.25B, against $1.35B earned over the past four quarters. Backlog additions were $118M against $413M of revenue, and the 4 to 12 month award window is a management expectation with no signed contract or named project. That makes the stock unattractive at this price, which the record already says ($314.64 against a $280 base value and a $165 adverse case). It does not break the record's valuation.",
   "corrections": [
-    "The load-bearing numbers in the bear case check out against the filings: cash and short-term investments $1,028.4M, deferred revenue $627.0M, zero debt, equity $506.8M (10-Q for the quarter ended 2026-07-31). About 14.03M shares (market cap $4.246B / $302.61).",
-    "Live price is $302.61 (FMP quote, 2026-11-10), against $303.14 on the record. This is footnote-level only and leaves the record's levels unchanged."
+    "Revenue expected from signed work over the next 12 months is about $1.25B (56% of the reported $2.225B backlog), not about $1.23B (56% of the rounded $2.2B). Footnote-level; no price level moves.",
+    "Sandow Lakes: the move of the completion year from 2028 to 2029 was not left wholly unexplained. On the 2026-12-03 call the chief executive said schedules had not meaningfully changed and that a month or two around a year-end can change the year. He did not say who would bear any extra cost.",
+    "Change from the 2026-11-10 check, which was REFUTED for lack of a discount: there is still no discount, and the price is now above base value. The record states this itself, so it is an entry-price problem rather than a new fact that breaks the thesis. This verdict is not support for buying at $314.64.",
+    "Not verified: the legal note on the terminated Northern Ireland project and any counterclaim amount. The available 10-Q text ended before that note, a direct download from sec.gov was refused, and the web search limit was used up. Contract-loss and covenant disclosures were not checked either.",
+    "Process note: the record's base-case breakdown (sop_breakdown) was displayed during this check, although the check is meant to see only the bear side. It was not used as evidence."
   ],
   "correction_severity": "minor",
-  "kill_scope": "thesis",
+  "kill_scope": "catalyst",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "Argan 10-Q, quarter ended 2026-07-31 (filed 2026-09-02, via FMP balance sheet): cash $364.5M + short-term investments $664.0M = $1,028.4M; deferred revenue $627.0M; total debt $0; equity $506.8M",
-    "Business Wire 2026-09-02, 'Argan, Inc. Reports Second Quarter Fiscal 2027 Results': revenue $384.0M against $237.7M a year earlier",
-    "Business Wire 2026-09-09: quarterly dividend raised 40% to $0.70. FMP press-release search 2026-09-01 to 2026-11-10 shows no power-plant award",
-    "FMP quote 2026-11-10: $302.61, market cap $4.246B, 50-day average $370.09, 200-day average $518.83, 52-week range $252.88 to $805.75"
+    "Argan 10-Q for the quarter ended 2026-10-31 (filed 2026-12-03, sec.gov), Note 2: about 56% of $2.2B of remaining contracted work to be recognized in the next 12 months; contract changes pending customer approval $35.5M against $11.4M at 2026-01-31; cover page 13,830,722 shares at 2026-11-27",
+    "Argan 8-K exhibit 99.1 (2026-12-03, sec.gov): backlog $2,225M against $2,929M at 2026-01-31; net liquidity $459.7M; $118M of backlog additions; no new power-plant award announced",
+    "FMP statements for the four quarters to 2026-10-31: revenue $1,349.9M; free cash flow $575.5M, of which $362.4M came from working capital; cash and investments $1,182.6M against $706.0M of deferred revenue; no borrowings, $6.5M of leases",
+    "Argan Q3 FY27 earnings call, 2026-12-03 (FMP transcript): new projects expected within 4 to 12 months; $41.8M of buybacks after quarter-end; industrial revenue to drop for the next couple of quarters; no fiscal 2028 margin guidance"
   ]
 }

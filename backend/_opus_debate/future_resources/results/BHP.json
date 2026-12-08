@@ -49,12 +49,15 @@
   "trajectory": "STABLE",
   "source": "opus_fr_mod",
   "transcript_source": "fmp",
-  "numeric_gate": "REJECT",
+  "numeric_gate": "EXCLUDE_ELIGIBILITY",
   "numeric_gate_reasons": [
     "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
-    "G1A_PRICE_MISMATCH(10%)"
+    "G1A_PRICE_DRIFT(7%)",
+    "NO_UPSIDE"
   ],
   "computed": {
-    "price_drift_pct": 9.71
+    "price_drift_pct": 6.62,
+    "bear_return_pct": -43.08,
+    "floor_distance_pct": 43.08
   }
 }

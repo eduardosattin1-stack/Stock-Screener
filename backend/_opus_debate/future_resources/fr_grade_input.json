@@ -30,7 +30,7 @@
    "n_cohort": 12
   },
   "fcf_torque_10pct": 0.436,
-  "commodity_beta_2y": -0.03,
+  "commodity_beta_2y": -0.02,
   "beta_benchmark": "NGUSD",
   "beta_is_proxy": false,
   "gm_trajectory": "",
@@ -59,11 +59,11 @@
   "forensic_gate": "",
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "G1A_PRICE_MISMATCH(28%)"
+   "G1A_PRICE_MISMATCH(21%)"
   ],
   "record_as_of": "2026-09-29",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "AME",
@@ -90,7 +90,7 @@
   "ebitda_margin_ttm": null,
   "ebitda_margin_band": null,
   "fcf_torque_10pct": null,
-  "commodity_beta_2y": 0.48,
+  "commodity_beta_2y": 0.49,
   "beta_benchmark": "BOTZ",
   "beta_is_proxy": true,
   "gm_trajectory": {
@@ -126,11 +126,13 @@
   "interrogator_score": 4,
   "trajectory": "STRENGTHENING",
   "forensic_gate": "",
-  "numeric_gate": "PASS",
-  "numeric_gate_reasons": [],
+  "numeric_gate": "WARN",
+  "numeric_gate_reasons": [
+   "G1A_PRICE_DRIFT(4%)"
+  ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "AXTI",
@@ -163,7 +165,7 @@
    "n_cohort": 2
   },
   "fcf_torque_10pct": 0.18,
-  "commodity_beta_2y": 0.95,
+  "commodity_beta_2y": 0.96,
   "beta_benchmark": "REMX",
   "beta_is_proxy": true,
   "gm_trajectory": "",
@@ -190,13 +192,13 @@
   "interrogator_score": 3,
   "trajectory": "STRENGTHENING",
   "forensic_gate": "",
-  "numeric_gate": "WARN",
+  "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "FLOOR_ANCHORED_TO_52W_LOW(model=21.0,low=8.44)"
+   "G1A_PRICE_MISMATCH(8%)"
   ],
   "record_as_of": "2026-11-30",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "BHP",
@@ -255,14 +257,15 @@
   "interrogator_score": 4,
   "trajectory": "STABLE",
   "forensic_gate": "",
-  "numeric_gate": "REJECT",
+  "numeric_gate": "EXCLUDE_ELIGIBILITY",
   "numeric_gate_reasons": [
    "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
-   "G1A_PRICE_MISMATCH(10%)"
+   "G1A_PRICE_DRIFT(7%)",
+   "NO_UPSIDE"
   ],
   "record_as_of": "2026-11-10",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "BSX",
@@ -304,13 +307,11 @@
   "interrogator_score": 3,
   "trajectory": "DETERIORATING",
   "forensic_gate": "CAP",
-  "numeric_gate": "WARN",
-  "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(4%)"
-  ],
+  "numeric_gate": "PASS",
+  "numeric_gate_reasons": [],
   "record_as_of": "2026-09-29",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "CCJ",
@@ -377,7 +378,7 @@
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "CEG",
@@ -409,7 +410,7 @@
    "n_cohort": 12
   },
   "fcf_torque_10pct": 0.315,
-  "commodity_beta_2y": 0.05,
+  "commodity_beta_2y": 0.04,
   "beta_benchmark": "NGUSD",
   "beta_is_proxy": false,
   "gm_trajectory": "",
@@ -438,11 +439,11 @@
   "forensic_gate": "",
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "G1A_PRICE_MISMATCH(11%)"
+   "G1A_PRICE_MISMATCH(9%)"
   ],
   "record_as_of": "2026-11-10",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "CENX",
@@ -474,7 +475,7 @@
    "n_cohort": 9
   },
   "fcf_torque_10pct": 0.28,
-  "commodity_beta_2y": 0.94,
+  "commodity_beta_2y": 0.95,
   "beta_benchmark": "HGUSD",
   "beta_is_proxy": false,
   "gm_trajectory": "",
@@ -490,24 +491,22 @@
   "net_funded_debt_ebitda": 0.66,
   "interest_coverage": 4.4,
   "funded_solvency": "strong",
-  "sop_fair_value": 41,
-  "sop_mos_pct": 22.3,
-  "price": 33.53,
+  "sop_fair_value": 36,
+  "sop_mos_pct": 19.8,
+  "price": 30.06,
   "price_currency": "USD",
-  "risk_reward": "From $33.53, the downside to the $24 adverse case is about $9.50, and the upside to the $41 base case is about $7.50. The ratio is roughly balanced to slightly unfavorable. The bull case of $62 is reachable only if the t",
+  "risk_reward": "Unfavorable at today's price: the adverse case of $16 is further from $30.06 than the base case of $36. The balance improves materially near $23.",
   "debate_verdict": "B",
   "debate_conviction": 3,
-  "value_conviction": 3,
-  "interrogator_score": 3,
+  "value_conviction": 2,
+  "interrogator_score": 4,
   "trajectory": "STRENGTHENING",
   "forensic_gate": "",
-  "numeric_gate": "WARN",
-  "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(7%)"
-  ],
-  "record_as_of": "2026-11-03",
-  "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "numeric_gate": "PASS",
+  "numeric_gate_reasons": [],
+  "record_as_of": "2026-12-07",
+  "catalyst_status": "SOFT_EXTENDED",
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "CGNX",
@@ -576,7 +575,7 @@
   ],
   "record_as_of": "2026-11-10",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "DOV",
@@ -620,11 +619,11 @@
   "forensic_gate": "",
   "numeric_gate": "WARN",
   "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(7%)"
+   "G1A_PRICE_DRIFT(6%)"
   ],
   "record_as_of": "2026-10-12",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "EMR",
@@ -678,11 +677,11 @@
   "net_funded_debt_ebitda": 2.39,
   "interest_coverage": 6.2,
   "funded_solvency": "moderate",
-  "sop_fair_value": 170.0,
-  "sop_mos_pct": 2.4,
-  "price": 165.96,
+  "sop_fair_value": 172.0,
+  "sop_mos_pct": 5.3,
+  "price": 163.28,
   "price_currency": "USD",
-  "risk_reward": "Unattractive at $165.96. The downside to the adverse case of $112 is about $54 (about 33%), and the upside to the $170 base fair value is about $4 (about 2%). Even the favorable $197 case is only about $31 (19%) away. Th",
+  "risk_reward": "Unfavourable at $163.28: the base case is $172 in 12 months, the favourable case $203 and the adverse case $105. There is no structural floor. The setup becomes attractive near $135, where the distance up to fair value e",
   "debate_verdict": "B",
   "debate_conviction": 3,
   "value_conviction": 2,
@@ -691,9 +690,9 @@
   "forensic_gate": "",
   "numeric_gate": "PASS",
   "numeric_gate_reasons": [],
-  "record_as_of": "2026-11-03",
+  "record_as_of": "2026-12-07",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "ERO",
@@ -758,7 +757,7 @@
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "ESE",
@@ -821,7 +820,7 @@
   "numeric_gate_reasons": [],
   "record_as_of": "2026-11-25",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "ETN",
@@ -884,11 +883,11 @@
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
    "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
-   "G1A_PRICE_MISMATCH(33%)"
+   "G1A_PRICE_MISMATCH(30%)"
   ],
   "record_as_of": "2026-10-12",
   "catalyst_status": "UNVERIFIABLE",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "FCX",
@@ -921,7 +920,7 @@
    "n_cohort": 9
   },
   "fcf_torque_10pct": 0.214,
-  "commodity_beta_2y": 0.93,
+  "commodity_beta_2y": 0.94,
   "beta_benchmark": "HGUSD",
   "beta_is_proxy": false,
   "gm_trajectory": "",
@@ -948,14 +947,13 @@
   "interrogator_score": 3,
   "trajectory": "STABLE",
   "forensic_gate": "",
-  "numeric_gate": "WARN",
+  "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(6%)",
-   "NO_UPSIDE"
+   "G1A_PRICE_MISMATCH(10%)"
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "FN",
@@ -1004,7 +1002,7 @@
   ],
   "record_as_of": "2026-10-19",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "FORM",
@@ -1067,11 +1065,13 @@
   "interrogator_score": 4,
   "trajectory": "STRENGTHENING",
   "forensic_gate": "",
-  "numeric_gate": "PASS",
-  "numeric_gate_reasons": [],
+  "numeric_gate": "WARN",
+  "numeric_gate_reasons": [
+   "G1A_PRICE_DRIFT(4%)"
+  ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "GEV",
@@ -1137,7 +1137,7 @@
   ],
   "record_as_of": "2026-11-10",
   "catalyst_status": "UNVERIFIABLE",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "GLW",
@@ -1181,11 +1181,11 @@
   "forensic_gate": "",
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "G1A_PRICE_MISMATCH(53%)"
+   "G1A_PRICE_MISMATCH(48%)"
   ],
   "record_as_of": "2026-08-10",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "GMED",
@@ -1231,7 +1231,7 @@
   "numeric_gate_reasons": [],
   "record_as_of": "2026-11-10",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "HBM",
@@ -1264,7 +1264,7 @@
    "n_cohort": 9
   },
   "fcf_torque_10pct": 0.126,
-  "commodity_beta_2y": 1.0,
+  "commodity_beta_2y": 1.01,
   "beta_benchmark": "HGUSD",
   "beta_is_proxy": false,
   "gm_trajectory": "",
@@ -1294,11 +1294,11 @@
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
    "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
-   "G1A_PRICE_MISMATCH(10%)"
+   "G1A_PRICE_MISMATCH(13%)"
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "HUBB",
@@ -1331,7 +1331,7 @@
    "n_cohort": 12
   },
   "fcf_torque_10pct": 0.166,
-  "commodity_beta_2y": -0.06,
+  "commodity_beta_2y": -0.05,
   "beta_benchmark": "NGUSD",
   "beta_is_proxy": false,
   "gm_trajectory": "",
@@ -1358,11 +1358,13 @@
   "interrogator_score": 4,
   "trajectory": "STRENGTHENING",
   "forensic_gate": "",
-  "numeric_gate": "PASS",
-  "numeric_gate_reasons": [],
+  "numeric_gate": "WARN",
+  "numeric_gate_reasons": [
+   "G1A_PRICE_DRIFT(5%)"
+  ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "UNVERIFIABLE",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "IPGP",
@@ -1426,11 +1428,11 @@
   "forensic_gate": "",
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "G1A_PRICE_MISMATCH(11%)"
+   "G1A_PRICE_MISMATCH(8%)"
   ],
   "record_as_of": "2026-08-25",
   "catalyst_status": "PENDING_HARD",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "ISRG",
@@ -1494,12 +1496,12 @@
   "forensic_gate": "",
   "numeric_gate": "WARN",
   "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(4%)",
+   "G1A_PRICE_DRIFT(6%)",
    "NO_UPSIDE"
   ],
   "record_as_of": "2026-11-10",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "KEYS",
@@ -1525,7 +1527,7 @@
   "ebitda_margin_ttm": null,
   "ebitda_margin_band": null,
   "fcf_torque_10pct": null,
-  "commodity_beta_2y": 0.94,
+  "commodity_beta_2y": 0.93,
   "beta_benchmark": "QTUM",
   "beta_is_proxy": true,
   "gm_trajectory": {
@@ -1563,11 +1565,12 @@
   "forensic_gate": "",
   "numeric_gate": "WARN",
   "numeric_gate_reasons": [
+   "G1A_PRICE_DRIFT(5%)",
    "FLOOR_ANCHORED_TO_52W_LOW(model=190,low=167.23)"
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "LASR",
@@ -1611,11 +1614,11 @@
   "forensic_gate": "",
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "G1A_PRICE_MISMATCH(20%)"
+   "G1A_PRICE_MISMATCH(14%)"
   ],
   "record_as_of": "2026-08-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "MDT",
@@ -1684,7 +1687,7 @@
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "PENDING_HARD",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "MTRN",
@@ -1717,7 +1720,7 @@
    "n_cohort": 2
   },
   "fcf_torque_10pct": 0.308,
-  "commodity_beta_2y": 0.47,
+  "commodity_beta_2y": 0.48,
   "beta_benchmark": "REMX",
   "beta_is_proxy": true,
   "gm_trajectory": "",
@@ -1746,12 +1749,12 @@
   "forensic_gate": "",
   "numeric_gate": "WARN",
   "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(4%)",
+   "G1A_PRICE_DRIFT(7%)",
    "NO_UPSIDE"
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "NDSN",
@@ -1821,7 +1824,7 @@
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "NVT",
@@ -1854,7 +1857,7 @@
    "n_cohort": 12
   },
   "fcf_torque_10pct": 0.135,
-  "commodity_beta_2y": -0.0,
+  "commodity_beta_2y": 0.0,
   "beta_benchmark": "NGUSD",
   "beta_is_proxy": false,
   "gm_trajectory": "",
@@ -1887,7 +1890,7 @@
   ],
   "record_as_of": "2026-11-16",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "ON",
@@ -1948,11 +1951,11 @@
   "forensic_gate": "",
   "numeric_gate": "WARN",
   "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(7%)"
+   "G1A_PRICE_DRIFT(4%)"
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "PH",
@@ -2024,7 +2027,7 @@
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "POWL",
@@ -2057,7 +2060,7 @@
    "n_cohort": 12
   },
   "fcf_torque_10pct": 0.152,
-  "commodity_beta_2y": -0.09,
+  "commodity_beta_2y": -0.08,
   "beta_benchmark": "NGUSD",
   "beta_is_proxy": false,
   "gm_trajectory": "",
@@ -2084,11 +2087,13 @@
   "interrogator_score": 4,
   "trajectory": "STRENGTHENING",
   "forensic_gate": "",
-  "numeric_gate": "PASS",
-  "numeric_gate_reasons": [],
+  "numeric_gate": "WARN",
+  "numeric_gate_reasons": [
+   "G1A_PRICE_DRIFT(4%)"
+  ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "RIO",
@@ -2147,14 +2152,14 @@
   "interrogator_score": 4,
   "trajectory": "STRENGTHENING",
   "forensic_gate": "",
-  "numeric_gate": "REJECT",
+  "numeric_gate": "EXCLUDE_ELIGIBILITY",
   "numeric_gate_reasons": [
    "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
-   "G1A_PRICE_MISMATCH(10%)"
+   "G1A_PRICE_DRIFT(5%)"
   ],
   "record_as_of": "2026-11-10",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "SCCO",
@@ -2214,14 +2219,13 @@
   "interrogator_score": 4,
   "trajectory": "STABLE",
   "forensic_gate": "",
-  "numeric_gate": "WARN",
+  "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(7%)",
-   "NO_UPSIDE"
+   "G1A_PRICE_MISMATCH(9%)"
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "SOLS",
@@ -2279,13 +2283,13 @@
   "interrogator_score": 4,
   "trajectory": "STABLE",
   "forensic_gate": "",
-  "numeric_gate": "WARN",
+  "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "FLOOR_ANCHORED_TO_52W_LOW(model=46.0,low=40.43)"
+   "G1A_PRICE_MISMATCH(12%)"
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "SPXC",
@@ -2329,11 +2333,11 @@
   "forensic_gate": "",
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "G1A_PRICE_MISMATCH(52%)"
+   "G1A_PRICE_MISMATCH(54%)"
   ],
   "record_as_of": "2026-07-11",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "STRL",
@@ -2365,7 +2369,7 @@
    "n_cohort": 12
   },
   "fcf_torque_10pct": 0.145,
-  "commodity_beta_2y": -0.01,
+  "commodity_beta_2y": 0.0,
   "beta_benchmark": "NGUSD",
   "beta_is_proxy": false,
   "gm_trajectory": "",
@@ -2394,11 +2398,11 @@
   "forensic_gate": "",
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "G1A_PRICE_MISMATCH(56%)"
+   "G1A_PRICE_MISMATCH(47%)"
   ],
   "record_as_of": "2026-10-19",
   "catalyst_status": "PENDING_HARD",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "SXI",
@@ -2442,11 +2446,11 @@
   "forensic_gate": "",
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "G1A_PRICE_MISMATCH(27%)"
+   "G1A_PRICE_MISMATCH(26%)"
   ],
   "record_as_of": "2026-09-08",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "SYK",
@@ -2508,13 +2512,11 @@
   "interrogator_score": 3,
   "trajectory": "STABLE",
   "forensic_gate": "",
-  "numeric_gate": "WARN",
-  "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(3%)"
-  ],
+  "numeric_gate": "PASS",
+  "numeric_gate_reasons": [],
   "record_as_of": "2026-11-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "TDY",
@@ -2578,11 +2580,11 @@
   "forensic_gate": "",
   "numeric_gate": "WARN",
   "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(3%)"
+   "G1A_PRICE_DRIFT(6%)"
   ],
   "record_as_of": "2026-10-26",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "TECK",
@@ -2615,7 +2617,7 @@
    "n_cohort": 9
   },
   "fcf_torque_10pct": 0.099,
-  "commodity_beta_2y": 0.71,
+  "commodity_beta_2y": 0.72,
   "beta_benchmark": "HGUSD",
   "beta_is_proxy": false,
   "gm_trajectory": "",
@@ -2642,14 +2644,14 @@
   "interrogator_score": 4,
   "trajectory": "PIVOTING",
   "forensic_gate": "",
-  "numeric_gate": "EXCLUDE_ELIGIBILITY",
+  "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
    "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
-   "G1A_PRICE_DRIFT(6%)"
+   "G1A_PRICE_MISMATCH(10%)"
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "ARB",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "TEL",
@@ -2697,7 +2699,7 @@
   ],
   "record_as_of": "2026-10-26",
   "catalyst_status": "PENDING_HARD",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "TER",
@@ -2761,11 +2763,11 @@
   "forensic_gate": "",
   "numeric_gate": "WARN",
   "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(4%)"
+   "G1A_PRICE_DRIFT(5%)"
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "UROY",
@@ -2797,7 +2799,7 @@
    "n_cohort": 3
   },
   "fcf_torque_10pct": 0.282,
-  "commodity_beta_2y": 1.07,
+  "commodity_beta_2y": 1.08,
   "beta_benchmark": "URA",
   "beta_is_proxy": true,
   "gm_trajectory": "",
@@ -2827,11 +2829,11 @@
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
    "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
-   "G1A_PRICE_MISMATCH(92%)"
+   "G1A_PRICE_MISMATCH(76%)"
   ],
   "record_as_of": "2026-09-08",
   "catalyst_status": "FIRED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "VALE",
@@ -2893,11 +2895,11 @@
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
    "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
-   "G1A_PRICE_MISMATCH(38%)"
+   "G1A_PRICE_MISMATCH(39%)"
   ],
   "record_as_of": "2026-07-14",
   "catalyst_status": "PENDING_HARD",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "VICR",
@@ -2959,12 +2961,12 @@
   "forensic_gate": "",
   "numeric_gate": "WARN",
   "numeric_gate_reasons": [
-   "G1A_PRICE_DRIFT(4%)",
+   "G1A_PRICE_DRIFT(6%)",
    "NO_UPSIDE"
   ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "SOFT_EXTENDED",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "VRT",
@@ -3024,11 +3026,13 @@
   "interrogator_score": 4,
   "trajectory": "STRENGTHENING",
   "forensic_gate": "",
-  "numeric_gate": "PASS",
-  "numeric_gate_reasons": [],
+  "numeric_gate": "WARN",
+  "numeric_gate_reasons": [
+   "G1A_PRICE_DRIFT(3%)"
+  ],
   "record_as_of": "2026-11-25",
   "catalyst_status": "PENDING_HARD",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  },
  {
   "symbol": "ZBH",
@@ -3072,10 +3076,10 @@
   "forensic_gate": "",
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-   "G1A_PRICE_MISMATCH(15%)"
+   "G1A_PRICE_MISMATCH(14%)"
   ],
   "record_as_of": "2026-07-14",
   "catalyst_status": "SOFT_EXTENDED — no hard, binding, contractual catalyst. The re-rating levers are non-binding, serially-scheduled milestones: the second-quarter 2026 print (August 5, 2026, dated but routine), proof the US sales-force transition is delivering productivity through 2026-2027, the 2027 product cycle (semi-autonomous Monogram mBos in early 2027, fully autonomous 'late 2027, if not early 2028' — already hedged/pushed), the iodine US pathway, and the up-to-$1B annual buyback. Catalyst does not drive the verdict (this is a resources-lane value judgement, not a catalyst play).",
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-07"
  }
 ]

@@ -1,20 +1,31 @@
 {
  "symbol": "LEU",
- "verdict": "CONFIRMED",
- "kill_fact": null,
+ "verdict": "REFUTED",
+ "kill_fact": "The $105 base value cannot be defended; it reprices to about $92. It pays 10 times a $60M operating profit ($0.60B) for a broker business whose Russian supply waiver ends by 2028-01-01 (Investor Day deck, 2026-12-07), while the company's own new production starts around Q4 2029. Outside the contingent plant commitments, the LEU segment backlog is only about $0.8B ($6.2B less $5.4B), a little over two years of 2025 segment revenue ($346M). It also pays $0.10B for Technical Solutions, which made a $1.8M gross loss in the first nine months of 2026 and whose roughly $0.8B backlog is the HALEU cascade work that the proposed FY2027 DOE budget does not fund. Moving only those two lines to the record's own adverse-case values gives about $2.08B, or $92 per share on 22.6M shares.",
  "corrections": [
-  "Minor, no level moved: the $0.86B corrected net cash is a 2026-09-30 snapshot. It does not yet subtract about two months of Q4 capital spending (2026 guide $350-500M, accelerating) or the $85.3M of current deferred revenue, which is customer prepayment cash owed back as product. Spot net cash on 2026-11-30 is likely below $0.86B. The bear case already haircuts cash to $0.50B, so the $48 bear level absorbs this.",
-  "Share count check: the record uses about 22.6M shares. The 10-Q gives Q3 2026 weighted diluted shares of 22.41M (basic 20.63M), plus about 0.2M shares issued for Westerman, so 22.6M is consistent. FMP market cap $1.70B at $85.43 implies about 19.9M basic shares, which is the undiluted figure. The convertible notes (face about $1.21B) are treated as debt at face, which holds only while they stay out of the money."
+  "Base value $105 to $92. Broker business $0.60B to $0.35B and Technical Solutions $0.10B to $0.05B, both taken from the record's own adverse schedule. Westerman $0.12B, net cash $0.86B and the build-out $0.70B are left unchanged. Total $2.08B / 22.6M shares = $92. Cross-check on the broker line (my assumption): about five quarters at a $60M yearly rate after tax is about $0.06B, plus a smaller continuing business of about $40M at 7 times is $0.28B, together about $0.34B.",
+  "Where the dissenting models are wrong for this business: IV15 and the free-cash-flow DCF treat plant construction as a permanent cost (trailing free cash flow of -$296M includes $236M of capital spending), and EPV gives no separate credit for about $38 per share of net cash. Where they are too kind: the Graham reading uses trailing EPS of $3.42, which includes a $46.4M non-cash warrant gain, about $2 per share. So the models do not prove the stock is overvalued, but they do not support $105 either.",
+  "Verified and unchanged: net cash of $0.86B (cash $2,236.1M less convertibles at face $1,207.5M, Westerman cash $95M and $71M of retiree obligations as carried in the record). Share count of 22.6M = 19.90M Class A + 0.72M Class B + 2.01M pre-funded warrants. The 6.99M common warrants strike at $226.86 to $362.98, so they neither dilute nor fund the company near today's price.",
+  "The record is stale on the Investor Day (2026-12-07). 2026 capital deployment was raised to $500-650M from $350-500M. Capital expenditure was $226.4M through September, so Q4 spending could be roughly $270-420M (an upper-end estimate, because the guide also counts prepayments and growth costs). I found no 2027 spending figure and no total build cost in the deck text; 96 cascades by 2033 is 'subject to additional investments'. Of the '$5.1B line of sight' capital, $2B depends on warrants struck at about 3 to 4.5 times the current price.",
+  "The 10% revenue guidance raise (to $500-550M) is probably mostly Westerman. The old guidance excluded it (CFO, 2026-11-05), the new one is stated on a consolidated basis, and about 2.5 months of a roughly $200M-a-year business is about $42M of the $50M raise. This is an inference; the company does not give the split.",
+  "Risk missing from the bear case: the Piketon lease was amended on 2026-10-19 to expire on 2027-10-01, before any new production. DOE says it will work toward a long-term extension by 2026-12-31 but has no obligation to grant one. I did not deduct anything for this. A failed extension would hit the $0.70B build-out value (about $31 per share) directly.",
+  "Bear $48 is unchanged because it already uses the lower broker and Technical Solutions values. Bull $155 was not re-derived."
  ],
- "correction_severity": "minor",
- "kill_scope": "catalyst",
- "revised_fv_px": null,
- "corrections_typed": [],
+ "correction_severity": "material",
+ "kill_scope": "numbers",
+ "revised_fv_px": 92.0,
+ "corrections_typed": [
+  {
+   "field": "base_fv_px",
+   "from": 105.0,
+   "to": 92.0,
+   "basis": "Broker line $0.60B to $0.35B (Russian waiver ends by 2028-01-01, 8-K Ex. 99.1 2026-12-07; non-contingent LEU backlog about $0.8B, release 2026-11-04) and Technical Solutions $0.10B to $0.05B (9M 2026 gross loss $1.8M, 10-Q filed 2026-11-05): $0.35B + $0.05B + $0.12B + $0.86B + $0.70B = $2.08B / 22.6M shares = $92"
+  }
+ ],
  "evidence": [
-  "10-Q for 2026-09-30 (filed 2026-11-05, FMP statements): cash $2,236.1M; long-term debt (convertibles) $1,178.8M; deferred revenue $85.3M current; Q3 revenue $55.5M, cost of revenue $66.1M, gross profit -$10.6M, operating income -$29.7M, net income $31.6M; weighted diluted shares 22.412M.",
-  "Centrus press release 2026-11-04 'Centrus Reports Third Quarter 2026 Results': GAAP net income $31.6M vs non-GAAP adjusted net loss $9.4M; enrichment backlog of $5.4B described as contingent.",
-  "Centrus press release 2026-10-19: Westerman Holdings acquired for about $116M, made up of about $95M cash and $21M equity, which confirms the cash deduction in the bear case.",
-  "Centrus press release 2026-11-24: Investor Day on 2026-12-07 at Piketon. The 2027 capital and funding plan is unannounced, so the main risk is a binary funding or dilution event one week out, not a broken number. FMP quote 2026-11-30: $85.43, 52-week range $75.91-$345.60."
- ],
- "carried_from_book": "regime"
+  "Centrus 8-K 2026-12-07, Ex. 99.1 Investor Day deck and Ex. 99.2 release: waivers must terminate by 2028-01-01; new production Q4 2029; 2026 capital deployment raised to $500-650M from $350-500M; revenue $500-550M; 96 cascades by 2033 subject to additional investments; Westerman FY2026E revenue $195-205M at a 7.25-7.50% EBITDA margin.",
+  "Centrus Q3 2026 results release (8-K Ex. 99.1, 2026-11-04): LEU backlog about $6.2B, of which about $5.4B is contingent; Technical Solutions backlog about $0.8B; the proposed FY2027 DOE budget has no further funding for HALEU cascade operation and DOE does not currently intend to exercise further options; capital expenditure $226.4M year to date.",
+  "Centrus 10-Q for 2026-09-30 (filed 2026-11-05): cash $2,236.1M; convertibles $402.5M + $805.0M face; 19,899,250 Class A and 719,200 Class B shares; 2,005,513 pre-funded warrants; Technical Solutions nine-month revenue $78.5M against cost of sales $80.3M; Piketon lease expiration fixed at 2027-10-01 with no DOE obligation to extend.",
+  "Q3 2026 earnings call (2026-11-05, FMP transcript): $46.4M non-cash warrant gain; revenue and capital guidance given at that time excluded Westerman. FMP quote 2026-12-07: $80.72 intraday, down 3.3% on Investor Day."
+ ]
 }

@@ -1,7 +1,7 @@
 PRIOR-DECISION LEDGER - value book, 2026. YOU authored these calls; you must justify
 every KEEP / DROP / ADD / RE-ADD in this run AGAINST them (see ROTATION DISCIPLINE in the rubric).
 
-HELD NOW (11) - drop one only on a BROKEN thesis or a strictly-better orthogonal name. The buy price, date and return on each line are the tracker's; quote THEM, never a price from the thesis text:
+HELD NOW (12) - drop one only on a BROKEN thesis or a strictly-better orthogonal name. The buy price, date and return on each line are the tracker's; quote THEM, never a price from the thesis text:
   • 000270.KS: HELD since 2026-11-17, bought 92,100 on 2026-11-17, last mark 94,700 (+2.8%) (conv 74, units 0.5) - Kia is a profitable, still-growing carmaker holding about 19 trillion won of net cash, and at about 94,700 won it trades roughly 28% below a re-checked worth of 131,000 won (a 38% upside), with all five valuation models 
   • SWON.SW: HELD since 2026-11-17, bought 8.55 on 2026-11-17, last mark 8.26 (-3.4%) (conv 60, units 0.4) - SoftwareOne resells Microsoft and other cloud software to about 70,000 companies and, after merging with Crayon, earns about a 24% adjusted operating margin; at about CHF 8.26 it trades roughly 30% below a re-checked wor
   • 2618.HK: HELD since 2026-10-20, bought 10.26 on 2026-10-20, last mark 8.89 (-13.4%) (conv 62, units 0.5) - JD Logistics runs one of China's largest warehouse and delivery networks with revenue growing about 17% a year, and at about HK$8.89 it trades roughly 28% below a re-checked worth of HK$12.31.
@@ -13,9 +13,7 @@ HELD NOW (11) - drop one only on a BROKEN thesis or a strictly-better orthogonal
   • 1698.HK: HELD since 2026-08-31, bought 34.12 on 2026-08-31, last mark 38.90 (+14.0%) (conv 64, units 0.5) - Tencent Music runs China's largest paid music-subscription service with about RMB 29 billion of net cash (roughly a third of the price), and at about HK$38.90 trades about 15% below a worth of HK$45.60 built on clean ear
   • MGNS.L: HELD since 2026-10-27, bought 4,054 on 2026-10-27, last mark 4,330 (+6.8%) (conv 62, units 0.5) - Morgan Sindall is a British builder and office fit-out contractor with about GBP 418 million of net cash and the best returns on capital among UK contractors, and at about 4,330 pence trades roughly 11% below a worth of 
   • INCH.L: HELD since 2026-10-13, bought 674.50 on 2026-10-13, last mark 689.00 (+2.1%) (conv 54, units 0.3) - Inchcape distributes and retails cars for Toyota, Jaguar Land Rover and other makers, mostly outside the UK, and at about 689 pence trades roughly 11% below a worth of 771 pence that already charges the interest on its v
-
-PENDING ENTRY (1) - seated but NOT bought: no entry price, not in the NAV. KEEP leaves the order resting on its gate; switching it to an enter-now posture re-dates the order to this run (it fills at the next close); dropping one costs nothing only if its gate has not been met yet - an order whose gate was met before this run is booked as a buy, and the drop then logs a closed leg:
-  • 2601.HK: PENDING since 2026-11-30 (fills at the next close) - China Pacific Insurance, China's third-largest life and property insurer, trades at about HK$26.56, roughly 0.65 times book value and well under half its embedded value (net assets plus the profit already locked into pol
+  • 2601.HK: HELD since 2026-12-01, bought 27.54 on 2026-12-01 [order filled; the tracker books it at this run's publish] (conv 64, units 0.5) - China Pacific Insurance, China's third-largest life and property insurer, trades at about HK$26.56, roughly 0.65 times book value and well under half its embedded value (net assets plus the profit already locked into pol
 
 DROPPED in 2026 (43) - a RE-ADD requires a DOCUMENTED THESIS CHANGE since the drop:
   • BKNG: DROPPED 2026-06-14 (held from 2026-06-08, realized -0.54%)

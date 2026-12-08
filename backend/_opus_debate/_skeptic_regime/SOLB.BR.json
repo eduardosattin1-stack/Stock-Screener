@@ -1,20 +1,22 @@
 {
   "symbol": "SOLB.BR",
   "verdict": "REFUTED",
-  "kill_fact": "The moat is eroding and the primary numbers show no durable pricing power. Underlying EBITDA has fallen for three straight years (about EUR 1.0bn in 2024, EUR 881m in 2025, EUR 720-740m guided for 2026 after the 2026-10-19 cut). The EBITDA margin went from about 21% in 2025 to 18.1% in Q2 2026 and 16.8% in Q3 2026. Seaborne soda-ash prices were still falling in Q3 2026, and Chinese producers have not closed capacity. Trailing ROIC is about 1.9% (FMP TTM, 2026-11-10), well below a high-single-digit cost of capital. Trailing free cash flow is flattered by capex running at only about 0.50x depreciation, and 9M-2026 free cash flow was only EUR 70m against a dividend of about EUR 257m a year. At EUR 24.28 the record's base fair value of EUR 26.0 is only about 7% above the price, far short of the regime's entry-discount floor, while the bear value of EUR 15.0 is about 38% below it. The stock looks cheap because a commodity producer earning below its cost of capital has been structurally de-rated, not because it is mispriced.",
+  "kill_fact": "No primary-source proof of durable pricing power or rising returns was found, so the moat-erosion default stands. On the 2026-07-29 call management said underlying EBITDA fell 20% in Q2 2026 to EUR 187m (18.1% margin), seaborne soda ash prices declined significantly, domestic prices slipped, and Chinese overcapacity is also pressuring US producers, which export about half their capacity. About half of the Q2 fall was the Middle East conflict and half a EUR 20m one-off in the prior year, so not all of it is erosion. But reported gross margin then fell from 18.7% in Q2 to 16.5% in Q3 2026 (22.2% in Q3 2025). Reported operating profit after a normal 25% tax rate is only about 6% of debt plus equity. At EUR 24.32 the base value of EUR 26.0 is about 7% above the price and the bear value of EUR 15.0 is about 38% below it, so there is no discount to pay for that erosion.",
   "corrections": [
-    "Price is EUR 24.28 (FMP quote, 2026-11-10), not EUR 24.40 in the record. Immaterial.",
-    "Net debt verifies at EUR 1,843m at 2026-09-30 (total debt EUR 2,209m less EUR 366m cash). This matches the record's EUR 1.84bn. Minority interest is EUR 65m. No valuation level moves.",
-    "FMP's TTM ROIC is about 1.9% (operating ROCE 7.5%) and capex/depreciation is 0.50x. Both strengthen the bear case qualitatively; no level changes."
+    "Net debt verifies at EUR 1,843m and the share count at 104.65m (2026-09-30, FMP statements). No valuation level moves.",
+    "The bear case overstates the capex shortfall. The 0.47x capex-to-depreciation ratio uses FMP capex of EUR 92m for H1 2026, while the company reports about EUR 140m for H1 and guides to about EUR 300m for 2026. Trailing depreciation is EUR 361m. The same gap means FMP's EUR 327m trailing free cash flow is too high; the company measure was EUR 15m for H1 2026.",
+    "FMP's trailing ROIC of 1.9% is distorted by a EUR 77m tax charge in Q4 2025. About 6% is a fairer reported figure (EBIT EUR 286m less 25% tax, over EUR 3,489m of debt plus equity). On underlying EBITDA the return would be higher, possibly near the cost of capital, so 'below cost of capital' holds on reported figures only.",
+    "Open item, not quantified: other non-current liabilities are EUR 1,205m, and the record deducts about EUR 0.2bn for restructuring and similar costs. The pension and environmental split could not be checked. About EUR 176m of extra debt-like claims would remove the whole gap between price and base value.",
+    "Limits of this check: web search was unavailable, the company press page was blocked and there is no Q3 2026 transcript in FMP. The October guidance cut is confirmed only by a Reuters headline; its figures were not re-verified. The record's sop_breakdown and the 2026-11-10 skeptic file were also read, beyond the bear-only fields."
   ],
   "correction_severity": "minor",
   "kill_scope": "moat",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "Solvay Q3 2026 balance sheet at 2026-09-30 (via FMP): total debt EUR 2,209m, cash EUR 366m, net debt EUR 1,843m, minority interest EUR 65m, total equity EUR 1,280m.",
-    "FMP key-metrics TTM and quote (2026-11-10): ROIC 1.9%, EV/EBITDA 6.77x, net debt/EBITDA 2.85x, capex/depreciation 0.50x, price EUR 24.28, 52-week range EUR 22.58-29.16.",
-    "Solvay guidance update of 2026-10-19 and Q3 2026 release of 2026-11-04 (per the forensic dossier): 2026 underlying EBITDA cut to EUR 720-740m, free cash flow cut to EUR 120-150m, Q3 EBITDA EUR 173m (-26.6% organic, 16.8% margin), leverage 2.4x, Jubail still shut.",
-    "Solvay FY2025 call (2026-02-24): management answered 'Not yet' when asked about Chinese soda-ash capacity closures; S&P confirmed the BBB- rating in June 2026 (per the dossier)."
+    "Solvay Q2 2026 earnings call, 2026-07-29 (FMP transcript): EBITDA EUR 187m, -20%, 18.1% margin; H1 free cash flow EUR 15m; H1 capex about EUR 140m; H1 provision cash-out EUR 106m; dividend EUR 254m; seaborne soda ash at historically low prices; no Chinese soda ash seen in Europe at that point.",
+    "Solvay balance sheet at 2026-09-30 (via FMP): total debt EUR 2,209m, cash EUR 366m, net debt EUR 1,843m, other non-current liabilities EUR 1,205m, minority interest EUR 65m, total equity EUR 1,280m.",
+    "Solvay quarterly income statements to 2026-09-30 (via FMP): gross profit EUR 187m on revenue of EUR 1,136m in Q3 2026, against EUR 265m on EUR 1,196m in Q3 2025; four-quarter EBIT EUR 286m.",
+    "FMP quote 2026-12-07: EUR 24.32. Reuters headline 2026-10-19: Solvay cuts 2026 forecast after Middle East conflict hits Q3 (secondary source)."
   ]
 }

@@ -1,20 +1,36 @@
 {
  "symbol": "0914.HK",
  "verdict": "REFUTED",
- "kill_fact": "Terminal moat erosion confirmed, with no primary-source evidence of pricing power or rising returns. Return on invested capital fell from 19.9% (FY2020) and 16.6% (FY2021) to 7.2% (FY2022), 5.2% (FY2023), 3.2% (FY2024) and 2.8% (FY2025) on an invested-capital base of about CNY 199B that has not shrunk. In 2026 it fell further: the unaudited Q3 2026 report (2026-10-28) shows attributable profit of CNY 0.216B (EPS CNY 0.041), EBIT of CNY 0.39B and a gross margin of 14.9%. That annualizes to under 1% on invested capital, far below any cost of capital. The company itself blames lower selling prices and 'intensifying competition' (interim report, 2026-08-26). The Q3 national cement price was down 7.8% year on year while coal rose 30.6%, so the leader takes costs it cannot pass on. That is the opposite of durable pricing power. The HK$21.0 base value capitalizes a recovery in a business whose returns have fallen in each of the last five years, in a market whose demand has shrunk five years running. Being the lowest-cost producer in a melting market is a relative edge, not a value anchor.",
+ "kill_fact": "Moat erosion is confirmed, and no primary source shows durable pricing power or rising returns. The 2026 interim report shows first-half gross margin on own products falling in all four domestic regions: East 12.58% (down 9.92 points), Central 22.62% (down 6.69), South 21.96% (down 8.35) and West 24.27% (down 7.22), with revenue down 15-24% in each. That fall came even though cost per tonne dropped 6.3%, so the price cuts took more than the whole cost saving. The Q3 2026 report (unaudited, 2026-10-28) is worse: gross margin 14.9%, attributable profit CNY 0.216B (down 88.9%), recurring profit CNY 0.106B (down 93.9%), blamed on lower prices, lower volumes and higher costs. Return on invested capital fell every year from 19.9% (FY2020) to 2.8% (FY2025). Stripping out the cash pile does not rescue it: nine-month operating profit before treasury and associate income is about CNY 2.0B, or roughly 1.3% a year after tax on about CNY 150B of operating capital. The screen's 'gross margin expanding' flag is stale. The balance sheet is stronger than the record says (see corrections), so this is a kill on the quality of the business, not on solvency or asset value.",
  "corrections": [
-  "Q3 2026 EBITDA run-rate check: Q3 EBIT CNY 0.39B plus quarterly D&A of about CNY 2.05B (H1 2026 D&A CNY 4.11B) comes to about CNY 2.4B, or about CNY 9.8B annualized. The sop_bear 'trough EBITDA near CNY 11B' is slightly generous, though the adverse level stays near HK$13-14, so no typed change.",
-  "The record's own bear_thesis already fixes the corrupted scan EPS (1.55 TTM vs a real ~CNY 0.86). Net cash of CNY 21.7B (2026-09-30) is consistent with FMP."
+  "NET CASH IS UNDERSTATED, in the stock's favour. The record uses CNY 21.7B (2026-09-30). It omits time deposits of more than one year, which the company books outside cash, and it also omits CNY 4.65B of debt due within a year. Note 20 of the interim report shows CNY 16.35B of such deposits in other non-current assets at 2026-06-30, plus CNY 5.16B due within one year. The Q3 report says cash fell 69.73% because money moved into wealth products, structured deposits and deposits over one year. At 2026-09-30 other non-current assets were CNY 28.69B and assets due within one year CNY 7.63B. Deducting the CNY 1.93B of non-deposit items seen in June leaves about CNY 34.4B of deposits. That September split is an inference, because the quarterly report has no notes. Result: 42.5 + 34.4 - 25.5 debt = CNY 51.4B, or about CNY 48.5B after long-term payables and restricted deposits.",
+  "BASE EBITDA IS OVERSTATED. The CNY 15B is built from broker net profit, so it already contains treasury income (about CNY 1.1B a year) and associate income (about CNY 1.0B a year). Counting it and the cash pile together counts the treasury income twice. Operating EBITDA on the same 2027 estimate is about CNY 13.3B.",
+  "Minority interests should be the CNY 10.7B book figure (2026-09-30), not 9B in the base case or 7B in the adverse case.",
+  "ADVERSE CASE: level kept at HK$14.0. Q3 operating EBITDA annualizes to about CNY 8.6B, not 11B. At 4.5x, with the cash pile valued at a 25% discount because it may stay trapped or fund acquisitions in a shrinking market, the result is about HK$14.4. With cash at full value it would be about HK$17.2. The discount is a judgement.",
+  "BASE CASE sensitivity: the same 25% discount on the cash pile would give about HK$22.1 instead of HK$24.8.",
+  "DIVIDEND FLOOR: the bear case says the CNY 0.90 floor could not be found. On 2026-11-16 the board proposed at least CNY 0.90 per share for each of 2026 and 2027, topped up from retained profits if earnings fall short, subject to the 2026-12-07 shareholder meeting. That is about 6.1% before tax at HK$17.43. A press page lists the resolution as passed; the official poll result was not found. On the broker's 2026 estimate of CNY 0.79 the payout would exceed earnings."
  ],
  "correction_severity": "material",
  "kill_scope": "moat",
  "revised_fv_px": null,
- "corrections_typed": [],
- "evidence": [
-  "FMP key-metrics (company annual reports FY2020-FY2025): ROIC 19.9% / 16.6% / 7.2% / 5.2% / 3.2% / 2.8%; invested capital about CNY 199B FY2025 (retrieved 2026-11-16)",
-  "Anhui Conch unaudited Q3 2026 report (2026-10-28), via FMP quarterly income statement: revenue CNY 19.30B, gross profit CNY 2.88B (14.9%), EBIT CNY 0.39B, attributable net income CNY 0.216B, EPS CNY 0.0409",
-  "Anhui Conch 2026 interim report (2026-08-26): H1 revenue -10.9%, attributable profit -42.8%; management attributes the decline to weak demand, intensifying competition and lower selling prices (per the forensic dossier)",
-  "FMP quote 2026-11-16: H share HK$17.20, 52-week range HK$15.45-27.14, 200-day average HK$19.14"
+ "corrections_typed": [
+  {
+   "field": "base_fv_px",
+   "from": 21.0,
+   "to": 24.8,
+   "basis": "Operating EBITDA CNY 13.3B x 5.5 = 73.2B + net cash 48.5B (Q3 report 2026-10-28; interim report note 20, 2026-06-30; September deposit split inferred) - minorities 10.7B = 111.0B / 5.277B shares x 1.1772 HKD per CNY = HK$24.8, cash at full value"
+  },
+  {
+   "field": "downside_floor_px",
+   "from": 4.8,
+   "to": 8.4,
+   "basis": "Net cash CNY 48.5B including time deposits over one year, less book minorities 10.7B (Q3 report, balance sheet 2026-09-30; deposit split inferred) = 37.8B / 5.277B shares x 1.1772 = HK$8.4"
+  }
  ],
- "carried_from_book": "regime"
+ "evidence": [
+  "Anhui Conch 2026 interim report (2026-08-26), Sina filing mirror id=12547712: regional gross margins; cost per tonne CNY 163.12 (down 6.33%); note 20 deposits over one year CNY 16,348,571,628; assets due within one year CNY 5,163,438,616",
+  "Anhui Conch Q3 2026 report (unaudited, 2026-10-28), Sina filing mirror id=12670795: cash CNY 15.32B, trading financial assets 27.20B, other non-current assets 28.69B, due within one year 7.63B; short-term loans 5.01B, debt due within one year 4.65B, long-term loans 6.05B, bonds 9.50B; company explanation for the 69.73% fall in cash",
+  "FMP income statement and key metrics (retrieved 2026-12-07): Q3 2026 revenue CNY 19.30B, gross profit 2.88B, attributable profit 0.216B; ROIC FY2020-FY2025 19.9% / 16.6% / 7.2% / 5.2% / 3.2% / 2.8%; H share HK$17.43",
+  "Press summary of the company's 2026-11-16 announcement (secondary source, caiwennews.com article 1702919): revised 2025-2027 dividend plan, CNY 0.90 per-share floor for 2026-2027, shareholder meeting 2026-12-07"
+ ]
 }

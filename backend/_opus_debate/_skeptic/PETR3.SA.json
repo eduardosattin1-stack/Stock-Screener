@@ -1,22 +1,23 @@
 {
  "symbol": "PETR3.SA",
- "verdict": "CONFIRMED",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
  "kill_fact": null,
  "corrections": [
-  "No load-bearing number broke. Net debt incl. leases R$312.2bn verifies exactly against the 30-Jun-2026 balance sheet: total debt R$365.9bn (incl. R$232.4bn lease obligations) less cash R$33.5bn less short-term investments R$20.2bn = R$312.2bn (FMP's headline netDebt of R$332.4bn nets cash only - the record's figure is the correct cash+STI definition).",
-  "Q2-2026 net income R$53.9bn and EPS R$4.19 verify; weighted share count is 12.874bn (Q2) vs 12.889bn (Q1), so the bear schedule's R$347bn equity / 12.874bn = ~R$26.95/sh - consistent with the record's already-revised bear_px R$26.4 within rounding; no typed correction needed.",
-  "Thesis-level caution (not a kill): at R$61.76 (5-Oct-2026 quote, +9.1% on the first-round election) the stock sits ~0.4% below base_fv R$62 with ~57% downside to bear - the seat carries no margin of safety, and Q2-2026 EBITDA (R$99.7bn vs R$59.5bn in Q1) is a Brent>$100 peak print, so any fair value annualising H1-2026 is a peak-cycle anchor. The 25-Oct runoff is a two-sided binary, not a hard catalyst. These are entry-discipline/sizing matters for the Director, not a broken fact.",
-  "Hidden-disqualifier sweep: Braskem debt restructuring (Petrobras is a major shareholder; reported 28-Sep-2026 as limiting funding) is an exposure to watch, not a disqualifier; no covenant, dilution, or regulatory-action event found in the 25-Sep to 5-Oct news window."
+  "No load-bearing number broke. Net debt including leases of R$299.4bn verifies: borrowings R$132.6bn + leases R$229.3bn - cash and short-term investments R$62.5bn at 2026-09-30. It matches the US$57.8bn net debt and US$70.0bn gross debt management stated on the 2026-11-11 call. The 12.874bn share count verifies, and the adverse case recomputes: 190 x 3.9 - 299.4 = R$441.6bn / 12.874bn = R$34.3.",
+  "Omission in the bear case: Brazil's 12% export tax on crude, in force since March 2026, was extended on 2026-11-05 to 2026-12-31, and nothing is settled for 2027. About 20% of Petrobras revenue comes from crude exports. JPMorgan's stress case (12% tax through all of 2027, Brent US$82) cuts the cash flow yield from 19% to 15%. Our rough arithmetic: R$500bn revenue x 20% x 12% = about R$12bn a year, or about R$3.6 a share if it became permanent, valued at the adverse-case 3.9 times. No level is moved because the tax expires on 2026-12-31 as the rule now stands. A renewal into 2027 should trigger a re-check of fair value.",
+  "Ex-dividend timing: the extraordinary R$1.21 a share goes ex on 2026-12-08 and the regular Q3 R$1.19 goes ex on 2026-12-22 (press reports of the company notices). Today's R$47.67 still includes both, R$2.40 in total. A price drop of that size is the dividend, not a deeper discount. No level is moved: BTG projects net debt near US$54bn at the end of 2026, about R$305bn at 5.65 reais per dollar, close to the R$299.4bn used.",
+  "Currency: the real has weakened from about 5.17 per dollar at 2026-09-30 (implied by the filing) to 5.65. The same US$57.8bn of net debt would be about R$327bn today, R$2.1 a share more. Oil revenue is also dollar-linked, so this is largely offset and no level is moved.",
+  "Braskem: a preliminary, non-binding restructuring deal (2026-11-23) would have Petrobras put in about US$1.3bn (R$7.7bn, about R$0.60 a share) according to Reuters; Braskem has not confirmed the amount. It is a capital-allocation negative, not a disqualifier.",
+  "Stale-anchor check: Q2 and Q3 2026 EBITDA (R$99.7bn and R$82.7bn) are oil-spike quarters. The adverse case uses R$190bn a year, below the roughly R$60bn a quarter earned in late 2025, so it is not built on peak earnings. Brent is US$91.66 today, above the plan's US$74 for 2027. No covenant, dilution or new litigation event turned up in the news searched from 2026-11-18 to 2026-12-07. SEC.gov refused access, so the 6-K filings were not read directly; balance-sheet figures come from FMP and were cross-checked against the call."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "Petrobras Q2-2026 balance sheet (period 2026-06-30, via FMP statements): total debt R$365.92bn, lease obligations R$232.41bn, cash R$33.50bn, short-term investments R$20.17bn -> net debt incl. leases R$312.2bn",
-  "Petrobras Q2-2026 income statement (period 2026-06-30, via FMP): net income R$53.89bn, EBITDA R$99.65bn, EPS R$4.19, weighted shares 12.874bn; Q1-2026 EBITDA R$59.53bn",
-  "FMP quote PETR3.SA 2026-10-05: R$61.76, +9.08% day, 52-wk range R$30.96-R$61.81",
-  "Reuters 2026-10-02: Petrobras new ultra-deep oil discovery off Amapa (equatorial margin); Zacks 2026-09-28: Petrobras limiting potential Braskem funding amid Braskem debt talks"
- ],
- "carried_from_book": "regime"
+  "Petrobras Q3-2026 results call, 2026-11-11 (FMP transcript): gross debt US$70bn, net debt US$57.8bn at end-September; fuel-subsidy receivables weighed on working capital",
+  "Petrobras Q3-2026 statements, period 2026-09-30 (via FMP): debt including leases R$361.9bn, leases R$229.3bn, cash and short-term investments R$62.5bn, EBITDA R$82.7bn, 12.874bn shares",
+  "Agencia Gov (Brazilian government news agency), 2026-11-06: Gecex-Camex extended the 12% crude export tax to 2026-12-31; JPMorgan 2027 stress case via InfoMoney, 2026-11-06",
+  "Agencia Petrobras, plan approved 2026-11-23: US$122bn of investment for 2027-2031, US$113bn of it in the implementation portfolio; gross debt limit US$75bn converging to US$65bn (limit seen in the search extract of the company site)"
+ ]
 }

@@ -55,6 +55,6 @@
     "G1A_PRICE_MISMATCH(18%)"
   ],
   "computed": {
-    "price_drift_pct": 18.18
+    "price_drift_pct": 18.23
   }
 }

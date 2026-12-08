@@ -1,36 +1,72 @@
-# CDI.PA - Christian Dior SE - forensic dossier (2026-11-09)
+# CDI.PA - Christian Dior - forensic dossier (2026-12-07)
 
-Source note: no earnings-call transcript is bundled and the FMP transcript feed has nothing for this listing. This dossier uses the FMP live quote and price history for Christian Dior (CDI.PA) and LVMH (MC.PA) through 9 November 2026, the FMP news feed (Christian Dior third-quarter release of 12 October 2026; Reuters, Seeking Alpha, WSJ and New York Post coverage of LVMH's third quarter; Reuters on Dior board changes, 7 October 2026), and this committee's own record of 29 September 2026 for the 23 September 2026 restructuring terms. The web search budget for this run was exhausted, so the December meeting date and any update to the offer timetable could not be re-verified independently. All prices in euros on the Paris listing.
+Sources: Christian Dior holds no earnings call of its own, so management commentary comes from LVMH's third-quarter 2026 call (12 October 2026, FMP transcript). The deal terms come from the company's own documents on dior-finance.com: the releases of 23 September, 20 November and 30 November 2026, the parent-company accounts at 31 August 2026, and the board report for the 30 December 2026 meeting. Prices are FMP quotes for the Paris listings on 7 December 2026, in euros. Only the third-quarter call was read in full this time; comments on earlier quarters rely on this committee's previous record. The web search budget was used up, so press and broker coverage is limited to the FMP news feed.
 
 ## 1. NARRATIVE ARC
-Christian Dior SE is the listed holding company that owns about 42% of LVMH (roughly 1.154 LVMH shares per Dior share) and nothing else of size. For years it traded at an 18-21% discount to that look-through value. On 23 September 2026 the Arnault family announced it would merge its private holding Agache into Christian Dior, convert it into a family-controlled partnership, and offer cash to the 2.44% minority at 95% of look-through asset value, priced off LVMH's one-month volume-weighted average share price five business days before an extraordinary meeting in December 2026. The illustration was EUR 469.05 including a EUR 6.05 interim dividend payable 3 December 2026; offer opening expected in the first quarter of 2027; no squeeze-out. The story is now a formula on LVMH's share price, not a holding-company value case.
+Christian Dior is a listed holding company. It owns 42.48% of LVMH and almost nothing else. For years the shares traded about 20% below the value of that stake.
 
-Since then: on 7 October 2026 Dior replaced two independent board members ahead of the new structure (Reuters). On 12 October 2026 the Christian Dior group reported nine-month revenue of EUR 57.1 billion, organic growth of 2%; LVMH's third quarter was only very modestly positive organically, with Fashion & Leather Goods down about 5% organically in the quarter (Seeking Alpha, 13 October), and the shares fell toward EUR 380. A broad luxury sell-off followed on 23 October (Kering and Hermes also reported declines). LVMH then rallied from EUR 383 (23 October) to EUR 418.65 (5 November) and closed EUR 402.45 on 9 November.
+That changed on 23 September 2026. The Arnault family said it would merge its private holding company, Agache, into Christian Dior, turn the result into a family-run partnership, and offer cash to the 2.44% of shareholders outside the family. The price is 95% of net asset value (what the LVMH stake and the parent's cash are worth per Dior share), measured on LVMH's average share price over one month.
+
+The plan now has dates. On 20 November the board signed the merger treaty and published the timetable:
+
+- Pricing window: 24 November to 23 December 2026, with the price set after the close on 23 December.
+- Shareholder meeting: 30 December 2026.
+- Merger completion: 31 December 2026.
+- Offer filed with the French market regulator (the AMF) in January 2027, opening in the first quarter.
+
+At LVMH itself the story moved from recovery to delay. The July hope of a better second half gave way in October to a sharp fall in Chinese demand and an emphasis on self-help.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
-- The screen's deep-value signal (P/FCF 5.3x, TTM EPS 50.47, FCF EUR 29.1 billion) is an artifact: Dior consolidates 100% of LVMH's cash flow while owning about 42%, and half-yearly figures appear doubled in the TTM feed. On true 2025 attributable EPS of EUR 25.11 the shares trade near 17x.
-- Net debt: the consolidated figure of EUR 29.85 billion (incl. EUR 13.51 billion of leases) is essentially LVMH's own; the parent-level difference was about EUR 40 million at 30 June 2026. For the offer formula, parent net debt is immaterial and LVMH's debt is already inside LVMH's share price. Do not subtract consolidated net debt from Dior's look-through value again.
-- Live check of the formula: Dior EUR 432.20 / LVMH EUR 402.45 = 1.074 against the offer's 1.108 times the LVMH average. LVMH's trailing one-month close average is about EUR 393, which implies an offer near EUR 436; at spot LVMH it would be about EUR 446.
+
+| Claim | Evidence | Verdict |
+|---|---|---|
+| LVMH showed resilience in 2026 | Nine-month revenue EUR 57.1 billion, up 2% organically but down 2% as reported | Fair, but thin |
+| The fashion weakness is macro-led and Chinese | Third-quarter fashion and leather sales fell about 4.5% organically; Chinese customers were down mid-teens, Americans up mid-single digits | Mostly supported; Louis Vuitton also ran slightly below the division average |
+| The Dior brand is outperforming | Positive over nine months, flat in the third quarter | Supported, though not yet growing |
+| Cost control protects margins | First-half 2026 recurring operating profit fell 3.6% on revenue down 2.9%; gross margin rose 0.27 points to 67.1% | Held so far; the finance chief doubted costs can fully offset weaker sales |
+| Minority holders get 95% of asset value | The 23 September example reconciles: 95% of EUR 493.74 is EUR 469.05 | Verified |
+
+**The screen's cheapness is not real.** A price of 5.2 times free cash flow compares all of LVMH's cash flow with a company that owns 42% of it. On trailing earnings of EUR 25.23 a share, the stock trades at about 17 times.
+
+**A correction to our earlier work.** We had used 1.154 LVMH shares per Dior share. The August accounts show dividend income of EUR 2,731.3 million on EUR 13.00 of LVMH dividends, which means about 210.1 million LVMH shares, or 1.165 for each of Dior's 180.4 million shares. Adding about EUR 0.90 of net cash per share reproduces the company's own EUR 493.74 figure.
+
+**Parent debt is nil.** Excluding the LVMH stake, the parent has about EUR 159 million more in current assets than in liabilities. The EUR 29.85 billion of consolidated net debt, leases included, belongs to LVMH and is already reflected in LVMH's share price.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
-Management tone at LVMH has shifted from "recovery under way" (July) to "focused on the next generation, not the next quarter" (Antoine Arnault, CNBC, 16 October). Restructuring signals inside the group (Zenith job cuts, 23 October) point to defensive cost action. The family's own tone on the Dior deal is unchanged; the board refresh on 7 October indicates the process is proceeding.
+Declining at LVMH, steady on the transaction. On the October call the finance chief was specific about customers and brands but careful about margins, and leaned on defensive themes: self-help, efficiency and execution. She also said September was better than the quarter's average, including among Chinese customers. She rejected price cuts as a quick fix.
 
 ## 4. GUIDANCE CREDIBILITY
-LVMH guided in July to a similar currency drag in the second half, a tougher comparison base and slower wines and spirits; the third quarter was in line with that caution rather than better. Guidance has been honest but the hoped-for second-half recovery did not appear in Fashion & Leather Goods. On the Dior transaction, the family has delivered each announced step so far.
+Medium. LVMH gives little formal guidance. It warned of a currency drag on second-half margins of about 0.7 points and has kept that figure. The recovery it hoped for in fashion has slipped. On the Dior transaction, every step so far has happened as announced: new directors on 7 October, the change of legal form on 2 November, the treaty on 20 November, the meeting documents by 30 November.
 
 ## 5. ANALYST PRESSURE POINTS
-- Is the Fashion & Leather Goods decline (about -5% organic in the third quarter) China-specific or brand-specific? Bearish sell-side and independent pieces argue the latter.
-- Exact pricing-window dates and the December meeting date, which set the euro offer price.
-- The Agache exchange ratio and the independent expert's fairness opinion (not yet published as far as could be verified).
+- Whether fashion and leather goods is losing market share. Morgan Stanley's analyst put this directly; the answer was that nothing structural blocks the recovery.
+- Whether Louis Vuitton needs a bigger creative reset, as the Dior brand had. Management favoured gradual change in October. On 30 November LVMH announced that Louis Vuitton's chief executive, Pietro Beccari, would step down, with Damien Bertrand taking over at the start of 2027.
+- Jewellery growth as past price increases drop out of the comparison.
 
 ## 6. RED FLAGS / GREEN FLAGS
-Red: LVMH organic growth near zero with its largest division shrinking; luxury peer group at multi-year lows; the minority gets 95% of asset value, set at a five-year LVMH low chosen by the controlling family; no squeeze-out, so non-tendering holders are stranded in a thinner partnership.
-Green: no solvency issue at either level; family controls 97.56% of votes so approval is near-certain; LVMH cash generation and gross margin held through the downturn; the spread to the formula is tight and liquidity-supported by event-driven holders.
+Red flags:
+- The family says it keeps its freedom to decide on the merger and the conversion. If conditions are not met by 31 December 2026, the treaty lapses with no compensation.
+- One condition is a regulator's waiver that is past its appeal period. The waiver dated 26 October covered an earlier step. We could not confirm the one for the main merger.
+- The family said it would ask for an exemption if the formula gave less than EUR 411.63 including the December dividend. That figure is therefore not a floor.
+- The independent expert, Finexsi, has been appointed but its fairness opinion is not yet published.
+- Largest LVMH division shrinking, with a leadership change at its biggest brand.
+
+Green flags:
+- The family controls the vote, so approval is close to certain if it wants to proceed.
+- The parent has net cash and an undrawn EUR 200 million credit line.
+- Nearly half the pricing window has already passed, which limits how far the offer price can move.
+- LVMH bought back EUR 2.3 billion of its own shares in nine months.
 
 ## 7. HIDDEN SIGNALS
-The Dior-to-LVMH ratio of 1.074 against a 1.108 formula leaves about 3% of gross spread at spot LVMH, but because the pricing average lags spot, the payout today would be nearer EUR 436, roughly 1% above the Dior price. The market is pricing the deal as near-certain and is effectively lending a holder LVMH exposure with almost no extra return. Dior's volume has normalised to a few thousand shares a day, down from the 139,297 traded on 24 September.
+The board valued Christian Dior for the merger using a 20% holding discount, which it called the historical average. That is the best available guide to where the shares could settle if the deal lapsed: about EUR 372 with LVMH at EUR 399.
+
+The EUR 6.05 interim dividend has gone. The shares went ex-dividend on 1 December, so a buyer today receives only the offer price.
+
+Shareholders who do not tender will own part of a partnership in which family partners must approve almost every decision. Their combined stake falls from 2.44% to 1.91%, and about 9% of Agache's value is in assets other than LVMH and Dior.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
-The family is allocating capital well for itself: buying out a small minority at a 5% discount near the bottom of LVMH's range. For an outside buyer, Christian Dior is now LVMH with a thin spread attached and a hard stop at the pricing window. There is no remaining Dior-specific value edge worth paying for at EUR 432; owning it is a bet on LVMH's share price over the next four weeks, which is better expressed, if at all, by owning LVMH directly.
+Stable. The most important point is that the discount that made this a value idea has mostly closed. On LVMH's average so far in the window, about EUR 393 after the dividend adjustment, the offer works out at about EUR 436. If LVMH stays near EUR 399 until 23 December it would be about EUR 440. Against a price of EUR 431.20 that leaves 1% to 2%, with a fall of about 14% if the deal lapses.
 
-CREDIBILITY_SCORE: 4 | TRAJECTORY: STABLE
+The moat is LVMH's: brands that support a 67% gross margin. It remains wide. Returns have come down with sales (return on invested capital about 12%), but gross margin rose in the first half of 2026, which points to a weak cycle more than to lost pricing power. Two more years of shrinking fashion sales would challenge that view. No structural force threatens the long-term value today; Chinese demand and luxury price fatigue are manageable risks. The shares are neither a bargain born of fear nor a value trap. They are a cash offer with a thin margin.
+
+CREDIBILITY_SCORE: 4 | TRAJECTORY: STABLE | MOAT: WIDE | MOAT_TREND: STABLE | SECULAR_THREAT: manageable

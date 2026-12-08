@@ -1,0 +1,23 @@
+{
+  "symbol": "AMD",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact found. The strongest point against AMD is price, not a broken business: the record's own base value (about $373 after the correction below) is about 17% under the $451.14 price, so there is no margin of safety here. The moat alert does not hold on current filings. Data-center operating margin rose to 34% in Q3 2026 from 25% a year earlier (nine months: 31% against 16%). Return on invested capital on GAAP operating profit rose from 0.6% (2023) to 2.5% (2024) and 5.4% (2025), and is about 11% over the last four quarters (our arithmetic: $8.05B operating income less 13% tax, on about $62B of equity, debt and leases net of cash). The 'falling returns' reading comes from 2021 to 2022, when the Xilinx purchase added goodwill. Limit of this proof: it covers the data-center segment as a whole. Pricing power in AI chips alone is not shown, and the two customer warrants are in effect a price concession.",
+  "corrections": "1) Share count, small. The 1.67 billion diluted shares guided for Q4 is a quarterly average that counts the World Labs shares (about 15 million, closed 16 November) for only part of the quarter. Shares outstanding were 1,656.3 million on 18 November; adding about 25 million for employee awards gives about 1.68 billion. With the record's same 130 million warrant allowance, $675B over 1.81 billion shares is about $373, not $375. The adverse case already uses 1.70 billion and is unchanged. 2) Warrant cost, context only. Revenue is reduced using the grant-date value of $14.25 a warrant, but the fair value was $178.58 at 26 September, or about $57B across all 320 million. Adjusted earnings therefore leave out most of this cost. The record's 130 million share allowance covers it in part; if all 320 million shares were issued on the same profits, the base value would be about $339. That is a stress test, not a correction: full vesting needs 6 gigawatts from each customer and a $600 share price for the final tranches. 3) Net cash of $6.9B is as of 26 September. AMD has since invested $1.0B in a public company, and the Taalas purchase has a cash part whose size we did not verify. No value change made. Verified against the 10-Q: purchase commitments $48.8B ($33.4B by end-2027), cloud capacity $6.2B, data-center leases not yet started $13.3B, guarantees $8.5B, inventory $11.5B, free cash flow $554M. Not verified at a primary source: the 22% China and Hong Kong billing share, the press report on OpenAI's revenue, and the short seller's export allegation. The 10-Q reports no material legal proceedings in the quarter, but it predates that 19 November allegation. Web search was unavailable, so a later regulator action cannot be fully ruled out; none appeared in the news feed entries or company filings checked. Process notes: the base-case valuation schedule, grade and entry level were read as well as the bear-side fields. This check was written by an AI model made by Anthropic, which AMD names as a customer; that relationship was given no weight.",
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 373,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 375,
+      "to": 373,
+      "basis": "S-3ASR filed 2026-11-23: 1,656.3M shares outstanding on 2026-11-18; plus about 25M employee-award dilution (10-Q, Q3 2026) = about 1.68B, plus the record's 130M warrant allowance = 1.81B; $675B / 1.81B = $373"
+    }
+  ],
+  "evidence": [
+    "AMD 10-Q for the quarter ended 2026-09-26, filed 2026-11-04: segment results, Note 11 commitments and guarantees, Note 14 warrants ($14.25 grant-date and $178.58 current fair value, none vested) - https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/amd-20260926.htm",
+    "AMD S-3ASR filed 2026-11-23: 336.9M resale shares (320M warrant shares, 16.9M from acquisitions), 1,656.3M shares outstanding on 2026-11-18, $600 price condition on the final tranches, not expected to be exercisable within 60 days - https://ir.amd.com/financial-information/sec-filings/content/0001193125-26-472370/d171551ds3asr.htm",
+    "AMD Q3 2026 earnings call, 2026-11-03 (FMP transcript): data-center margin 34% against 25%, Q4 guide of about $17B revenue, 55% gross margin and 1.67B diluted shares, 2027 revenue growth above 80%",
+    "FMP statements and quote, read 2026-12-07: GAAP operating income for the last four quarters of $8.05B; return on invested capital 0.6% (2023), 2.5% (2024), 5.4% (2025); price $451.14"
+  ]
+}

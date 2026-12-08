@@ -1,0 +1,16 @@
+{
+  "symbol": "HEI",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": "No fact breaks the record, but it offers no discount: its own $345 base value is below the $366.52 close of 2026-12-04, and the bear case is $225. This confirms the numbers, not a purchase at this price. Two small corrections. (1) The finance chief's 22-24% Electronic Technologies margin was stated for the full fiscal year. Nine-month margin is 24.4%, so landing at or below 24% needs a fourth-quarter margin of about 22.9% or less (assuming sales flat on the July quarter), against 26.0% in July. That would be about $15 million less operating income, or roughly $0.08 per share, against $1.65 consensus. He also said he had no specific reason to expect margins to weaken, so this is a risk and not a forecast. The report is due about 2026-12-15 (FMP calendar date; no company announcement found). (2) The bear bridge leaves out $69.1 million of accrued contingent acquisition payments, worth about $0.57 per voting share, which is inside its rounding. Checked and correct: net debt $2,300.2 million; minority interests $695.1 million, of which $617.9 million is redeemable and rose from $467.4 million in nine months; 55.24 million common and 84.52 million Class A shares. The bear Flight Support profit of $1.08 billion equals the July quarter annualized, so the bear case assumes no growth there rather than a collapse. The $225 bear value still includes a 30% voting premium; without any premium the same schedule gives about $191. The premium over Class A was 33.4% on 2026-09-15 and 37.6% on 2026-12-04. Not verified: the litigation section of the 10-Q, and a potential acquisition dated 2026-08-27 that appears only in the filing's metadata. Web search was unavailable.",
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "HEICO Form 10-Q for the quarter ended 2026-07-31, filed 2026-08-27 (sec.gov 0000046619-26-000020): total debt $2,541.2M, cash $241.0M, redeemable noncontrolling interests $617.9M, noncontrolling interests $77.2M, contingent consideration $69.1M, 55,241,647 common and 84,515,758 Class A shares at 2026-08-25",
+    "HEICO earnings release, Form 8-K exhibit 99.1, 2026-08-25 (sec.gov 0000046619-26-000018): July-quarter operating income Flight Support $245.3M and Electronic Technologies $125.6M; amortization $24.7M and $19.1M; organic growth 12% and 18%; Electronic Technologies nine-month margin 24.4%; net debt to EBITDA 1.57x",
+    "HEICO third-quarter fiscal 2026 call, 2026-08-26 (FMP transcript), CFO Carlos Macau: full-year Electronic Technologies margin still expected at 22-24%, fourth-quarter mix can be uneven, and a $70-75M estate payment will reduce fourth-quarter operating cash flow",
+    "FMP prices and estimates, read 2026-12-07 (secondary source): HEI $366.52 and HEI.A $266.36 at the 2026-12-04 close; fiscal 2027 consensus EPS $7.18, or 51x and 37x; next report listed for 2026-12-15"
+  ]
+}

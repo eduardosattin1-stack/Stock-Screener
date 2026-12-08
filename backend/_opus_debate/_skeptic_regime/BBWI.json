@@ -3,18 +3,20 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "No load-bearing number moved. Debt net of cash verifies exactly: short-term debt $198M + long-term debt $3,367M - cash $318M = $3,247M (~$3.25B), leases $914M, equity -$1,109M, 201M weighted shares (10-Q for quarter ended 2026-10-31, filed 2026-11-19).",
-    "Strongest bear point is cash-flow concentration, not a broken number: year-to-date FY2026 free cash flow is $96M (Q1 $195M + Q2 $23M + Q3 -$122M), so the ~$600M full-year outlook needs ~$500M in Q4 alone, versus $814M in Q4 FY2025 which was flattered by a $553M inventory release. Q3 inventory rose $397M to $1.281B ahead of the holiday. A weak holiday hits both FCF and the deleveraging path at once; this is the key risk to the base case, not a kill.",
-    "Context, not a correction: the reported-EPS guide ($3.09-3.29) sits well above the adjusted guide ($2.60-2.80); the base multiple should be read on the adjusted figure, which the record does."
+    "No valuation level moved. The 10-Q lists $3,367M of notes and $318M of cash, so net borrowings were $3,049M at 2026-10-31. The earlier skeptic file (2026-11-25) said about $3.25B because it counted $198M of current operating lease liabilities as debt; that figure was wrong. Using the $600M free cash flow guide less $96M earned so far, the $40M dividend and an assumed buyback of about $60M, year-end net borrowings come to about $2.65B. The adverse case uses $2.75B, which is slightly cautious.",
+    "The tariff-refund adjustment holds. About $85M including interest, taxed at 26.3% and divided by 201M shares, is $0.31 a share, so underlying 2026 earnings guidance is about $2.29-$2.49. At $18.08 the shares trade on about 7.6 times the $2.39 midpoint. The $21 base value is about 8.8 times, and does not need the refunds to repeat.",
+    "Nuance on 'the holiday quarter was quietly lowered': part of that is timing. Management said some Canadian tariff expense moved from the third to the fourth quarter, and that wholesale shipments came before the holiday peak (about 1.9 points of sales growth in the third quarter against about 0.4 expected in the fourth). New tariffs and oil costs of more than 2 points of margin are a real deterioration, and management only aims to mitigate some of them in 2027.",
+    "Strongest surviving bear point: about $500M of the $600M free cash flow guide must arrive in the holiday quarter, while management plans to end the year with meaningfully higher inventory. Upside to the base value is only about 16%, against about 34% downside to the $12 adverse case, until holiday results arrive around March 2027. This argues for waiting; it does not break the valuation.",
+    "No near-term financing trigger found. The next note matures in February 2028, $741M of the credit line is available, and its coverage test was not in force at 2026-10-31. The 10-Q text we could read calls litigation not likely to be material; its legal-proceedings section was cut off, so the status of the securities lawsuit is not verified."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "2026-11-19 BBWI 10-Q (quarter ended 2026-10-31): cash $318M, ST debt $198M, LT debt $3,367M, lease obligations $914M, inventory $1,281M, total equity -$1,109M; Q3 operating income $108M, net income $38M, SG&A $530M, operating cash flow -$65M, capex $57M, debt repaid $262M, buybacks $59M.",
-    "2026-11-19 BBWI Q3 2026 press release (GlobeNewswire): net sales $1.6B down 1.0%, adjusted EPS $0.26, FY2026 sales guide -3.4% to -2.1%, reported EPS guide $3.09-3.29, adjusted EPS guide $2.60-2.80 maintained, new $500M repurchase authorization.",
-    "2026-05-27 and 2026-08-26 BBWI 10-Qs: Q1 FCF $195M (OCF $244M - capex $49M, debt repaid $289M); Q2 FCF $23M; 2026-03-12 10-K: Q4 FY2025 OCF $877M including a $553M inventory release.",
-    "2026-11-25 FMP quote: $19.53, market cap $3.94B, 52-week range $15.74-$24.94."
+    "2026-11-19 BBWI 10-Q (quarter ended 2026-10-31), sec.gov/Archives/edgar/data/701985/000070198526000033/bbwi-20261031.htm: notes $3,367M, 2027 notes repaid, 2028 notes $444M due February 2028, current operating leases $198M, 197,824,759 shares at 2026-11-13, about $85M of tariff refunds and interest received in Q2 with about $80M booked against cost of goods, $741M credit line availability.",
+    "2026-11-19 BBWI Q3 2026 earnings call (FMP transcript): Q4 sales guide down 5.5% to down 2%, gross margin about 42.4%, SG&A about 25%, EPS $1.41-$1.61 on 199M shares; full-year adjusted EPS $2.60-$2.80 held; free cash flow about $600M; US and Canadian store sales down 4%; Canadian tariff expense shifted to Q4.",
+    "2026-11-19 FMP statements from the same 10-Q: cash $318M, inventory $1,281M, total equity -$1,109M, Q3 operating income $108M, interest expense $58M.",
+    "2026-12-07 FMP quote: $18.08, market value $3.58B, 52-week range $15.74-$24.94. No company results or guidance release since 2026-11-19 in the FMP press-release feed."
   ]
 }

@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-30",
+ "asof": "2026-12-07",
  "method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
  "thresholds_pp": {
   "resilient_min": -1.0,
@@ -7,9 +7,9 @@
  },
  "authority": "judgement input only - never a weight, a seat gate or a conviction fact; 'unknown' is never a penalty",
  "counts": {
-  "resilient": 101,
-  "exposed": 41,
-  "mixed": 33,
+  "resilient": 106,
+  "exposed": 42,
+  "mixed": 37,
   "unknown": 50
  },
  "by_symbol": {
@@ -65,19 +65,6 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
   },
-  "042700.KS": {
-   "inflation_resilience": "resilient",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 41.6% (year to 2019-12) -> 48.3% in the worst inflation year (year to 2021-12) = +6.7pp, operating margin +14.7pp",
-   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 41.6,
-   "gm_shock_pct": 48.3,
-   "gm_change_pp": 6.7,
-   "om_change_pp": 14.7,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2021-12-31"
-  },
   "0762.HK": {
    "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
@@ -90,6 +77,26 @@
    "om_change_pp": 44.0,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
+  },
+  "0763.HK": {
+   "inflation_resilience": "mixed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 37.2% (year to 2019-12) -> 35.2% in the worst inflation year (year to 2021-12) = -1.9pp, operating margin -3.6pp",
+   "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 37.2,
+   "gm_shock_pct": 35.2,
+   "gm_change_pp": -1.9,
+   "om_change_pp": -3.6,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2021-12-31"
+  },
+  "0788.HK": {
+   "inflation_resilience": "unknown",
+   "inflation_resilience_source": "no_cogs",
+   "inflation_resilience_basis": "no positive cost-of-sales line in the 2019 or 2021-22 filings (bank/insurer-style accounts) - gross margin not measurable",
+   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
   },
   "0883.HK": {
    "inflation_resilience": "resilient",
@@ -140,6 +147,19 @@
    "gm_shock_pct": 42.0,
    "gm_change_pp": 5.9,
    "om_change_pp": -36.0,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2021-12-31"
+  },
+  "1099.HK": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 8.8% (year to 2019-12) -> 8.1% in the worst inflation year (year to 2021-12) = -0.7pp, operating margin +0.1pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 8.8,
+   "gm_shock_pct": 8.1,
+   "gm_change_pp": -0.7,
+   "om_change_pp": 0.1,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
@@ -373,19 +393,6 @@
    "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
    "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
   },
-  "267260.KS": {
-   "inflation_resilience": "resilient",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 8.7% (year to 2019-12) -> 13.0% in the worst inflation year (year to 2021-12) = +4.4pp, operating margin +9.4pp",
-   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 8.7,
-   "gm_shock_pct": 13.0,
-   "gm_change_pp": 4.4,
-   "om_change_pp": 9.4,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2021-12-31"
-  },
   "2883.HK": {
    "inflation_resilience": "exposed",
    "inflation_resilience_source": "computed",
@@ -425,6 +432,19 @@
    "base_fy_end": "2019-03-31",
    "shock_fy_end": "2022-03-31"
   },
+  "6198.HK": {
+   "inflation_resilience": "mixed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 32.8% (year to 2019-12) -> 31.4% in the worst inflation year (year to 2022-12) = -1.3pp, operating margin -8.0pp",
+   "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 32.8,
+   "gm_shock_pct": 31.4,
+   "gm_change_pp": -1.3,
+   "om_change_pp": -8.0,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2022-12-31"
+  },
   "6690.HK": {
    "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
@@ -463,13 +483,6 @@
    "om_change_pp": -3.1,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
-  },
-  "8725.T": {
-   "inflation_resilience": "unknown",
-   "inflation_resilience_source": "financials",
-   "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
-   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
   },
   "9618.HK": {
    "inflation_resilience": "resilient",
@@ -511,12 +524,18 @@
    "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
    "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
   },
-  "9980.HK": {
-   "inflation_resilience": "unknown",
-   "inflation_resilience_source": "no_history",
-   "inflation_resilience_basis": "no annual statement ending 2019-01..2020-02 (listed later or no filings that far back)",
-   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
+  "ACMR": {
+   "inflation_resilience": "mixed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 47.1% (year to 2019-12) -> 44.2% in the worst inflation year (year to 2021-12) = -2.9pp, operating margin -1.6pp",
+   "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 47.1,
+   "gm_shock_pct": 44.2,
+   "gm_change_pp": -2.9,
+   "om_change_pp": -1.6,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2021-12-31"
   },
   "ADBE": {
    "inflation_resilience": "resilient",
@@ -577,19 +596,6 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
-  "ALGM": {
-   "inflation_resilience": "resilient",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 44.2% (year to 2019-03) -> 53.0% in the worst inflation year (year to 2022-03) = +8.9pp, operating margin +4.0pp",
-   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 44.2,
-   "gm_shock_pct": 53.0,
-   "gm_change_pp": 8.9,
-   "om_change_pp": 4.0,
-   "base_fy_end": "2019-03-31",
-   "shock_fy_end": "2022-03-25"
-  },
   "ALNY": {
    "inflation_resilience": "exposed",
    "inflation_resilience_source": "computed",
@@ -616,6 +622,19 @@
    "base_fy_end": "2019-10-27",
    "shock_fy_end": "2022-10-30"
   },
+  "AMD": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 42.6% (year to 2019-12) -> 44.9% in the worst inflation year (year to 2022-12) = +2.3pp, operating margin -4.0pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 42.6,
+   "gm_shock_pct": 44.9,
+   "gm_change_pp": 2.3,
+   "om_change_pp": -4.0,
+   "base_fy_end": "2019-12-28",
+   "shock_fy_end": "2022-12-31"
+  },
   "AMKR": {
    "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
@@ -626,6 +645,19 @@
    "gm_shock_pct": 18.8,
    "gm_change_pp": 2.7,
    "om_change_pp": 6.9,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2022-12-31"
+  },
+  "ANET": {
+   "inflation_resilience": "mixed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 64.1% (year to 2019-12) -> 61.1% in the worst inflation year (year to 2022-12) = -3.0pp, operating margin +1.4pp",
+   "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 64.1,
+   "gm_shock_pct": 61.1,
+   "gm_change_pp": -3.0,
+   "om_change_pp": 1.4,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
   },
@@ -682,12 +714,71 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
+  "ARM": {
+   "inflation_resilience": "unknown",
+   "inflation_resilience_source": "no_history",
+   "inflation_resilience_basis": "no annual statement ending 2019-01..2020-02 (listed later or no filings that far back)",
+   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
+  },
+  "ASML": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 43.4% (year to 2019-12) -> 49.5% in the worst inflation year (year to 2022-12) = +6.0pp, operating margin +7.1pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 43.4,
+   "gm_shock_pct": 49.5,
+   "gm_change_pp": 6.0,
+   "om_change_pp": 7.1,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2022-12-31"
+  },
+  "AVGO": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 55.2% (year to 2019-11) -> 61.4% in the worst inflation year (year to 2021-10) = +6.1pp, operating margin +15.8pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 55.2,
+   "gm_shock_pct": 61.4,
+   "gm_change_pp": 6.1,
+   "om_change_pp": 15.8,
+   "base_fy_end": "2019-11-03",
+   "shock_fy_end": "2021-10-31"
+  },
   "AX": {
    "inflation_resilience": "unknown",
    "inflation_resilience_source": "financials",
    "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
    "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
    "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
+  },
+  "AXON": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 57.9% (year to 2019-12) -> 61.2% in the worst inflation year (year to 2022-12) = +3.3pp, operating margin +8.8pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 57.9,
+   "gm_shock_pct": 61.2,
+   "gm_change_pp": 3.3,
+   "om_change_pp": 8.8,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2022-12-31"
+  },
+  "BBWI": {
+   "inflation_resilience": "mixed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 44.2% (year to 2020-01) -> 43.1% in the worst inflation year (year to 2023-01) = -1.1pp, operating margin -1.0pp",
+   "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 44.2,
+   "gm_shock_pct": 43.1,
+   "gm_change_pp": -1.1,
+   "om_change_pp": -1.0,
+   "base_fy_end": "2020-01-31",
+   "shock_fy_end": "2023-01-28"
   },
   "BCRX": {
    "inflation_resilience": "resilient",
@@ -879,19 +970,6 @@
    "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
    "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
   },
-  "CGAS3.SA": {
-   "inflation_resilience": "exposed",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 32.7% (year to 2019-12) -> 19.0% in the worst inflation year (year to 2022-12) = -13.7pp, operating margin -6.9pp",
-   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 32.7,
-   "gm_shock_pct": 19.0,
-   "gm_change_pp": -13.7,
-   "om_change_pp": -6.9,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2022-12-31"
-  },
   "CHWY": {
    "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
@@ -937,6 +1015,19 @@
    "inflation_resilience_basis": "gross margin 98.2% in the base year - a royalty/licensing-style P&L with no meaningful cost of sales, so a later drop reflects a revenue-mix change, not pricing",
    "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
    "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
+  },
+  "CROX": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 50.1% (year to 2019-12) -> 52.3% in the worst inflation year (year to 2022-12) = +2.2pp, operating margin +13.5pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 50.1,
+   "gm_shock_pct": 52.3,
+   "gm_change_pp": 2.2,
+   "om_change_pp": 13.5,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2022-12-31"
   },
   "CTVA": {
    "inflation_resilience": "resilient",
@@ -1076,19 +1167,6 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
   },
-  "DOX": {
-   "inflation_resilience": "resilient",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 35.1% (year to 2019-09) -> 34.5% in the worst inflation year (year to 2021-09) = -0.6pp, operating margin +0.0pp",
-   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 35.1,
-   "gm_shock_pct": 34.5,
-   "gm_change_pp": -0.6,
-   "om_change_pp": 0.0,
-   "base_fy_end": "2019-09-30",
-   "shock_fy_end": "2021-09-30"
-  },
   "DRW3.DE": {
    "inflation_resilience": "mixed",
    "inflation_resilience_source": "computed",
@@ -1112,6 +1190,19 @@
    "gm_shock_pct": 21.8,
    "gm_change_pp": 0.4,
    "om_change_pp": -0.0,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2022-12-31"
+  },
+  "DUNI.ST": {
+   "inflation_resilience": "exposed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 25.3% (year to 2019-12) -> 17.1% in the worst inflation year (year to 2022-12) = -8.2pp, operating margin -2.8pp",
+   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 25.3,
+   "gm_shock_pct": 17.1,
+   "gm_change_pp": -8.2,
+   "om_change_pp": -2.8,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
   },
@@ -1166,6 +1257,19 @@
    "om_change_pp": -5.5,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
+  },
+  "ENEA.ST": {
+   "inflation_resilience": "exposed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 73.0% (year to 2019-12) -> 64.1% in the worst inflation year (year to 2021-12) = -8.9pp, operating margin -3.0pp",
+   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 73.0,
+   "gm_shock_pct": 64.1,
+   "gm_change_pp": -8.9,
+   "om_change_pp": -3.0,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2021-12-31"
   },
   "ENPH": {
    "inflation_resilience": "resilient",
@@ -1226,19 +1330,6 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
-  "FDJU.PA": {
-   "inflation_resilience": "resilient",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 39.1% (year to 2019-12) -> 41.4% in the worst inflation year (year to 2021-12) = +2.3pp, operating margin +7.8pp",
-   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 39.1,
-   "gm_shock_pct": 41.4,
-   "gm_change_pp": 2.3,
-   "om_change_pp": 7.8,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2021-12-31"
-  },
   "FGR.PA": {
    "inflation_resilience": "mixed",
    "inflation_resilience_source": "computed",
@@ -1292,18 +1383,12 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
-  "FNTN.DE": {
-   "inflation_resilience": "resilient",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 31.3% (year to 2019-12) -> 34.3% in the worst inflation year (year to 2021-12) = +3.0pp, operating margin +0.6pp",
-   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 31.3,
-   "gm_shock_pct": 34.3,
-   "gm_change_pp": 3.0,
-   "om_change_pp": 0.6,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2021-12-31"
+  "FNB": {
+   "inflation_resilience": "unknown",
+   "inflation_resilience_source": "financials",
+   "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
+   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
   },
   "FOUR.L": {
    "inflation_resilience": "mixed",
@@ -1344,6 +1429,32 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
+  "FSLR": {
+   "inflation_resilience": "exposed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 17.9% (year to 2019-12) -> 2.7% in the worst inflation year (year to 2022-12) = -15.3pp, operating margin +4.2pp",
+   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 17.9,
+   "gm_shock_pct": 2.7,
+   "gm_change_pp": -15.3,
+   "om_change_pp": 4.2,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2022-12-31"
+  },
+  "FTAI": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 20.8% (year to 2019-12) -> 30.8% in the worst inflation year (year to 2022-12) = +10.1pp, operating margin +10.6pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 20.8,
+   "gm_shock_pct": 30.8,
+   "gm_change_pp": 10.1,
+   "om_change_pp": 10.6,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2022-12-31"
+  },
   "GAW.L": {
    "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
@@ -1357,6 +1468,19 @@
    "base_fy_end": "2019-05-31",
    "shock_fy_end": "2023-05-31"
   },
+  "GE": {
+   "inflation_resilience": "exposed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 28.1% (year to 2019-12) -> 23.2% in the worst inflation year (year to 2021-12) = -4.9pp, operating margin -3.8pp",
+   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 28.1,
+   "gm_shock_pct": 23.2,
+   "gm_change_pp": -4.9,
+   "om_change_pp": -3.8,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2021-12-31"
+  },
   "GIII": {
    "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
@@ -1369,39 +1493,6 @@
    "om_change_pp": -0.4,
    "base_fy_end": "2020-01-31",
    "shock_fy_end": "2023-01-31"
-  },
-  "GLW": {
-   "inflation_resilience": "mixed",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 35.1% (year to 2019-12) -> 31.8% in the worst inflation year (year to 2022-12) = -3.3pp, operating margin -1.2pp",
-   "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 35.1,
-   "gm_shock_pct": 31.8,
-   "gm_change_pp": -3.3,
-   "om_change_pp": -1.2,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2022-12-31"
-  },
-  "GMAB.CO": {
-   "inflation_resilience": "unknown",
-   "inflation_resilience_source": "no_cogs",
-   "inflation_resilience_basis": "no positive cost-of-sales line in the 2019 or 2021-22 filings (bank/insurer-style accounts) - gross margin not measurable",
-   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
-  },
-  "GNS.L": {
-   "inflation_resilience": "mixed",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 38.1% (year to 2019-06) -> 34.7% in the worst inflation year (year to 2023-06) = -3.4pp, operating margin -3.2pp",
-   "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 38.1,
-   "gm_shock_pct": 34.7,
-   "gm_change_pp": -3.4,
-   "om_change_pp": -3.2,
-   "base_fy_end": "2019-06-30",
-   "shock_fy_end": "2023-06-30"
   },
   "GNTX": {
    "inflation_resilience": "exposed",
@@ -1462,6 +1553,19 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
+  "HEI": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 42.8% (year to 2019-10) -> 42.5% in the worst inflation year (year to 2022-10) = -0.3pp, operating margin -0.3pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 42.8,
+   "gm_shock_pct": 42.5,
+   "gm_change_pp": -0.3,
+   "om_change_pp": -0.3,
+   "base_fy_end": "2019-10-31",
+   "shock_fy_end": "2022-10-31"
+  },
   "HEM.ST": {
    "inflation_resilience": "unknown",
    "inflation_resilience_source": "no_cogs",
@@ -1481,6 +1585,19 @@
    "om_change_pp": 5.2,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
+  },
+  "HPQ": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 19.0% (year to 2019-10) -> 19.5% in the worst inflation year (year to 2022-10) = +0.5pp, operating margin +0.6pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 19.0,
+   "gm_shock_pct": 19.5,
+   "gm_change_pp": 0.5,
+   "om_change_pp": 0.6,
+   "base_fy_end": "2019-10-31",
+   "shock_fy_end": "2022-10-31"
   },
   "HRMY": {
    "inflation_resilience": "resilient",
@@ -1520,39 +1637,6 @@
    "om_change_pp": -3.1,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
-  },
-  "IAG.L": {
-   "inflation_resilience": "exposed",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 23.5% (year to 2019-12) -> -12.1% in the worst inflation year (year to 2021-12) = -35.6pp, operating margin -42.9pp",
-   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 23.5,
-   "gm_shock_pct": -12.1,
-   "gm_change_pp": -35.6,
-   "om_change_pp": -42.9,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2021-12-31"
-  },
-  "IEP": {
-   "inflation_resilience": "exposed",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 22.0% (year to 2019-12) -> 15.3% in the worst inflation year (year to 2022-12) = -6.7pp, operating margin -3.1pp",
-   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 22.0,
-   "gm_shock_pct": 15.3,
-   "gm_change_pp": -6.7,
-   "om_change_pp": -3.1,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2022-12-31"
-  },
-  "IGG.L": {
-   "inflation_resilience": "unknown",
-   "inflation_resilience_source": "financials",
-   "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
-   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
   },
   "III.L": {
    "inflation_resilience": "unknown",
@@ -1600,26 +1684,6 @@
    "inflation_resilience_basis": "no positive cost-of-sales line in the 2019 or 2021-22 filings (bank/insurer-style accounts) - gross margin not measurable",
    "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
    "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
-  },
-  "INVR.L": {
-   "inflation_resilience": "unknown",
-   "inflation_resilience_source": "financials",
-   "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
-   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
-  },
-  "IPS.PA": {
-   "inflation_resilience": "resilient",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 64.3% (year to 2019-12) -> 64.7% in the worst inflation year (year to 2021-12) = +0.4pp, operating margin +3.7pp",
-   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 64.3,
-   "gm_shock_pct": 64.7,
-   "gm_change_pp": 0.4,
-   "om_change_pp": 3.7,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2021-12-31"
   },
   "IT": {
    "inflation_resilience": "resilient",
@@ -1699,19 +1763,6 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
-  "LBRT": {
-   "inflation_resilience": "exposed",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 10.2% (year to 2019-12) -> -1.7% in the worst inflation year (year to 2021-12) = -11.9pp, operating margin -12.1pp",
-   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 10.2,
-   "gm_shock_pct": -1.7,
-   "gm_change_pp": -11.9,
-   "om_change_pp": -12.1,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2021-12-31"
-  },
   "LEU": {
    "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
@@ -1750,6 +1801,19 @@
    "om_change_pp": -8.0,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
+  },
+  "LRCX": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 45.1% (year to 2019-06) -> 44.6% in the worst inflation year (year to 2023-06) = -0.5pp, operating margin +4.2pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 45.1,
+   "gm_shock_pct": 44.6,
+   "gm_change_pp": -0.5,
+   "om_change_pp": 4.2,
+   "base_fy_end": "2019-06-30",
+   "shock_fy_end": "2023-06-25"
   },
   "LRN": {
    "inflation_resilience": "resilient",
@@ -1869,6 +1933,32 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
+  "MPWR": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 55.2% (year to 2019-12) -> 56.8% in the worst inflation year (year to 2021-12) = +1.6pp, operating margin +5.4pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 55.2,
+   "gm_shock_pct": 56.8,
+   "gm_change_pp": 1.6,
+   "om_change_pp": 5.4,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2021-12-31"
+  },
+  "MTSI": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 35.2% (year to 2019-09) -> 51.2% in the worst inflation year (year to 2021-10) = +16.0pp, operating margin +32.5pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 35.2,
+   "gm_shock_pct": 51.2,
+   "gm_change_pp": 16.0,
+   "om_change_pp": 32.5,
+   "base_fy_end": "2019-09-27",
+   "shock_fy_end": "2021-10-01"
+  },
   "MULTI.OL": {
    "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
@@ -1928,6 +2018,19 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
   },
+  "NVDA": {
+   "inflation_resilience": "exposed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 62.0% (year to 2020-01) -> 56.9% in the worst inflation year (year to 2023-01) = -5.1pp, operating margin -10.4pp",
+   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 62.0,
+   "gm_shock_pct": 56.9,
+   "gm_change_pp": -5.1,
+   "om_change_pp": -10.4,
+   "base_fy_end": "2020-01-26",
+   "shock_fy_end": "2023-01-29"
+  },
   "NWG.L": {
    "inflation_resilience": "unknown",
    "inflation_resilience_source": "financials",
@@ -1947,6 +2050,19 @@
    "om_change_pp": -0.2,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
+  },
+  "NXT": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 8.6% (year to 2019-03) -> 10.1% in the worst inflation year (year to 2022-03) = +1.5pp, operating margin +4.3pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 8.6,
+   "gm_shock_pct": 10.1,
+   "gm_change_pp": 1.5,
+   "om_change_pp": 4.3,
+   "base_fy_end": "2019-03-31",
+   "shock_fy_end": "2022-03-31"
   },
   "ODF.OL": {
    "inflation_resilience": "resilient",
@@ -1986,6 +2102,13 @@
    "om_change_pp": -1.8,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
+  },
+  "ORI": {
+   "inflation_resilience": "unknown",
+   "inflation_resilience_source": "financials",
+   "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
+   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
   },
   "OTEC.OL": {
    "inflation_resilience": "exposed",
@@ -2073,6 +2196,19 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
   },
+  "POST": {
+   "inflation_resilience": "exposed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 29.0% (year to 2019-09) -> 21.5% in the worst inflation year (year to 2022-09) = -7.4pp, operating margin -6.6pp",
+   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 29.0,
+   "gm_shock_pct": 21.5,
+   "gm_change_pp": -7.4,
+   "om_change_pp": -6.6,
+   "base_fy_end": "2019-09-30",
+   "shock_fy_end": "2022-09-30"
+  },
   "PROX.BR": {
    "inflation_resilience": "mixed",
    "inflation_resilience_source": "computed",
@@ -2120,16 +2256,16 @@
    "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
    "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
   },
-  "RITM": {
-   "inflation_resilience": "exposed",
+  "RMBS": {
+   "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 85.1% (year to 2019-12) -> 61.6% in the worst inflation year (year to 2022-12) = -23.5pp, operating margin +65.9pp",
-   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+   "inflation_resilience_basis": "gross margin 65.3% (year to 2019-12) -> 69.0% in the worst inflation year (year to 2022-12) = +3.7pp, operating margin +55.3pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
    "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 85.1,
-   "gm_shock_pct": 61.6,
-   "gm_change_pp": -23.5,
-   "om_change_pp": 65.9,
+   "gm_base_pct": 65.3,
+   "gm_shock_pct": 69.0,
+   "gm_change_pp": 3.7,
+   "om_change_pp": 55.3,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
   },
@@ -2180,6 +2316,19 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
+  "SKHY": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 30.2% (year to 2019-12) -> 35.0% in the worst inflation year (year to 2022-12) = +4.9pp, operating margin +5.2pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 30.2,
+   "gm_shock_pct": 35.0,
+   "gm_change_pp": 4.9,
+   "om_change_pp": 5.2,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2022-12-31"
+  },
   "SLM": {
    "inflation_resilience": "unknown",
    "inflation_resilience_source": "financials",
@@ -2212,6 +2361,26 @@
    "om_change_pp": -10.3,
    "base_fy_end": "2019-07-31",
    "shock_fy_end": "2022-07-31"
+  },
+  "SMTC": {
+   "inflation_resilience": "resilient",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 58.5% (year to 2020-01) -> 62.2% in the worst inflation year (year to 2022-01) = +3.8pp, operating margin +9.9pp",
+   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 58.5,
+   "gm_shock_pct": 62.2,
+   "gm_change_pp": 3.8,
+   "om_change_pp": 9.9,
+   "base_fy_end": "2020-01-26",
+   "shock_fy_end": "2022-01-30"
+  },
+  "SNEX": {
+   "inflation_resilience": "unknown",
+   "inflation_resilience_source": "financials",
+   "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
+   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
   },
   "SOFF.OL": {
    "inflation_resilience": "resilient",
@@ -2356,19 +2525,6 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
-  "TOR.WA": {
-   "inflation_resilience": "resilient",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 4.7% (year to 2019-12) -> 13.0% in the worst inflation year (year to 2021-12) = +8.3pp, operating margin +6.7pp",
-   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 4.7,
-   "gm_shock_pct": 13.0,
-   "gm_change_pp": 8.3,
-   "om_change_pp": 6.7,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2021-12-31"
-  },
   "TPB": {
    "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
@@ -2473,18 +2629,18 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
-  "VC": {
+  "UI": {
    "inflation_resilience": "exposed",
    "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 21.3% (year to 2019-12) -> 15.2% in the worst inflation year (year to 2022-12) = -6.0pp, operating margin +1.4pp",
+   "inflation_resilience_basis": "gross margin 46.3% (year to 2019-06) -> 39.2% in the worst inflation year (year to 2023-06) = -7.1pp, operating margin -5.9pp",
    "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
    "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 21.3,
-   "gm_shock_pct": 15.2,
-   "gm_change_pp": -6.0,
-   "om_change_pp": 1.4,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2022-12-31"
+   "gm_base_pct": 46.3,
+   "gm_shock_pct": 39.2,
+   "gm_change_pp": -7.1,
+   "om_change_pp": -5.9,
+   "base_fy_end": "2019-06-30",
+   "shock_fy_end": "2023-06-30"
   },
   "VEFAB.ST": {
    "inflation_resilience": "unknown",
@@ -2526,19 +2682,6 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2022-12-31"
   },
-  "VRLA.PA": {
-   "inflation_resilience": "resilient",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 21.0% (year to 2019-12) -> 21.4% in the worst inflation year (year to 2021-12) = +0.4pp, operating margin +0.4pp",
-   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 21.0,
-   "gm_shock_pct": 21.4,
-   "gm_change_pp": 0.4,
-   "om_change_pp": 0.4,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2021-12-31"
-  },
   "VRSN": {
    "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
@@ -2552,6 +2695,19 @@
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
   },
+  "VRT": {
+   "inflation_resilience": "mixed",
+   "inflation_resilience_source": "computed",
+   "inflation_resilience_basis": "gross margin 29.9% (year to 2019-12) -> 28.4% in the worst inflation year (year to 2022-12) = -1.5pp, operating margin -1.1pp",
+   "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+   "gm_base_pct": 29.9,
+   "gm_shock_pct": 28.4,
+   "gm_change_pp": -1.5,
+   "om_change_pp": -1.1,
+   "base_fy_end": "2019-12-31",
+   "shock_fy_end": "2022-12-31"
+  },
   "WBD.MI": {
    "inflation_resilience": "resilient",
    "inflation_resilience_source": "computed",
@@ -2564,19 +2720,6 @@
    "om_change_pp": -5.9,
    "base_fy_end": "2019-12-31",
    "shock_fy_end": "2021-12-31"
-  },
-  "WDC": {
-   "inflation_resilience": "resilient",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 22.6% (year to 2019-06) -> 22.2% in the worst inflation year (year to 2023-06) = -0.4pp, operating margin -9.3pp",
-   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 22.6,
-   "gm_shock_pct": 22.2,
-   "gm_change_pp": -0.4,
-   "om_change_pp": -9.3,
-   "base_fy_end": "2019-06-30",
-   "shock_fy_end": "2023-06-30"
   },
   "WHR": {
    "inflation_resilience": "resilient",
@@ -2616,19 +2759,6 @@
    "om_change_pp": 9.1,
    "base_fy_end": "2019-03-31",
    "shock_fy_end": "2023-03-31"
-  },
-  "WKL.AS": {
-   "inflation_resilience": "resilient",
-   "inflation_resilience_source": "computed",
-   "inflation_resilience_basis": "gross margin 66.8% (year to 2019-12) -> 68.5% in the worst inflation year (year to 2021-12) = +1.6pp, operating margin +1.5pp",
-   "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-   "gm_base_pct": 66.8,
-   "gm_shock_pct": 68.5,
-   "gm_change_pp": 1.6,
-   "om_change_pp": 1.5,
-   "base_fy_end": "2019-12-31",
-   "shock_fy_end": "2021-12-31"
   },
   "WPP.L": {
    "inflation_resilience": "resilient",
@@ -2709,19 +2839,6 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
  },
- "042700.KS": {
-  "inflation_resilience": "resilient",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 41.6% (year to 2019-12) -> 48.3% in the worst inflation year (year to 2021-12) = +6.7pp, operating margin +14.7pp",
-  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 41.6,
-  "gm_shock_pct": 48.3,
-  "gm_change_pp": 6.7,
-  "om_change_pp": 14.7,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2021-12-31"
- },
  "0762.HK": {
   "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
@@ -2734,6 +2851,26 @@
   "om_change_pp": 44.0,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
+ },
+ "0763.HK": {
+  "inflation_resilience": "mixed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 37.2% (year to 2019-12) -> 35.2% in the worst inflation year (year to 2021-12) = -1.9pp, operating margin -3.6pp",
+  "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 37.2,
+  "gm_shock_pct": 35.2,
+  "gm_change_pp": -1.9,
+  "om_change_pp": -3.6,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2021-12-31"
+ },
+ "0788.HK": {
+  "inflation_resilience": "unknown",
+  "inflation_resilience_source": "no_cogs",
+  "inflation_resilience_basis": "no positive cost-of-sales line in the 2019 or 2021-22 filings (bank/insurer-style accounts) - gross margin not measurable",
+  "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
  },
  "0883.HK": {
   "inflation_resilience": "resilient",
@@ -2784,6 +2921,19 @@
   "gm_shock_pct": 42.0,
   "gm_change_pp": 5.9,
   "om_change_pp": -36.0,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2021-12-31"
+ },
+ "1099.HK": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 8.8% (year to 2019-12) -> 8.1% in the worst inflation year (year to 2021-12) = -0.7pp, operating margin +0.1pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 8.8,
+  "gm_shock_pct": 8.1,
+  "gm_change_pp": -0.7,
+  "om_change_pp": 0.1,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
@@ -3017,19 +3167,6 @@
   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
  },
- "267260.KS": {
-  "inflation_resilience": "resilient",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 8.7% (year to 2019-12) -> 13.0% in the worst inflation year (year to 2021-12) = +4.4pp, operating margin +9.4pp",
-  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 8.7,
-  "gm_shock_pct": 13.0,
-  "gm_change_pp": 4.4,
-  "om_change_pp": 9.4,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2021-12-31"
- },
  "2883.HK": {
   "inflation_resilience": "exposed",
   "inflation_resilience_source": "computed",
@@ -3069,6 +3206,19 @@
   "base_fy_end": "2019-03-31",
   "shock_fy_end": "2022-03-31"
  },
+ "6198.HK": {
+  "inflation_resilience": "mixed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 32.8% (year to 2019-12) -> 31.4% in the worst inflation year (year to 2022-12) = -1.3pp, operating margin -8.0pp",
+  "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 32.8,
+  "gm_shock_pct": 31.4,
+  "gm_change_pp": -1.3,
+  "om_change_pp": -8.0,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2022-12-31"
+ },
  "6690.HK": {
   "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
@@ -3107,13 +3257,6 @@
   "om_change_pp": -3.1,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
- },
- "8725.T": {
-  "inflation_resilience": "unknown",
-  "inflation_resilience_source": "financials",
-  "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
-  "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
  },
  "9618.HK": {
   "inflation_resilience": "resilient",
@@ -3155,12 +3298,18 @@
   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
  },
- "9980.HK": {
-  "inflation_resilience": "unknown",
-  "inflation_resilience_source": "no_history",
-  "inflation_resilience_basis": "no annual statement ending 2019-01..2020-02 (listed later or no filings that far back)",
-  "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
+ "ACMR": {
+  "inflation_resilience": "mixed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 47.1% (year to 2019-12) -> 44.2% in the worst inflation year (year to 2021-12) = -2.9pp, operating margin -1.6pp",
+  "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 47.1,
+  "gm_shock_pct": 44.2,
+  "gm_change_pp": -2.9,
+  "om_change_pp": -1.6,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2021-12-31"
  },
  "ADBE": {
   "inflation_resilience": "resilient",
@@ -3221,19 +3370,6 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
- "ALGM": {
-  "inflation_resilience": "resilient",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 44.2% (year to 2019-03) -> 53.0% in the worst inflation year (year to 2022-03) = +8.9pp, operating margin +4.0pp",
-  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 44.2,
-  "gm_shock_pct": 53.0,
-  "gm_change_pp": 8.9,
-  "om_change_pp": 4.0,
-  "base_fy_end": "2019-03-31",
-  "shock_fy_end": "2022-03-25"
- },
  "ALNY": {
   "inflation_resilience": "exposed",
   "inflation_resilience_source": "computed",
@@ -3260,6 +3396,19 @@
   "base_fy_end": "2019-10-27",
   "shock_fy_end": "2022-10-30"
  },
+ "AMD": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 42.6% (year to 2019-12) -> 44.9% in the worst inflation year (year to 2022-12) = +2.3pp, operating margin -4.0pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 42.6,
+  "gm_shock_pct": 44.9,
+  "gm_change_pp": 2.3,
+  "om_change_pp": -4.0,
+  "base_fy_end": "2019-12-28",
+  "shock_fy_end": "2022-12-31"
+ },
  "AMKR": {
   "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
@@ -3270,6 +3419,19 @@
   "gm_shock_pct": 18.8,
   "gm_change_pp": 2.7,
   "om_change_pp": 6.9,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2022-12-31"
+ },
+ "ANET": {
+  "inflation_resilience": "mixed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 64.1% (year to 2019-12) -> 61.1% in the worst inflation year (year to 2022-12) = -3.0pp, operating margin +1.4pp",
+  "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 64.1,
+  "gm_shock_pct": 61.1,
+  "gm_change_pp": -3.0,
+  "om_change_pp": 1.4,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
  },
@@ -3326,12 +3488,71 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
+ "ARM": {
+  "inflation_resilience": "unknown",
+  "inflation_resilience_source": "no_history",
+  "inflation_resilience_basis": "no annual statement ending 2019-01..2020-02 (listed later or no filings that far back)",
+  "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
+ },
+ "ASML": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 43.4% (year to 2019-12) -> 49.5% in the worst inflation year (year to 2022-12) = +6.0pp, operating margin +7.1pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 43.4,
+  "gm_shock_pct": 49.5,
+  "gm_change_pp": 6.0,
+  "om_change_pp": 7.1,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2022-12-31"
+ },
+ "AVGO": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 55.2% (year to 2019-11) -> 61.4% in the worst inflation year (year to 2021-10) = +6.1pp, operating margin +15.8pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 55.2,
+  "gm_shock_pct": 61.4,
+  "gm_change_pp": 6.1,
+  "om_change_pp": 15.8,
+  "base_fy_end": "2019-11-03",
+  "shock_fy_end": "2021-10-31"
+ },
  "AX": {
   "inflation_resilience": "unknown",
   "inflation_resilience_source": "financials",
   "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
+ },
+ "AXON": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 57.9% (year to 2019-12) -> 61.2% in the worst inflation year (year to 2022-12) = +3.3pp, operating margin +8.8pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 57.9,
+  "gm_shock_pct": 61.2,
+  "gm_change_pp": 3.3,
+  "om_change_pp": 8.8,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2022-12-31"
+ },
+ "BBWI": {
+  "inflation_resilience": "mixed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 44.2% (year to 2020-01) -> 43.1% in the worst inflation year (year to 2023-01) = -1.1pp, operating margin -1.0pp",
+  "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 44.2,
+  "gm_shock_pct": 43.1,
+  "gm_change_pp": -1.1,
+  "om_change_pp": -1.0,
+  "base_fy_end": "2020-01-31",
+  "shock_fy_end": "2023-01-28"
  },
  "BCRX": {
   "inflation_resilience": "resilient",
@@ -3523,19 +3744,6 @@
   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
  },
- "CGAS3.SA": {
-  "inflation_resilience": "exposed",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 32.7% (year to 2019-12) -> 19.0% in the worst inflation year (year to 2022-12) = -13.7pp, operating margin -6.9pp",
-  "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 32.7,
-  "gm_shock_pct": 19.0,
-  "gm_change_pp": -13.7,
-  "om_change_pp": -6.9,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2022-12-31"
- },
  "CHWY": {
   "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
@@ -3581,6 +3789,19 @@
   "inflation_resilience_basis": "gross margin 98.2% in the base year - a royalty/licensing-style P&L with no meaningful cost of sales, so a later drop reflects a revenue-mix change, not pricing",
   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
+ },
+ "CROX": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 50.1% (year to 2019-12) -> 52.3% in the worst inflation year (year to 2022-12) = +2.2pp, operating margin +13.5pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 50.1,
+  "gm_shock_pct": 52.3,
+  "gm_change_pp": 2.2,
+  "om_change_pp": 13.5,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2022-12-31"
  },
  "CTVA": {
   "inflation_resilience": "resilient",
@@ -3720,19 +3941,6 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
  },
- "DOX": {
-  "inflation_resilience": "resilient",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 35.1% (year to 2019-09) -> 34.5% in the worst inflation year (year to 2021-09) = -0.6pp, operating margin +0.0pp",
-  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 35.1,
-  "gm_shock_pct": 34.5,
-  "gm_change_pp": -0.6,
-  "om_change_pp": 0.0,
-  "base_fy_end": "2019-09-30",
-  "shock_fy_end": "2021-09-30"
- },
  "DRW3.DE": {
   "inflation_resilience": "mixed",
   "inflation_resilience_source": "computed",
@@ -3756,6 +3964,19 @@
   "gm_shock_pct": 21.8,
   "gm_change_pp": 0.4,
   "om_change_pp": -0.0,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2022-12-31"
+ },
+ "DUNI.ST": {
+  "inflation_resilience": "exposed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 25.3% (year to 2019-12) -> 17.1% in the worst inflation year (year to 2022-12) = -8.2pp, operating margin -2.8pp",
+  "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 25.3,
+  "gm_shock_pct": 17.1,
+  "gm_change_pp": -8.2,
+  "om_change_pp": -2.8,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
  },
@@ -3810,6 +4031,19 @@
   "om_change_pp": -5.5,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
+ },
+ "ENEA.ST": {
+  "inflation_resilience": "exposed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 73.0% (year to 2019-12) -> 64.1% in the worst inflation year (year to 2021-12) = -8.9pp, operating margin -3.0pp",
+  "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 73.0,
+  "gm_shock_pct": 64.1,
+  "gm_change_pp": -8.9,
+  "om_change_pp": -3.0,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2021-12-31"
  },
  "ENPH": {
   "inflation_resilience": "resilient",
@@ -3870,19 +4104,6 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
- "FDJU.PA": {
-  "inflation_resilience": "resilient",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 39.1% (year to 2019-12) -> 41.4% in the worst inflation year (year to 2021-12) = +2.3pp, operating margin +7.8pp",
-  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 39.1,
-  "gm_shock_pct": 41.4,
-  "gm_change_pp": 2.3,
-  "om_change_pp": 7.8,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2021-12-31"
- },
  "FGR.PA": {
   "inflation_resilience": "mixed",
   "inflation_resilience_source": "computed",
@@ -3936,18 +4157,12 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
- "FNTN.DE": {
-  "inflation_resilience": "resilient",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 31.3% (year to 2019-12) -> 34.3% in the worst inflation year (year to 2021-12) = +3.0pp, operating margin +0.6pp",
-  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 31.3,
-  "gm_shock_pct": 34.3,
-  "gm_change_pp": 3.0,
-  "om_change_pp": 0.6,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2021-12-31"
+ "FNB": {
+  "inflation_resilience": "unknown",
+  "inflation_resilience_source": "financials",
+  "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
+  "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
  },
  "FOUR.L": {
   "inflation_resilience": "mixed",
@@ -3988,6 +4203,32 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
+ "FSLR": {
+  "inflation_resilience": "exposed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 17.9% (year to 2019-12) -> 2.7% in the worst inflation year (year to 2022-12) = -15.3pp, operating margin +4.2pp",
+  "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 17.9,
+  "gm_shock_pct": 2.7,
+  "gm_change_pp": -15.3,
+  "om_change_pp": 4.2,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2022-12-31"
+ },
+ "FTAI": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 20.8% (year to 2019-12) -> 30.8% in the worst inflation year (year to 2022-12) = +10.1pp, operating margin +10.6pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 20.8,
+  "gm_shock_pct": 30.8,
+  "gm_change_pp": 10.1,
+  "om_change_pp": 10.6,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2022-12-31"
+ },
  "GAW.L": {
   "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
@@ -4001,6 +4242,19 @@
   "base_fy_end": "2019-05-31",
   "shock_fy_end": "2023-05-31"
  },
+ "GE": {
+  "inflation_resilience": "exposed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 28.1% (year to 2019-12) -> 23.2% in the worst inflation year (year to 2021-12) = -4.9pp, operating margin -3.8pp",
+  "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 28.1,
+  "gm_shock_pct": 23.2,
+  "gm_change_pp": -4.9,
+  "om_change_pp": -3.8,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2021-12-31"
+ },
  "GIII": {
   "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
@@ -4013,39 +4267,6 @@
   "om_change_pp": -0.4,
   "base_fy_end": "2020-01-31",
   "shock_fy_end": "2023-01-31"
- },
- "GLW": {
-  "inflation_resilience": "mixed",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 35.1% (year to 2019-12) -> 31.8% in the worst inflation year (year to 2022-12) = -3.3pp, operating margin -1.2pp",
-  "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 35.1,
-  "gm_shock_pct": 31.8,
-  "gm_change_pp": -3.3,
-  "om_change_pp": -1.2,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2022-12-31"
- },
- "GMAB.CO": {
-  "inflation_resilience": "unknown",
-  "inflation_resilience_source": "no_cogs",
-  "inflation_resilience_basis": "no positive cost-of-sales line in the 2019 or 2021-22 filings (bank/insurer-style accounts) - gross margin not measurable",
-  "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
- },
- "GNS.L": {
-  "inflation_resilience": "mixed",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 38.1% (year to 2019-06) -> 34.7% in the worst inflation year (year to 2023-06) = -3.4pp, operating margin -3.2pp",
-  "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 38.1,
-  "gm_shock_pct": 34.7,
-  "gm_change_pp": -3.4,
-  "om_change_pp": -3.2,
-  "base_fy_end": "2019-06-30",
-  "shock_fy_end": "2023-06-30"
  },
  "GNTX": {
   "inflation_resilience": "exposed",
@@ -4106,6 +4327,19 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
+ "HEI": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 42.8% (year to 2019-10) -> 42.5% in the worst inflation year (year to 2022-10) = -0.3pp, operating margin -0.3pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 42.8,
+  "gm_shock_pct": 42.5,
+  "gm_change_pp": -0.3,
+  "om_change_pp": -0.3,
+  "base_fy_end": "2019-10-31",
+  "shock_fy_end": "2022-10-31"
+ },
  "HEM.ST": {
   "inflation_resilience": "unknown",
   "inflation_resilience_source": "no_cogs",
@@ -4125,6 +4359,19 @@
   "om_change_pp": 5.2,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
+ },
+ "HPQ": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 19.0% (year to 2019-10) -> 19.5% in the worst inflation year (year to 2022-10) = +0.5pp, operating margin +0.6pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 19.0,
+  "gm_shock_pct": 19.5,
+  "gm_change_pp": 0.5,
+  "om_change_pp": 0.6,
+  "base_fy_end": "2019-10-31",
+  "shock_fy_end": "2022-10-31"
  },
  "HRMY": {
   "inflation_resilience": "resilient",
@@ -4164,39 +4411,6 @@
   "om_change_pp": -3.1,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
- },
- "IAG.L": {
-  "inflation_resilience": "exposed",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 23.5% (year to 2019-12) -> -12.1% in the worst inflation year (year to 2021-12) = -35.6pp, operating margin -42.9pp",
-  "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 23.5,
-  "gm_shock_pct": -12.1,
-  "gm_change_pp": -35.6,
-  "om_change_pp": -42.9,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2021-12-31"
- },
- "IEP": {
-  "inflation_resilience": "exposed",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 22.0% (year to 2019-12) -> 15.3% in the worst inflation year (year to 2022-12) = -6.7pp, operating margin -3.1pp",
-  "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 22.0,
-  "gm_shock_pct": 15.3,
-  "gm_change_pp": -6.7,
-  "om_change_pp": -3.1,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2022-12-31"
- },
- "IGG.L": {
-  "inflation_resilience": "unknown",
-  "inflation_resilience_source": "financials",
-  "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
-  "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
  },
  "III.L": {
   "inflation_resilience": "unknown",
@@ -4244,26 +4458,6 @@
   "inflation_resilience_basis": "no positive cost-of-sales line in the 2019 or 2021-22 filings (bank/insurer-style accounts) - gross margin not measurable",
   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
- },
- "INVR.L": {
-  "inflation_resilience": "unknown",
-  "inflation_resilience_source": "financials",
-  "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
-  "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
- },
- "IPS.PA": {
-  "inflation_resilience": "resilient",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 64.3% (year to 2019-12) -> 64.7% in the worst inflation year (year to 2021-12) = +0.4pp, operating margin +3.7pp",
-  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 64.3,
-  "gm_shock_pct": 64.7,
-  "gm_change_pp": 0.4,
-  "om_change_pp": 3.7,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2021-12-31"
  },
  "IT": {
   "inflation_resilience": "resilient",
@@ -4343,19 +4537,6 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
- "LBRT": {
-  "inflation_resilience": "exposed",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 10.2% (year to 2019-12) -> -1.7% in the worst inflation year (year to 2021-12) = -11.9pp, operating margin -12.1pp",
-  "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 10.2,
-  "gm_shock_pct": -1.7,
-  "gm_change_pp": -11.9,
-  "om_change_pp": -12.1,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2021-12-31"
- },
  "LEU": {
   "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
@@ -4394,6 +4575,19 @@
   "om_change_pp": -8.0,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
+ },
+ "LRCX": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 45.1% (year to 2019-06) -> 44.6% in the worst inflation year (year to 2023-06) = -0.5pp, operating margin +4.2pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 45.1,
+  "gm_shock_pct": 44.6,
+  "gm_change_pp": -0.5,
+  "om_change_pp": 4.2,
+  "base_fy_end": "2019-06-30",
+  "shock_fy_end": "2023-06-25"
  },
  "LRN": {
   "inflation_resilience": "resilient",
@@ -4513,6 +4707,32 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
+ "MPWR": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 55.2% (year to 2019-12) -> 56.8% in the worst inflation year (year to 2021-12) = +1.6pp, operating margin +5.4pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 55.2,
+  "gm_shock_pct": 56.8,
+  "gm_change_pp": 1.6,
+  "om_change_pp": 5.4,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2021-12-31"
+ },
+ "MTSI": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 35.2% (year to 2019-09) -> 51.2% in the worst inflation year (year to 2021-10) = +16.0pp, operating margin +32.5pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 35.2,
+  "gm_shock_pct": 51.2,
+  "gm_change_pp": 16.0,
+  "om_change_pp": 32.5,
+  "base_fy_end": "2019-09-27",
+  "shock_fy_end": "2021-10-01"
+ },
  "MULTI.OL": {
   "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
@@ -4572,6 +4792,19 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
  },
+ "NVDA": {
+  "inflation_resilience": "exposed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 62.0% (year to 2020-01) -> 56.9% in the worst inflation year (year to 2023-01) = -5.1pp, operating margin -10.4pp",
+  "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 62.0,
+  "gm_shock_pct": 56.9,
+  "gm_change_pp": -5.1,
+  "om_change_pp": -10.4,
+  "base_fy_end": "2020-01-26",
+  "shock_fy_end": "2023-01-29"
+ },
  "NWG.L": {
   "inflation_resilience": "unknown",
   "inflation_resilience_source": "financials",
@@ -4591,6 +4824,19 @@
   "om_change_pp": -0.2,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
+ },
+ "NXT": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 8.6% (year to 2019-03) -> 10.1% in the worst inflation year (year to 2022-03) = +1.5pp, operating margin +4.3pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 8.6,
+  "gm_shock_pct": 10.1,
+  "gm_change_pp": 1.5,
+  "om_change_pp": 4.3,
+  "base_fy_end": "2019-03-31",
+  "shock_fy_end": "2022-03-31"
  },
  "ODF.OL": {
   "inflation_resilience": "resilient",
@@ -4630,6 +4876,13 @@
   "om_change_pp": -1.8,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
+ },
+ "ORI": {
+  "inflation_resilience": "unknown",
+  "inflation_resilience_source": "financials",
+  "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
+  "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
  },
  "OTEC.OL": {
   "inflation_resilience": "exposed",
@@ -4717,6 +4970,19 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
  },
+ "POST": {
+  "inflation_resilience": "exposed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 29.0% (year to 2019-09) -> 21.5% in the worst inflation year (year to 2022-09) = -7.4pp, operating margin -6.6pp",
+  "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 29.0,
+  "gm_shock_pct": 21.5,
+  "gm_change_pp": -7.4,
+  "om_change_pp": -6.6,
+  "base_fy_end": "2019-09-30",
+  "shock_fy_end": "2022-09-30"
+ },
  "PROX.BR": {
   "inflation_resilience": "mixed",
   "inflation_resilience_source": "computed",
@@ -4764,16 +5030,16 @@
   "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
  },
- "RITM": {
-  "inflation_resilience": "exposed",
+ "RMBS": {
+  "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 85.1% (year to 2019-12) -> 61.6% in the worst inflation year (year to 2022-12) = -23.5pp, operating margin +65.9pp",
-  "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
+  "inflation_resilience_basis": "gross margin 65.3% (year to 2019-12) -> 69.0% in the worst inflation year (year to 2022-12) = +3.7pp, operating margin +55.3pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 85.1,
-  "gm_shock_pct": 61.6,
-  "gm_change_pp": -23.5,
-  "om_change_pp": 65.9,
+  "gm_base_pct": 65.3,
+  "gm_shock_pct": 69.0,
+  "gm_change_pp": 3.7,
+  "om_change_pp": 55.3,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
  },
@@ -4824,6 +5090,19 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
+ "SKHY": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 30.2% (year to 2019-12) -> 35.0% in the worst inflation year (year to 2022-12) = +4.9pp, operating margin +5.2pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 30.2,
+  "gm_shock_pct": 35.0,
+  "gm_change_pp": 4.9,
+  "om_change_pp": 5.2,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2022-12-31"
+ },
  "SLM": {
   "inflation_resilience": "unknown",
   "inflation_resilience_source": "financials",
@@ -4856,6 +5135,26 @@
   "om_change_pp": -10.3,
   "base_fy_end": "2019-07-31",
   "shock_fy_end": "2022-07-31"
+ },
+ "SMTC": {
+  "inflation_resilience": "resilient",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 58.5% (year to 2020-01) -> 62.2% in the worst inflation year (year to 2022-01) = +3.8pp, operating margin +9.9pp",
+  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 58.5,
+  "gm_shock_pct": 62.2,
+  "gm_change_pp": 3.8,
+  "om_change_pp": 9.9,
+  "base_fy_end": "2020-01-26",
+  "shock_fy_end": "2022-01-30"
+ },
+ "SNEX": {
+  "inflation_resilience": "unknown",
+  "inflation_resilience_source": "financials",
+  "inflation_resilience_basis": "Financial Services: no cost-of-sales line, so margin pass-through is not measurable",
+  "inflation_resilience_plain": "inflation resilience not measurable from its accounts",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02"
  },
  "SOFF.OL": {
   "inflation_resilience": "resilient",
@@ -5000,19 +5299,6 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
- "TOR.WA": {
-  "inflation_resilience": "resilient",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 4.7% (year to 2019-12) -> 13.0% in the worst inflation year (year to 2021-12) = +8.3pp, operating margin +6.7pp",
-  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 4.7,
-  "gm_shock_pct": 13.0,
-  "gm_change_pp": 8.3,
-  "om_change_pp": 6.7,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2021-12-31"
- },
  "TPB": {
   "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
@@ -5117,18 +5403,18 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
- "VC": {
+ "UI": {
   "inflation_resilience": "exposed",
   "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 21.3% (year to 2019-12) -> 15.2% in the worst inflation year (year to 2022-12) = -6.0pp, operating margin +1.4pp",
+  "inflation_resilience_basis": "gross margin 46.3% (year to 2019-06) -> 39.2% in the worst inflation year (year to 2023-06) = -7.1pp, operating margin -5.9pp",
   "inflation_resilience_plain": "its margins were squeezed by the 2021-22 inflation",
   "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 21.3,
-  "gm_shock_pct": 15.2,
-  "gm_change_pp": -6.0,
-  "om_change_pp": 1.4,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2022-12-31"
+  "gm_base_pct": 46.3,
+  "gm_shock_pct": 39.2,
+  "gm_change_pp": -7.1,
+  "om_change_pp": -5.9,
+  "base_fy_end": "2019-06-30",
+  "shock_fy_end": "2023-06-30"
  },
  "VEFAB.ST": {
   "inflation_resilience": "unknown",
@@ -5170,19 +5456,6 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2022-12-31"
  },
- "VRLA.PA": {
-  "inflation_resilience": "resilient",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 21.0% (year to 2019-12) -> 21.4% in the worst inflation year (year to 2021-12) = +0.4pp, operating margin +0.4pp",
-  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 21.0,
-  "gm_shock_pct": 21.4,
-  "gm_change_pp": 0.4,
-  "om_change_pp": 0.4,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2021-12-31"
- },
  "VRSN": {
   "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
@@ -5196,6 +5469,19 @@
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
  },
+ "VRT": {
+  "inflation_resilience": "mixed",
+  "inflation_resilience_source": "computed",
+  "inflation_resilience_basis": "gross margin 29.9% (year to 2019-12) -> 28.4% in the worst inflation year (year to 2022-12) = -1.5pp, operating margin -1.1pp",
+  "inflation_resilience_plain": "its margins dipped in the 2021-22 inflation",
+  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
+  "gm_base_pct": 29.9,
+  "gm_shock_pct": 28.4,
+  "gm_change_pp": -1.5,
+  "om_change_pp": -1.1,
+  "base_fy_end": "2019-12-31",
+  "shock_fy_end": "2022-12-31"
+ },
  "WBD.MI": {
   "inflation_resilience": "resilient",
   "inflation_resilience_source": "computed",
@@ -5208,19 +5494,6 @@
   "om_change_pp": -5.9,
   "base_fy_end": "2019-12-31",
   "shock_fy_end": "2021-12-31"
- },
- "WDC": {
-  "inflation_resilience": "resilient",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 22.6% (year to 2019-06) -> 22.2% in the worst inflation year (year to 2023-06) = -0.4pp, operating margin -9.3pp",
-  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 22.6,
-  "gm_shock_pct": 22.2,
-  "gm_change_pp": -0.4,
-  "om_change_pp": -9.3,
-  "base_fy_end": "2019-06-30",
-  "shock_fy_end": "2023-06-30"
  },
  "WHR": {
   "inflation_resilience": "resilient",
@@ -5260,19 +5533,6 @@
   "om_change_pp": 9.1,
   "base_fy_end": "2019-03-31",
   "shock_fy_end": "2023-03-31"
- },
- "WKL.AS": {
-  "inflation_resilience": "resilient",
-  "inflation_resilience_source": "computed",
-  "inflation_resilience_basis": "gross margin 66.8% (year to 2019-12) -> 68.5% in the worst inflation year (year to 2021-12) = +1.6pp, operating margin +1.5pp",
-  "inflation_resilience_plain": "kept its margins through the 2021-22 inflation",
-  "inflation_resilience_method": "gross-margin change, worst fiscal year ending 2021-07..2023-06 vs the last fiscal year ending 2019-01..2020-02",
-  "gm_base_pct": 66.8,
-  "gm_shock_pct": 68.5,
-  "gm_change_pp": 1.6,
-  "om_change_pp": 1.5,
-  "base_fy_end": "2019-12-31",
-  "shock_fy_end": "2021-12-31"
  },
  "WPP.L": {
   "inflation_resilience": "resilient",

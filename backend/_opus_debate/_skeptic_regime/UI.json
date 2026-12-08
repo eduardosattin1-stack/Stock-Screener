@@ -1,1 +1,16 @@
-{"symbol":"UI", "verdict":"SKIPPED_LOW_CONVICTION"}
+{
+ "symbol": "UI",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": "None found. The strongest attack is price, not facts: at $745.51 (7 December 2026) the shares still trade above the record's own $690 base value, so there is no discount to protect a buyer if growth stops. That is a reason not to buy here, and the record already says so.",
+ "corrections": "1) Missing from the bear case: two tax disputes with no reserve. The 10-Q puts the US tax dispute over fiscal 2015 and 2016 at about $50.0M before interest and penalties, and $60.3M is on deposit with the Hong Kong tax office. Together that is $110.3M, or about $1.80 a share. It does not move any value level. The larger risk is that Hong Kong's challenge to the offshore exemption could raise future tax; the filing does not size this. 2) The bear case is called a repeat of the 2022-2024 squeeze but assumes a 32% enterprise operating margin. Company-wide operating margin was 28.1% in fiscal 2023 and 25.9% in fiscal 2024. Sensitivity only, not a correction to the $360 level: with the record's revenue, multiples and net cash, a 38.4% gross margin and current overhead give about $333 a share, and the fiscal 2024 operating margin gives about $300. 3) Purchase commitments plus inventory equal 16.1 months of cost of goods at the last-twelve-month pace, as stated, but 14.2 months at the September-quarter pace. NOT VERIFIED: SEC.gov refused the download and the web search limit was used up, so management's explanation of the 47.3% gross margin was not read. The financial notes do not mention any tariff refund, but a one-off benefit cannot be ruled out. The March and June purchase commitments, Robert Pera's holding and the 4 December 8-K were also not rechecked.",
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "10-Q filed 2026-11-06 for the quarter ended 2026-09-30 (read through FMP's structured copy): revenue $1,026.2M, of which enterprise $941.3M and service provider $84.9M; gross profit $485.3M (47.3%); operating income $391.5M; net income $320.5M; 60,501,732 shares outstanding.",
+  "Same 10-Q, balance sheet and Note 10: cash and investments $845.5M, no financial debt, operating leases $76.0M, inventory $779.3M (finished goods $689.7M, down from $703.4M), purchase commitments $1,776.0M. The Velocity Wi-Fi 6 patent suit filed 2026-07-30 is the only litigation singled out as potentially material.",
+  "Same 10-Q, income tax note: about $50.0M US exposure for fiscal 2015 and 2016, awaiting a Tax Court trial date, and $60.3M of Hong Kong deposits. No reserve for either.",
+  "10-K figures through FMP (filed 2024-08-23 and 2026-08-21): fiscal 2024 gross margin 38.4% and operating margin 25.9%; fiscal 2026 gross margin 46.2% and operating margin 36.2%."
+ ]
+}

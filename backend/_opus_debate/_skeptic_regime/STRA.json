@@ -1,31 +1,25 @@
 {
   "symbol": "STRA",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "Share count: record divides by 21.88M shares; after the Q3-2026 buyback of ~347k shares the diluted count is ~21.4M (Q2-2026 diluted weighted 21.736M less Q3 repurchases; Q3 basic weighted 21.028M). Per-share levels are understated by ~2%.",
-    "Net cash after leases: 10-Q 2026-09-30 shows cash+ST investments $131.6M + $7.0M LT investments (management: $139M, no debt) less $102.9M lease liabilities = ~+$36M, not +$29M.",
-    "Applied to the record's own bear SoP: ($496M + $440M + $32M + $36M) / 21.4M = ~$46.9 vs $45. Footnote-level; thesis arithmetic intact.",
-    "Context, not a correction: Q3-2026 GAAP loss of -$4.68/sh is the $134M non-cash Australia goodwill/intangible impairment; adjusted EPS rose 4% to $1.69. The ANZ book value is now written down, so the bear's $8M x 4 ANZ line is not a stale pre-impairment anchor.",
-    "Bear facts verified on the 2026-11-05 call: US HE enrollment -1% to ~84,700, unaffiliated -4% (8th straight decline), Australia enrollment -9%, onshore transfer market effectively closed, 2027 revenue guided flat, ~$50M growth investments with productivity savings offsetting nearly half (opex +2%), ETS margin down 300-400bp in 2027, notional 2026 outlook abandoned. Management declined to quantify US starts or AI-search impact. Sophia revenue growth 20% (subscribers +22%); slowdown attributed to anniversarying one large corporate client.",
-    "Hidden-disqualifier check: the only 'litigation' is a plaintiff-firm solicitation (Ademi LLP, 2026-11-05) after a >20% drop - no filed suit found. Regulatory risk from the incoming Democratic Congress (Jan 2027) on for-profit higher ed / federal aid is real but unquantified - a soft overhang, not a kill fact. No debt, no covenants, no preferred stack.",
-    "Why not REFUTED: at $54.12 the stock trades at ~6.8x run-rate FCF (9M-2026 FCF $137M, +8% y/y) with net cash; even on a ~$5.9 2027 EPS after the investment drag, the $72 base is ~12x. The bear's melting-enrollment case is the risk, not a fact that breaks the thesis - but the 'soft extended' catalyst (return to notional growth in 2028) is management-promise driven and should not be scored as hard."
+    "No valuation level moves. The share count of 21.88M is right: live market cap of $1,131.5M / $51.707 = 21.88M, and common stock of $219K at 9-30 is consistent with it. The 2026-11-30 skeptic file's change to 21.4M shares used a weighted average and should not be carried forward.",
+    "Net cash: cash and securities of $138.6M less $102.9M of leases is $35.7M. The record uses about $9M, which is $26.7M (about $1.20 a share) more cautious. I did not trace that deduction; the unpaid back-pay reserve of about $13.9M explains roughly half. It errs against the stock, so it is left unchanged.",
+    "Stale-anchor check: passed. The adverse case is built on reduced 2027 operating income ($151M), below my rough reading of guidance. Flat revenue of about $1.29B and operating expenses up 2% imply about $178M if the 2026 cost base includes the Australian back-pay charge, or about $192M if it does not. These are my estimates, not company figures.",
+    "Strongest surviving attack: the $72 base value needs about 8.2 to 8.8 times that 2027 operating income. Perdoceo trades at about 4.5 to 5 times trailing operating income, depending on how debt and leases are counted. This is a judgement about the multiple, not a wrong number, so no fair value is restated.",
+    "Forecast credibility is poor. On 2026-07-29 the chief executive was 'more than confident' of 200 basis points of margin expansion over 2026 and 2027, and expected revenue growth to return to about 5% within a year. On 2026-11-05 he guided 2027 revenue flat and margins down in all three segments. The promised return to growth in 2028 is a soft catalyst.",
+    "Wording note on the bear case: 'missed in all three quarters' needs care for Q2 2026. Reported adjusted earnings of $1.76 included the $13M Australian charge; an analyst on the call said results beat expectations on a like-for-like basis. Management also gave a direction on U.S. new students (net growth expected in 2027), though no current figure.",
+    "Not independently verified: the High Court refusal of 2026-08-06, the second back-pay suit of 2026-09-10, the 87.98% federal revenue share at Strayer, and the cyber class actions. SEC.gov refused the filing download and the web search budget was used up. These rest on the dossier's reading of the 10-Q and 10-K. The $15M allowance for the second suit is an assumption and the true exposure is unknown.",
+    "Why not refuted: the company reported nine-month free cash flow of $137M, up 8%, with no debt drawn. The Q3 loss came from a $134M non-cash Australian write-down. I found no covenant, preferred stock or dilution problem. The securities-fraud item found is a law-firm solicitation, not a filed complaint."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
-  "corrections_typed": [
-    {
-      "field": "bear_px",
-      "from": 45.0,
-      "to": 46.9,
-      "basis": "10-Q 2026-09-30 (filed 2026-11-05): net cash after leases ~$36M (139 - 103) not $29M; diluted shares ~21.4M after Q3 buyback of ~347k, not 21.88M -> (496+440+32+36)/21.4 = $46.9"
-    }
-  ],
+  "corrections_typed": [],
   "evidence": [
-    "Strategic Education 10-Q for quarter ended 2026-09-30, filed 2026-11-05 (FMP statements): cash $126.6M + ST inv $5.0M + LT inv $7.0M, lease liabilities $102.9M, no debt; Q3 net loss -$98.3M incl. impairment; Q3 basic weighted shares 21.028M; Q2 diluted 21.736M.",
-    "Q3 2026 earnings call transcript, 2026-11-05: $134M Australia goodwill/intangible impairment; US HE enrollment -1% to ~84,700; Australia enrollment -9%; 2027 revenue 'most likely flat'; ~$50M investments, opex +2%; ETS margin -300 to -400bp; repurchased ~347k shares for $28.5M; $139M cash and marketable securities, no debt.",
-    "Business Wire press release 2026-11-05, 'Strategic Education, Inc. Reports Third Quarter 2026 Results': revenue +1.6% to $325.1M.",
-    "GlobeNewsWire 2026-11-05, Ademi LLP investigation notice (solicitation only, no filed complaint); FMP quote 2026-11-30: price $54.12, 52w range $50.31-$89.73."
+    "Q3 2026 earnings call, 2026-11-05 (FMP transcript): 2027 revenue most likely flat; about $50M of investment, nearly half offset, operating expenses up 2%; technology-services margin down 300-400bp; technology-services revenue +12%; U.S. enrollment -1% to about 84,700; Australian enrollment -9%; visa approvals down as much as 80% in some months; nine-month free cash flow $137M; $139M of cash and securities, no debt.",
+    "10-Q for the quarter ended 2026-09-30, filed 2026-11-05 (balance sheet via FMP, not the SEC page): cash $126.6M, short-term investments $5.0M, long-term investments $7.0M, lease liabilities $102.9M, no borrowings, common stock $219K.",
+    "Q2 2026 earnings call, 2026-07-29 (FMP transcript): $13M Australian back-pay charge kept inside adjusted results; 'more than confident' on 200bp of margin expansion over 2026 and 2027; High Court appeal then pending.",
+    "Perdoceo 10-Q filed 2026-11-05 (via FMP) and live quotes 2026-12-07: cash and investments $776.9M, trailing operating income $215.0M, market cap $1,738.9M; STRA $51.71, market cap $1,131.5M."
   ]
 }

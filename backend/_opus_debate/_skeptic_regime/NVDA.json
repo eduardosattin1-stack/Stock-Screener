@@ -1,0 +1,29 @@
+{
+  "symbol": "NVDA",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact found. The strongest attack is on the catalyst: the delayed quarterly report is an intention, not a commitment. Nvidia's December 4 late-filing notice says only that it 'intends' to file within the extension, which ends December 9. It also warns that more control deficiencies could be found, and that the accounting effects of certain Taiwan shipments are still being re-evaluated. The same notice says the weaknesses did not cause a misstatement of previously issued statements, so the reported numbers stand for now. A missed December 9 deadline, or any restatement, would break the case.",
+  "corrections": "1) Net cash is overstated. The record's $59.6B (about $2.50 per share) matches $97.7B of cash and securities less $38.1B of debt and leases, but that $97.7B includes $44.2B of listed shares. Without them, net cash is $15.4B, or about $0.64 per share. 2) Those listed shares have fallen. The holdings in Nvidia's September 30 13F are worth about $31.7B at December 7 intraday prices, against $44.2B on the October 25 balance sheet. That assumes the holdings are unchanged since September 30. The $12.5B drop is worth about $0.50 per share and is applied to the base and bear values. If the record's separate $50B for equity stakes also includes listed shares, they are counted twice and the base would be about $176; the record does not say, so this is not applied. 3) The bear case is milder than described. Its $358B of revenue is 31% below four times the $130B guidance for next quarter, but that quarter has 14 weeks. Adjusted for that, the cut is about 26%, and it is 23% against the October quarter annualized. 4) The bear case omits a little over $100B of data center lease and cloud service commitments stated on the November 17 call. It also omits that $2.4B of October-quarter sales were licensed Hopper chips to China, which have stopped. 5) In the other direction, management said most guarantees start only once sites are financed and ready, and the $105B campus begins coming online in 2028, so near-term cash exposure is smaller than the headline. 6) The price has moved: $126.76 intraday on December 7, against $138.81 in the record. 7) The notice goes further than the bear case says: the conclusions on disclosure controls in the April and July quarterly reports are also withdrawn, and possible related-party disclosure is part of the issue. Process note: the base-case valuation breakdown was read to check the arithmetic, which goes beyond the bear-only fields; the bull thesis was not read. Web search was unavailable (budget used up), so this rests on SEC filings, FMP data and one press article.",
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 178,
+      "to": 177.5,
+      "basis": "Listed shares inside the record's $59.6B net cash: $44.2B at 2026-10-25 (8-K, 2026-11-17) vs about $31.7B for the 13F holdings (filed 2026-11-16) at 2026-12-07 intraday prices; -$12.5B / 24.1B shares = -$0.52, rounded to -$0.50"
+    },
+    {
+      "field": "bear_px",
+      "from": 80,
+      "to": 79.5,
+      "basis": "Same re-marking of listed shares, assuming the bear case starts from the same net cash figure: -$12.5B / 24.1B shares = -$0.52, rounded to -$0.50 (8-K 2026-11-17; 13F filed 2026-11-16; FMP quotes 2026-12-07)"
+    }
+  ],
+  "evidence": [
+    "2026-12-04, Nvidia Form NT 10-Q (SEC, 0001045810-26-000095), read via page summary: material weaknesses in control environment and information flow; January 2026 controls conclusion and PwC's controls report no longer to be relied on; no misstatement of previously issued statements; Taiwan shipments under re-evaluation; 'intends' to file within the extension.",
+    "2026-11-17, Nvidia Form 8-K results release (SEC, 0001045810-26-000088): nine-month free cash flow $113.7B; equity gains $25.5B pre-tax; listed shares $44.2B; non-marketable securities $65.5B; next-quarter guidance $130B +/-3% including an extra week, gross margin 71-72%.",
+    "2026-11-17, Nvidia Q3 fiscal 2027 earnings call (FMP transcript): purchase commitments $390B; guarantees $118B including $105B for the PORTS-Pike campus; neocloud commitments $32B; data center lease and cloud commitments a little over $100B; licensed Hopper sales to China $2.4B, now stopped.",
+    "2026-11-16, Nvidia Form 13F-HR (SEC, 0001045810-26-000084): 161.1M Intel, 130.5M SpaceX and 47.2M CoreWeave shares among eight holdings, $48.3B in total as reported."
+  ]
+}

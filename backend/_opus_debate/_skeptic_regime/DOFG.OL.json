@@ -1,22 +1,21 @@
 {
  "symbol": "DOFG.OL",
- "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "verdict": "CONFIRMED",
  "kill_fact": null,
  "corrections": [
-  "Adverse case may double-count leases: the IFRS Q3 2026 balance sheet shows total debt $1,637M including $159M of IFRS 16 leases and cash $400M, so IFRS net debt is $1,237M INCLUDING leases. The $1,347M management-basis figure sits $110M above that (half of DOFCON), which is consistent with it already including leases; if so, the sop_bear deduction of $1,506M overstates net debt by $159M and the adverse case is about NOK 82 rather than NOK 76 ((1,906+159)/247.78 x 9.867). Not verified against the management-reporting note, so the record's conservative figure is left in place and no typed correction is applied.",
-  "Bear cash-conversion facts verify: TTM to 2026-09-30 operating cash flow $555M, capex $421M, free cash flow $134.7M against dividends paid $353.6M; the gap is bridged by vessel-sale proceeds (other investing inflow $161M).",
-  "Live price NOK 127.5 (2026-11-25) vs record NOK 127.1; USD/NOK 9.867 vs 9.858 in the record - immaterial.",
-  "Petrobras pipe-lay contracts: guided on 2026-11-12 to be signed within one to three weeks; no signing announcement found in FMP news/press releases as of 2026-11-25 (web search unavailable this run). Treat as approved-but-unsigned, i.e. the catalyst is soft, consistent with SOFT_EXTENDED."
+  "No number moved. Net debt of $1,347M, Q3 EBITDA of $219M before sale gains, the $228M / $863M / $896M / $896M analyst figures and the trailing cash flow all match the sources.",
+  "Strongest finding, not a kill: there is no discount at this price. The live quote of NOK 142.8 is about 5% above the record's own base value of NOK 135.5, and trailing free cash flow of $134.7M covers only 38% of the $353.6M of dividends paid.",
+  "The three Petrobras pipe-layer contracts are still unsigned in public: no release appears on the company or Cision pages after 25 November 2026, past the one-to-three-week hope voiced on 12 November. The catalyst stays soft.",
+  "Not independently checked: that the $1,347M already includes leases, and the report's covenant, contingency and dilution notes (the PDF could not be read and web search was unavailable). The lease treatment rests on the dossier's direct reading of the report."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "FMP balance sheet Q3 2026 (period end 2026-09-30, USD): cash $400M, short-term debt $113M, long-term debt $1,365M, lease liabilities $159M, total debt $1,637M, net debt $1,237M, equity $2,132M",
-  "FMP TTM cash flow to 2026-09-30: OCF $555.3M, capex -$420.6M, FCF $134.7M, dividends paid -$353.6M, other investing +$161.3M",
-  "FMP quote DOFG.OL 2026-11-25: NOK 127.5, market cap NOK 31.40B (implies ~246.3M shares, consistent with 247.78M diluted); USDNOK 9.867",
-  "DOF Q3 2026 results call 2026-11-12 (via dossier): Petrobras contracts approved, signing expected 'within a week or two or three'; 2026 EBITDA guide trimmed ~$10M; utilisation 86%"
- ],
- "note": "Bear attacked, thesis survives: load-bearing bear inputs (net debt, leases, share count, FCF vs dividend gap) verify; no litigation, covenant, dilution or regulatory disqualifier found. Upside to base is thin (~6%) and the dividend outruns FCF - a valuation weakness, not a kill fact."
+  "DOF Group Q3 2026 results release, 2026-11-12 (news.cision.com, c4423457): EBITDA $240M, $219M before sale gains; net interest-bearing debt $1,347M; 1.6x last-twelve-month EBITDA; utilisation 86%; dividend $0.40 per share paid 30 November",
+  "DOF company-compiled analyst consensus, 2026-11-09 (dof.com, 7 analysts): EBITDA Q3 $228M, 2026 $863M, 2027 $896M, 2028 $896M; 2027 capital spending $316M, net interest $86M",
+  "FMP quarterly cash flow, four quarters to 2026-09-30: free cash flow $134.7M, dividends paid $353.6M; FMP quotes 2026-12-07: DOFG.OL NOK 142.8, USD/NOK 9.888",
+  "DOF release on Skandi Forza, 2026-11-24 (news.cision.com, c4428529): gain about $35M, net cash about $30M, two-year bareboat charter back; DOF and Cision news lists checked 2026-12-07 show no Petrobras pipe-layer signing"
+ ]
 }

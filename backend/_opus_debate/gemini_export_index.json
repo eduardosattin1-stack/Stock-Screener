@@ -137,5 +137,51 @@
     "value"
    ]
   }
+ },
+ "2026-W50": {
+  "scope": "debated",
+  "exported_at": "2026-12-07T16:35:41",
+  "books": {
+   "000270.KS": [
+    "value"
+   ],
+   "1698.HK": [
+    "value"
+   ],
+   "2601.HK": [
+    "apex",
+    "value"
+   ],
+   "2618.HK": [
+    "value"
+   ],
+   "ADBE": [
+    "apex",
+    "value"
+   ],
+   "BCRX": [
+    "value"
+   ],
+   "DECK": [
+    "value"
+   ],
+   "DUE.DE": [
+    "apex",
+    "value"
+   ],
+   "INCH.L": [
+    "value"
+   ],
+   "MGNS.L": [
+    "value"
+   ],
+   "STRA": [
+    "apex",
+    "value"
+   ],
+   "SWON.SW": [
+    "value"
+   ]
+  }
  }
 }

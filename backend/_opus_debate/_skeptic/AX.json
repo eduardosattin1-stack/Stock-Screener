@@ -1,0 +1,36 @@
+{
+ "symbol": "AX",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "Missing from the bear case: a FINRA arbitration panel ruled against Axos Clearing on 2026-06-05 for about $49M (customers of the failed broker Worden Capital). The company accrued only $21M, in the June 2026 quarter, and has asked a federal court in Manhattan to vacate the award. Courts rarely do. If the award stands, about $28M more hits pre-tax profit: $28M x (1 - 26% tax) / 56.8M shares = about $0.36 a share. I found no ruling or settlement. The September 10-Q contingencies note, as read, no longer mentions the case; I could not establish why.",
+  "Net write-offs in the September quarter were $70.7M ($73.9M written off less $3.2M recovered), not about $67.5M. The record's figure left out a $3.2M release of the reserve for undrawn commitments, so the charge for loans was $27.7M, not $24.5M. The reserve fall of $43.0M to $304.4M (1.16% of loans) is right.",
+  "The credit clean-up is weaker than it looks. Substandard loans fell $82M ($401.5M to $319.6M), and by my estimate about $65M of that is simply the two loans being written off. Non-accrual commercial and industrial loans fell only $5M ($77.1M to $72.0M) despite those write-offs, which implies roughly $60M of new problem loans in the quarter. Management confirmed two: one mostly backed by real estate appraised at the loan balance, and one cash-flow loan with 'definitely higher potential loss content'. Special mention loans (the early-warning grade) rose 18% to $215.8M. The June quarter also had a separate specific write-off, so 'two isolated' losses understates the run.",
+  "Part of earnings runs off. Loans bought from the FDIC in December 2023 at a 37% discount help purchased loans yield 11.5% against 7.3% for the rest. My estimate from those yields: about $46M a year before tax, or roughly $0.60 a share (6-7% of the $9.00 run-rate). Prepayment fees of $6.8M (year ago $0.7M) are also expected to fall this quarter.",
+  "Why it survives: net income of $129.6M, diluted EPS of $2.25, tangible book of $52.68 a share and a 12.22% core capital ratio all check out, on figures dated after the latest deposit purchase closed. There is no preferred stock. Return on tangible equity is about 17% annualised, or about 16% without the FDIC benefit. At a 10.5% cost of equity and 4% growth (my assumptions) that supports about 1.9-2.0 times tangible book, or roughly $99-108 a share. The $105 fair value sits inside that range, towards the top. Returns are above the cost of capital, so the discount is not a melting business.",
+  "Price has moved since the record: $83.90 on 2026-12-07 against $87.10, with a 52-week low of $81.03. No company news explains the fall; the only new filing is the retirement of Axos Bank's chief operating officer, effective 2027-01-08. The next real test is the December-quarter report, due around late January 2027."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [
+  {
+   "field": "base_fv_px",
+   "from": 105.0,
+   "to": 104.6,
+   "basis": "FY2026 10-K (filed 2026-08-20) contingencies note: FINRA award about $49M, $21M accrued; unaccrued $28M x 0.74 after tax / 56.78M shares = $0.36 a share, one-off deduction"
+  },
+  {
+   "field": "bear_px",
+   "from": 66.0,
+   "to": 65.6,
+   "basis": "Same one-off deduction of $0.36 a share for the unaccrued part of the FINRA award (FY2026 10-K filed 2026-08-20); 1.25 x tangible book of $52.68 = $65.85 before it"
+  }
+ ],
+ "evidence": [
+  "Axos 10-Q for 2026-09-30 (filed 2026-10-29), loans and allowance note: reserve $347,375K + provision $27,687K - write-offs $73,906K + recoveries $3,205K = $304,361K; C&I non-accrual $71,957K vs $77,143K; special mention $215,783K vs $182,575K; substandard $319,561K vs $401,523K. https://www.sec.gov/Archives/edgar/data/1299709/000129970926000083/R12.htm",
+  "Axos earnings release (8-K, 2026-10-29): diluted EPS $2.25, tangible book $52.68 a share, net interest margin 4.64%, reserve 1.16% of loans, core capital ratio 12.22%. https://www.sec.gov/Archives/edgar/data/1299709/000129970926000081/pressrelease20260930axearn.htm",
+  "Axos FY2026 10-K (filed 2026-08-20), commitments and contingencies note: FINRA award of about $49M on 2026-06-05, $21M liability recorded, petition to vacate filed. https://www.sec.gov/Archives/edgar/data/1299709/000129970926000060/R27.htm",
+  "Axos earnings call, 2026-10-29 (FMP transcript): new cash-flow loan on non-accrual, syndicated cash-flow book $459M, reserve guided to 1.1-1.2% of loans, purchased loans yield 11.5% vs 7.3%, prepayment fees expected to fall."
+ ]
+}

@@ -3,20 +3,21 @@
  "verdict": "CONFIRMED_WITH_CORRECTIONS",
  "kill_fact": null,
  "corrections": [
-  "Moat screen premise is wrong on returns: the deterministic flag says earns_below_cost_of_capital and returns falling, but reported ROIC ran 7.2% (2021), 9.8% (2022), 8.5% (2023), 8.5% (2024), 9.0% (FY2025), and ROCE rose from 10.8% (2024) to 13.1% (2025). For an A3-rated, low-leverage three-player telecom, a cost of capital of about 6-7% puts these returns above the hurdle, stable to rising. The book is not value-destroying.",
-  "The gross-margin erosion is real but modest: Q3 2026 gross margin was 35.8% (525/1,465) against 37.8% in Q3 2025 (530/1,401), driven by low-margin equipment sales and energy costs. That is a mix and cost effect, not proof of pricing power. Austria remains the eroding leg.",
-  "Load-bearing inputs verify: net debt excluding leases is EUR 143 mn at 2026-09-30 (short-term debt 1,131 + long-term debt 34 - cash 742 - short-term investments 280); leases are EUR 1,367 mn; there are 664.08 mn shares; Q3 2026 revenue was EUR 1,465 mn and net income EUR 194 mn. The live price is EUR 8.46. The bear level of EUR 7.0 (about 8x FCF after leases of about EUR 0.85 per share, with Belarus at zero) is arithmetically consistent and is left unchanged.",
-  "No pricing-power proof was found: Austrian service revenue is still declining and the company has stopped disclosing Austrian ARPU. The thesis survives as a cash-yield and low-multiple case, not as a moat case."
+  "Moat screen, returns: 'below cost of capital and falling' does not hold. We recomputed operating profit (pre-tax profit plus net interest), taxed at 22%, over equity plus debt and leases less cash and short-term investments. Result: about 10.0% (2021), 11.4% (2022), 10.0% (2023), 9.1% (2024), 9.1% (2025) and 9.6% for the twelve months to 2026-09-30. Returns fell after 2022, as lease liabilities rose from EUR 0.7 bn to 2.0 bn in 2023, then stabilised and edged up. They sit above our assumed 6-7% cost of capital for an A3-rated telecom. This is a modest recovery, not a strong uptrend.",
+  "Moat screen, gross margin: the multi-year drop is largely a data-classification break. FMP shows 56.8% for 2024 and 36.2% for 2025 because about EUR 1.07 bn of 'other expenses' in 2024 is zero in 2025 while cost of revenue jumps by EUR 1.26 bn. EBITDA margin was 37.4% / 37.3% / 38.4% / 37.6% for 2022-2025. A smaller like-for-like decline is real: 35.8% in Q3 2026 against 37.8% in Q3 2025.",
+  "Pricing power is not proven. Group service revenue grew 3.9% in Q3 2026, but Austria still declined and was the only market where EBITDA before restructuring did not grow. The thesis survives on cash yield and stable returns, not on a strengthening moat.",
+  "Free float is around 11% (company Corporate Governance Report 2025, including treasury shares), not the roughly 20% in the bear case. Only 29,607 shares (about EUR 0.25 mn) had traded at the 2026-12-07 quote. The controlled-company discount and exit liquidity are worse than the record states.",
+  "The bear case says the shares trade at about 8 times free cash flow. On the company's own measure, after leases and new social plans, it is about 8.8 times: EUR 596 mn (2025) plus 571 mn (9M 2026) less about 528 mn (9M 2025) is EUR 639 mn, or EUR 0.96 per share, at EUR 8.50. The EUR 11.0 base value is then about 11.4 times, an 8.7% yield, which is a re-rating and not today's multiple. The EUR 7.0 bear value still holds. No level is changed.",
+  "Not verified: Belarus and Austria segment profit for 2026, and whether Belarus cash can be paid out. The Q3 report and call transcript could not be read with the permitted tools. The latest Belarus share found was 8% of revenue and 10% of EBITDA for 2023, in line with the record's 10-15% cash-flow assumption. No cause was found for the share price fall."
  ],
  "correction_severity": "minor",
  "kill_scope": "moat",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "FMP key-metrics, annual FY2021-FY2025, from company annual reports: ROIC 7.2%/9.8%/8.5%/8.5%/9.0%; ROCE 13.4%/14.7%/11.8%/10.8%/13.1%; net debt/EBITDA 1.07x (FY2025).",
-  "FMP quarterly income statement for Q3 2026 (period ending 2026-09-30; results release 2026-10-20): revenue EUR 1,465 mn, gross profit EUR 525 mn, EBITDA EUR 598 mn, net income EUR 194 mn. Q3 2025 comparison: revenue EUR 1,401 mn, gross profit EUR 530 mn, EBITDA EUR 572 mn.",
-  "FMP quarterly balance sheet, 2026-09-30: cash EUR 742 mn, short-term investments EUR 280 mn, short-term debt EUR 1,131 mn, long-term debt EUR 34 mn, lease liabilities EUR 1,367 mn. Net debt excluding leases is about EUR 143 mn.",
-  "FMP quote, 2026-11-30: EUR 8.46; 52-week range EUR 8.31-10.50; 200-day average EUR 9.53."
- ],
- "carried_from_book": "regime"
+  "Telekom Austria results release (EQS), 2026-10-20: Q3 revenue +4.6%, service revenue +3.9%, EBITDA before restructuring +1.9% with growth in all markets except Austria; 9M net result +9.9%, free cash flow +8.1%; capex outlook raised to about EUR 850 mn; Moody's A3 confirmed October 2026.",
+  "Telekom Austria FY2025 results release (EQS/OTS), 2026-02-10: free cash flow EUR 596 mn (+3.7%), proposed dividend EUR 0.42 per share. The 9M 2026 figure of EUR 571 mn is from Quartr's public Q3 2026 summary (secondary source).",
+  "A1 Group Corporate Governance Report 2025 (a1.com, posted 2026-05), read via search extract: free float including treasury shares around 11%. OBAG site: 28.42% stake.",
+  "FMP statements (secondary, company-reported figures), FY2021-FY2025 and quarterly to 2026-09-30: equity EUR 5,584 mn, debt and leases EUR 2,532 mn, cash and short-term investments EUR 1,022 mn, 664.08 mn shares. FMP quote 2026-12-07: EUR 8.50."
+ ]
 }

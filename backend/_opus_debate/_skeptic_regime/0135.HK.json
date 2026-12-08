@@ -1,27 +1,20 @@
 {
   "symbol": "0135.HK",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
-  "kill_fact": null,
+  "verdict": "REFUTED",
+  "kill_fact": "Moat erosion is not disproved. In the years that the licensed data shows on the same cost presentation, gross margin fell from 9.1% (2021) and 8.9% (2022) to 7.1% (2025), and was still 7.1% in the first half of 2026. Operating margin fell from 6.3% in 2021 and 2022 to 5.1% in 2025. Return on equity was 7.7% in 2025, against 9.1% in 2024. First-half pre-tax profit has slipped two years running: 7.25bn yuan (2024), 6.74bn (2025), 6.69bn (2026). No primary-source proof of durable pricing power or rising returns was found, so the default verdict stands.",
   "corrections": [
-    "The bear's 'operating profit fell 28% (13.55bn -> 9.71bn yuan, 2023-2025)' compares 2023 EBIT, which excludes 3.08bn of non-operating items, with a 2025 figure in a reclassified presentation. In the 2025 accounts gross profit is 13.4bn against 25.4bn in 2024 on similar revenue, so the line items were re-cut. On a like-for-like basis, profit before tax went 12.59bn (2023) -> 12.64bn (2024) -> 11.36bn (2025), down about 10%, and attributable net income went 5.68bn -> 5.96bn -> 5.21bn, down about 8%. The margin erosion is real but about a third of the size the bear quotes; the thesis arithmetic is unaffected.",
-    "Net cash verifies: cash plus short-term investments 48.06bn against total debt 21.30bn at 30 Jun 2026 gives 26.76bn yuan. But the balance sheet also carries 10.49bn yuan of contract liabilities (customer gas prepayments and connection fees), which are operating working capital, not shareholder surplus. Removing them leaves about 16.27bn yuan, or about 19.1bn HKD at 1.1747. With the same minority look-through ratio as the record (2.70/3.63, about 0.74) over 8.659bn shares, the structural floor is about HK$1.65, not HK$2.70. bear_px is unaffected: the bear already credits net cash at 60%, about HK$1.62, which matches the ex-prepayment figure.",
-    "Returns are below the cost of capital (ROE about 7.9%, ROIC about 5.8%) and the parent controls the cash. This is the priced, structural reason for a roughly 10.7x P/E (HK$7.57 against FY25 EPS of 0.60 yuan, about HK$0.70), not a hidden edge. Base-case upside is only about 13% (HK$8.55). A modest regulated-utility value case, not a deep discount."
+    "The margin decline is real, but 2023 and 2024 cannot be used to measure it. The data service shows gross profit of 26.3bn and 25.4bn yuan for those years on a different cost presentation, against 13.4bn for 2025. Comparing 2021, 2022 and 2025 gives a fall of about 2 percentage points, not a halving. Part of it may be pass-through of higher gas costs or sales mix, which the segment note would show.",
+    "Net cash verifies at 26.76bn yuan on 30 June 2026 (48.06bn cash and short-term investments less 21.30bn debt, leases included). Removing 10.49bn of customer prepayments leaves 16.27bn, which supports the record's HK$1.65 floor. No valuation level changes.",
+    "Limits of this check: the verdict rests on the failure to find proof of a durable moat, not on a new adverse disclosure. The 2026 interim report was located on the company site but could not be read here, and the web-search budget was used up, so segment profits, city-gas margins and contingent liabilities were not checked. Evidence on the other side: attributable profit rose 3.1% in the first half of 2026 and the balance sheet is strong. The previous check (10 November 2026) confirmed the thesis with minor corrections; the change comes from the moat test and the like-for-like margin series, not from new company news."
   ],
   "correction_severity": "minor",
-  "kill_scope": "thesis",
+  "kill_scope": "moat",
   "revised_fv_px": null,
-  "corrections_typed": [
-    {
-      "field": "downside_floor_px",
-      "from": 2.7,
-      "to": 1.65,
-      "basis": "30-Jun-2026 interim balance sheet: net cash 26.76bn CNY includes 10.49bn CNY contract liabilities (customer prepayments); (26.76-10.49)=16.27bn CNY x1.1747 = 19.1bn HKD x record look-through ratio 0.744 / 8.659bn shs = HK$1.65"
-    }
-  ],
+  "corrections_typed": [],
   "evidence": [
-    "Kunlun Energy interim balance sheet 30 Jun 2026 (via FMP licensed statements, reported CNY): cash+ST investments 48.06bn, total debt 21.30bn, contract liabilities 10.49bn, minority interest 24.21bn",
-    "Kunlun Energy FY2023/FY2024/FY2025 annual income statements (via FMP): pre-tax profit 12.59bn / 12.64bn / 11.36bn CNY; attributable net income 5.68bn / 5.96bn / 5.21bn CNY; EPS 0.66 / 0.69 / 0.60 CNY; 8.659bn shares",
-    "FMP live quote 0135.HK 10 Nov 2026: HK$7.57, mkt cap HK$65.25bn, 52-week range 6.34-8.83",
-    "FMP stock-news search for 0135.HK 10 Nov 2026: no new company news or disclosures since the 1H26 results (Aug 2026)"
+    "Kunlun Energy annual income statements, years to 31 Dec 2021 / 2022 / 2025 (company accounts via FMP licensed statements, CNY): revenue 138.95bn / 170.64bn / 188.96bn; gross profit 12.58bn / 15.12bn / 13.44bn; operating profit 8.72bn / 10.80bn / 9.71bn",
+    "Kunlun Energy interim income statements, half years to 30 Jun 2024 / 2025 / 2026 (via FMP, CNY): pre-tax profit 7.249bn / 6.737bn / 6.688bn; attributable profit 3.305bn / 3.161bn / 3.260bn; 1H26 gross profit 7.01bn on revenue of 98.66bn",
+    "Kunlun Energy balance sheet, 30 Jun 2026 (via FMP, CNY): cash and short-term investments 48.06bn, total debt 21.30bn, deferred revenue 10.49bn, minority interest 24.21bn, shareholders' equity 69.38bn",
+    "FMP quote for 0135.HK, 7 Dec 2026: HK$7.455, market value HK$64.26bn, 52-week range HK$6.34-8.83"
   ]
 }

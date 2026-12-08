@@ -1,51 +1,55 @@
 # thyssenkrupp AG (TKA.DE) - a deep dive on management and the setup
-*Prepared 2026-11-25 from five earnings calls (2025-05-15, 2025-08-14, 2025-12-09, 2026-02-12, 2026-08-13), the screener's financial trajectory and live quotes (FMP, 2026-11-25: thyssenkrupp EUR 10.22 on Xetra).*
+*Prepared 2026-12-07, one day before the full-year results, from five earnings calls (2025-05-15, 2025-08-14, 2025-12-09, 2026-02-12, 2026-08-13; the bundled calls are excerpts), the screener's financial trajectory, company releases and live quotes (FMP, 2026-12-07: thyssenkrupp EUR 11.27 on Xetra).*
 
-**Bottom line:** management has done what it said on the portfolio - it listed the naval unit TKMS (2025-10-20) and the materials distributor tk accelis (2026-10-28) on schedule - but the operating numbers it still owns are weak: revenue fell from EUR 41.1bn (FY21/22) to EUR 32.8bn (FY24/25), return on invested capital is about minus 2%, and free cash flow is negative this year. Credible on structure, unproven on cash. The single thing the director must weigh: after two spin-offs, what is left inside thyssenkrupp is steel, car parts, plant engineering, a 16.2% stake in TK Elevator now headed into a sale to KONE, and roughly EUR 5bn of pensions - so the value case rests on how those pensions and the steel unit are capitalised, which management still declines to say.
+**Bottom line:** management keeps its promises on the break-up and struggles on cash. It listed the naval unit TKMS (2025-10-20) and the materials distributor tk accelis (2026-10-28) as planned, and TKMS today reported its best year. But the businesses still inside the group burned EUR 1.9bn of cash before acquisitions in the nine months to June 2026, and roughly EUR 5bn of pensions sit on top of them. Credible on structure, unproven on cash - and the cash test is tomorrow.
 
 ## 1. NARRATIVE ARC
-- **May 2025 (Q2 FY24/25):** a defensive call. Tough markets, the APEX 2.0 cost programme "safeguards our group guidance", an extra EUR 150m of cost cuts at Automotive Technology, the Hagen site phased out. Portfolio: the TKMS spin-off planned for calendar 2025, cash of about EUR 400m received for Electrical Steel India, an agreement in principle with IG Metall on steel.
-- **August and December 2025:** the story becomes the break-up. TKMS lists in October 2025; the full-year results (2025-12-09) frame a "lean financial holding company" under the ACES 2030 plan, with each business on its own path.
-- **February 2026:** tk accelis named as the next listing; steel restructuring continues; a sale of steel to Jindal is being explored (later paused, around May 2026).
-- **August 2026 (Q3 FY25/26):** the most confident call of the set. Five closing messages: the lean holding, tk accelis as the "next visible proof point", a steel capital markets day in September, "an individual approach for each business", and green-transformation optionality. The HKM steelworks exit closed in early July 2026, with about EUR 400m of steel write-ups replacing years of write-downs.
-What was quietly dropped: the green-hydrogen growth story. By August 2026 the CEO says clean-fuels markets have been "very hesitant" for three years and the group will "exploit the technologies that we have right now on hand".
+- **May 2025:** a defensive call. Markets are tough ("That's a fact"), the APEX 2.0 cost programme "safeguards our group guidance", and Automotive Technology needs another EUR 150m of savings. The TKMS spin-off is the one growth story.
+- **August 2025:** the break-up becomes the plan - "a strategic holding company with independently managed business segments". A new finance chief, Axel Hamann, joins. The steel restructuring deal with the union is reached in July.
+- **December 2025:** the "year of decisions" is declared over and the "year of execution" begun. The long-term plan, ACES 2030, aims to make each segment stand alone. Talks to sell steel to Jindal are under way.
+- **February 2026:** the exit from the HKM steelworks is agreed in outline. European steel shares have re-rated about 50% on import protection, and management says this will feed into the Jindal talks.
+- **August 2026:** tk accelis is "the next visible proof point". The Jindal talks had been paused (Reuters, 2026-05-02).
+- **Since the last call:** after the tk accelis listing on 2026-10-28 the chief executive said steel is being prepared as the next spin-off candidate (Reuters headline that day; no date found).
+
+Quietly dropped: the sale of a steel majority to an outside buyer, and green hydrogen as a growth engine. In August 2026 the chief executive described clean-fuel markets as "very hesitant" for three years.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 | Management claim | What the numbers show | Read |
 |---|---|---|
-| Performance measures "becoming increasingly visible in the numbers" (2026-08-13) | Group EBIT adjusted (operating profit before one-offs) guided EUR 600-900m for FY25/26, narrowed up from 500-900m; steel EBIT adjusted "more than doubled year-to-date" | Matches - operating profit is recovering from a low base |
-| Free cash flow before acquisitions confirmed at minus EUR 600m to minus EUR 300m | Nine-month figure minus EUR 1.9bn; trailing-twelve-month (TTM) free cash flow minus EUR 1.01bn at 2026-06-30 | Needs a fourth-quarter inflow of EUR 1.3-1.6bn; seasonal pattern is real but the burden of proof is high |
-| "Solid net cash position at around EUR 2.6 billion" | Confirmed (cash EUR 3.38bn, debt EUR 0.77bn, FMP balance sheet 2026-06-30) - but about EUR 1.18bn sits inside TKMS (49% owned by others) and EUR 0.63bn inside thyssenkrupp nucera (half owned by others) | Richer than it looks; the cash the holding company itself controls is well under EUR 1bn on the June balance sheet |
-| Pensions "more or less EUR 5 billion, EUR 5.2 billion", about half in steel (2026-08-13) | Pension cash payments about EUR 400m a year, half by steel; the CFO agreed it could be treated as "100% consolidated debt" | Larger than the net cash; the structural weight on the equity |
-| Net income guidance minus EUR 700m to minus EUR 40m | Earnings beat in only 1 of the last 5 quarters; return on equity minus 4.1% | The accounting profit is still not there |
-| Revenue: "promising momentum" | Revenue minus 6.3% year on year, minus 7.2% a year over three years; sales guide cut to minus 3% to minus 1% | Narrative richer than the trajectory |
+| Performance measures are "increasingly visible in the numbers" (August 2026) | Operating profit before one-offs rose from EUR 568m to EUR 640m in FY24/25 and is guided to EUR 600-900m for FY25/26; steel's more than doubled over nine months | Matches, from a low base and helped by cheaper raw materials |
+| Free cash flow before acquisitions of minus EUR 600m to minus EUR 300m | Minus EUR 1.9bn after nine months; trailing twelve months to June 2026 minus EUR 1.01bn | Needs an inflow of EUR 1.3-1.6bn in one quarter. The seasonal pattern is real: the group went from minus EUR 817m at nine months to plus EUR 363m in FY24/25 |
+| "Solid net cash" of about EUR 2.6bn | Confirmed at 2026-06-30 (cash EUR 3.38bn, debt EUR 0.77bn), but about EUR 1.18bn belongs to TKMS and EUR 0.63bn to thyssenkrupp nucera | Story richer than the numbers; the holding company controls far less |
+| "Promising momentum" in sales (August 2026) | FY24/25 revenue down 6.3%, three-year decline 7.2% a year; the sales guide was lowered on the same call | Story richer than the numbers |
+| Positive free cash flow three years running (December 2025) | True at EUR 363m, but helped by a naval customer prepayment that did not repeat | Partly borrowed from later years |
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
-Rising. May 2025 opens on "tough market conditions. That's a fact"; August 2026 closes on five forward-looking messages and raises segment guidance at tk accelis, Marine Systems and steel EBIT. Specificity is uneven: precise on portfolio steps and dates, deliberately vague on the balance sheet of the steel unit ("it's too early to talk about", 2026-08-13).
+Rising. May 2025 was about protecting guidance; August 2026 closes on five forward-looking messages. Precision is uneven: exact on listing steps, vague on balance sheets. Asked in August 2026 about steel's starting capital, the finance chief said it was "too early to talk about". The same question drew a similar non-answer in August 2025.
 
 ## 4. GUIDANCE CREDIBILITY
-Medium. Portfolio promises were met on time (TKMS 2025-10-20, tk accelis 2026-10-28, HKM exit July 2026). Financial guidance has been narrowed rather than beaten: sales lowered, EBIT adjusted narrowed up, free cash flow merely confirmed. The 20% quarterly beat rate fits a company that protects its full-year ranges through seasonal cash rather than outperforms. The fiscal-year results on 2026-12-08 are the test of the free cash flow guide.
+Medium. Structural promises were met on time. Financial ranges are wide and usually landed near the bottom: in FY24/25 operating profit came in at EUR 640m against an original range of EUR 600m to EUR 1bn. Cash beat slightly that year. The screener counts a beat in only one of the last five quarters. There is no sign of deliberate low-balling, apart from steel in FY25/26, where the finance chief said in February he was "rather on the comfortable side" and the segment guide was later raised.
 
 ## 5. ANALYST PRESSURE POINTS
-- **Steel's starting balance sheet** (Bastian Synagowitz, 2026-08-13): will steel get a share of group net cash, like tk accelis got debt on top of its pensions? Not answered.
-- **Pensions** (Jason Fairclough, 2026-08-13): only a "low 3-digit million euro number" left with HKM; the analyst concluded the market should treat pensions as full debt, and the CFO did not push back.
-- **HKM exit costs:** a "low to mid-3-digit million euro number" over three years, paid by steel.
-- **Direct-reduction plant:** about EUR 3bn budget, EUR 2bn of public funding, about EUR 1bn received, about EUR 300m net paid so far; the start has since slipped from 2027 to 2029 (November 2026 reports).
+- **Steel's starting balance sheet.** Asked in August 2025, December 2025 and August 2026; never answered. It decides how much of the group's cash shareholders keep.
+- **Pensions.** About EUR 5-5.2bn, half of it in steel, costing about EUR 400m a year in cash. An analyst suggested in August 2026 treating it as full debt; the finance chief answered only "Understood".
+- **HKM.** In December 2025 management saw no need for new provisions "at this time". By August 2026 the exit cost a low to mid three-digit million sum over three years, paid by steel.
+- **Automotive profits** lean on year-end claims against customers, which the finance chief called the major reason for the expected fourth-quarter catch-up.
 
 ## 6. RED FLAGS / GREEN FLAGS
-- Red: free cash flow before acquisitions minus EUR 1.9bn over nine months (Q3 FY25/26).
-- Red: the steel capital structure question deflected twice (Q3 FY25/26).
-- Red: Decarbon Technologies keeps booking legacy cement-project costs; thyssenkrupp nucera has cut its FY25/26 outlook twice (March and 2026-08-11) and dropped its own high-temperature electrolyser stack production.
-- Red: the Jindal steel sale paused (around May 2026); Duisburg green-steel plant slipped to 2029.
-- Green: two listings delivered on time with 51% retained (2025-10-20, 2026-10-28).
-- Green: steel EBIT adjusted more than doubled year to date and EUR 400m of write-ups (Q3 FY25/26).
-- Green: KONE agreed on 2026-04-29 to buy TK Elevator for EUR 29.4bn including debt; on the terms reported by JPMorgan the 16.2% stake would bring thyssenkrupp about EUR 3.3bn (about EUR 0.8bn cash and EUR 2.5bn in KONE shares) - thyssenkrupp said it was still "examining" the effect on its stake, and closing is expected no earlier than the second quarter of 2027, subject to antitrust review that Schindler has said it will contest.
+- Red: cash outflow of EUR 1.9bn over nine months (August 2026).
+- Red: repeated refusal to size steel's funding (August 2025 to August 2026).
+- Red: plant engineering again booked extra costs on old cement projects (February and August 2026), and orders are weak.
+- Red: the direct-reduction plant has cost about EUR 300m net so far, with gross spending of EUR 1.3bn out of EUR 3bn; our previous review recorded its start slipping to 2029.
+- Green: two listings delivered, 51% kept in each.
+- Green: TKMS FY25/26, published 2026-12-07: sales EUR 2,697m (up 24%), operating profit before one-offs EUR 176m (up 35%), free cash flow EUR 304m, order backlog about EUR 24.6bn, proposed dividend EUR 0.70 a share. The shares still fell about 5%, with sales growth guided to only 2-5%.
+- Green: KONE's signed purchase of TK Elevator (2026-04-29) was approved by KONE's shareholders on 2026-06-03. The price is about EUR 5bn in cash plus up to 270 million KONE shares.
+- Green: final public-grant terms for the Duisburg plant (2026-10-30) let hydrogen use rise gradually, with natural gas as a fallback.
 
 ## 7. HIDDEN SIGNALS
-The vocabulary has moved from "group" to "holding": the CEO now describes thyssenkrupp AG as "a lean financial holding company", which implies the remaining businesses are for listing or sale. On pensions the CFO's language ("ideally, every business ... is able to finance on its own its capital structure") hints that steel will be sent off carrying its half. The green-transition talk has narrowed from growth platform to "technologies that we have right now on hand".
+"Strategic holding" became "lean financial holding", which implies everything left is for listing or sale. "Ideally, every business ... is able to finance on its own its capital structure" (August 2026) hints that steel would leave carrying its own pensions. The move from selling steel to spinning it off matters: a buyer would have taken over obligations, whereas a listed steel company must be funded well enough to stand alone, and the parent is the natural source of that money.
 
 ## 8. CAPITAL-ALLOCATION VERDICT
-Trajectory: turning. Management is unwinding a conglomerate competently, but the cash engine has not restarted. The single most important point for the director: the value is now mostly in listed or contracted pieces (TKMS, tk accelis, nucera and the TK Elevator sale) that are priced by others, so thyssenkrupp's own discount depends on how much of the roughly EUR 5bn pension deficit and the steel transition the holding company keeps.
-**Moat:** narrow. Scale and customer relationships in European flat steel, materials distribution and submarines (the last now valued through the TKMS listing); returns are negative and margins thin (gross 11.3%), so this is not a wide moat, but neither is it falling from a high level - it is a low, recovering base. **Secular threat:** manageable. Steel's decarbonisation is a large, partly state-funded capital bill and EU import quotas plus the carbon border tax now shield European producers; the cheapness is a cycle and balance-sheet question, not a structurally shrinking market.
+Trajectory: turning. The single most important thing to weigh before sizing a position is how much cash and pension burden steel takes with it, because the more visible pieces are already priced daily by other people.
+
+**Moat:** narrow. Customer qualification in European flat steel, licensed naval technology and some engineering niches (large bearings, ammonia plants) offer real but thin protection. The evidence does not support more: return on invested capital is about minus 2% and gross margin 11.3%, though the margin is expanding from a low base. **Structural threat:** manageable. Steel's shift away from coal is a heavy bill, but about two-thirds of the plant's cost is publicly funded and import rules have turned supportive. The low valuation reflects cycle, pensions and cash burn rather than a market that is disappearing.
 
 CREDIBILITY_SCORE: 3 | TRAJECTORY: PIVOTING | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: manageable

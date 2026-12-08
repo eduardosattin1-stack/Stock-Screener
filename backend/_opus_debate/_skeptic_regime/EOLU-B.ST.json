@@ -1,19 +1,20 @@
 {
   "symbol": "EOLU-B.ST",
   "verdict": "REFUTED",
-  "kill_fact": "MOAT / returns below cost of capital: no primary-source evidence of durable pricing power or rising through-cycle returns. FMP annual statements show net income 2021-2025 of -24m, +117m, +573m, +155m, -346m SEK (cumulative ~SEK 475m over five years, ~6% a year on SEK 1.3-1.6bn equity), gross profit swinging from +1,004m (2023) to -336m (2025, impairment year). A base fair value of SEK 56 (about 1.0x attributable book of SEK 55.4/share at 2026-09-30) needs the developer to earn its cost of equity; its own cycle record says it does not, so the stock's ~0.8x book is a fair print, not an edge. Pipeline shrinking (portfolio 13,243 MW vs 25,363 MW a year earlier, backlog SEK 70m vs 348m, 147 MW under construction, per the Q3 report 2026-11-13) and management's 'offense' language mean the net cash is not a locked floor.",
+  "kill_fact": "Returns below the cost of capital, with no primary-source proof of pricing power or durably rising returns. Net income for 2021-2025 was -24m, +117m, +573m, +155m and -346m SEK: about SEK 475m in five years, or SEK 95m a year, which is about 6.9% on today's SEK 1,374m of shareholders' equity. The company itself reports 12-month return on equity as negative at 2026-09-30. A base value of SEK 56 is about 1.0x book (SEK 55.38 a share), which only a developer earning its cost of equity deserves. The Q3 recovery is not evidence of better returns: the company guided to about USD 20m of net operating profit in the quarter from milestones on Centennial Flats, a project sold in 2022, and total Q3 operating profit was only SEK 112m, so without that payment the quarter would have been a loss at any USD/SEK rate above 5.6. The order backlog fell from SEK 510m to SEK 70m in that one quarter.",
   "corrections": [
-    "Load-bearing balance-sheet numbers verify against FMP Q3 2026 (30 Sep 2026): cash SEK 1,000m, total debt SEK 490m, net cash SEK 510m (company-reported SEK 530m) = ~SEK 20.5-21.3/share on ~24.8m shares; inventory SEK 1,039m; minority interest SEK 71m (~SEK 2.9/share); parent equity SEK 1,374m (~SEK 55.4/share). No number correction needed - the kill is the return profile, not the arithmetic.",
-    "Live price SEK 44.30 (FMP quote 2026-11-25) vs record SEK 44.15 - immaterial."
+    "The record says the size of a possible Vastvind write-down could not be verified. The company stated it on 2026-07-16: about SEK 48m of capitalized costs at 2026-06-30, and zero for Najaderna and the other offshore projects. The maximum pre-tax hit is therefore about SEK 1.9 a share. Whether any of it was already written off in Q3 could not be confirmed: the Q3 release mentions no impairment and the full report PDF was not readable. No valuation level is moved; the bear case already cuts inventory by 40%.",
+    "Balance-sheet inputs verify: cash SEK 1,000m, debt SEK 490m, net cash SEK 510m (company figure SEK 530m), inventory SEK 1,039m, minority interest SEK 71m, about 24.9m shares.",
+    "Live price SEK 49.50 (FMP, 2026-12-07) against SEK 49.95 in the record: immaterial."
   ],
   "correction_severity": "minor",
   "kill_scope": "moat",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "FMP balance-sheet-statement Q3 2026 (period end 2026-09-30): cash 1,000m, total debt 490m, net debt -510m, inventory 1,039m, parent equity 1,374m, minority 71m SEK",
-    "FMP income-statement annual FY2021-FY2025: net income -24m / 117m / 573m / 155m / -346m SEK; FY2025 gross profit -336m on revenue 3,911m",
-    "Eolus Q3 2026 interim report (eolus.com, 2026-11-13, via forensic dossier): portfolio 13,243 MW (25,363 MW a year earlier), order backlog SEK 70m (SEK 348m), 147 MW under construction, 2025-2027 profit target withdrawn at year-end report 2026-01-27",
-    "FMP quote 2026-11-25: SEK 44.30, 50-day average 48.67, market cap SEK 1.10bn"
+    "Eolus interim report release, 2026-11-13 (eolus.com): Q3 operating profit SEK 112m; equity per share SEK 55.38; net cash SEK 530m; 12-month return on equity negative; order backlog SEK 70m (SEK 348m a year earlier); portfolio 13,243 MW (25,363 MW)",
+    "Eolus release, 2026-08-14 (eolus.com): Centennial Flats, sold in 2022, about USD 25m received, about USD 20m net effect on Q3 2026 operating profit; about USD 12m gross still due when phase three starts operation, expected before the end of 2026",
+    "Eolus release, 2026-07-16, and Q2 report release, 2026-08-27 (eolus.com): Vastvind permit rejected, about SEK 48m capitalized at 2026-06-30; Q2 order backlog SEK 510m",
+    "FMP statements (secondary data, read 2026-12-07): annual net income 2021-2025 of -24m / 117m / 573m / 155m / -346m SEK; balance sheet at 2026-09-30"
   ]
 }

@@ -3,20 +3,21 @@
  "verdict": "CONFIRMED_WITH_CORRECTIONS",
  "kill_fact": null,
  "corrections": [
-  "The Q3 2026 figures the bear case leaned on are now confirmed in FMP's filed quarterly statements: revenue RMB 63.95B (+16.1% on RMB 55.08B) and IFRS net income RMB 1.705B (-16.0% on RMB 2.030B). Before this they rested on press coverage. Operating income was RMB 1.71B, up 30% on RMB 1.31B. So the bear point stands: operating gains are not reaching shareholder profit, because other income fell from RMB 0.78B to RMB 0.19B.",
-  "The bear's 2026 IFRS profit of about RMB 6.8B is plausible. The first three quarters sum to RMB 5.00B (0.880 + 2.412 + 1.705), so Q4 needs about RMB 1.8B, against RMB 2.04B in Q4-25. Our 'RMB 0.9B after-tax interest income' deduction could not be traced to a separate line. FMP shows net interest as a small net cost (RMB -0.11B in Q3, lease interest included), so the ex-interest profit is a modelling choice, not a filed figure. Footnote only: the bear level is conservative either way.",
-  "The bear case uses 6.6287B shares. That count is implied by market cap (HK$58.93B / HK$8.89 = 6.629B). The filed diluted weighted-average count is 6.404B. On 6.404B shares the same RMB 38.35B gives about HK$7.05. The bear's higher count is the conservative choice, so it is left unchanged.",
-  "Live checks on 2026-11-30: price HK$8.89, 52-week low HK$8.40, 50-day average 10.00, 200-day average 12.36. CNYHKD is 1.1762, against 1.1767 in the record, a negligible difference. The bear level of HK$6.81 recomputes exactly (38.35 / 6.6287 x 1.1767). FMP stock news returned no items for November 2026: no placement, litigation, regulatory or covenant event was found. The catalyst stays correctly labelled SOFT_EXTENDED: JD.com controls the company, and only the capped buyback returns cash."
+  "The bear's main fact holds. FMP's quarterly statements show Q3 2026 revenue of RMB 63.95B (+16.1%) and profit to owners of RMB 1.705B (-16.0% from RMB 2.030B). The bear leaves out that non-IFRS profit rose 7.0% to RMB 2.16B and operating profit rose to RMB 1.71B from RMB 1.31B. The fall came below the operating line, where other items dropped from RMB 0.78B to RMB 0.19B. This is weaker earnings quality, not a shrinking business.",
+  "Cash conversion is the strongest bear point and the record understates it. Free cash flow after lease payments was RMB +2.34B in Q3 and about RMB -0.6B in the first half, so about RMB 1.7B in nine months against RMB 5.0B of profit to owners. Part of the Q3 gain came from lower capital spending (down RMB 0.76B). Invoice sales to the JD.com affiliate may have helped too, but the Q3 effect is not disclosed.",
+  "The 2026 profit behind the bear case is plausible. Three quarters sum to RMB 5.00B, so a full year of about RMB 6.8B needs about RMB 1.8B in Q4. Q4 2025 was RMB 2.04B, helped by a RMB 0.02B tax credit; at a 12% tax rate it would have been about RMB 1.8B. The deduction of about RMB 0.9B for income on the cash looks high against Q3 interest income of RMB 136M (dossier figure). That makes the bear level conservative, so it is unchanged.",
+  "The bear level recomputes: 38.35 / 6.6309 x 1.1748 = HK$6.79. The share count matches FMP's market value divided by price. Buybacks reported on the Q3 call were about HK$810M, or 8.7% of the US$1.2B programme, so 'about a tenth' is fair. JD.com's Q3 free cash flow is RMB -23.8B in FMP (operating cash flow -18.28B less capital spending 5.52B), against the record's -23.9B.",
+  "Not verified this run: the December 2026 circular (invoice-sale totals, 2027-2029 JD.com terms, vote on 2026-12-23), the RMB 2.7B still owed for Kuayue Express and the RMB 40.0B cash figure for 2026-09-30. Web search was unavailable and the Q3 filing PDF could not be read. These rest on the dossier's reading of the HKEX filings. FMP's June balance sheet supports the scale of the cash: RMB 22.5B of cash and short-term investments plus RMB 16.3B of long-term investments, against RMB 5.2B of borrowings. FMP news since 2026-11-15 returned no placement, litigation or regulatory item for the company, but its coverage of this listing is thin."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "FMP quarterly income statements 2618.HK (fetched 2026-11-30): Q3-2026 revenue RMB 63.953B, operating income 1.707B, net income 1.705B; Q3-2025 revenue 55.084B, net income 2.030B; Q1-26 net income 0.880B, Q2-26 2.412B, Q4-25 2.037B; diluted weighted shares 6.404B",
-  "FMP quote 2618.HK 2026-11-30: HK$8.89, market cap HK$58.93B (implies 6.629B shares), 52w range 8.40-16.76, 50d avg 10.00, 200d avg 12.36",
-  "FMP FX CNYHKD 2026-11-30: 1.1762",
-  "2618.HK 2026 interim results announcement on HKEX, dated 2026-08-13 (as cited in the dossier): cash resources RMB 38.2B, borrowings RMB 5.2B, H1 free cash flow after capex and lease payments RMB -0.6B, buyback of up to US$1.2B"
+  "FMP quarterly income statements 2618.HK (fetched 2026-12-07): Q3 2026 revenue RMB 63.953B, operating income 1.707B, net income 1.705B; Q3 2025 55.084B, 1.312B, 2.030B; net income Q1 2026 0.880B, Q2 2026 2.412B, Q4 2025 2.037B",
+  "JD Logistics Q3 2026 results call, 2026-11-17 (FMP transcript): non-IFRS profit RMB 2.16B (+7.0%), free cash flow after lease payments RMB 2.34B, capital spending RMB 1.19B (down 0.76B), outsourcing cost RMB 24.42B (+43.9%), 63.67M shares repurchased for about HK$810M",
+  "FMP balance sheet 2618.HK at 2026-06-30: cash and short-term investments RMB 22.47B, long-term investments 16.25B, borrowings 5.17B, lease liabilities 18.70B, owners' equity 56.83B",
+  "FMP cash flow statement JD.com Q3 2026 (filed 2026-11-17): operating cash flow RMB -18.28B, capital spending 5.52B; FMP quote 2618.HK 2026-12-07: HK$8.68, market value HK$57.56B, 52-week range 8.40-16.76"
  ],
  "carried_from_book": "regime"
 }

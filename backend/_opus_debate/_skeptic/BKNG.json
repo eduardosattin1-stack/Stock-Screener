@@ -1,20 +1,30 @@
 {
-  "symbol": "BKNG",
-  "verdict": "CONFIRMED",
-  "kill_fact": null,
-  "corrections": [
-    "Live price has drifted from $146.64 (record, 2026-11-25) to $150.39 (FMP quote, 2026-11-30); the downside to the $130 bear level is about 13.6% and the upside to the $190 base about 26%, not 11% / 30%. Levels are unchanged; the pipeline recomputes the ratios.",
-    "Net debt of $4.76B at 2026-09-30 verifies, but it rests on $15.81B of cash that is partly merchant-model float (accounts payable $5.22B + deferred revenue $6.45B). Deferred revenue already fell from $10.12B (Q2) to $6.45B (Q3) and Q4 is seasonally the low point, so year-end net debt will likely print higher than $4.76B. That is seasonal, not a valuation input change; the record states its no-float-unwind choice explicitly. Not load-bearing for the $130 bear level.",
-    "The ~$900M Q3 2026 regulatory revenue reduction verifies (segment revenue $9.793B vs reported $8.893B). Accrued expenses rose from $3.81B to $5.71B in Q3, consistent with the amount being accrued and not yet paid, so the bear's separate $0.9B cash deduction is correct and not double counting. The 10-Q nature of the matter (one-off vs recurring) was not confirmed from a primary source; if it recurs it hits the moat/take-rate leg, which the bear already flags."
-  ],
-  "correction_severity": "minor",
-  "kill_scope": "moat",
-  "revised_fv_px": null,
-  "corrections_typed": [],
-  "evidence": [
-    "Form 10-Q Q3 2026 (filed 2026-11-03, via FMP statements): revenue $8.893B; segment revenue agency $2.463B + merchant $6.998B + advertising/other $0.332B = $9.793B; diluted EPS $3.61; weighted diluted shares 753M; total debt incl. leases $20.576B, cash $15.814B, net debt $4.762B; stockholders' equity -$10.407B; accrued expenses $5.713B (Q2: $3.805B).",
-    "Form 10-K FY2025 (filed 2026-02-18, via FMP): net debt $2.090B at 2025-12-31 (total debt $19.293B less cash $17.203B) - confirms the $2.09B -> $4.76B rise.",
-    "TTM cash flow to 2026-09-30 (via FMP, from 10-Q filed 2026-11-03): operating cash flow $9.561B, capex $0.324B, FCF $9.237B; buybacks $12.019B and dividends $1.285B funded partly by $3.70B net debt issuance - confirms buybacks exceeding FCF.",
-    "FMP quote 2026-11-30: price $150.39, market cap $111.85B (implies ~744M basic shares, consistent with the record's ~747M diluted on the post-split basis); 52-week range $143.55-$220.81."
-  ]
+ "symbol": "BKNG",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": null,
+ "corrections": [
+  "The regulatory matter is now identified and is $1.0B, not $0.9B. It is the US Federal Trade Commission (FTC) case against Priceline over disclosures, fees, customer support and billing. Q3 2026 carries a $900M revenue reduction plus a separate $100M accrued loss in general and administrative expenses. There is no settlement yet: litigation is possible, the FTC may seek more than the accrual, and a deal would likely change some Priceline business practices.",
+  "The bear sum-of-the-parts also leaves out the $469M liability already booked for the Spanish competition authority (CNMC) fine, which is suspended pending appeal. Deducting both gives $102.4B - $4.76B - $1.0B - $0.469B = $96.2B, over 747M shares = $128.7, against $129.5 before. The effect is about $0.76 per share. The base value was not re-derived because this check does not read the bull side; even if base deducts neither item, the total is $1.47B or about $2 per share (about 1% of $190).",
+  "Open regulatory risks that are not in any accrual we could identify: the European Commission opened a Digital Services Act investigation into Booking.com in October 2026 (fines and required practice changes possible), the Swiss price regulator ordered a commission cut (under appeal), and guests' booking data was accessed in April 2026. None has a quantified outcome, so none is typed.",
+  "Verified without change: net debt $4.762B, equity -$10.407B, 743.7M shares outstanding at 2026-10-26 (the 747M used is slightly conservative), no convertible notes outstanding. Nine-month adjusted EPS was $8.25 (+15%), so about $10.40 for 2026 fits the low to mid-teens growth guide. Nine-month free cash flow of $7.82B was below $9.90B of buyback payments, as the bear says.",
+  "After quarter-end the company issued EUR 3.55B of senior notes (2026-11-13, coupons 3.95% to 5.00%). This is neutral to net debt on issue but raises gross debt and future interest unless it refinances maturities. FMP stock news from 2026-11-20 to 2026-12-07 shows no FTC resolution or new disqualifier; a web search for FTC news could not be run (search budget used up)."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [
+  {
+   "field": "bear_px",
+   "from": 130.0,
+   "to": 129.0,
+   "basis": "Form 10-Q filed 2026-11-03: FTC matter is $1.0B ($900M revenue + $100M G&A), not $0.9B, and the $469M Spain CNMC liability was not deducted; extra $0.569B / 747M shares = $0.76 per share, $130 to about $129"
+  }
+ ],
+ "evidence": [
+  "Booking Holdings Form 10-Q for Q3 2026, filed 2026-11-03 (sec.gov, bkng-20260930.htm): FTC/Priceline matter $900M revenue reduction plus $100M accrued loss; Spain CNMC liability $469M; Digital Services Act investigation opened October 2026; 743,701,257 shares at 2026-10-26",
+  "Booking Holdings Q3 2026 earnings release, Form 8-K filed 2026-11-03 (sec.gov): adjusted revenue $9,793M (+9%), adjusted EBITDA $4,607M (+9%), adjusted EPS $4.66 (+17%); Q4 guide room nights +1% to +3%, adjusted revenue 0% to +2%, adjusted EBITDA about flat",
+  "Q3 2026 balance sheet (10-Q filed 2026-11-03, via FMP): cash $15.814B, total debt $20.576B including $0.515B leases, net debt $4.762B, total equity -$10.407B",
+  "Booking Holdings Form 8-K filed 2026-11-13 (sec.gov): EUR 3.55B senior notes due 2029, 2032, 2035 and 2038"
+ ],
+ "carried_from_book": "regime"
 }

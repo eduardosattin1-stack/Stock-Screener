@@ -1,19 +1,21 @@
 {
   "symbol": "POST",
   "verdict": "REFUTED",
-  "kill_fact": "Moat erosion is not disproven: the FY2026 10-K (filed 2026-11-19) shows return on invested capital of about 5.2% (FY23 4.9%, FY24 5.4%, FY25 5.2%, FY26 5.2%), flat and below any reasonable cost of capital for a 5.4x net-debt/EBITDA balance sheet, on an invested-capital base of $10.9B that is 59% goodwill and intangibles. Revenue is shrinking ($8.16B to $8.12B), cereal declines about 2.5% a year, and the pet relaunch missed its own target (share still lost in Q4, 2026-11-20 call). The expanding gross margin comes from cost-out and plant closures, not from pricing power; management itself calls FY27 pricing back-half weighted and untested. No primary source shows durable pricing power or rising returns, so the default moat-erosion verdict stands. The leverage then turns a modest de-rating into a large equity loss (each 1x EBITDA multiple is about $33 a share).",
+  "kill_fact": "The filings do not show durable pricing power or rising returns, so the moat-erosion default stands. In the FY2026 10-K (filed 2026-11-19), pet food sales fell 15% on 10% lower volume AND lower average selling prices with higher promotions. Consumer-brands sales rose $87.9M only because nine extra months of the acquired 8th Avenue business added $504.0M; without that they fell about 10%. Segment profit rose with help from $35.5M less advertising and consumer spending. Return on invested capital is about 5.2% after tax (FY24 5.4%, FY25 5.2%, FY26 5.2%), flat and below a reasonable cost of capital, while the average interest rate on debt rose to 5.5% from 5.3%. Company operating profit fell to $837.6M from $851.9M despite the acquisition. FY2027 guidance depends on second-half price increases that are not yet proven, and the 10-K warns that price increases can cut volume or push shoppers to private label.",
   "corrections": [
-    "Load-bearing balance-sheet figures verify against the FY2026 10-K (period 2026-09-30, filed 2026-11-19): net debt $7.621B including $315.9M of leases, total debt $7.951B, cash $329.7M, short-term debt $573.5M. No numeric correction needed.",
-    "ROIC on FMP's 10-K-based calculation is 5.2% rather than the record's 4.8%; footnote only, same conclusion (below cost of capital, not rising)."
+    "No valuation level needs changing. Principal debt of $7,676.0M, net debt of $7,346.3M excluding leases, 43,005,958 shares outstanding (2026-11-16) and the FY2027 adjusted EBITDA guide of $1,450-1,500M all match the filings.",
+    "Return on invested capital is about 5.2% on FMP's calculation from the 10-K, against 4.8% in the dossier. The conclusion is the same: below cost of capital and not rising.",
+    "Counter-evidence weighed: consumer-brands adjusted EBITDA margin rose to 21.8% from 17.9% in the September quarter, which management credits to premium cereal and package mix, and food-service egg volume rose 3% in FY2026. One quarter of mix gain alongside a 9.9% volume drop is not proof of durable pricing power, and food-service adjusted EBITDA fell 24.5% in that same quarter.",
+    "Not independently verified: the $106.10 conversion price of the 2027 convertible notes and the legal-contingencies note (Note 17), which were not in the filing text retrieved."
   ],
   "correction_severity": "minor",
   "kill_scope": "moat",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "Post Holdings FY2026 Form 10-K balance sheet, 2026-09-30 (filed 2026-11-19): total debt $7,950.6M, cash $329.7M, net debt $7,620.9M, leases $315.9M, short-term debt $573.5M, goodwill + intangibles $7,572.4M of $12,907.2M total assets.",
-    "Post Holdings 10-K-derived key metrics FY2022-FY2026: ROIC 3.3% / 4.9% / 5.4% / 5.2% / 5.2%; net debt/EBITDA 5.36x at FY2026; invested capital $10.92B.",
-    "Post Holdings fiscal Q4 2026 earnings call, 2026-11-20: FY27 adjusted EBITDA guided at $1.45-1.50B, back-half weighted; pet stabilization 'a bit more challenging than we anticipated'; more than 50% of capital to debt reduction.",
-    "Post Holdings fiscal Q3 2026 earnings call, 2026-08-07: shift to a deleveraging posture after the 10-year refinancing rate rose 50 basis points."
+    "Post Holdings FY2026 Form 10-K, filed 2026-11-19, MD&A segment results: pet food net sales -15% on 10% lower volumes and lower average net selling prices; 8th Avenue added $504.0M against a total segment sales gain of $87.9M; Refrigerated Retail goodwill $714.6M with about 5.0% headroom, falling to about 1.2% if the discount rate rises 50 basis points.",
+    "Post Holdings FY2026 Form 10-K, filed 2026-11-19, liquidity section: weighted-average interest rate 5.5% vs 5.3%; $575.0M of 2.50% convertible notes due August 2027; $1,300.0M of 6.50% notes issued and $1,235.0M of 5.50% notes redeemed in FY2026.",
+    "Post Holdings Q4 FY2026 results release (8-K exhibit 99.1), 2026-11-19: Q4 consumer-brands volume -9.9% excluding pasta; Q4 food-service adjusted EBITDA $121.6M vs $161.1M; Q4 adjusted EBITDA $378.4M vs $425.4M; FY interest expense $424.7M vs $361.4M; net debt $7,346.3M.",
+    "Post Holdings Q4 FY2026 earnings call, 2026-11-20: pet category promotional volume up from under 10% to around 25%; second-half weighting rests on price increases offsetting mid-single-digit inflation; management declined to give a price-elasticity figure; more than 50% of capital allocation to go to debt rather than buybacks."
   ]
 }

@@ -49,17 +49,13 @@
   "moderator_conclusion": "Wait for a better price: near US$42 (roughly 15% below today and close to the 52-week low of US$41.82), or a clean China approval with copper stabilising above US$5.50/lb. Teck is a good business at an ordinary price. The assets are real and improving: QB has stopped being a problem child, copper costs are first-quartile at US$1.77/lb (helped by by-products), the balance sheet is sound (CAD 3.08B net debt including leases, about 0.8x EBITDA), and management has met or beaten guidance since rebasing in October 2025, with no dilution, promoter talk or reserve inflation. But the equity is now a fixed share of Anglo American, priced in line with the merger terms, so there is no spread to capture and no Teck-specific mispricing. Our base value of about US$55 is only about 9% above the price, while the adverse case of about US$39, which prices a further 10% copper fall through the 9.9% torque, is about 23% below. That is roughly 2.5 to 1 the wrong way. The chain itself is neutral and the tape has weakened since that reading (copper down about 20% since 2026-10-06, LME stocks building). The pending deal and the Highland Valley strike add more near-term noise than value. This is a thesis worth owning at the right price, not now. Value case on its own: fair, not cheap, so 3 out of 5.",
   "source": "opus_fr_mod",
   "transcript_source": "fmp",
-  "numeric_gate": "EXCLUDE_ELIGIBILITY",
+  "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
     "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
-    "G1A_PRICE_DRIFT(6%)"
+    "G1A_PRICE_MISMATCH(10%)"
   ],
   "computed": {
-    "price_drift_pct": 6.49,
-    "bear_return_pct": -22.73,
-    "floor_distance_pct": 22.73,
-    "rr_ratio": 0.39,
-    "expected_return_pct": 8.98
+    "price_drift_pct": 9.95
   },
   "risk_reward_prose_orig": "Unfavourable at US$50.47: about US$11.5 (roughly 23%) of downside to the US$39 adverse case against about US$4.5 (roughly 9%) of upside to the US$55 base, roughly 2.5 to 1 against. Upside to the US$76 favourable case requires copper back near its Q3 average. The ratio turns acceptable only near the low US$40s."
 }

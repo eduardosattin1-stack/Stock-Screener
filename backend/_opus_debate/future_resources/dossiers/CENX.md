@@ -1,75 +1,86 @@
 # Century Aluminum (CENX): a deep dive on management and the setup
 
-*Prepared 2026-11-03. Price used: $33.53 (NASDAQ: CENX, US dollars, FMP live quote 2026-11-03). Source material: five quarterly earnings calls (Aug-2025 to Aug-2026), the screener's financial trajectory, and dated web and FMP checks.*
+As of 7 December 2026. Share price used: $30.06 (Nasdaq, US dollars). Five calls reviewed, November 2025 to November 2026. The middle sections of the first four calls are cut from our transcript file; the November 2026 call was read in full.
 
-**Bottom line:** management has done what it said operationally. Both restarts (Mt. Holly to full capacity, Grundartangi potline 2 in Iceland) were finished on or ahead of schedule, and earnings have jumped. But nearly all of the earnings lift comes from two things the company does not control: the US Section 232 tariff (a 50% import duty that inflates the "Midwest premium", the extra price US buyers pay over the London Metal Exchange price) and a tight global metal market. Management talks about the tariff in political terms, and it is about to commit to a multi-billion-dollar new smelter at what may be the top of the cycle. This is an honest operator in a policy-made boom, not a promoter, but the earnings are not yet proven to be durable.
+**The short version.** Management did what it said it would do: two large restarts finished on or ahead of plan, and the company went from net debt to net cash. But most of the profit comes from a high aluminum price and a 50% US import tariff, and both the metal price and the flagship Oklahoma project have turned less friendly since the summer.
 
 ## 1. NARRATIVE ARC
 
-- **Q2-2025 (Aug-2025):** The story was the tariff windfall arriving. The CEO thanked the President by name and called Section 232 something that "truly enabled a new future for the U.S. aluminum industry". New elements: the Mt. Holly restart of about 50,000 tonnes, a greenfield US smelter, and a strategic review of the idle Hawesville plant.
-- **Q3-2025 (Nov-2025):** A setback. Grundartangi potline 2 shut after two transformers failed, with an 11-12 month restart estimate. Hurricane Melissa hit Jamaica, where the Jamalco alumina refinery (55% owned) is located. The positive news was a Mt. Holly power contract extended to 2031 and the new smelter narrowed to a single site and power provider, with a joint-venture partner now "the most likely path forward".
-- **Q4-2025 and Q1-2026 (Feb and May 2026):** The new smelter became a 60/40 joint venture with Emirates Global Aluminium (EGA) in Inola, Oklahoma, with EGA holding 60%. Hawesville was sold in February 2026 for $200M plus a minority stake. The Iran conflict and the closure of the Strait of Hormuz cut Gulf smelter output and sent prices sharply higher.
-- **Q2-2026 (Aug-2026):** The story peaked. Every asset was running at full capacity "for the first time in over a decade". Grundartangi restarted about six months ahead of the first timeline, and the new Jamalco turbine (called TG4) was online. The focus now shifts to the Oklahoma investment decision, targeted for year-end 2026, and a new executive order on incentives.
+- **November 2025: repair.** A potline (a row of smelting cells) in Iceland had just failed, Mt. Holly in South Carolina ran at about 75% of capacity, and Hawesville was under strategic review. The promise was an 11 to 12 month fix in Iceland and a finished Mt. Holly restart by the end of June 2026.
+- **February 2026: reinvention.** Hawesville was sold to TeraWulf for $200 million in cash plus a 6.8% interest in the finished data center. Oklahoma became a venture with Emirates Global Aluminium (EGA), 60% EGA and 40% Century, sized at 750,000 tonnes a year.
+- **May 2026: windfall.** War damage in the Gulf took an estimated 2.5 million tonnes of production offline. Management forecast a 1.4 million tonne global shortage.
+- **August 2026: full capacity.** Both restarts were complete. Management said prices had already returned to pre-conflict levels and trimmed its shortage forecast to about 1 million tonnes.
+- **November 2026: cash and waiting.** Cash exceeded debt. Shareholder returns were deferred until the Oklahoma investment decision.
 
-The story has grown from "a tariff-protected restart" into "a US growth platform". The new growth driver, Oklahoma, comes with the largest capital commitment in the company's history.
+What quietly faded: the firm "end of the year" date for the Oklahoma decision (February) became "as quickly as possible" (November). Shareholder returns moved from something to discuss "on that next call" (May) to something that follows Oklahoma.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 
-| Claim (quarter) | Evidence | Read |
+Adjusted EBITDA below means operating profit before interest, tax, depreciation and one-off items.
+
+| Claim | Evidence | Verdict |
 |---|---|---|
-| The tariff lifts earnings once contract lags work through (Q2-25) | Adjusted EBITDA (earnings before interest, taxes, depreciation and amortization, excluding one-offs) went $74M in Q2-25, $231M in Q1-26, $327M in Q2-26 (company press release 2026-08-06). Trailing-twelve-month (TTM) EPS is $5.78 versus $0.42 for fiscal 2025. | **Matches.** The earnings jump is real. |
-| Mt. Holly restart repays its capital by end-2026 (Q3-25, repeated Q2-26) | Restart finished late June 2026, "on time and on budget". There was instability after the restart, which is in the Q3 guidance. | Plausible at current premiums. Payback depends on the Midwest premium. |
-| Grundartangi restart in 11-12 months (Q3-25) | Done end of July 2026, roughly 9 months after the failure. | **Over-delivered.** |
-| Strong cash conversion ahead, with only sustaining capex (Q2-26) | TTM free cash flow (FCF) is only $151M on $339M operating cash flow, after $188M of capex and a working-capital build. The $94M 45X tax credit and $20M of insurance money arrived in or after Q2. | Not yet visible in the TTM numbers. The Q3 print on 2026-11-05 is the test. |
-| "Global deficit of around 1 million tons" (Q2-26) | LME aluminum fell from about $3,500/t in September to about $3,200/t on 2026-11-03 (FMP ALIUSD). The Midwest premium fell from about $1.11/lb in Aug-26 to about $1.05/lb in mid-Oct (Reuters via aggregator, 2026-10-14). | The market has eased since the call. |
-| Fiscal-year margins | The screener shows FY2025 gross margin 10.1%, net 1.7% and FCF 3.4%. Q2-26 adjusted EBITDA margin is about 43% ($327M on $752M sales). | Fiscal-year figures understate today's run-rate. TTM figures still include the weak quarters of the Iceland outage. |
+| Restarts would lift volume | Shipments rose from 130,632 tonnes in Q2 2026 to 173,483 in Q3 | Supported |
+| Restarts would lift profit | Adjusted EBITDA rose only from $326.9 million to $331.6 million on 33% more shipments | Weaker than the volume suggests; power costs and Mt. Holly instability absorbed the gain |
+| Strong cash conversion | Q3 operating cash flow of $394.9 million, capital spending of $37.8 million | True, but helped by a $94 million tax-credit receipt, $19 million of insurance and nearly $40 million of working capital |
+| Clean balance sheet | $713 million of unrestricted cash against $480 million of book debt at 30 September | Supported. Management's $755 million includes restricted cash |
+| "Great market conditions" | Management quoted $3,170 a tonne on 5 November; the three-month London price was about $2,842 on 4 December | Already out of date |
+| Reported trailing earnings of $8.53 a share | Includes a $287.9 million gain on the Hawesville sale in Q1 2026 | Flatters the price-to-earnings ratio |
+
+Government support matters. The Section 45X manufacturing tax credit reduced costs by about $27 million in Q3 and about $80 million over nine months, a pace of roughly $105 million a year.
+
+The longer record is sobering: Century lost money in 2021, 2022 and 2023, earned $42 million in 2025, and still carried an accumulated deficit of $736 million at 30 September 2026.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
 
-**Rising.**
-- Q2-25: "an excellent market environment for Century".
-- Q3-25: defensive on Iceland ("very disappointing"), but still upbeat on the market.
-- Q2-26: celebratory ("as strong a market as this industry has seen in a very long time"; "there is very little cushion left anywhere in the system").
-
-Management gives specific, quantified sensitivities. For example, in Aug-2025 it said "$46 million for a year for $100 per tonne change" in the LME price. That specificity is a credibility plus. The minus is political language. Every call thanks the President, and the business case is framed as national security. That is policy dependence dressed as a moat.
+**Rising through August, then stable and a little more guarded.** In November 2025 the transformer failures were "very disappointing". By August 2026 it was "a remarkable achievement". Guidance is specific on next-quarter prices, energy and volume, but vague on Oklahoma: cost, funding split and spending schedule are all withheld until the decision. Tariff language has been the same throughout, "no exceptions and no exemptions", which is advocacy as much as analysis.
 
 ## 4. GUIDANCE CREDIBILITY
 
-- Operational milestones: Mt. Holly on time, Grundartangi early, the TG4 turbine moved from "Q1-2026" to August 2026 (slipped about 5 months). Hawesville's review was due "by end of Q3-2025", was extended, and closed in February 2026.
-- Quarterly earnings: Q1-26 missed and Q2-26 missed slightly ($2.39 against $2.40 consensus, Zacks 2026-08-06). The screener shows estimates beaten in only 2 of the last 7 quarters (29%). Operational problems recur: transformer failures, Mt. Holly instability twice (Q3-25 and Q2/Q3-26), and lower-quality bauxite at Jamalco.
+- Mt. Holly restart by the end of June 2026: delivered, on time and on budget according to management.
+- Iceland restart: first set at 11 to 12 months, finished in July 2026, several months early.
+- Q3 2026 adjusted EBITDA: guided to $325 to $345 million, delivered $331.6 million. Inside the range, slightly below the middle.
+- Jamaica: the missed item. The hurricane was first said to have no material effect, then led to higher costs and lower volume, followed by a bauxite quality problem that is still being worked through.
+- Q4 2026 guidance: $275 to $300 million, assuming a lagged metal price of $3,150.
 
-**Reliability: Medium.** Big projects get delivered. Quarterly numbers are routinely shaved by operational problems.
+The screen shows one earnings beat in seven quarters, though the latest quarter beat. Operational reliability: **High**. Reliability of analysts' earnings estimates, which depend on metal prices: **Low**.
 
 ## 5. ANALYST PRESSURE POINTS
 
-- **Tariff durability.** In Nov-2025, John Tumazos (Independent Research) asked whether this was "a good time to sell the company". Management only addressed the legal point, that the Section 232 tariff is separate from the tariffs before the Supreme Court. It never addressed a negotiated cut. That risk then appeared: on 2026-08-20 Bloomberg reported a planned US cut of the tariff on Canadian metal. As of about 2026-10-20 it was still unresolved, with the 50% rate in force.
-- **Oklahoma.** Analysts asked about local opposition (Wells Fargo) and the power contract (B. Riley) in Q2-26. The answers were "we are making progress" and "I do not really wanna handicap it". There is no disclosed cost, and no funding plan for Century's 40% share.
-- **Hedging.** Management confirmed it will "remain exposed to the metal price". About 22% of Sebree's 2026 power is hedged. The company is by design an unhedged option on price.
+1. **What is the cash for?** Asked on every 2026 call. The answer remains Oklahoma first, shareholders later.
+2. **How much will Oklahoma cost?** One analyst floated $5 billion in May. No figure was confirmed.
+3. **Can local opposition stop it?** Management says progress is good. Outside evidence is worse: the state Attorney General sued in June, the air permit had not been issued as of mid-November, and the companies told the court construction is restrained until at least 7 April 2027.
+4. **Would a tariff deal with Canada hurt?** Management points to no change so far and does not size the damage. This is the most important unanswered question.
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-- 🔴 **Earnings depend on policy.** The Midwest premium (about $2,300-2,480/t, against roughly $850/t in Q2-25) is a creation of the 50% tariff. The Canada tariff-cut proposal (Aug-2026) is a live threat.
-- 🔴 **Big growth capex at a high point in the cycle.** The 40% share of a $4bn (Oklahoma Commerce estimate) to $5-6bn (Jan-2026 reports) smelter means $1.6-2.4bn of gross commitment. That is roughly 50-70% of today's $3.3bn market value. The investment decision is targeted for Q4-2026, and financing is not disclosed.
-- 🔴 **Supply of stock from the largest holder.** Glencore sold 9 million shares at $30.65 in Nov-2025 and owned 30.0% at 2026-06-30 (10-Q). Open-market insider activity is 0 buys against 18 sells (15.86 million shares). That is a standing supply of stock.
-- 🔴 **Operational fragility.** Two transformer failures well within their expected life, repeated Mt. Holly instability, and lower bauxite quality at Jamalco.
-- 🟢 **Delivery.** Both restarts are finished and the plants are at full capacity (Q2-26). The TG4 turbine makes Jamalco self-sufficient in power, worth about $20/t (Q2-26).
-- 🟢 **Balance sheet repaired.** Net debt was $137M at 2026-06-30 ($480M borrowings less $343M cash), or 0.66x EBITDA. The 2025 refinancing at 6.875% simplified the debt.
-- 🟢 **Locked-in power.** The Mt. Holly power contract runs to 2031 (Q3-25). Grundartangi has long-term Icelandic power contracts.
+**Concerns**
+- Executives sold between January and March 2026 at roughly $48 to $58, including 300,000 shares by the chief executive. We found no open-market purchases, even after the stock nearly halved.
+- Glencore, the largest holder, sold 9 million shares at $30.65 in November 2025 and 6.3 million at $51.75 in March 2026. It still owned 30.0% at 30 September.
+- The company filed an open-ended shelf registration (advance permission to sell new securities) on 6 November 2026, one day after saying the stock looked underpriced. This may be routine and no sale has been announced, but it keeps new shares possible.
+- Jamaica is losing money: minority partners' share of losses was $16.3 million over nine months.
+
+**Positives**
+- Two difficult restarts completed at the same time.
+- Net cash, no borrowings on the credit lines, and more than $1 billion of liquidity (Q3 2026 call).
+- The Hawesville interest can be sold to TeraWulf for $300 million one year after the data center starts operating.
+- Mt. Holly's power contract runs through 2031.
+
+On the sector's usual warning signs: there is no pattern of repeated share issuance in the past five quarters, and a smelter has no ore reserves to inflate. The growth in the share count came mainly from Glencore's preferred shares converting. Promotional language is present, but it is aimed at Washington.
 
 ## 7. HIDDEN SIGNALS
 
-- The company has shifted from asking "is a Hawesville restart better than a sale?" to building new capacity with a partner, EGA, that holds 60%. Century is accepting the smaller share of its flagship growth project, which suggests limited balance-sheet capacity to fund it alone.
-- New voice: Chad Rigg (Vice President Finance and Treasurer) replaced Ryan Crawford as host of the call in 2026. This is not material.
-- "Executive order incentivizing companies like Century" (Q2-26) is the third policy lever, after the Section 232 tariff and the 45X production credit. Each one increases dependence on Washington.
+- The expected global shortage shrank from 1.4 million tonnes (May) to about 1 million (August), and no number was given in November.
+- Management now stresses a reduced 25% tariff on imports tied to the Oklahoma build. That makes the project's early value depend on a trade benefit whose rules are not final.
+- The New Madrid smelter in Missouri is close to restarting. Management presents this as proof the tariff works; it is also new domestic competition.
+- Alcoa said on 3 December that demand is resilient and inventories are historically low, but that Gulf and Indonesian supply is returning.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-**Trajectory: strengthening** operationally and financially. Leverage is under 1x and the plants are at full capacity.
+**Strengthening operations inside a weakening price environment.** The single most important thing to weigh is the US Midwest premium, the extra amount American buyers pay above the world price. It was about $1.12 a pound in early November, largely because of the 50% tariff. Each cent is worth about $10 million a year to Century at full capacity. A cut to a 25% tariff could remove several hundred million dollars of annual profit.
 
-**The single most important thing to weigh:** today's roughly $1.1-1.3bn annual earnings run-rate depends on the price set by policy, not on cost. A Canadian tariff cut combined with a 10% fall in the LME price could remove close to half of it. Separately, the Oklahoma investment decision will show whether management spends the windfall on a greenfield smelter at the top of the cycle (the sector's classic sin) or keeps its discipline.
+**Moat: none of its own making.** Century sells a commodity, buys power and most raw materials from others, and has no technology edge. Tariffs and tax credits act like a protective wall, but the government owns that wall. Returns are high today because of price, not because of a structural cost lead.
 
-**Moat:** narrow. It rests on the regulation-protected US domestic premium and long-term power contracts (Mt. Holly to 2031, Icelandic hydro and geothermal power). It is not a scale or cost moat; US smelters sit high on the global power-cost curve. Returns are rising (ROIC 5.8% on fiscal-year data, much higher on TTM). The moat trend is stable but hostage to policy.
+**Long-term threat: manageable.** Aluminum demand is helped by power grids and lighter vehicles. The danger is policy and the cycle, plus data centers competing for electricity. The low multiple therefore mostly reflects fear of peak earnings, and that fear is reasonable.
 
-**Secular threat:** manageable. Aluminum demand from grid, data centres, defense and aerospace is growing; the risk is policy, not structural. The cheapness is mostly a peak-earnings and policy-risk discount, not a structurally shrinking business.
-
-CREDIBILITY_SCORE: 3 | TRAJECTORY: STRENGTHENING | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: manageable
+CREDIBILITY_SCORE: 4 | TRAJECTORY: STRENGTHENING | MOAT: NONE | MOAT_TREND: STABLE | SECULAR_THREAT: manageable

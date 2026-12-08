@@ -3,20 +3,21 @@
  "verdict": "CONFIRMED_WITH_CORRECTIONS",
  "kill_fact": null,
  "corrections": [
-  "Balance-sheet date mismatch (minor): the valuation subtracts 2026-06-30 net debt of 674m pounds but divides by about 336.8m diluted shares struck on the post-buyback count of 331.40m (2026-11-27). Only 89m pounds of buyback was paid in H1 2026 (FMP cash flow to 2026-06-30); about 170m was spent by 2026-10-22, so at least about 81m pounds of cash left after the balance-sheet date to retire shares the per-share value no longer counts. It is roughly offset by seasonal H2 free cash flow (2025 FCF 315m vs H1 2026 84m implies about 230m in H2), so per-share value moves by a few pence at most; no typed level change.",
-  "Live price is 683p (FMP quote 2026-11-30, implied shares in issue about 330.6m from a 2,257.7m pound market cap), not 684.5p; the gap to the 771p base case is about 12.9%, below the 20% entry-discount floor the current quadrant requires. This is a bar the Director must apply, not a kill.",
-  "Verified and unchanged: net debt 674m pounds including 275m of leases (total debt 1,390m less cash 716m), minorities 73m, inventory 2,043m against trade payables 2,865m, H1 2026 interest expense 68m vs income 33m, statutory PBT 124m, basic vs diluted weighted shares 355.23m vs 360.63m (5.40m award gap) - all at 2026-06-30 per FMP.",
-  "Thesis weakness acknowledged but not a kill: Q3 2026 group volumes up 3% vs market up 9% and Americas up 10% vs market up 24% (share loss), 2025 EPS growth delivered via the share count rather than profit, Asia-Pacific 182m to 39m in H1 2026, margin guide cut to about 5.5% (2026-10-22). These are already priced inside the record's 329p adverse case. The UK motor-finance indemnity remains unquantified; the 75m provision in the bear case is an estimate, not a disclosure - could not be independently verified this pass (web search budget exhausted)."
+  "Minor: the bear case says underlying earnings are not growing. Company-compiled consensus (2026-11-26) has adjusted pre-tax profit falling from 443m pounds in 2025 to 417m in 2026, then rising to 439m in 2027 and 464m in 2028. Net profit is flat in 2027 (298m to 299m) because the tax charge returns from about 28% to about 31%. So 2026 is a dip, not a forecast multi-year decline. No level changes.",
+  "Minor: buyback cash since June is about 141m pounds on the programme totals (205.5m at 2026-12-04 less 64.5m at 2026-07-03), not about 143m. The Peru and Costa Rica purchase, due to complete in Q1 2027, is not in net debt; its price was not found and the businesses had revenue of only about 48.7m in 2025. Both effects look small, so no level is restated.",
+  "Checked: 674m pounds of net debt, 73m of minority interests (2026-06-30) and 330.98m shares in issue (2026-12-04). The arithmetic for the 767 pence base and 325 pence adverse case adds up. The sop_breakdown field was read only to check the net-debt and per-share sums.",
+  "Not verified: the one-off tax benefit and the Deepal exit in the Q3 2026 statement, because only summaries of it could be read. The consensus tax rate is consistent with a one-off benefit. The price paid for Silver Star (70m pounds in the record) and the UK motor-finance indemnity (40m base, 75m adverse) are estimates, not disclosures. Each extra 10m pounds of liability takes about 3 pence off the value. The web-search allowance was used up, so no wider litigation search was possible.",
+  "Not a kill, but serious: Q3 2026 volumes rose 3% in a market up 9%, the Americas rose 10% in a market up 24%, and Australia fell 50% in a market up 1%. The full-year margin guide was cut to about 5.5%. At 680.5 pence the discount to the 767 pence base case is about 11%, which is a thin margin for a business losing share in two of three regions."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "FMP balance sheet INCH.L 2026-06-30: cash 716m, total debt 1,390m (incl. 275m leases), net debt 674m, minority interest 73m, inventory 2,043m, payables 2,865m GBP",
-  "FMP income statement INCH.L H1 to 2026-06-30: operating income 248m, interest expense 68m, interest income 33m, PBT 124m, weighted shares 355,234,620 basic / 360,633,603 diluted",
-  "FMP cash flow INCH.L H1 to 2026-06-30: share repurchases 89m, dividends 81m, FCF 113m (statutory basis)",
-  "FMP quote INCH.L 2026-11-30: price 683p, market cap 2,257.7m GBP (implies about 330.6m shares), 52-week range 604.5-895p"
+  "Inchcape analyst consensus page, as of 2026-11-26: 2026 adjusted operating profit 549m, net interest 134m, pre-tax profit 417m, tax 116m, net profit 298m; 2027 pre-tax profit 439m, tax 136m, net profit 299m (GBP)",
+  "Inchcape latest-results page, Q3 2026 update (2026-10-22): 2026 operating margin about 5.5%, adjusted EPS growth about 10%, further action in Australia; H1 2026 adjusted net debt 329m GBP before leases, leverage 0.5x. Regional Q3 volumes are from the Investegate summary of the same update",
+  "FMP balance sheet INCH.L 2026-06-30: total debt 1,390m, cash 716m, net debt 674m, minority interest 73m, inventory 2,043m, trade payables 2,865m (GBP)",
+  "Investegate summary of the RNS buyback notice, 2026-12-07: 27,231,749 shares bought for 205.46m GBP since 2026-03-03; 330,976,487 shares in issue"
  ],
  "carried_from_book": "regime"
 }

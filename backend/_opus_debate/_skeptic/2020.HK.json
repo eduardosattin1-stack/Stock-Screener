@@ -1,21 +1,22 @@
 {
  "symbol": "2020.HK",
- "verdict": "CONFIRMED",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
  "kill_fact": null,
  "corrections": [
-  "Bear-case net cash of nil is harsher than the balance sheet supports: at 2026-06-30 cash plus short-term investments were RMB44.06B against total debt RMB32.99B (incl. RMB4.25B leases) = RMB11.07B, and RMB41.59B of long-term investments include the long-term deposits the company counts toward its RMB39.1B net-cash figure, plus H2 free cash flow is not credited. Netting only the ~RMB11.3B Puma payment leaves the adverse case conservative, not wrong; no level moved.",
-  "Stake marks re-checked at 2026-11-16 prices: Puma market value EUR3.82B x 29.06% = EUR1.11B (vs EUR1.51B paid, ~26% below cost) - matches the record. Amer Sports market value US$17.33B; the bear's HK$9.40/share after a 45% holdco discount implies a ~35% stake, consistent with the post-dilution holding.",
-  "The Q3 2026 retail-sales declines (ANTA brand mid-single-digit down, FILA low-single-digit down) are sourced from press readings of the 2026-10-21 operating update, not the IR release itself; FMP carries no transcript or news for this listing, so these could not be checked against the primary text. They do not drive the valuation levels."
+  "The bear case's peer multiple is out of date. It values the operating business at 10.5 times earnings as an 'Xtep-tier' multiple, but on 2026-12-07 Xtep trades at about 6.5 times trailing earnings (market value HK$9.81B; trailing profit RMB1.28B) and Li Ning at about 9.3 times (HK$32.75B; RMB2.99B), before crediting either one's net cash. A second error runs the other way: the bear counts no net cash, while company net cash of RMB39.1B at 2026-06-30 less about RMB11.3B for Puma, RMB3.6B interim dividend and RMB4.25B of leases leaves about RMB20B (HK$8.5 a share). Reworked with both fixes and today's stake prices, the adverse value is about HK$55 at Xtep's multiple and HK$69 at Li Ning's. The record's HK$66 sits inside that range, so no level is moved, but HK$66 is not a hard floor.",
+  "The trailing EPS of 10.81 is not inflated mainly by Amer Sports gains, as the bear says. It matches summing four half-year rows, which is two years of earnings. The last two half-years give RMB5.69 a share (3.37 + 2.32), including the RMB1.55B Amer gain. The valuation uses RMB12.25B of underlying profit excluding associates, so no level moves.",
+  "The Q3 2026 declines are now checked against the company's own HKEX announcement (2026-10-21): ANTA brand down mid-single digits, FILA down low-single digits, other brands up 25-30%. The dossier's press claim that this was the ANTA brand's first fall since 2022 is wrong on UOB Kay Hian's history table: the brand also fell by low-single digits in Q4 2025, so it has shrunk in two of the last four quarters. Against that, nine-month retail sales are still up low-single digits (ANTA) and mid-single digits (FILA), in line with full-year guidance, and management kept that guidance.",
+  "Earnings quality: the ANTA brand's guided operating margin of about 20% is about 16% without government subsidies and tax rebates (UOB Kay Hian, 2026-10-22). Four points on roughly RMB35B of sales is about RMB1.1B after tax, near 8% of group profit. The record's RMB12.25B anchor is already about RMB1.1B below the broker's equivalent figure (RMB14.59B less RMB1.20B of associates), so it absorbs a full loss of that support.",
+  "Stake prices on 2026-12-07: Puma at EUR23.47 makes the 29.06% stake worth about EUR1.00B, a third below the EUR1.51B paid (the record says a quarter). That is about HK$0.3 a share lower than in November. Amer Sports at US$30.18 is slightly higher, after it raised 2026 guidance on 2026-11-17. Sources disagree on ANTA's Amer holding (37.6% to 43.3%); the rework above uses the lowest of these, 37.6%, which comes from a secondary source and was not checked in the interim report."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "FMP balance sheet 2020.HK, period ending 2026-06-30 (CNY): cash+ST investments 44.06B, total debt 32.99B, long-term investments 41.59B, net debt per FMP 15.76B ex ST investments",
-  "FMP income statement 2020.HK FY2025 (CNY): revenue 80.22B, operating income 19.09B, net income 13.59B vs FY2024 15.60B (Amer one-off gains reversing) - corroborates the record's warning not to capitalise trailing EPS",
-  "FMP quotes 2026-11-16: 2020.HK HK$80.65 (mkt cap HK$223.4B); PUM.DE EUR25.94 (mkt cap EUR3.82B); AS US$29.79 (mkt cap US$17.33B)",
-  "ANTA 2026 interim results, 2026-08-26 (company IR, as cited in dossier): H1 revenue RMB43.5B +12.9%, operating margin 27.0%, underlying profit ex RMB1.55B Amer dilution gain RMB7.94B"
- ],
- "carried_from_book": "regime"
+  "ANTA Sports, Operational Update for the Third Quarter of 2026, HKEX announcement dated 2026-10-21 (read in full): ANTA brand mid-single digit negative growth, FILA low-single digit negative growth, all other brands 25-30% positive growth",
+  "ANTA Sports 2026 interim results press release, ir.anta.com (results published 2026-08-26): net cash about RMB39.11B, free cash flow RMB11.63B, profit excluding the one-off associate gain RMB7.94B (+12.9%), operating margin 27.0%. The full HKEX interim filing was too large to open, so the make-up of net cash was not checked line by line",
+  "FMP statements for the half-year to 2026-06-30 (CNY): 2020.HK cash and short-term investments 44.06B, total debt 32.99B including 4.25B leases, long-term investments 41.59B, net income 9.49B; last two half-years' net income: 1368.HK 1.28B, 2331.HK 2.99B",
+  "FMP quotes 2026-12-07: 2020.HK HK$81.20, 1368.HK HK$3.59, 2331.HK HK$12.81, PUM.DE EUR23.47, AS US$30.18. Secondary source: UOB Kay Hian company update, 2026-10-22 (guidance kept, margin excluding subsidies, quarterly retail history)"
+ ]
 }

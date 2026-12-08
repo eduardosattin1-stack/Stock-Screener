@@ -1,0 +1,16 @@
+{
+  "symbol": "AXON",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact found. The strongest attack is that the price rests on profit measured before stock pay: 2026 adjusted EBITDA is guided to $924-929M and stock pay to $570-600M, so about $340M is left before depreciation, interest and tax, against a market value near $30B. Operating income over the last four quarters was $68M on $3.42B of revenue. This is a real weakness, but the record already states it, and the operating facts hold: software and services revenue rose 43%, recurring revenue rose 40% to $1.8B, and contracted bookings rose 39% to $15.8B.",
+  "corrections": "None of these moves a valuation level. (1) The $405 cross-check is a value at the end of 2027, not today. Discounted about 13 months at 10% it is roughly $366, which is the current price, so it does not independently support $400 as a value today. (2) The $1.9B net debt figure already counts about $0.45B of fourth-quarter cash flow that has not been earned. On the 30 September balance sheet plus about $1.08B of Skydio cash, net debt is about $2.3B. A complete cash miss would cost about $5 a share in both the base and downside cases. (3) The finance chief said the 2027 memory-cost hit is 'more than a 4x impact' on this year's half-point, so 'roughly four times' is the low end. (4) The 85M diluted share count is fair but not conservative: 81.4M shares were outstanding on 30 October, and 3.26M stock awards plus some 2027 warrants were left out of third-quarter diluted shares. (5) New since the call: audit committee member Caitlin Kalinowski left the board on 19 November 2026; the filing cites other commitments and no disagreement. Not verified: the current status of antitrust and licence-plate-reader litigation and the Los Angeles council vote. The web search limit was reached and the part of the quarterly report that could be read did not include the litigation note.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Axon Q3 2026 shareholder letter, Form 8-K Exhibit 99.1, 2026-11-05 (sec.gov 0001628280-26-071086): 2026 adjusted EBITDA $924-929M, stock pay $570-600M, free cash flow $350-400M (nine months: -$74.5M); net debt $1,246M; Connected Devices adjusted gross margin 44.6% vs 52.1%; contracted bookings $15.8B.",
+    "Axon Form 10-Q for 30 September 2026, filed 2026-11-06 (sec.gov 0001628280-26-071242): 81,432,712 shares at 30 October 2026; contract assets $866.9M current plus $298.9M long-term vs $582.6M plus $178.2M at year-end (+$405M); strategic investments $924.9M; 3.26M anti-dilutive awards excluded.",
+    "Axon Form 8-K filed 2026-11-18 (sec.gov 0001628280-26-074663): about 90% of the roughly $1.2B Skydio consideration is now cash, including $127.5M already paid; the rest is Axon stock.",
+    "Axon Q3 2026 earnings call, 2026-11-05 (FMP transcript): memory costs 'more than a 4x impact' on the 50 basis points in 2027, lasting through 2028; about 40% cash conversion in 2026 and 60% by 2028; three federal Dedrone deployments worth about $130M of revenue delayed."
+  ]
+}

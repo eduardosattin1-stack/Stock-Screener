@@ -51,11 +51,11 @@
   "transcript_source": "fmp",
   "numeric_gate": "WARN",
   "numeric_gate_reasons": [
-    "G1A_PRICE_DRIFT(4%)",
+    "G1A_PRICE_DRIFT(7%)",
     "NO_UPSIDE"
   ],
   "computed": {
-    "price_drift_pct": 3.73,
+    "price_drift_pct": 6.82,
     "bear_return_pct": -53.47,
     "floor_distance_pct": 53.47
   }

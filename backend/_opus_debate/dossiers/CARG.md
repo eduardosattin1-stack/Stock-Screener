@@ -1,48 +1,76 @@
-# CarGurus (CARG) - forensic dossier (debate run 2026-11-09)
+# CarGurus (CARG): a deep dive on management and the setup
 
-Quarters read: Q3-2025 (2025-11-07), Q4-2025 (2026-02-19), Q1-2026 (2026-05-07), Q2-2026 (2026-08-06), Q3-2026 (2026-11-05). Price used: $34.55 (Nasdaq, USD, FMP quote 2026-11-09).
+As of 2026-12-07. Price used: $32.64 (Nasdaq, US dollars, close of 2026-12-04). Sources: the five earnings calls from November 2025 to November 2026 (the bundled transcripts leave out the middle of each call), the third-quarter 2026 results release and quarterly filing of 2026-11-05, and FMP financial statements. No company results have been published since the last committee look on 2026-11-09.
 
 ## 1. NARRATIVE ARC
-In late 2025 the story was "a two-sided marketplace with scale and data", with Marketplace revenue up about 14% in Q3-2025 and the CarOffer wholesale arm being wound down. Through 2026 the emphasis has moved from listings to software and data sold to dealers: PriceVantage (pricing, launched October 2025), VINMAX (merchandising boosts), Shopper Signals (lead scoring) and, in the week of the Q3-2026 call, StockVantage (which cars to buy at auction). Management frames these as roughly doubling its addressable market, from about $3.5B dealers spend on marketplaces to a further ~$4B spent on software and data (Q3-2025 call). The consumer side moved from "most visited site" to AI search (CG Discover, the "Guru" assistant) and an app inside the large chatbot platforms. The tone toward the macro shifted from "sheltered harbor" (Q3-2025) to an open admission in Q3-2026 that "dealer enthusiasm has not returned to 2025 levels" because of dealer margin pressure and stretched consumer affordability.
+
+CarGurus has moved from "we are the biggest listings site" to "we are the intelligence layer for car dealers". In November 2025 management said software and data could add roughly $4 billion of addressable dealer spending to the $3.5 billion US dealers already spend on marketplaces, and launched PriceVantage, its first stand-alone pricing software. By November 2026 the line-up also included VINMAX (automatic promotion of slow-selling cars), Shopper Signals (buyer-intent profiles) and StockVantage (which cars to buy).
+
+Two things were dropped or toned down along the way. CarOffer, the wholesale trading business, was fully wound down by 2025-12-31. And the tone on demand changed: in November 2025 management described itself as "in a bit of a sheltered harbor"; by August 2026 dealers were taking "a more deliberate approach to incremental spending decisions".
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
-| Claim | Evidence | Verdict |
-|---|---|---|
-| Double-digit growth continues | Q3-2026 revenue $258M, +12% year over year, top of guidance; full-year 2025 continuing revenue +14% | Matches |
-| Profitable growth | Q3-2026 adjusted EBITDA (earnings before interest, tax, depreciation and amortization, excluding stock pay) $89.7M, a 35% margin; GAAP net income from continuing operations $52.8M, up only 2% | Partly - GAAP profit grew much slower than revenue as investment rose |
-| Strong cash generation | Operating cash flow Q3-2026 $80.8M; trailing free cash flow about $325M (FMP) | Matches, but flattered: cash taxes paid were only about $9M over the last four quarters versus deferred tax charges of about $25M, and stock pay runs about $52M a year |
-| Shareholder returns | Buybacks of $174M in Q1-2026, $28M in Q2, $23M in Q3; new $250M authorization on 2026-11-05 | Matches; share count falling |
-| The reported revenue decline is not the core decaying | The 3-year revenue CAGR of -17% is the CarOffer wind-down (2022 revenue $1.66B included wholesale); continuing Marketplace grew every year | Matches |
 
-The headline "11x free cash flow" overstates the true owner yield. After normal cash taxes and stock pay, owner earnings are roughly $200M a year, about $2.25 a share - nearer 15x the price.
+| Claim | What the numbers say | Read |
+|---|---|---|
+| Strong, sustained growth | Revenue growth was 15% in Q1 2026, 13% in Q2 and 12% in Q3. Guidance for Q4 of $258.5M-$263.5M against $241.1M a year earlier implies only about 7%-9% | True so far, but slowing; the next step down is in the company's own guidance |
+| Growing wallet share | Revenue per subscribing US dealer was $8,308 in Q3, up 7%, against growth of 9% in Q1 | True, and also slowing |
+| Dealer additions reaccelerated | 251 US dealers added in Q3, the best quarter of 2026; US paying dealers up 3% to 26,402 | True |
+| Robust free cash flow | Trailing twelve-month free cash flow is about $325M before roughly $24M of capitalized software. Cash taxes were only about $9M against about $56M of tax expense, and stock pay was about $51M | Real cash, but flattered by temporarily low taxes |
+| Operating discipline | Adjusted EBITDA (operating profit before depreciation, stock pay and one-offs) margin was 35% in Q3, down about 0.9 points. Net income from continuing operations rose only 2% | Healthy margins, not expanding ones |
+| Disciplined buybacks | $225M spent in the first nine months of 2026 at an average of $32.70; a new $250M program followed | Shrinks the share count, but at about today's price, so no bargain was captured on average |
+
+The important adjustment is to cash earnings. Start from $325M, take off $24M of capitalized software, about $46M to bring cash taxes up to the tax expense, and $51M of stock pay. That leaves about $203M, or roughly $2.28 a share on 89 million shares. Reported operating profit of about $259M, taxed at 24%, gives a similar $2.21. The headline of 11 times free cash flow is really about 14 times owner earnings.
+
+Nine-month net income from continuing operations fell 6%, mainly because of $20.2M of impairments, most of it an office lease at 121 First Street. That is not an operating problem.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
-Stable, slightly more defensive. Q3-2025: "we don't face a lot of pressure". Q4-2025: "2025 was a pivotal year". Q3-2026: dealer activity "moved in the right direction" but affordability "remains stretched" and "rising borrowing costs have added to that pressure". Language has moved from offense-only to offense plus "disciplined with our investments". A new CFO, Matthew Mandel, joined in late October 2026.
+
+Stable, with a slightly more defensive edge.
+
+- November 2025: confident. "We are gaining share every quarter."
+- February 2026: expansive. Investment in product, international and account management was put ahead of margin.
+- May 2026: upbeat on 15% growth, with the buyback described as more aggressive at compelling prices.
+- August 2026: more cautious. Dealer pressure was called "temporary, not structural"; the margin outlook was raised on productivity gains, not on demand.
+- November 2026: balanced. Management does "not believe that dealer enthusiasm has returned to 2025 levels".
+
+Guidance became more precise on profit, while the language on dealer demand stayed guarded.
 
 ## 4. GUIDANCE CREDIBILITY
-High. The scan shows earnings beats in 7 of 7 quarters; Q3-2026 revenue landed at the high end of guidance and adjusted EBITDA near the high end; EPS $0.70 against a $0.66 consensus (Zacks, 2026-11-05). The Q3-2026 result included a $1.3M one-off real-estate tax true-up benefit, small. No sandbagging pattern beyond the usual conservative ranges.
+
+High. Q2 revenue beat the middle of guidance and Q3 landed at the top end. The full-year margin outlook improved from compression of 0.5-1.5 points (August) to 0.2-0.8 points (November). The bundle shows seven beats in seven quarters. There is mild sandbagging, so Q4 growth could finish nearer 9%-10% than 8%, but history does not support assuming a return to 12%.
 
 ## 5. ANALYST PRESSURE POINTS
-- AI disintermediation (UBS, 2026-11-05): if a shopper finds a CarGurus listing through a chatbot and goes straight to the dealer, CarGurus gets no credit. Management's answer - car buying is a multi-week research process and shoppers still come back to the site - is plausible but unproven.
-- Growth versus margin in 2026: asked repeatedly since Q3-2025; management prioritizes product investment and gives no margin floor.
-- Dealer health: inventory up about 10% and dealer margins pressured; analysts keep probing churn risk.
+
+- **AI assistants going around the site.** UBS asked in November 2026 what happens when a chatbot uses a CarGurus listing but the shopper goes straight to the dealer. The answer was frank: CarGurus would get no direct dealer credit, and third-party attribution would be "pretty indirect".
+- **New-product revenue.** In February management promised eight-figure revenue from new products in 2026. The available transcripts contain adoption percentages rather than a dollar update.
+- **International profitability.** Management does not break it out.
+- **Growth beyond 2026.** It declined to comment on the exit rate in February; the Q4 guidance now supplies an answer, and it is single digits.
 
 ## 6. RED FLAGS / GREEN FLAGS
-Red flag: GAAP net income grew only 2% in Q3-2026 while revenue grew 12% (Q3-2026).
-Red flag: open-market insider activity is one buy against 33 sells over the scan window.
-Red flag: cash taxes are running far below the book tax rate; free cash flow will compress when deferred taxes reverse.
-Red flag: AI search can route shoppers around listing sites; management concedes attribution is "pretty indirect" in that case (Q3-2026).
-Green flag: US net dealer additions of 251 in Q3-2026, the strongest quarter of 2026.
-Green flag: US paying dealers buying at least one product beyond listings up about 16% year over year (Q3-2026).
-Green flag: no borrowings; $165M cash against $182M of capitalized leases (2026-09-30).
-Green flag: consistent buybacks shrinking the share count.
+
+**Red flags**
+- Guided Q4 2026 growth of about 7%-9%, down from 12% in Q3.
+- Cash taxes far below tax expense, which will not last indefinitely.
+- Thirty-six open-market insider sales against one purchase. The chief operating officer sold 10,000 shares on 2026-10-15 at $30.31 and again on 2026-11-02 at $32.33.
+- Higher borrowing costs and stretched affordability for car buyers.
+
+**Green flags**
+- The best US dealer additions of the year in Q3 2026.
+- US dealers using at least one product beyond listings up about 16%.
+- No borrowings and $165M of cash at 2026-09-30.
+- International revenue growth of 39% in Q1 and 28% in Q2 2026.
+- Orbis, an institutional investor, disclosed a 7.3% stake by its own calculation on 2026-11-16 (5.47 million shares at 2026-09-30).
 
 ## 7. HIDDEN SIGNALS
-"Marketplace" as a word is giving way to "platform", "workflow" and "intelligence" - a deliberate re-labeling toward software multiples. The CFO change is new; first-call commentary was limited to a factual answer on the tax true-up. Management now tracks "AI referral traffic and AI visibility" as a metric, which tells you the board is watching the chatbot channel closely.
+
+A new chief financial officer, Matthew Mandel, arrived in the second half of October 2026, so the 2027 outlook will be his first annual guide. New finance chiefs often set a beatable bar. The word "agent" has also entered the consumer story: Guru, the AI shopping assistant, is meant to evolve toward doing the research and dealer back-and-forth. That is both a growth plan and a defense against general-purpose chatbots.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
-Trajectory: stable. The core marketplace keeps growing low double digits with a 35% adjusted margin and cash returned through buybacks. The single most important point: on normalized taxes and after stock pay the business earns about $2.25 a share, so at $34.55 the stock already trades around 15x owner earnings - fair, not cheap.
 
-Moat: a network moat (the largest US shopper audience attracts the most dealers and vice versa), narrow rather than wide - returns on invested capital about 11%, and US competitors (Cars.com, Autotrader, Facebook Marketplace) keep dealer pricing power in check. Trend stable: share gains in traffic and dealers, gross margin 89%. Secular threat: material, not terminal - AI assistants could commoditize the discovery step, but dealers still pay for qualified leads and CarGurus is building into the dealer workflow. The cheapness relative to Auto Trader is mostly a fair reflection of a narrower moat and this AI risk, not a clear mispricing.
+Trajectory: stable. This is a good business at roughly a fair price. The single most important point before sizing a position is that the stock looks like 11 times cash flow but costs about 14 times owner earnings, just as guided growth slips into single digits.
+
+The moat is a narrow but real network effect: the largest US audience attracts the most dealers, and the reverse. The evidence for it is a 92% gross margin, growing dealer numbers and rising revenue per dealer. Gross margin slipped about 0.9 points over the year, which is not enough to call the moat eroding. Switching costs are low because dealers list on several sites at once.
+
+The structural threat is AI displacement. It is material rather than terminal: chatbot traffic is still a very small share of visits, converts well, and CarGurus says it leads rivals in AI referrals. The low headline multiple is partly a fear discount and partly an accounting illusion from low cash taxes. It is not evidence of a shrinking base.
 
 CREDIBILITY_SCORE: 4 | TRAJECTORY: STABLE | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: material

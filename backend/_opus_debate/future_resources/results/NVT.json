@@ -54,7 +54,7 @@
     "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)"
   ],
   "computed": {
-    "price_drift_pct": 1.22,
+    "price_drift_pct": 2.09,
     "bear_return_pct": -44.84,
     "floor_distance_pct": 44.84,
     "rr_ratio": 0.48,

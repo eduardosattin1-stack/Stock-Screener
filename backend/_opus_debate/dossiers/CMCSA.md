@@ -1,68 +1,73 @@
 # Comcast (CMCSA) - a deep dive on management and the setup (event-driven review)
 
-*Prepared 30 November 2026. Live price $26.08 (Nasdaq close, 27 November 2026; 50-day average $23.04, 200-day average $25.62; twelve-month range $20.48 to $32.86). This review judges a corporate event, not business quality: is the event real, dated and binding, can the sponsor be trusted to deliver it, and what actually holds the share price up if it slips or fails.*
+*Prepared 7 December 2026, before the US market opened. Price used: $24.45, the Nasdaq close on Friday 4 December 2026 (50-day average $23.30, 200-day average $25.46, twelve-month range $20.48 to $32.86). This review judges a corporate event, not business quality: is the event real, dated and binding, can the sponsor deliver it, and what holds the share price up if it slips or fails.*
 
-**The short version.** The spin-off our watch board logged for Comcast has already happened. Versant, the cable-networks company (USA, CNBC, MSNBC, E!, Syfy, Oxygen, Golf Channel), was distributed to Comcast holders after the close on 2 January 2026 (one Versant share for every 25 Comcast shares, record date 16 December 2025) and began regular trading on Nasdaq as VSNT on 5 January 2026. That edge is spent. What is live is a far larger separation announced on 29 June 2026: a tax-free spin-off of NBCUniversal together with Sky into an independent public company, leaving Comcast with domestic broadband, wireless, video and business services. The sponsor is credible and the plan is on track per the 22 October 2026 third-quarter release, but there is still no fixed date: no public registration statement (Form 10), no record date, no distribution ratio and no published split of roughly $80 billion of net debt. The only anchor is management's "about 12 months" / mid-2027 guidance, conditional on final board approval, tax opinions and regulatory approvals.
+**The short version.** The spin-off on our watch board has already happened. Versant, the cable-networks company, was distributed to Comcast holders on 2 January 2026, so that edge is spent. The live event is a much larger one: a tax-free spin-off of NBCUniversal and Sky, announced on 29 June 2026 and guided to complete in mid-2027. Management says it is on track, and its record on separations is good. But there is still no public registration statement (the Form 10, which discloses each company's finances and debt), no record date, no distribution ratio and no published split of about $80 billion of net debt. The shares have slipped 6% since our last review on 30 November, with no change to the event itself.
 
 ## 1. Narrative arc - the event, not the franchise
 
-- **November 2024:** Comcast announced the Versant spin of most of its cable networks, guided to complete "within approximately one year".
-- **2 January 2026:** Versant separation completed, roughly 13.5 months after announcement - a modest slip against guidance, but delivered. Versant opened near $45 and fell about 14% on its first day, a classic spin-off sell-off by holders who did not want a shrinking cable-network stock.
-- **29 June 2026:** Comcast announced it will split into two public companies. NBCUniversal and Sky (theme parks, Universal studios, NBC and Telemundo, Peacock, Bravo, and Sky's European business) become one company under co-CEO Mike Cavanagh; Comcast keeps connectivity under former CFO Michael Angelakis. Comcast expects to keep up to a 19.9% stake in NBCUniversal for up to a year and monetise it "in a tax-efficient manner over time", and promises a "strong investment grade balance sheet" for each side.
-- **Third quarter 2026 (from 1 July):** share buybacks suspended, to stay paused through the separation.
-- **22 October 2026:** third-quarter release says the separation "remains on track"; $22 million of spin transaction costs booked. No timing beyond prior guidance.
-
-The story has moved from "a diversified media-and-cable conglomerate" to "two focused companies", a reversal of the strategy Comcast pursued since buying NBCUniversal. The arc is one of deliberate simplification under pressure from a shrinking broadband base.
+- **November 2024 to January 2026:** Comcast announced the Versant spin, guided to about one year, and delivered it in about 13 and a half months. Holders received one Versant share for every 25 Comcast shares (record date 16 December 2025).
+- **29 June 2026:** Comcast said it would split in two. NBCUniversal and Sky (theme parks, Universal studios, NBC, Telemundo, Bravo, Peacock and Sky's European business) become one company under Mike Cavanagh. Comcast keeps domestic broadband, wireless, video and business services under former finance chief Michael Angelakis.
+- **1 July 2026:** share buybacks paused, to stay paused at least until the separation.
+- **July 2026:** Sky agreed to buy ITV's UK broadcasting and streaming arm for GBP 1.6 billion (about $2.1 billion). Our last review missed this. It sits inside the business being spun off.
+- **22 October 2026:** management said it is "on track to complete the transaction by the middle of next year". Chris Halpin has joined as NBCUniversal's finance chief.
+- **4 November 2026:** the UK government ordered a public-interest review of the ITV deal. Regulators must report by 27 January 2027.
 
 ## 2. Claims versus the numbers (forensic)
 
-| Management claim | What the filed numbers show (third quarter 2026) | Read |
+| Management claim | What the filings show | Read |
 |---|---|---|
-| Separation on track | $22M of transaction costs booked; no Form 10 or record date public | Process is moving, but nothing yet binding or dated |
-| Business stable pro forma | Revenue $29.3B, down 6.1% reported, up 0.5% pro forma for Versant and the German Sky sale; adjusted EBITDA (operating cash profit) $9.1B, down 5.8% reported, up 0.8% pro forma | Holds on a pro forma basis; no growth |
-| Broadband losses will narrow | Lost 144,000 domestic residential broadband customers; residential connectivity EBITDA down 5.8% to $6.11B | Not yet - losses remain material against fibre overbuild and fixed-wireless pricing |
-| Wireless is the offset | Added 368,000 lines to 10.6M (up about 18% year on year) | Real, but too small to offset broadband yet |
-| Peacock turning profitable | Peacock adjusted EBITDA $261M on $1.8B revenue, second profitable quarter; Media EBITDA $769M vs $247M a year ago | Genuine improvement - this strengthens the NBCUniversal half |
-| Parks a growth engine | Theme parks EBITDA $780M, down 17.1% | Weaker than the story; Epic Universe comparisons and costs bite |
-| Cash returns protected | Free cash flow $4.21B, down 14.8%; $1.2B of dividends paid; buybacks paused | Dividend covered; the largest buyer of the stock (the company) is switched off |
+| The separation is on track | $26M of spin-related costs booked in the third-quarter 10-Q; no public Form 10 found as of 7 December | Work is under way, but nothing is binding or dated |
+| Earnings are stable | Third-quarter adjusted EBITDA (operating cash profit before interest, tax, depreciation and amortisation) was $9.11B, down 5.8% as reported and up 0.8% once Versant and the sold German Sky business are stripped out | True on that basis; there is no growth |
+| Broadband competition is being managed | 144,000 residential broadband customers lost in the third quarter, against 91,000 a year earlier; residential connectivity profit down 5.8% to $6.11B | Not supported: the losses widened |
+| Wireless is the offset | 368,000 lines added, to 10.6M in total; 414,000 were added a year earlier | Real, but the pace slowed |
+| Peacock has turned | $261M profit in the third quarter against a $217M loss a year earlier; second profitable quarter in a row | Supported, and it helps the NBCUniversal half |
+| Parks are a growth engine | Parks profit down 17.1% to $780M; management expects Orlando softness through the first half of 2027 | Not supported ahead of the spin |
+| Cash flow is strong | Free cash flow of $4.21B in the quarter, down 14.8%; management said part of it was timing that reverses in the fourth quarter | Strong, but flattered by timing |
 
-Balance sheet (my arithmetic from the release): total debt about $87.4B, cash $7.6B, net debt about $79.8B. At $26.08 the equity is worth about $92.4B, so debt is nearly equal to market value.
+**A correction to our own earlier work.** On 30 November we multiplied third-quarter profit by four and got about $36.4 billion a year. That was too high, because the fourth quarter is seasonally weak. Nine-month adjusted EBITDA was $25.94 billion. The fourth quarter of 2025 was $7.9 billion, including about $0.5 billion from Versant. A fair full-year estimate for 2026 is therefore about $33.5 billion. The earlier work also left out more than half of the group's central costs, which run at about $2.2 billion a year. Both errors made the shares look cheaper than they are.
+
+**Balance sheet at 30 September 2026:** debt $87.4 billion, cash $7.6 billion, net debt $79.8 billion. That is about 2.4 times our 2026 profit estimate and 92% of the stock-market value.
 
 ## 3. Tone and confidence trajectory
 
-Stable on execution, defensive on the core business. Management speaks confidently about the separation and about Peacock, but the broadband discussion has turned defensive: at the Goldman Sachs Communacopia conference on 9 September 2026 the remarks that broadband would keep shedding customers, even if at a slower rate, sent the stock down sharply (from $26.33 on 8 September to $21.76 by 30 September). A restructuring charge of more than $1 billion is flagged for the fourth quarter.
+Confident on the split, defensive on broadband. In October management spoke of "a clear path to completion". On broadband it described irrational pricing by rivals that was still visible in places in the fourth quarter. It also flagged a charge of more than $1 billion in the fourth quarter, mostly for an overhaul of the connectivity business. A fuller explanation, with Michael Angelakis, is promised for early 2027.
 
 ## 4. Guidance credibility (on corporate events)
 
-Medium-high. Comcast delivered the Versant spin about six weeks behind its "approximately one year" guide - a credible sponsor whose deadlines run slightly late. Applied to "mid-2027", a realistic expectation is completion between mid- and late-2027. A tax-free spin needs tax opinions and regulatory approvals in a politicised environment; slippage, not cancellation, is the main timing risk.
+Medium to high. Versant was delivered tax-free, about six weeks behind its one-year guide. Applied here, completion between mid-2027 and late 2027 is the sensible expectation. Delay is the main risk, not cancellation, although the company states there is no assurance the deal will be completed.
 
 ## 5. Analyst pressure points
 
-- How the roughly $80 billion of net debt is split, and whether the connectivity company can hold an investment-grade rating while broadband shrinks.
-- Whether the dividend is cut or re-based at either company after the split.
-- Whether NBCUniversal becomes a takeover target once separate (press speculation started immediately after the announcement).
-- The overhang from Comcast's retained 19.9% stake, which will be sold over the following year.
+- **The debt split.** No figures for either company, only a promise of strong investment-grade balance sheets.
+- **The dividend.** Policy for each company will be disclosed before completion. Until then, income holders cannot see what they will be paid.
+- **Broadband.** Investors want to know when losses stop widening. The company has offered a plan, not an endpoint.
+- **The ITV deal.** It adds a UK political review and about $2.1 billion of spending (roughly $0.60 a share) to the half being spun off. We found no evidence that the spin depends on it.
 
 ## 6. Red flags / green flags
 
-- **Red flag:** no binding date or terms - the event carries no contractual payout and no fixed distribution date.
-- **Red flag:** buybacks (about 4.5% of market value a year over the prior twelve months) paused until the spin.
-- **Red flag:** broadband customer losses of 144,000 in the third quarter, with fibre and fixed-wireless competition intensifying; free cash flow down 15%.
-- **Red flag:** debt close to 96% of market value; leverage of each half is the single biggest unknown.
-- **Green flag:** Versant delivered - the sponsor can execute a spin.
-- **Green flag:** Peacock is now profitable and studios EBITDA rose 18.6%, which should help the standalone NBCUniversal valuation.
-- **Green flag:** the dividend (about $0.33 a quarter, a yield near 5%) is well covered by free cash flow.
+- **Red flag:** no fixed date, no terms and no contractual payout. Completion needs final board approval, tax opinions, regulatory approvals and financing.
+- **Red flag:** broadband losses widened to 144,000 from 91,000 a year earlier.
+- **Red flag:** the buyback is off until the split, removing a steady buyer of the shares.
+- **Red flag:** parks are weak just as NBCUniversal prepares to be valued on its own.
+- **Green flag:** the same sponsor delivered Versant.
+- **Green flag:** both chief executives and NBCUniversal's finance chief are named.
+- **Green flag:** Peacock is profitable, and the dividend (about 5.4% at this price) took $3.6 billion of $12.7 billion of free cash flow over nine months.
+
+No going-concern doubt, share issuance or financing distress was found. Recent insider filings show routine stock awards and tax withholding, not open-market buying or selling.
 
 ## 7. Hidden signals
 
-- The announcement move faded: the stock closed 4.5% higher on 29 June after opening up 18%, and drifted to a $20.66 low on 9 October. The market is not paying ahead for the separation; it is pricing the broadband decline.
-- Appointing a former CFO (Angelakis) to run the remaining connectivity company signals a cash-return, balance-sheet-led strategy for that stub.
-- The retained 19.9% stake creates a scheduled seller of NBCUniversal shares after the spin.
+- The finance chief speaks at the UBS media conference today, 7 December, at 9:45 a.m. Eastern, after this review was written. Such events have moved the stock before: it fell more than 6% on the day of his September 2026 conference remarks, and about 9% after a broadband warning at this same UBS event in December 2024.
+- Wells Fargo was reported to have raised its target to $25 from $23 on 3 December while keeping its negative rating. The average target on our data feed is $26.81 and the median is $26.
+- Comcast plans to keep up to 19.9% of NBCUniversal for up to a year and then sell it. That is a known future seller of the new shares.
 
 ## 8. Capital-allocation verdict (for the director)
 
-Trajectory: PIVOTING. The event is real and the sponsor credible, but it is not yet dated or binding, and the board's original catalyst (Versant) has already fired. The single most important thing to weigh: the Form 10 with the debt split and each company's dividend policy - until it is public, the "event-resolved value" is our estimate, not a term sheet. On moat, the connectivity business has a narrow and eroding moat (local scale and network, being overbuilt by fibre and fixed wireless), and broadband overbuild is a material, not terminal, secular threat; NBCUniversal's intellectual property and parks are a narrower but real advantage. The cheapness is part fear-print (conglomerate discount, buybacks paused) and part a structurally shrinking broadband base.
+The company is turning: the structure is being rebuilt while the main business slowly shrinks. The most important thing to weigh is the Form 10. Until it shows who carries the debt and who pays the dividend, any value for the two halves is our estimate and not a set of terms.
 
-**What backstops the price if the event slips or disappoints:** no deal price, no cash backstop and no break fee. The floor is the market's own trough - $20.48 to $20.66 printed in early October 2026 - which equals roughly 4.2 times annualised third-quarter operating cash profit ($9.1B x 4) on the current net debt and under 7 times trailing earnings, plus a roughly 5% dividend. That is a soft floor, not a contractual one.
+**Moat.** The connectivity business has local scale and a physical network that is costly to copy, but fibre and fixed-wireless rivals are wearing it down. NBCUniversal's film library and parks are a real but smaller advantage. The threat to long-run value is material, not terminal.
+
+**What backstops the price if the event fails.** There is no offer price, break fee or cash cushion. Valuing the parts at depressed multiples gives about $19.70 a share, and the market's own low in October was $20.48. We use $20, which is 18% below the current price and equal to about 4.5 times our 2026 profit estimate. It is a valuation floor, not a contractual one.
 
 CREDIBILITY_SCORE: 4 | TRAJECTORY: PIVOTING | MOAT: NARROW | MOAT_TREND: ERODING | SECULAR_THREAT: material

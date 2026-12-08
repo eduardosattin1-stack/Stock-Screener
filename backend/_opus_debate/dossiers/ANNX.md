@@ -1,126 +1,93 @@
 # Annexon, Inc. (ANNX) - Event Dossier
 
-Prepared Monday 30 November 2026 (refresh of the 25 November dossier). Live price $3.64, the close of the shortened Friday
-27 November session, up 4.6% from $3.48 on about 2.0 million shares, with no company news. The previous session (Tuesday 25 November)
-closed at $3.48, down from $3.54. The one-year low is $3.07, set in the sell-off into 20 November; the 50-day average is about $3.88 and
-the 200-day average about $4.99. Market value about $748 million on roughly 205.5 million share equivalents - 190,763,984 common shares
-outstanding at 5 November 2026 (from the quarterly report filed 9 November) plus 14,745,093 shares issuable on pre-funded warrants,
-which are warrants already paid for in full apart from a token $0.001 exercise price and so count as shares for valuation.
+Prepared Monday 7 December 2026. Last close $3.50 (Friday 4 December); $3.51 in pre-market trading this morning. The 50-day average is
+$3.84, the 200-day average $4.95, and the one-year range $3.07 to $7.18. Market value is about $719 million on 205.5 million share
+equivalents: 190,763,984 common shares at 5 November 2026 plus 14,745,093 shares issuable on pre-funded warrants (warrants already paid
+for apart from a $0.001 exercise price, so they count as shares). Data feeds that show about $573 million use an older, lower share count.
 
-This is not a business-quality case. Annexon has no approved product and no product revenue. The entire question is one verdict,
-guided to land within the next 31 days, on one experiment.
+There is no approved product and no product revenue. The whole question is one verdict on one trial, guided to arrive within 24 days.
 
-## 1. THE EVENT - what exactly is being decided, and when
+## 1. THE EVENT
 
-Annexon's lead drug is vonaprument (formerly ANX007), an eye injection for geographic atrophy - the advanced form of dry age-related
-macular degeneration, in which patches of the retina die and blind spots spread across the centre of a patient's vision. The pivotal
-trial is ARCHER II (registry number NCT06510816), 659 patients, sham-controlled and double-masked, fully enrolled since July 2025.
+The lead drug is vonaprument, an eye injection for geographic atrophy, the advanced form of dry macular degeneration in which patches of
+the retina die and central vision goes. The pivotal trial, ARCHER II, has 659 patients and measures how many lose 15 letters or more of
+eyesight. The two approved drugs in this disease were approved on slowing lesion growth, not on saving sight.
 
-An independent data monitoring committee - a panel of outside doctors and statisticians who are the only people allowed to see the
-unblinded results while the trial runs - will assess the Month 15 primary endpoint. The company's words, from the results release of
-9 November 2026: "An independent Data Monitoring Committee (DMC) will assess the ARCHER II single study Month 15 primary endpoint in the
-fourth quarter of 2026." The headline of that release reads "Month 15 Primary Endpoint Assessment on Track for Q4 2026". The only
-written commitment to report the assessment publicly in the quarter is in the 12 August 2026 release: "the Company expects to report
-the DMC's assessment in the fourth quarter of 2026."
+An independent data monitoring committee (outside experts who alone see the unblinded results) "will assess the ARCHER II single study
+Month 15 primary endpoint in the fourth quarter of 2026" (results release, 9 November 2026). The release of 12 August 2026 goes one step
+further: "the Company expects to report the DMC's assessment in the fourth quarter of 2026."
 
-Three outcomes are possible, and the company has described all three:
-1. The committee recommends the Month 15 endpoint has been met. It then evaluates two pre-specified sub-studies, with those results
-   expected in the first quarter of 2027.
-2. The committee recommends continuing the trial through the Month 24 analysis, with full completion expected in the third quarter of
-   2027. This is the "not yet" answer.
-3. A clean failure or a futility call.
+The company describes two outcomes:
+1. Met. The committee then analyses two pre-defined sub-studies needed for the United States filing, with results in the first quarter
+   of 2027.
+2. Not met. The trial continues to a second primary measurement at Month 24, completing in the third quarter of 2027.
 
-Both primary measures - at Month 15 and at Month 24 - are the proportion of patients losing 15 letters or more of best corrected visual
-acuity, confirmed at two consecutive visits on the standard eye chart. That is sight itself, not the size of a retinal lesion. Neither
-approved therapy in this disease has ever shown it.
+Correction to our 30 November dossier: it said the company had described a third outcome, outright failure. The releases do not. We still
+carry that branch as our own assumption, because a weak enough result could leave Month 24 with no value in the market's eyes.
 
-Is the date binding? Largely, and for a better reason than a promise. Every eligible patient has passed fifteen months of treatment and
-retention is 90%, so the data lock follows mechanically from the visit calendar. No regulator clock, counterparty or financing condition
-can defer it. The honest qualification: the "date" is a company-guided quarter, not a statutory decision date, and the last restatement
-(9 November) says the committee "will assess" rather than that the company "will report".
+How firm is the date? It is a company-guided quarter, not a statutory deadline. But every eligible patient has completed at least 15
+months of treatment, so the remaining work is data cleaning and a committee meeting. No regulator, counterparty or lender has to act.
 
-## 2. IS IT STILL LIVE? - verification as of 30 November 2026
+## 2. IS IT STILL LIVE? Checked 7 December 2026
 
-It has not happened. Checks read today:
+It has not happened.
 
-| Check | What it shows | Reading |
-|---|---|---|
-| Securities and Exchange Commission filing record (company submissions feed, CIK 0001528115) | Most recent filings: a director's ownership form on 20 November, a passive-holder ownership amendment on 16 November, the quarterly report and results filing on 9 November. No current-report filing since 9 November, no registration statement, no prospectus supplement. | Unfired. A verdict of this size would be filed here first. |
-| Company press releases (wire feed) | Latest is a routine 17 November notice of share grants to a new employee. Latest substantive release is still the 9 November results. | Unfired. |
-| Stock news feed, 20-30 November | Only item is coverage of the director's 19 November purchase. | Unfired. |
-| Price and volume | $3.54 on 24 November, $3.48 on 25 November, $3.64 on 27 November on light holiday volume; no halt. | Consistent with an unfired binary trading the tape. |
+- Securities and Exchange Commission filing list, read today: the latest items are a director's ownership form (20 November), a passive
+  holder's amendment (16 November), and the quarterly report and results filing (9 November). There is no later current report, no
+  registration statement and no prospectus supplement.
+- Press-release feed: the latest item is a routine hiring-grant notice on 17 November. The news feed is empty from 24 November on.
+- Price: $3.63, $3.69, $3.60, $3.51 and $3.50 over the five sessions to 4 December, on 3.3 to 5.2 million shares a day. A verdict either
+  way would have moved this stock by half or more.
 
-Status: a firmly dated catalyst, live and unfired, with 31 days left in its window.
+Limits of this check: the web-search allowance was already used up, and the company's investor page and the newswire refused access. The
+verification rests on the regulator's filing list, the filed press releases and the market-data feed. Those are the right primary
+sources, but independent commentary was not refreshed.
 
-## 3. CREDIBILITY OF THE SPONSOR
+## 3. CREDIBILITY OF THE SPONSOR: MIXED
 
-Mixed. Three things cut against management and three support them.
+Against:
+- The mid-stage trial missed its own main goal, slowing lesion growth. The vision result (4.5% of monthly-dosed patients lost 15 letters
+  or more, against 16.9% on sham treatment, at Month 12) was a secondary measure in a 270-patient trial. That gap is roughly a dozen
+  patients.
+- On 12 August 2026 the company added the Month 24 measurement. Two chances to win normally means a stricter bar at each, and the release
+  does not say how the statistical allowance is split.
+- Stock keeps being sold: about $66 million net in the first half of 2026 and $3 million in the third quarter, with another $2.7 million
+  between 1 October and 9 November. About $115 million of open-market selling capacity remained at 30 September.
+- The cash guidance needs help. Cash of $213.4 million at a burn of about $48 million a quarter lasts about four and a half quarters, to
+  roughly November 2027. "Into 2028" therefore assumes spending falls, or that more of the loan facility is drawn or stock is sold.
 
-Against. First, the mid-stage trial missed its own main measure. Phase 2 ARCHER's pre-specified primary endpoint was lesion growth, and
-the drug did not slow it measurably. The vision result the pivotal trial rests on - 4.5% of monthly-dosed patients lost 15 letters or
-more at Month 12 against 16.9% on sham, about a 73% relative reduction - came from a secondary measure in a 270-patient trial. Regulators
-agreed to run the pivotal trial on vision, but the investor is paying for the company's reading of its own missed endpoint.
+For:
+- Enrolment finished in July 2025, retention is 90%, and masked vision-loss events "have tracked closely with projections".
+- No cash shortage or debt maturity falls before the verdict, and our last review found no going-concern warning in the quarterly report.
+- A director, William Carson, bought 34,000 shares on 19 November. The purchase ran under a pre-set trading plan, so it says little about
+  timing or knowledge.
 
-Second, the goalposts moved ten weeks before the data lock. On 12 August 2026 Month 24 was added as a second primary endpoint, which
-splits the trial's statistical significance budget (the fixed allowance of false-positive risk) across two timepoints in a way never
-disclosed. An affiliate filed a notice of intent to sell shares the next day.
+## 4. THE DOWNSIDE FLOOR: ABOUT $1.50, MOSTLY JUDGEMENT
 
-Third, the company has been selling its own stock. The quarterly report shows about $115.2 million of at-the-market capacity (a facility
-to sell shares into the open market over time) remaining at 30 September 2026, and a further 639,068 shares sold for about $2.7 million
-net between 1 October and 9 November, into the October run-up. No registration statement or prospectus supplement has been filed since,
-so no new raise has been announced before the verdict.
+- Net cash, about $0.41 a share. $213.4 million at 30 September, less about $48 million of fourth-quarter spending, plus $2.7 million of
+  share sales, less the $49.3 million secured loan, less $34.4 million of payables and accrued costs. The last item was missing from our
+  30 November figure of $0.57; the independent checker was right to add it. Lease obligations of $23.9 million are a further claim if the
+  company were ever wound down.
+- Tanruprubart, $0.73 to $1.22 a share ($150 to $250 million). This is the drug for Guillain-Barre syndrome, a sudden paralysing nerve
+  disorder. It is under European review. The United States filing is guided for this quarter and has not been announced. The supporting
+  study in Western patients is open-label, with 18 treated so far.
+- The oral drug ANX1502 and the platform, $0.05 to $0.10. The tablet is being reformulated to improve absorption.
 
-For. First, the checkable operational promises were kept: 659 patients enrolled by July 2025, 90% retention, and masked vision-loss
-events tracking the company's projections - the one outside evidence that the trial is not silently underpowered.
+Range $1.20 to $1.73. Nearly three-quarters of the floor is an opinion about a second drug, and the market is least likely to credit
+that opinion on the day the first one fails. Plan for a one-day fall of about 60%.
 
-Second, the balance sheet funds the company through the answer and well past it: $213.4 million of cash and short-term investments at
-30 September 2026, guided to fund operations into 2028. The July Oxford Finance facility (up to $200 million) has $49.3 million drawn,
-classified non-current, $150 million undrawn, covenants in compliance. No going-concern language in the quarterly report.
+## 5. ODDS
 
-Third, a director, William H. Carson, bought 34,000 shares at $3.58 on 19 November (up 43% to 112,405 shares); he has bought 66,230
-shares over the past year and sold none. The caveat: the purchase ran under a trading plan adopted on 3 July 2026, so it is a scheduled
-buy, not a reaction to the sell-off.
+We use 35%, down from 38%. No trial news caused the change; we rebuilt the estimate step by step. Give the vision benefit a little under
+even odds of being real, because the mid-stage main goal missed. If it is real but about two-thirds as large as it first looked, a trial of
+this size would detect it roughly three times in four under a split statistical bar. That comes to about 35%. The power figure is our own
+approximation and assumes two patients on drug for each one on sham, which was not re-checked today. Reasonable people could land
+anywhere from 25% to 50%. At $3.50 the price implies about 21%.
 
-## 4. THE DOWNSIDE FLOOR
+## 6. WHAT TO WEIGH BEFORE SIZING
 
-Only about a third of the floor is contractual; the rest is a judgement about a second asset.
-
-| Component | Per share | Basis | How hard? |
-|---|---|---|---|
-| Net cash at the readout | about $0.57 | $213.4 million at 30 September, less about $48 million of fourth-quarter cash use (third-quarter operating cost $52.3 million), plus small share-sale proceeds, less the $49.3 million secured loan, which ranks ahead of shareholders | Contractual |
-| Tanruprubart (Guillain-Barre syndrome) | $0.73 to $1.22 | $150 to $250 million for a late-stage asset in a rare paralysing nerve disorder; United States filing guided for this quarter (not yet announced as of 30 November), European application under review | Judgement |
-| Oral ANX1502 and platform residual | $0.05 to $0.10 | | Judgement |
-| Residual vonaprument option | near zero in a clean failure; about $0.50 to $0.60 if the committee says continue to Month 24 | | Judgement |
-| Floor | about $1.70 (range $1.40 to $1.95) | | Two-thirds judgement |
-
-On the day the lead drug fails, the market discounts the same management's judgement about its other asset, so floors of this
-construction typically trade through on the first session. Size for a one-day fall of about 55%, not the 53% arithmetic gap. The one
-FDA binary in this funnel that resolved to its loss leg in October printed below cash.
-
-## 5. RED AND GREEN FLAGS
-
-Red - the mid-stage primary endpoint missed; the pivotal trial is built on the secondary one.
-Red - a second primary endpoint added 12 August 2026 with the statistical split undisclosed; an affiliate share-sale notice the next day.
-Red - about $115 million of share-selling capacity remains live through the readout and was used as recently as early November.
-Red - 18.6% of the free float sold short, about 10 days to cover: a motivated seller base into the event, and fuel if the verdict is good.
-Red - with 31 days left and the holiday period inside them, a quarter that ends with nothing said is a real, if minority, risk.
-Green - funded into 2028; no cash cliff, maturity or covenant trip inside the window.
-Green - on-time enrolment, 90% retention, masked event rates on plan.
-Green - a director buying, never selling, over the past year (under a plan).
-Green - no going-concern language, no financing contingency, no registration statement filed ahead of the verdict.
-
-## 6. WHAT THE PRICE HAS DONE
-
-From $4.23 on 9 November the stock fell to $3.10 on 20 November in the worst week for United States equities since April 2025, rose
-13.5% to $3.54 on 24 November on a sector-wide biotechnology rally, slipped to $3.48 on 25 November and closed the holiday half-session
-on 27 November at $3.64. None of these moves came with a company announcement or a filing. At $3.64 the price implies roughly a 20%
-chance of a favourable verdict, essentially where it stood on 16 November.
-
-## 7. WHAT THE DIRECTOR MUST WEIGH
-
-An unhedgeable, single-session, roughly 62%-likely loss against a 38%-likely near-tripling, with the price paying for about 20% odds.
-Two legs of the setup are strong (a near, mechanically forced verdict; a wide gap between price and event value) and one is soft (a floor
-that is two-thirds judgement, which on the failure day is exactly the part the market will refuse to credit). Size so the bad day is
-survivable. Moat and secular threat are not applicable: there is no revenue and no franchise to erode.
+This loses about two times in three, in one session, with no chance to exit. It is attractive only because a win is worth close to three
+times the price and the market is paying for about one chance in five. If the true odds are 25%, the edge is about 8% and not worth the
+risk; at 35% it is about 29%. Economic moat and structural decline do not apply, because there is no revenue to defend.
 
 CREDIBILITY_SCORE: 3 | TRAJECTORY: STABLE | MOAT: NONE | MOAT_TREND: STABLE | SECULAR_THREAT: none

@@ -1,19 +1,22 @@
 {
   "symbol": "JUN3.DE",
   "verdict": "REFUTED",
-  "kill_fact": "Terminal-erosion screen stands unrebutted: returns on invested capital have fallen every year from 6.8% (FY2021) to 6.7% (FY2022), 6.4% (FY2023), 5.9% (FY2024) and 3.0% (FY2025) per FMP annual key metrics, well below any plausible ~8-9% cost of capital. Over 2026 management cut the forecast on 23 Jul 2026 and cut the 2030 margin ambition to 8-9% from about 10% on 10 Nov 2026, while core truck revenue fell 1.8% over nine months under Chinese price competition. A stable ~32% gross margin is the only pricing-power evidence, and it is not proof of durable pricing power when operating margin and ROIC are compressing. No primary source shows returns rising or pricing power holding at the operating level, so the moat-erosion default holds. The cheapness rests on 2025 cash flow: nine-month 2026 FCF was -106m EUR against +151m a year earlier.",
+  "kill_fact": "Pricing power is weakening and no primary source shows it holding. The company's first-half 2026 release blames price and volume effects and continued competitive and pricing pressure for lower profit. Gross margin fell to 32.6% in the first half of 2026 (FMP: 870.3m EUR on 2,669.4m) from 33.4% a year earlier (company report). Adjusted operating margin fell to 6.8% over nine months from 8.1%, on revenue up 1.5%. Guided 2026 return on capital employed is 12-16%, cut from 14-18% on 23 Jul 2026, against 17.3% in 2024. On 10 Nov 2026 the 2030 margin target was cut to 8-9% from 10%, with structural changes in the truck market among the reasons given. The test for a moat-alert name is proof of durable pricing power or rising underlying returns; neither was found. The kill rests on erosion, not on returns below the cost of capital (see corrections).",
   "corrections": [
-    "The dossier puts ROIC at about 5.8% (the FY2024 figure). FMP FY2025 key metrics show ROIC of 3.0% and ROE of 4.2%, so the decline is steeper than the record states. This hardens the bear case but moves no valuation level.",
-    "Price check: 20.30 EUR on Xetra (FMP quote, 30 Nov 2026), against 20.48 in the record. The 52-week low is 19.70, so the price is already near the 19.00 entry level. This is immaterial."
+    "The claim that the business earns below its cost of capital is not established, and the 30 Nov skeptic note overstated it. The FMP return figures (5.9% in 2024, 3.0% in 2025) are group-wide and include the leasing arm's balance sheet. The company's own pre-tax return on capital employed for its Intralogistics segment was 20.2% (2021), 16.3% (2022), 15.9% (2023), 17.3% (2024) and 8.3% (2025). The 2025 drop reflects 220m EUR of one-off charges: adjusted operating profit was 448m, against 434m reported in 2024. The decline in underlying returns is a 2026 event, not a five-year slide.",
+    "The bear case misreads the cash outflow. Nine-month free cash flow of -106m EUR includes 157m EUR paid for EP Equipment, Navflex and All Lift. Before those deals it was about +51m, still well below +151m a year earlier. The full-year guide of above 50m still needs about 156m in the fourth quarter.",
+    "The 6.2% first-half 2026 margin in the bear case comes from FMP's operating income line (165.8m EUR). The company reported 144.9m (5.4%), or 178.7m (6.7%) before one-offs. 6.2% is also the bottom of the guided full-year range, so it remains a usable bear input and the 16.53 EUR bear value is left unchanged.",
+    "The 45% first-half tax rate came from non-deductible losses on the Russia sale and a settlement of 2017-2023 tax matters, so it should not be treated as a run-rate.",
+    "No published result of the German regulator's review was found as of 7 Dec 2026. The company says the question is the timing of the Russia write-down, not its size."
   ],
   "correction_severity": "minor",
   "kill_scope": "moat",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "FMP key-metrics, annual FY2020-FY2025 (pulled 2026-11-30): ROIC 5.1%/6.8%/6.7%/6.4%/5.9%/3.0%; ROE FY2025 4.2% vs 14.8% FY2021",
-    "FMP quarterly income statement (pulled 2026-11-30): Q2-2026 operating income 165.8m on 2,669.4m H1 revenue (6.2%); Q4-2025 net loss -35.4m; Q3-2025 net loss -65.0m",
-    "Jungheinrich nine-month 2026 statement and 2030 target reset, 10 Nov 2026 (as cited in record/dossier; not re-fetched this run): 2030 margin 8-9% vs ~10% prior, 9M FCF -106m EUR, core truck revenue -1.8%",
-    "FMP quote JUN3.DE, 2026-11-30: 20.30 EUR, 52w range 19.70-38.16, 200d avg 25.06"
+    "Jungheinrich first-half 2026 press release (jungheinrich.com, read 2026-12-07): EBIT 144.9m EUR (5.4%), adjusted 178.7m (6.7%); pricing pressure cited; acquisition outflows about 93m EP Equipment, 4m Navflex, 60m All Lift; tax rate 45%",
+    "Jungheinrich ad-hoc release, 23 Jul 2026 (jungheinrich.com): 2026 EBIT guide cut to 340-400m EUR from 380-450m, return on capital employed to 12-16% from 14-18%, free cash flow to above 50m from above 250m",
+    "Jungheinrich annual reports 2022-2024 and first-half 2025 report (read through search extracts, full PDFs not opened): Intralogistics return on capital employed 20.2/16.3/15.9/17.3% for 2021-2024; first-half 2025 gross margin 33.4%",
+    "Nine-month 2026 results, 10 Nov 2026 (secondary: retail-news.de and logistik-heute.de; company statement itself not retrieved): adjusted EBIT 278.3m EUR (6.8%) vs 323.2m (8.1%), free cash flow -106m after 157m of deal outflows, 2030 targets cut to 7-8bn revenue and 8-9% margin"
   ]
 }

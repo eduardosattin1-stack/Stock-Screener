@@ -3,20 +3,24 @@
  "verdict": "CONFIRMED",
  "kill_fact": null,
  "corrections": [
-  "Price check: 4,314p (FMP quote, 2026-11-30) against the record's 4,312p - no change to any level or ratio.",
-  "The balance-sheet inputs match the 30 June 2026 half-year balance sheet: cash 491.6m, total debt 141.5m (97.5m current plus 44.0m non-current leases). Cash less the non-lease debt is about 418m, which matches the record's net cash. The 1,186.2m of other current liabilities and 90.3m of deferred revenue the bear cites also match. The 150m customer-advance unwind in the adverse case is a judgement call, not a filed figure. It can be argued either way; it does not change the thesis.",
-  "The adverse-case arithmetic holds: 630 + 270 + 247 + 425 + 117 - 175 + 190 = 1,704m, less 68m leases and 34m building safety = 1,602m, divided by 49.1m diluted shares = about 3,263p. Shares in issue are about 48.63m after the November buybacks, so the per-share levels are slightly understated (by about 1%, immaterial).",
-  "NOT VERIFIED this run: FMP has no transcript, press releases or news for MGNS.L after 2026-10-15. Two claims stay open: the second model's 57.7m building-safety provision (the record deducts 34m net), and the Partnership Housing downgrade on 5 November 2026. Even the full 57.7m would cost about 48p a share, well inside the bear-to-base range. Neither breaks the thesis. The cheapness is a cyclical-peak discount (Fit Out margins at a record, consensus EPS about -7%). It is already priced into the adverse case, and we found no hidden disqualifier: no debt covenants (the company has net cash), no dilution (a buyback is running), and no litigation or regulatory action on file."
+  "The inputs the record carried forward unverified now check out against the full text of the half-year report (23 July 2026). Capital employed at 30 June 2026 was 566.4m in Partnership Housing and 167.4m in Mixed Use Partnerships. Net cash was 418.3m after 73.3m of overdrafts, leases were 68.2m (24.2m plus 44.0m), diluted shares 49.1m, and central costs 12.4m for the half. No level moves.",
+  "Building-safety dispute settled in the record's favour. The group provision is 51.8m, less a 17.5m building-safety receivable = 34.3m net, which matches the record's 34m. The second model's 71.4m equals ALL provisions (88.9m) less that receivable. It therefore adds self-insurance, contract and other provisions, which the company's own definition already nets inside divisional capital employed. The 57.7m figure is the gross provision including joint ventures; deducting the extra 5.9m as well would cost only about 12p a share.",
+  "Both cases add up. Base: 1,080 + 378 + 328 + 509 + 142 - 200 + 265 = 2,502m, less 102m = 2,400m over 49.1m shares = 4,888p. Adverse: 1,602m = 3,263p. Live price 4,348p on 7 December 2026.",
+  "Strongest attack 1, Fit Out peak: the company's raised medium-term target is an AVERAGE annual profit of 100-130m, midpoint 115m, against the record's 120m. Using 115m at 9 times takes about 92p off fair value (about 4,796p). Fit Out's secured order book was already down 8% to 1,331m at 30 June 2026. This is a judgement inside the company's range, so no level is changed.",
+  "Strongest attack 2, housing returns: Partnership Housing earned only 8% on capital over the last 12 months (10% a year earlier), and the November update raised expected average capital to 550-580m while cutting the profit outlook. The record values that capital at 0.9 times. At 0.7 times, fair value falls by about 230p to about 4,660p, still above the price. Both attacks together give about 4,565p, only about 5% above the price, so the margin of safety is thin.",
+  "Mixed Use Partnerships is now guided to a full-year loss similar to 2025 (5.3m), worse than the 'small loss' guided in July. The record values its capital at 0.85 times.",
+  "Small basis mismatch, on the cautious side: the 51m of restricted cash is part of the January-November daily average. The 30 June balance held 35.0m (23.2m in jointly controlled operations plus 11.8m held for suppliers). Correcting it would add about 33p.",
+  "NOT VERIFIED: the change of Lovell managing director. It rests on trade press in the dossier; no company announcement on it appears in the regulatory list to 7 December 2026. No housing write-down has been announced in that list either. Web search was unavailable this run."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "FMP balance sheet, half-year to 2026-06-30 (MGNS.L): cash 491.6m GBP, total debt 141.5m incl. 44.0m non-current leases, net debt -350.1m, other current liabilities 1,186.2m, deferred revenue 90.3m, equity 773.3m.",
-  "FMP quote 2026-11-30: 4,314p, 52-week range 3,794-5,730p, 50-day average 4,179p, 200-day average 4,450p, market value about 2.04bn GBP.",
-  "FMP search-stock-news and search-press-releases for MGNS.L (queried 2026-11-30): no items returned after 2026-10-15, so no new disqualifying event was found in licensed feeds.",
-  "Company RNS trading update, 2026-11-05 (as summarised in dossier MGNS.L.md): full year slightly ahead of expectations, Partnership Housing below expectations, buyback of up to 75m launched."
+  "Morgan Sindall RNS, half-year results, 2026-07-23 (full text, investegate 9682975): net cash 418.3m; capital employed 566.4m housing and 167.4m mixed use; building-safety provision 51.8m (57.7m including joint ventures) and receivable 17.5m; Fit Out target raised to 100-130m average annual profit; 180m of committed facilities undrawn.",
+  "Morgan Sindall RNS, Trading and Outlook for 2026, 2026-11-05 (full text, investegate 9859105): full year slightly ahead; Fit Out slightly ahead of 139.9m; Partnership Housing below previous expectations with average capital 550-580m; daily average net cash 400m, of which 51m restricted, low point 273m; 75m buyback; 2027 in line with current expectations.",
+  "FMP half-year statements to 2026-06-30 (MGNS.L): cash 491.6m, total debt 141.5m including leases, net income 87.1m, diluted shares 49.1m; they agree with the company's report.",
+  "FMP quote 2026-12-07: 4,348p, 52-week range 3,794-5,730p."
  ],
  "carried_from_book": "regime"
 }

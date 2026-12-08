@@ -49,14 +49,11 @@
   "trajectory": "STABLE",
   "source": "opus_fr_mod",
   "transcript_source": "fmp",
-  "numeric_gate": "WARN",
+  "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-    "G1A_PRICE_DRIFT(7%)",
-    "NO_UPSIDE"
+    "G1A_PRICE_MISMATCH(9%)"
   ],
   "computed": {
-    "price_drift_pct": 6.9,
-    "bear_return_pct": -38.62,
-    "floor_distance_pct": 38.62
+    "price_drift_pct": 9.04
   }
 }

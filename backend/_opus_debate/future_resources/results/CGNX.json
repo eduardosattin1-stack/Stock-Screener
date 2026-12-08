@@ -54,7 +54,7 @@
     "FLOOR_ANCHORED_TO_52W_LOW(model=35.0,low=34.6)"
   ],
   "computed": {
-    "price_drift_pct": 2.69,
+    "price_drift_pct": 1.54,
     "bear_return_pct": -30.4,
     "floor_distance_pct": 30.4,
     "rr_ratio": 0.28,

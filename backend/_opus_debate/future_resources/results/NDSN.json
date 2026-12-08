@@ -54,7 +54,7 @@
     "NO_UPSIDE"
   ],
   "computed": {
-    "price_drift_pct": 1.24,
+    "price_drift_pct": 2.99,
     "bear_return_pct": -31.59,
     "floor_distance_pct": 31.59
   }

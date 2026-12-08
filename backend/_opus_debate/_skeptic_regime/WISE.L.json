@@ -3,17 +3,19 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "Share count: the market cap of GBP 7.99bn at 828.2p implies about 965m shares, not 'about 1.0bn'. FMP's FY26 weighted share count of 771m (EPS 0.489) looks like a data artifact of the redomicile, so do not use it. Statutory EPS of about 0.37-0.39 GBP still holds. Footnote only: per-share levels move under 4%.",
-    "The regulatory tail is not resolved. As of 2026-06-01 Belgian prosecutors said the Wise Europe probe was 'at an advanced stage' and that a direct summons to criminal court was being finalised. I found no public outcome as of 2026-11-10. This stays a live binary that the 640p adverse case already carries (a -90p overlay). It is not a kill fact, because no charge, licence restriction or NBB sanction has been published."
+    "Price: WISE.L traded at 913.8p on 2026-12-07, against 903.8p in the record. At that price the 1,050p fair value is about 15% above and the 660p adverse case about 28% below. The fair value is unchanged, but the entry is slightly worse than the record says.",
+    "Strongest attack, which does not break the thesis: profit is not following revenue, and interest on customer balances after customer payouts (463.6m minus 112.7m = 350.9m dollars) exceeds the whole of half-year income before tax (334.9m). The full-year margin target needs about 27% in the second half. The company's revenue guidance already includes recent central-bank rate increases and assumes no change in the share of interest paid to customers, so neither is a cushion.",
+    "Own cash of about 80p to 85p per share is not free cash: a licensed payments group must hold regulatory capital. The half-year release text I could read gives no own-cash or capital-requirement figure, so I could not verify this number or the surplus, and I have not changed any level for it.",
+    "Not re-verified in this pass: the state consent-order status, the National Bank of Belgium remediation and the current status of the US class actions. These rest on the dossier and our earlier check. The web-search budget was used up, so a search for newer adverse news was limited to the company-news feed and recent SEC filings."
   ],
   "correction_severity": "minor",
-  "kill_scope": "moat",
+  "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "FMP income statement FY to 2026-03-31 (GBP): revenue 2,047.9m, gross profit 1,178.1m (57.5% margin vs 72.4% FY25), net income 377.2m vs 416.7m FY25. This confirms the bear's earnings-decline and margin-compression figures.",
-    "FMP quote 2026-11-10: WISE.L 828.2p, market cap GBP 7.99bn, 52-week range 754-1101.5p. The record's 829.8p live price is current, so there is no stale anchor.",
-    "Euronews / American Banker 2026-06-01: Brussels prosecutors are investigating Wise Europe over about EUR 500m of suspicious flows, are preparing a direct summons and will refer findings to the National Bank of Belgium. Still unresolved.",
-    "Rosen Law / Bragar Eagel securities class actions (GlobeNewswire 2026-09-15 to 09-28): class period 2026-05-11 to 2026-07-23 (Nasdaq: WSE), lead-plaintiff deadline 2026-09-29. Confirms the litigation overhang the bear case cites. Wise Q2 FY27 update 2026-10-15 (MarketBeat transcript summary): net revenue growth raised to the upper half of the range, margin outlook maintained."
+    "Wise Group plc Form 6-K filed 2026-11-13 (sec.gov, 0000950142-26-003018), half-year to 2026-09-30: net revenue 1,453.1m dollars (+23%), income before tax 334.9m (+9%, 23% margin), net income 249.2m (+6%). Technology +51%, marketing +46%, administration +41%, servicing +40%. Transaction expense -12% to 229.7m, with a non-comparable 28m currency item in the prior year. The anchor is current and the bear's figures verify.",
+    "Same 6-K: guidance for the year to March 2027 is net revenue growth of 17.5% to 20% at constant currency and a margin before tax around the top of 20% to 25%. The Brussels prosecutor matter is fully settled with no admission of wrongdoing; no amount is given in the filing. A MarketBeat call summary (2026-11-12, secondary source) says management called it not material.",
+    "Form 6-K filed 2026-12-01 (sec.gov, 0001654954-26-010250): buyback of up to 405m pounds is running, with 557,639 Class A shares bought 23-27 November 2026 and held in treasury. Form 6-K filed 2026-11-19: note programme updated, no issue size stated.",
+    "FMP data feed, read 2026-12-07 (secondary source): WISE.L 913.8p, GBP/USD 1.299, about 1,019m weighted shares. Recomputed adverse case: 3.3bn dollars of revenue x 20% margin x (1 - 25% tax) / 1,019m shares / 1.299 = about 37.4p of earnings; at 17.5 times that is about 654p, which supports the record's 660p."
   ]
 }

@@ -1,26 +1,22 @@
 {
   "symbol": "OTEC.OL",
   "verdict": "REFUTED",
-  "kill_fact": "Moat erosion not disproved: no primary-source proof of durable pricing power was found. Otello itself earns nothing (head-office cost about USD 3.8M a year against zero operating income, so the wrapper earns below its cost of capital by construction), and its only asset, Bemobi, earns a TTM return on invested capital of 13.3% (FMP key-metrics TTM to 2026-09-30) against a Brazilian real cost of capital well above that with the policy rate near 15%. Bemobi's earnings are low quality: free-cash-flow yield 2.75% against a 7.0% earnings yield, income quality 0.76, receivables at about 222 days of sales. The base case simply marks Bemobi at its own market price (R$28 vs R$27.77 live), so there is no edge beyond a holding-company discount with no dated closing mechanism; the base sits only about 5% above the 18.40 kroner price.",
+  "kill_fact": "Moat test not passed: the erosion screen requires primary-source proof of durable pricing power or rising returns, and none could be opened. Bemobi's results page listed no files, Otello's first-half 2026 PDF was not readable, and Otello's 2026-11-13 notice on Bemobi's third quarter gives no operating figures. This is a failure of proof, not evidence of decline: FMP's copy of the accounts shows Bemobi's return on invested capital rising from 5.5% (2023) to 7.2%, 9.9% and 13.3% (trailing to 2026-09-30), and gross margin at 27.4% against 26.2% a year earlier. That improvement is weakly backed by cash: receivables went from 98 days of sales (2024) to 188 (2025) and 222 (trailing), and free cash flow is 2.7% of market value. Otello itself has no operating income to cover its head-office cost. At 18.66 kroner the record's own 18.8 base value leaves almost no margin to pay for the open question.",
   "corrections": [
-    "Base case uses a 10% single-asset discount while the record's own dossier states the Otello holding discount has persisted at 15-25% with no closing mechanism. At the 20% midpoint: 32,719,588 Bemobi shares x R$28 x 1.7698 NOK/BRL = 1,621M kroner / 68.37M Otello shares = 23.71 kroner look-through; x 0.80 = 18.97; + net cash 1.0 - head-office 3.0 = about 17.0 kroner, below the 18.40 live price.",
-    "Verified and unchanged: Otello share count about 68.37M (FMP market cap 1,258.1M kroner / 18.40), cash USD 10.6M and no debt at 2026-06-30, Bemobi Q3-2026 attributable profit R$42.8M and revenue R$525.2M, Bemobi R$27.77."
+    "The record calls Otello a one-asset company. Its 2025 annual report notice (2026-05-12) also names Life360 and Alliance Venture Spring investments, whose fair-value changes improved 2025 profit by 3.5M (currency not stated in the text read, probably USD). Their current size, and whether they are still held, could not be verified, so no value is added.",
+    "Reporting-quality flag missing from the dossier: Oslo Bors put Otello on its Penalty Bench on 2026-05-04 for breaching the periodic-reporting rule and removed it on 2026-05-13. The company blamed a new service provider and lengthy auditor discussions. The final 2025 accounts changed option costs (+USD 1.2M and +USD 2.9M) and the treatment of Bemobi distributions (-USD 5.2M); all changes together raised 2025 profit by a net USD 3.0M.",
+    "Verified against Otello's notices: 32,719,588 Bemobi shares (38.22%); 7,222,116 treasury shares; 2,035,112 of a maximum 2,192,046 bought at an average 17.75 kroner, so 156,934 remain. The treasury ceiling is 7,379,050 shares.",
+    "Checked against FMP only, not the filings: Otello cash USD 10.6M and no debt at 2026-06-30; Bemobi third-quarter shareholder profit R$42.8M, up 4.2%; trailing free cash flow about R$64M. The record's 0.9 kroner of net cash is plausible: our rough rebuild gives 0.8-0.9.",
+    "No valuation level is changed. Bemobi has since moved to R$28.01 and the real to about 1.753 kroner, which would lift a mark-to-market base by under 1 kroner; that is price movement, not an error in the record."
   ],
-  "correction_severity": "material",
+  "correction_severity": "minor",
   "kill_scope": "moat",
   "revised_fv_px": null,
-  "corrections_typed": [
-    {
-      "field": "base_fv_px",
-      "from": 19.3,
-      "to": 17.0,
-      "basis": "Record's own schedule with the dossier-observed 15-25% holding discount (20% midpoint) in place of 10%: 23.71 look-through x 0.80 + 1.0 net cash - 3.0 head-office = 17.0 kroner (FMP Bemobi quote 2026-11-27 R$27.77, Otello balance sheet 2026-06-30)."
-    }
-  ],
+  "corrections_typed": [],
   "evidence": [
-    "FMP key-metrics TTM, BMOB3.SA (through quarter ending 2026-09-30): ROIC 13.3%, ROE 16.8%, FCF yield 2.75%, earnings yield 7.0%, income quality 0.76, DSO 222 days.",
-    "FMP income statement, BMOB3.SA Q3-2026 (2026-09-30): revenue R$525.2M, gross margin 27.4% (Q3-2025 26.2%), attributable net income R$42.8M vs R$41.0M a year earlier.",
-    "FMP balance sheet, OTEC.OL 2026-06-30: cash USD 10.6M, total debt 0, total liabilities USD 2.6M, long-term investment USD 122.2M (the Bemobi stake); Q1 and Q2 2026 rows identical (half-year filing split).",
-    "FMP batch quote 2026-11-30: OTEC.OL 18.40 kroner, market cap 1,258.1M kroner; BMOB3.SA R$27.77 (2026-11-27 close), year range R$21.00-34.80."
+    "Otello buyback status notice, 2026-12-05 (mfn.se/ob/a/otello/otec-otello-corporation-share-buyback-program-status-004e02ea): 153,500 shares bought 30 Nov-4 Dec; 2,035,112 in total at 17.75 kroner; 7,222,116 in treasury; programme maximum 2,192,046.",
+    "Otello notice on Bemobi 3Q26, 2026-11-13 (mfn.se/ob/a/otello/otec-bemobi-3q-26-reporting-ae02a9a2): 32,719,588 Bemobi shares, 38.22%; no operating figures in the notice.",
+    "Oslo Bors Penalty Bench notice, 2026-05-04, and Otello annual report 2025 notice, 2026-05-12 (mfn.se/ob/a/otello/otec-annual-report-2025-ceab407a): late periodic reporting; changes to the 2025 accounts; Life360 and Alliance Venture Spring investments named.",
+    "Secondary source: FMP statements and key metrics for BMOB3.SA to 2026-09-30, and FMP quotes 2026-12-07: trailing return on invested capital 13.3%, receivables 222 days, free-cash-flow yield 2.7%; OTEC.OL 18.66 kroner, BMOB3.SA R$28.01."
   ]
 }

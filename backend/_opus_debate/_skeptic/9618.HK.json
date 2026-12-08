@@ -1,35 +1,24 @@
 {
-  "symbol": "9618.HK",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
-  "kill_fact": "No kill. The terminal-erosion flag is real at GROUP level (FMP TTM ROIC ~1.9%, well below a ~9-10% China cost of capital, and lower than the record's 3.9%), but it is driven by new-business losses that the SoP already capitalises at -RMB 150B, not by an eroding retail franchise. The Q3 2026 filing (2026-11-17) shows retail gross margin at a record 20.1% (18th straight year-on-year rise) and retail operating income up to RMB 15.1B from 14.8B, so the core is not melting. The caveat: retail OPERATING margin was flat (5.8% vs 5.9%), so the gross-margin gains are being competed or reinvested away rather than becoming higher returns. That is proof of a stable scale moat, not of rising returns, and the thesis rests on capital allocation (losses keep falling, cash is not sunk into the next venture), not on moat expansion.",
-  "corrections": [
-    "Return on capital is worse than the record states: FMP TTM ROIC ~1.9% at 2026-09-30 (record says ~3.9%). Group returns sit below the cost of capital, so the moat alert stands as a standing risk; retail operating margin was flat y/y (5.8% vs 5.9%), so 'margins structurally rising' holds at the gross line only.",
-    "The cash legs are anchored on the 2026-09-30 balance sheet, which predates the CECONOMY closing (2026-11-12): the cash consideration was EUR 1,335M (~RMB 10.4B at EUR/CNY ~7.8) for 59.8%, plus CECONOMY's lease liabilities and minorities now consolidate. Parent net cash should be reduced by ~RMB 10.4B. Bear: 50% haircut leg 37.5B -> 32.3B, total 150.5B -> 145.3B, /~2.84B diluted shares = RMB 51.2, x the record's own 1.208 RMB->HKD factor = ~HKD 62. Base: full deduction = ~RMB 3.7/share = ~HKD 4.4, 141 -> ~137.",
-    "Group net cash check: cash + short-term investments RMB 204.5B less borrowings RMB 73.7B (short 20.6B + long 53.0B) = RMB 130.8B at 2026-09-30 before long-term deposits; this includes cash held by consolidated JD Logistics / JD Health (minority interest RMB 64.4B), so the parent-only cash leg is right to sit well below the group figure.",
-    "Price moved: 9618.HK at HKD 106.1 (2026-11-30) vs the record's HKD 100.3; the pipeline recomputes the ratios.",
-    "Capital rotation risk confirmed by primary disclosure: new-business operating loss still ~RMB 9.6B in Q3 2026 (down from ~15.7B), with CECONOMY and physical-AI research as new spending fronts. Q3 2026 missed consensus (Reuters 2026-11-17)."
-  ],
-  "correction_severity": "minor",
-  "kill_scope": "moat",
-  "revised_fv_px": null,
-  "corrections_typed": [
-    {
-      "field": "bear_px",
-      "from": 64.0,
-      "to": 62.0,
-      "basis": "CECONOMY closed 2026-11-12 for EUR 1,335M cash (~RMB 10.4B) after the 2026-09-30 balance sheet the cash leg uses: 50%-haircut parent cash 37.5B -> 32.3B; SoP 150.5B -> 145.3B / ~2.84B shares = RMB 51.2 x 1.208 = ~HKD 62"
-    },
-    {
-      "field": "base_fv_px",
-      "from": 141.0,
-      "to": 137.0,
-      "basis": "Same CECONOMY cash out (EUR 1,335M, closed 2026-11-12) taken off the 2026-09-30 cash leg without haircut: RMB 10.4B / ~2.84B shares = RMB 3.7 x 1.208 = ~HKD 4.4 per share"
-    }
-  ],
-  "evidence": [
-    "JD.com Q3 2026 results release / 6-K (2026-11-17): revenue RMB 309.6B (+3.5%); JD Retail operating income RMB 15.1B vs 14.8B, operating margin 5.8% vs 5.9%, retail gross margin 20.1%; New Businesses operating loss ~RMB 9.6B vs ~15.7B; group operating income RMB 5.2B",
-    "JD.com balance sheet at 2026-09-30 (6-K filed 2026-11-17, via FMP): cash RMB 82.6B + short-term investments RMB 121.9B; short-term debt RMB 20.6B, long-term debt RMB 53.0B, leases RMB 36.9B; accounts payable RMB 197.6B; minority interest RMB 64.4B; FMP TTM ROIC ~1.9%",
-    "JD.com announcement 'JD.com Completes Voluntary Public Takeover Offer of CECONOMY' (2026-11-12): EUR 4.60 per share, total consideration EUR 1,335M for 59.8%; 85.2% combined with Convergenta",
-    "HKEX quote 9618.HK HKD 106.1, CNY/HKD 1.176 (FMP, 2026-11-30)"
-  ]
+ "symbol": "9618.HK",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "kill_fact": "No kill fact found. Strongest attack: the group earns far below its cost of capital. GAAP operating income over the last four quarters is about RMB 7.2B on about RMB 1.32T of revenue, and trailing ROIC is about 1.9%. It does not break the thesis because the core shop shows the pricing-power evidence the moat screen asks for. JD Retail gross margin has risen year on year for 18 straight quarters to a record 20.1% (Q3 2026), and its operating margin rose from 2.7% in 2019 to 4.6% in 2025, with 5.6% / 4.6% / 5.8% in Q1 / Q2 / Q3 2026. Group returns are also off the low (ROIC 0.6% in FY2025, 1.9% trailing; Q3 operating income +RMB 5.2B against -1.1B a year earlier). The low group return comes from new-business losses of about RMB 44.7B over four quarters, which the valuation already charges at -RMB 100B (base) and -RMB 150B (adverse). What stays open: there is no dated break-even for those losses, and the 2024 ROIC of 8.1% has not been regained.",
+ "corrections": [
+  "The 2026-11-30 correction (base 141 to 137, adverse 64 to 62) counted the CECONOMY payment twice. The record's own schedule already takes about RMB 11B for CECONOMY off parent cash before the haircut (141 - 55 - 11 = 75; 75 x 50% = the 37.5 in the adverse case).",
+  "An error in the other direction offsets it. The schedule assumes RMB 55B of cash sits inside the listed subsidiaries. Their 2026-06-30 balance sheets show RMB 47.4B at JD Health and RMB 22.5B at JD Logistics, less RMB 5.2B of JD Logistics borrowings = RMB 64.7B net, before any JD Industrials cash (not verified: no filing data available). Parent cash is therefore at least RMB 10B lower than assumed.",
+  "Re-run with both fixes, CECONOMY at about RMB 9.9B, 2026-12-07 stake prices and CNY/HKD 1.1742: base RMB 334.6B / 2,816M shares = about HKD 139.5, or about HKD 137 if JD Industrials holds roughly RMB 8B (an assumption). Adverse case about HKD 62. The current levels of 137 and 62 therefore stand and no typed correction is needed, but the stated basis for them is wrong.",
+  "Electronics and home appliance revenue FELL 0.7% in Q3 2026; the bear case says it grew under 1%. Trailing ROIC is about 1.9%, not 3.9%.",
+  "Trailing free cash flow of about RMB 19B hides a Q3 2026 outflow of about RMB 23.8B as payables fell from RMB 229.0B to 197.6B. This supports the float haircut on cash.",
+  "Buybacks appear to have stalled in Q3 2026: weighted basic ADS were 1,345.5M against 1,346.0M in Q2, and the Q3 call gave no repurchase figure after USD 1.0B in the first half. About USD 1B of the programme was left at mid-year. This is an inference from the share count, not a company statement."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "JD.com Q3 2026 results, 6-K filed 2026-11-17 (statement data via FMP; the filing page itself was blocked): revenue RMB 309.6B, operating income RMB 5.15B vs -1.05B, accounts payable RMB 197.6B, borrowings RMB 73.7B, diluted 1,408M ADS (2,816M ordinary shares), operating cash flow -RMB 18.3B",
+  "JD.com Q3 2026 earnings call, 2026-11-17: JD Retail gross margin 20.1% (18th straight yearly gain), operating income RMB 15.1B at 5.8%; new-business loss RMB 9.6B, down 38.7%; electronics and appliances -0.7%; food-delivery spending to fall significantly in 2027, no break-even date",
+  "JD.com calls of 2026-03-05, 2026-05-12 and 2026-08-13: JD Retail operating margin 2.7% (2019) to 4.6% (2025); operating income RMB 15.0B in Q1 and 13.5B in Q2 2026; new-business losses RMB 14.8B, 10.4B and 9.9B in Q4 2025, Q1 and Q2 2026",
+  "JD.com press release 2026-11-12: CECONOMY offer completed, 59.8% acquired for EUR 1,335M; JD Health and JD Logistics balance sheets at 2026-06-30 (via FMP): cash and short-term investments RMB 47.4B and RMB 22.5B"
+ ],
+ "carried_from_book": "regime"
 }

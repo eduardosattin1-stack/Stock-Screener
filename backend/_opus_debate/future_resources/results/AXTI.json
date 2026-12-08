@@ -49,15 +49,11 @@
   "trajectory": "STRENGTHENING",
   "source": "opus_fr_mod",
   "transcript_source": "fmp",
-  "numeric_gate": "WARN",
+  "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-    "FLOOR_ANCHORED_TO_52W_LOW(model=21.0,low=8.44)"
+    "G1A_PRICE_MISMATCH(8%)"
   ],
   "computed": {
-    "price_drift_pct": 0.0,
-    "bear_return_pct": -76.79,
-    "floor_distance_pct": 76.79,
-    "rr_ratio": 0.31,
-    "expected_return_pct": 23.73
+    "price_drift_pct": 8.05
   }
 }

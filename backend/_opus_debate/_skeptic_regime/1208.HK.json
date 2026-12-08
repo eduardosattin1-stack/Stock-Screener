@@ -3,19 +3,23 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "No load-bearing number moved. Balance sheet at 2026-06-30 verifies: cash US$3,130.9M, short-term debt US$2,562.2M, long-term (convertible) debt US$1,174.7M, leases US$131.0M, minority interest US$3,720.4M of US$9,449.8M total equity; FMP net debt US$737.2M includes leases, the filing's US$608.4M excludes them, as the record states.",
-    "Share count verifies: market cap HK$77.53B / HK$6.035 = 12.847B shares, matching the 12.846B used in sop_bear.",
-    "Stale-anchor check: H1-2026 profits were printed on copper above US$6/lb; copper is US$5.60/lb today (50-day average US$6.36). The record's own base fair value (HK$5.50) already sits below the HK$6.035 price, so the thesis does not depend on peak-quarter earnings - it says there is no upside to own here. That conclusion survives.",
-    "Hidden-disqualifier check: the US$800M convertible (conversion HK$10.21, maturity 2027-06-21) is a cash refinancing need, already in the bear arithmetic; the Brazil nickel EU decision (deadline moved to 2026-12-21) is binary but excluded from the valuation; catalyst correctly labelled SOFT_EXTENDED. No litigation, covenant or new dilution found beyond the June 2026 placement and the convertibles already counted."
+    "No valuation level moved. The record's conclusion is that there is no upside at HK$5.985 (base value HK$5.18, adverse case HK$2.37), and that survives. This is not support for buying the shares.",
+    "Number check: 12,846,422,416 shares in issue and US$1.3B of convertible bonds (US$500M due 2030 at HK$8.40, US$800M due 2027 at HK$10.21) match the 2026-12-04 exchange filing. The third-quarter report confirms the 141,384 tonnes of unpriced copper, the US$14,104 average price, the Khoemacau and Rosebery output cuts, the higher Kinsevere cost guidance and net debt of US$608.4M. The adverse-case arithmetic re-computes to HK$2.37.",
+    "Stale-anchor check: the first half of 2026 was earned at higher copper, gold and silver prices than today, but the base value uses US$11,250 copper, below today's roughly US$12,270 a tonne (COMEX), so it does not rest on peak earnings. The balance sheet is still the 2026-06-30 one.",
+    "Footnote on late pricing: if the unpriced copper had been booked at the third-quarter average and all settled near US$12,300, the gross hit would be about US$255M before tax, minority partners and hedges. The actual booking price at 2026-09-30 is not disclosed, so this is a rough size, not a correction.",
+    "Footnote on Las Bambas costs: US$0.68 a pound for nine months against full-year guidance of US$0.80-1.00 implies a fourth quarter of about US$1.20 or more a pound if guidance is taken literally (weighted by production). That is close to the adverse case's US$1.25, although the guidance may simply be cautious.",
+    "Footnote on debt: the 2027 bond is not the only near-term maturity. FMP shows US$2,562M of short-term debt at 2026-06-30 against US$3,131M of cash. The dossier cites US$4.6B of undrawn facilities, which I did not re-check, so this is a refinancing task rather than a disqualifier.",
+    "Not verified: web search was unavailable (budget used up), so there was no independent check for new road blockades, litigation or the Brazil nickel remedy and 2027-01-27 deadline cited in the dossier. The nickel purchase is excluded from the valuation. The titles of MMG's October-December 2026 announcements show no profit warning or new share issue.",
+    "Process note: the record's base-value breakdown (sop_breakdown) and the previous skeptic file were also read, beyond the bear-only fields specified. The bull thesis was not read."
   ],
   "correction_severity": "minor",
-  "kill_scope": "numbers",
-  "revised_fv_px": 5.5,
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "FMP filed balance sheet 1208.HK period 2026-06-30 (H1-2026 interim): cash 3,130,865,923; total debt 3,868,100,000; minority interest 3,720,384,190; netDebt 737,234,077 (USD)",
-    "FMP quote 1208.HK 2026-11-30: price HK$6.035, market cap HK$77,528,162,805 (implies 12.847B shares), 52-week range HK$5.24-11.96",
-    "FMP commodity quote HGUSD 2026-11-30: copper US$5.598/lb, 50-day average US$6.36, year high US$6.93",
-    "MMG 2026 interim results announcement filed 2026-08-11 (per forensic dossier, read directly): net debt US$608.4M ex-leases; convertibles carried US$1,173.3M vs US$1,300M face, US$800M due 2027-06-21; 705.89M shares placed at HK$8.88 on 2026-06-18"
+    "MMG Monthly Confirmation on Movements in Securities for November 2026, filed 2026-12-04: 12,846,422,416 issued shares, no change in the month; US$500M bonds due 2030 (HK$8.40) and US$800M bonds due 2027 (HK$10.21) outstanding",
+    "MMG Third Quarter Production Report, 2026-10-14: Las Bambas 310,484 t in nine months at US$0.68/lb; 141,384 t copper provisionally priced; Khoemacau cut to 43,000-48,000 t, Rosebery zinc to 32,000-37,000 t, Kinsevere cost guidance raised to US$3.00-3.10/lb; net debt US$608.4M at 2026-06-30",
+    "MMG announcement on CITIC offtake caps, 2026-12-07: Las Bambas on track for its 380,000-400,000 t 2026 target; 400,000 t is the maximum planning assumption for 2027, not formal guidance",
+    "FMP (data vendor, not a primary filing), read 2026-12-07: 1208.HK HK$5.985, COMEX copper US$5.5645/lb; balance sheet 2026-06-30 cash US$3,130.9M, short-term debt US$2,562.2M, minority interest US$3,720.4M"
   ]
 }

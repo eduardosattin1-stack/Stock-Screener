@@ -1,54 +1,62 @@
 # Veidekke ASA (VEI.OL) - a deep dive on management and the setup
 
-*Prepared 2026-11-10. Prices in Norwegian kroner (NOK), Oslo listing. No earnings-call transcript was available from our data provider (FMP) for this listing, so this dossier leans on the company's own dated releases (Q2 2026 results, published 2026-08-14), the financial calendar on the investor-relations site, the FMP quarterly statements, and our screener's multi-year numbers. No quotes below are invented; every quote is from the 2026-08-14 release.*
+*Prepared 2026-12-07. Prices in Norwegian kroner (NOK), Oslo listing. Our data provider (FMP) carries no earnings-call transcripts for this company, and general web search was not available for this review. The evidence is the company's own third-quarter release (2026-11-12), its autumn market report (2026-10-21), its dividend and calendar pages, FMP quarterly statements and estimates, and this committee's notes from 2026-11-10. The third-quarter report PDF could not be read, so there are no segment margins here. Analyst questions could not be reviewed.*
 
 ## 1. NARRATIVE ARC
 
-The story over the last several years has been one of deliberate discipline over growth. In 2020 Veidekke set itself a public goal of a 5% pre-tax profit margin (profit before tax divided by revenue) and chose to take on fewer, better-priced contracts to get there. Revenue has grown only modestly since (NOK 37.6B in 2021 to NOK 43.1B in 2025, about 3.7% a year), while earnings per share rose much faster (NOK 7.07 to NOK 11.50, about 13% a year). That gap between slow sales growth and fast profit growth is the narrative made real: margin, not volume.
+Veidekke's story is margin before volume. In 2020 it set a goal of a 5% pre-tax margin (profit before tax divided by revenue) and became choosier about contracts. Revenue grew only about 3.7% a year, from NOK 37.6B in 2021 to NOK 43.1B in 2025, while earnings per share rose from NOK 7.07 to NOK 11.50.
 
-In 2026 the tone shifted from "we are getting there" to "we are there and still winning work". The Q2 2026 release (2026-08-14) calls it "a strong second quarter, with solid revenue growth, higher profits and improved profitability", and leans on a record-looking order book: NOK 55.3B at 30 June 2026, up from NOK 49.2B a year earlier, helped by large Norwegian infrastructure wins including the Oslofjord Link. The margin target has moved from a goal to a delivered fact (5.0% over the twelve months to June 2026).
+In 2026 volume joined in. Third-quarter revenue rose 11% and the margin still widened, to 7.7% from 6.8%. Management's emphasis is now on busy crews: "Activity levels are high, capacity utilisation is good" (Q3 2026 release). The story has moved from repairing margins to filling capacity at good margins.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 
-| Claim (source, date) | What the numbers show | Verdict |
+| Claim | What the numbers show | Verdict |
 |---|---|---|
-| "Improved profitability" (Q2 2026 release, 2026-08-14) | Q2 pre-tax margin 5.4% vs 4.7% a year earlier; trailing-twelve-month margin 5.0%; FMP shows Q2 2026 pre-tax profit NOK 669M on NOK 12.3B revenue | Matches |
-| "Our order intake is very high" (2026-08-14) | Q2 intake NOK 17.9B vs NOK 14.3B; backlog NOK 55.3B vs NOK 49.2B, about 55% converting within 12 months | Matches |
-| Margin discipline over growth (strategy since 2020) | Revenue CAGR ~3.7%, EPS CAGR ~12.9% (5-year); ROE 37%, ROIC ~20% | Matches |
-| Cash generation | First-half 2026 operating cash flow NOK 1.7B vs NOK 146M; net interest-bearing assets NOK 3.7B at 30 June 2026 vs NOK 1.2B a year earlier; trailing free cash flow NOK 4.44B | Matches, with a caveat: a contractor's cash pile is partly customer prepayments that unwind when volume slows, so not all of it is surplus |
-| Seasonality | Q1 is structurally weak (Q1 2026 pre-tax profit NOK 27M; Q1 2025 a small loss), so one strong quarter must not be annualised | Context, not a flaw |
+| A strong third quarter (2026-11-12) | Revenue NOK 11.8B against NOK 10.7B; pre-tax profit NOK 904M against NOK 721M, up 25%; earnings per share NOK 5.1 against NOK 4.0 | Matches |
+| Robust margins across the portfolio | Our sum of the last four quarters: NOK 2.42B pre-tax on NOK 45.9B of revenue, a 5.3% margin, against 4.8% for 2025 | Matches at group level; not checkable by segment |
+| Next-12-month orders up 14% | Order book NOK 52.6B against NOK 47.5B a year earlier, about 59% due within 12 months | Matches, but the book fell from NOK 55.3B in June because new orders (NOK 8.3B) covered only about 70% of revenue. The same ratio a year ago was about 68%, so this looks seasonal |
+| Strong cash flow | Operating cash flow of NOK 3.4B over nine months against NOK 1.8B; net interest-bearing position NOK 4.9B against NOK 2.7B | Real, but flattered (below) |
 
-Data note: the screener's 100% gross margin is an artefact (Veidekke reports no cost-of-sales line in several FMP quarters); ignore it. The share counts in the FMP quarterly file also wobble (105M to 137M) - a data artefact; the market capitalisation of about NOK 30.0B at NOK 222 implies roughly 135M shares, which we use.
+The cash point matters most. Trailing free cash flow of NOK 4.36B is about 2.4 times net profit of NOK 1.83B. Roughly NOK 1.9B of trailing operating cash flow is more than profit plus depreciation can explain; most of that should be working capital, such as customers paying ahead of the work. It can reverse. The low price-to-free-cash-flow ratio therefore overstates how cheap the share is. Free cash flow here is also before lease repayments.
+
+Data note: the screener's 100% gross margin reflects how costs are reported, not economics. The FMP quarterly share counts are also unreliable; market value divided by price gives about 135M shares, which we use.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
 
-Rating: Stable to Rising. The 2026-08-14 release is confident but not promotional - no formal guidance, just that the asphalt season "had a strong start" and that the project portfolio "continues to deliver good margins". There is no shift toward defensive cost or macro language. The one soft spot management itself flagged is Denmark, where construction revenue was flat while every other unit grew.
+Rating: Rising, from a measured base. The second-quarter release (2026-08-14) spoke of good margins and very high order intake; the third-quarter release calls margins "robust". There is no formal profit guidance in either. The market report is even-handed: it raised the 2027 forecast for Scandinavian construction to 3% from 1%, yet says rising interest rates and unsold homes are delaying recovery in Norwegian housing.
 
 ## 4. GUIDANCE CREDIBILITY
 
-Veidekke gives targets, not quarterly guidance. The one target that matters - the 5% margin set in 2020 - was delivered on a trailing basis by mid-2026. The screener shows earnings beat estimates in 5 of the last 7 quarters (71%). Reliability: High.
+Reliability: High. Veidekke sets targets rather than quarterly guidance. The 5% margin goal was reached over the twelve months to June 2026 and exceeded over the twelve months to September. The screener shows earnings ahead of estimates in 6 of the last 7 quarters (86%). The goal did take about six years.
 
 ## 5. ANALYST PRESSURE POINTS
 
-Without a transcript we cannot quote analyst questions. The obvious pressure points are: (a) whether 5%+ margins are a new floor or the top of a good cycle, given that Norwegian infrastructure spending and a strong asphalt season flatter the current numbers; (b) whether the cash pile will be returned (Veidekke historically pays out most of its earnings) or is needed as working capital; (c) the Danish business and the Swedish construction market; (d) safety - the lost-time injury rate rose to 3.8 in Q2 2026 from 2.4 a year earlier.
+With no transcript, these are our questions, not quoted ones:
+
+- Is 5% a floor, or the top of a good cycle?
+- How much of the NOK 4.9B belongs to shareholders, and how much is working capital?
+- What contingency sits behind the very large infrastructure jobs, including the Oslofjord Link?
+- How does growth hold up once the market levels off, which Veidekke itself expects by 2028?
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-- Green: trailing pre-tax margin reached the 5.0% target (12 months to June 2026).
-- Green: order backlog up about 12% year on year to NOK 55.3B (30 June 2026), much of it public infrastructure.
-- Green: net cash of NOK 3.7B (30 June 2026) and a Piotroski score of 8 of 9.
-- Red: lost-time injury rate 3.8 in Q2 2026 vs 2.4 in Q2 2025 - a culture signal worth watching in a contractor.
-- Red: the stock sits at its 52-week high (NOK 222 on 2026-11-10, range NOK 159-222), so the good news is in the price.
-- Red: margin is 1.27 standard deviations above its own history - the classic peak-earnings warning for a cyclical contractor.
+- 🟢 Q3 2026: margin 7.7% against 6.8%, on 11% more revenue.
+- 🟢 Q3 2026: net interest-bearing position NOK 4.9B, up from NOK 2.7B.
+- 🟢 Q3 2026: lost-time injuries at 3.7 per million hours, down from 5.0 a year earlier. This eases the concern we raised after the second quarter.
+- 🟢 The 2025 dividend was NOK 11.25 a share, up from NOK 9.00; policy is at least 70% of profit.
+- 🔴 Q3 2026: the order book fell about 5% from June.
+- 🔴 Cash flow well ahead of profit, which usually evens out.
+- 🔴 Margin about 1.3 standard deviations above its own history.
+- 🔴 The share, at NOK 239.5, is within 1% of its 52-week high of NOK 241.5.
 
 ## 7. HIDDEN SIGNALS
 
-The language has moved from "turnaround" to "capacity utilisation" - management now credits volume and full crews, not repricing, for the profit gains. That is healthy but it also means the next leg of margin needs volume to hold. The Oslofjord Link win shows Veidekke is again willing to take very large infrastructure contracts, a category where contractors historically lose money; the discipline story will be tested inside that contract over several years.
+Paying out about 98% of 2025 earnings suggests the board sees little need to hoard cash. The company says it may add share buybacks when finances are strong but has recently favoured dividends and investment in operations. Profit improvement was strongest in Norway, in both construction and infrastructure, so the gains lean on the home market.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-Trajectory: STRENGTHENING. The single most important thing to weigh: the business case is real and proven, but the share price at NOK 222 already pays about 18 times trailing earnings (about 16 times after setting aside the cash), which prices the 5% margin as permanent. The next dated test is the Q3 2026 report on 2026-11-12.
+Trajectory: strengthening. The thing to weigh before sizing a position is price. The third quarter lifted what the business is worth, but at 17.6 times trailing earnings the share already assumes record margins last.
 
-Moat: narrow. Veidekke's edge is local scale and execution reputation in Norwegian civil engineering plus owned asphalt and aggregates assets, which give some cost advantage. Returns are rising (ROIC ~20%) and margins expanding, so the moat is not eroding. No structural (non-cyclical) force threatens terminal value; the risks are cyclical (housing, interest rates, public budgets). The current price is not a fear-print; it is a fair-to-full price for a good contractor.
+The moat is narrow: local scale, a reputation for execution, and asphalt and aggregates operations that are hard to replicate near customers. Returns on invested capital of about 20% and rising margins argue against erosion, but contracts are still won by tender, and one bad large project can undo a year's gains. No structural force threatens the business's long-run value; the risks are cyclical. This is not a price set by fear.
 
 CREDIBILITY_SCORE: 4 | TRAJECTORY: STRENGTHENING | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: none

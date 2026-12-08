@@ -1,0 +1,16 @@
+{
+  "symbol": "SMTC",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact found. The moat-erosion alert does not survive the latest filing: it reflects the Sierra Wireless write-offs and earlier loss years. In the October 2026 quarter GAAP operating income was $111.1M against $31.1M a year earlier. Annualized and taxed at 18%, that is about a 33% return on roughly $1.1B of invested capital, or about 19% if the $848M of written-off goodwill is added back. Over the last four quarters the return is about 13% including the January-quarter charges. Signal Integrity gross margin rose to 69.8% from 65.1%. The best surviving bear fact: the 10-Q says most sales are made on individual purchase orders and many customers can cancel them, so the 'record backlog' behind the $1 billion fiscal 2028 data center target is not a contract.",
+  "corrections": "1) Share count: the record divides by 102.5M diluted shares while also subtracting the full convertible debt. The note hedge and capped call offset the convertible dilution up to $141.82, and the company guides to 97.9M non-GAAP diluted shares. On about 98.5M shares the base sum of parts is about $120 a share before cash flow, not $115. 2) Cash flow: the $5 a share of expected free cash flow looks about $1 too high. Trailing free cash flow of $192M ignores payroll taxes paid on employee stock, which were $55.2M in nine months. 3) Peer multiple: 7.5x data center sales matched the peer middle on the 2026-12-04 close, but peers fell another 6% to 10% on 2026-12-07 and the middle is now about 7x, worth about $4 a share. These three roughly cancel, so the $120 base and $57 downside are left unchanged. 4) The securities class action named in the dossier as outstanding reached a settlement in principle (notice filed 2026-10-29), expected to be substantially covered by insurance. 5) Bear facts missing from the record: one customer was 18% of sales and 24% of receivables, 78% of sales go through distributors, and IoT hardware growth came from price increases. 6) The price was about $98 on 2026-12-07, down 7% with the sector, and still above the $90 entry level.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Semtech 10-Q for the quarter ended 2026-10-25, filed 2026-11-24 (sec.gov, 0000088941-26-000048): segment margins, Note 3 share count, Note 9 convertible notes and capped calls, Note 12 legal matters, Note 14 customer concentration, cash flow statement, cancellable purchase orders",
+    "Semtech 8-K Exhibit 99.1, 2026-11-23 (sec.gov, 0000088941-26-000045): third-quarter results; fourth-quarter outlook of $1.33 adjusted earnings per share on 97.9M non-GAAP diluted shares",
+    "Semtech fiscal Q3 2027 earnings call, 2026-11-23 (FMP transcript): $480M sales guide, data center up about 40% in the quarter, over $1 billion in fiscal 2028, net debt $252M, softer timing on 1.6T market share",
+    "FMP quotes 2026-12-07 and consensus sales estimates for SMTC, CRDO, MRVL, MTSI and ALAB (secondary source, used only for the peer multiple check)"
+  ]
+}

@@ -1,1 +1,16 @@
-{"symbol": "RMBS", "verdict": "SKIPPED_LOW_CONVICTION"}
+{
+  "symbol": "RMBS",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No fact found that breaks the thesis. The strongest attack is on price: at $75.68 (2026-12-07) the shares cost about 20 times 2027 consensus adjusted earnings of $3.86, which exclude stock pay. Consensus needs product revenue to grow about 37% in 2027 while management has given no 2027 number. The $86 base value is only about 14% above the price, so a modest cut to the multiple removes the upside.",
+  "corrections": "(1) Trailing free cash flow of $313M does not deduct instalment payments for chip-design software licences ($13.1M in the first nine months of 2026, booked as financing). After stock pay and those payments, the yield on the diluted market value at $77.62 is about 2.8%, not 3.0%. (2) Net cash of about $757M does not deduct $23.8M of chip-design software licence liabilities. Including them lowers net cash from about $6.9 to $6.7 a share, which is too small to move any valuation level. (3) The inventory risk needs context: of the $87.2M, $47.9M is work in process and $26.1M raw materials, with only $13.3M finished goods. That fits a supply build, but it does not rule out a later write-down. (4) The customer figures of 23% and 18% are for 2025. The third-quarter 10-Q data carries newer concentration tags of 27% and 18%, but the feed does not say whether they refer to revenue or receivables, or to which period, so no increase is claimed. (5) The price has slipped to $75.68 from the record's $77.62. NOT CHECKED: the text of the third-quarter 10-Q (sec.gov returned 403), so litigation and risk-factor wording after the 2025 annual report is unverified; web search was unavailable. PROCESS NOTE: this check also read the record's base-case valuation (sop_fair_value and sop_breakdown), which is outside the bear-only fields it was told to use. The bull thesis was not read.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Rambus Form 10-Q for the quarter ended 2026-09-30, filed 2026-10-26, as-reported data via FMP: cash and securities $776.9M, no financial debt, operating leases $20.2M, inventory $87.2M, 107.1M shares outstanding; nine-month operating cash flow $246.9M, capital spending $27.3M, stock pay $44.5M, instalment payments $13.1M.",
+    "Rambus Q3 2026 earnings call, 2026-10-26 (FMP transcript): product revenue $114M, up 22%; Q4 product guide $127M to $133M; product growth of about 24% for 2026; product gross margin slightly above 60% on supply-chain input costs; MRDIMM ramp 'shallower'; customer inventory 'very hard to determine'; demand strengthening into 2027 with supply tight.",
+    "FMP analyst estimates and quote, read 2026-12-07 (secondary source): 2027 consensus revenue $1,004.6M and adjusted earnings per share $3.86, five analysts each; price $75.68.",
+    "Invezz, 2026-12-07 (secondary source, via FMP news): Bernstein downgraded Micron, citing weakening demand and softer memory prices. This confirms the sector warning in the bear case; it is not a Rambus-specific fact."
+  ]
+}

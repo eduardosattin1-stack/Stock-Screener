@@ -3,20 +3,21 @@
  "verdict": "CONFIRMED",
  "kill_fact": null,
  "corrections": [
-  "Share count: FMP market cap $11,604.8M / $86.94 = about 133.5M shares outstanding (Q2 FY27 basic weighted 135.0M, diluted 135.3M); the bear schedule uses 134.0M. Bear level moves from $67.2 to about $67.5, immaterial - no typed correction.",
-  "Net cash of $670M is lease-inclusive (cash $1,209.7M less $539.5M operating-lease liabilities, zero funded debt) per the 2026-09-30 10-Q balance sheet - conservative, verified, not a correction.",
-  "Strongest bear point (not a kill): HOKA growth decel to +7% with conceded sub-$120 share loss and a falling segment margin is a moat-erosion risk, but the brand still grows, sells mostly at full price, and group carries net cash with share count down ~8-10% y/y; at ~11.5x recurring EBIT ex-tariff-refund the base $110 does not require a terminal-growth assumption.",
-  "Tariff-refund flattering of FY27 guidance (~$88M) is already stripped out of the record's recurring operating-profit anchor ($1,226M) - no stale-anchor issue."
+  "Strongest bear point, not spelled out in the bear case and not a kill: the December 2026 quarter is guided to a profit decline once refunds are removed. Guided EPS of $3.52-3.60 includes about $0.24 of tariff refunds, so the recurring figure is $3.28-3.36 against $3.33 a year earlier, on roughly 9% fewer shares. My estimate (about 133.5M shares, 23% tax) is recurring operating profit of about $565M against $614M, down about 8%. Management put the gross margin drag at about 150 basis points, mostly freight with some promotion.",
+  "The full-year outlook depends on HOKA speeding up in the March 2027 quarter: HOKA is guided to low-to-mid single-digit growth in the December quarter but high single digits for the year, and management acknowledged that this implies an acceleration. A miss there would undercut the $1,226M recurring profit anchor.",
+  "The anchor checks out: 23% of about $5.71B of sales is about $1,313M, less $88M of refunds is about $1,226M, consistent with management's 'slightly better than 21.5%' margin without refunds. Fiscal 2026 operating profit sums to $1,263M, so the recurring decline is about 3%, as the record says. No stale anchor.",
+  "Net cash of $670M is after deducting $539.5M of lease liabilities; there is no borrowing. Cash fell from $1,907M to $1,210M in six months, with $637M spent on buybacks and a seasonal working-capital build. Shares implied by the quote are about 133.5M against 134.0M used. Neither changes a price level.",
+  "Not independently checked: the HOKA segment margins (39.8% to 35.2%) and the count of eight insider sales. SEC.gov refused the direct download and the web search budget was used up, so filing figures come through FMP."
  ],
  "correction_severity": "minor",
  "kill_scope": "moat",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "DECK 10-Q for quarter ended 2026-09-30 (filed 2026-10-29, via FMP statements): cash $1,209.7M, no short- or long-term debt, lease liabilities $539.5M (net cash $670.2M); equity $2,321.5M.",
-  "DECK 10-Q Q2 FY27 income statement (filed 2026-10-29, via FMP): revenue $1,480.6M (matches the $1.48B cited miss), operating income $389.5M, diluted EPS $2.31, diluted shares 135.3M vs 138.6M in Q1 FY27 (filed 2026-07-30).",
-  "FMP quote 2026-11-30: DECK $86.94, market cap $11,604.8M (implied ~133.5M shares), 52-week range $77.20-$122.29.",
-  "FMP news 2026-10-20..2026-11-27: no litigation, regulatory action, covenant, dilutive issuance or guidance change after the Q2 FY27 release; coverage confirms FY27 revenue guide $5.70-5.725B and that the EPS raise includes tariff refunds."
+  "10-Q for the quarter ended 2026-09-30 (filed 2026-10-29, read via FMP statements): revenue $1,480.6M, operating income $389.5M, diluted EPS $2.31, diluted shares 135.3M; cash $1,209.7M, no borrowings, lease liabilities $539.5M, inventory $860.8M.",
+  "Company earnings call 2026-10-22 (CFO, FMP transcript): fiscal 2027 sales $5.70-5.725B, operating margin about 23% including about $88M of net tariff refunds and slightly better than 21.5% without them; EPS $7.80-7.95; December-quarter EPS $3.52-3.60 including about $0.24 of refunds; HOKA low-to-mid single-digit growth in that quarter.",
+  "Same call (2026-10-22): September-quarter HOKA +7%, UGG +4%; gross margin up 120 basis points without refunds; CEO said HOKA gains share above $120 and potentially loses share below it; $637M of buybacks in six months, $4.4B authorization remaining.",
+  "FMP quote 2026-12-07: $80.31, market cap $10,719.8M (about 133.5M shares). FMP filings list 2026-10-01 to 2026-12-07 shows no 8-K after 2026-10-22, and FMP news from 2026-11-15 to 2026-12-07 shows no litigation, regulatory action, dilution or guidance change."
  ],
  "carried_from_book": "regime"
 }

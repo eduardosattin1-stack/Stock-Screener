@@ -3,18 +3,19 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "No load-bearing number moved. Q3 2026 (filed 2026-11-17) verifies: revenue RMB 8.941bn, profit to shareholders RMB 2.154bn, total debt RMB 22.096bn, minority interest RMB 2.839bn, cash + short-term investments RMB 35.41bn (plus ~RMB 16.1bn long-term deposits = the RMB 51.49bn cash-and-deposits figure), diluted 1.58bn ADS = 3.16bn shares. Trailing four quarters of profit = 1.90 + 2.08 + 2.47 + 2.15 = RMB 8.60bn. CNY/HKD 1.1762 on 2026-11-30 matches the 1.1767 used. Bear arithmetic recomputes to HK$29.7.",
-    "Footnote: the unrecognised PRC withholding-tax liability (~RMB 1.7-1.8bn, FY2022-FY2025 annual reports) is not separately deducted in sop_bear; the 15% onshore-access-and-tax haircut on net cash (~RMB 4.4bn) already exceeds it, so no level change.",
-    "Thesis weakness, not a kill: the 2026-11-30 +7.9% move to HK$41.96 came with no company announcement (FMP news shows only analyst/technical pieces 2026-11-25..27), leaving the price only ~8% below the HK$45.6 base value; organic growth is roughly flat once Ximalaya is stripped out and live-streaming fell 15.7%. The margin of safety is thin, but nothing found breaks the cash-machine/net-cash/buyback arithmetic."
+    "No load-bearing number moved. The Q3 2026 release (2026-11-17) verifies: revenue RMB 8,941m (+5.6%), operating profit before interest income and other gains RMB 2,291m, social entertainment revenue -15.7%, gross margin 42.8% vs 43.5%, cash and term deposits RMB 51.49bn, debt and leases RMB 22.10bn, so net cash RMB 29.4bn; minority interests RMB 2,839m; 1.580bn diluted ADS = 3.16bn shares. These are post-Ximalaya figures, so the anchor is not stale. The bear arithmetic recomputes to HK$29.6 at CNY/HKD 1.1743.",
+    "Trailing profit to shareholders: the RMB 8.92bn in the dossier holds up, and the RMB 8.60bn in the 2026-11-30 skeptic file was wrong. FY2025 profit of RMB 11,056m in the 20-F data does not reconcile with the data vendor's Q4 2025 row (RMB 1,902m). This is a footnote: the bear value uses RMB 6.4bn of clean earnings, not this figure.",
+    "Strongest bear finding, not a kill: the core probably shrank. Management put Ximalaya's partial second-quarter contribution at about RMB 0.4bn; a full quarter at that pace exceeds the whole RMB 478m third-quarter revenue increase. The third-quarter contribution was not disclosed, so the size of the organic decline is an estimate. A Goldman Sachs question about organic subscription revenue got no number on 2026-11-17.",
+    "Buyback support is running down: US$700m of the US$1bn March 2025 programme was used in the second and third quarters of 2026, so at most US$300m remains. Management said in August 2026 it was preparing another round; no new programme appears in the company press releases checked through 2026-12-07. The cash balance rose in the third quarter partly because of US$1bn of new notes, which net cash already offsets."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "2026-11-17 TME Q3 2026 results release (PRNewswire, NYSE: TME / HKEX: 1698): revenue RMB 8.94bn, +5.6% y/y",
-    "2026-11-17 FMP balance sheet Q3 2026 (filed 2026-11-17): total debt RMB 22.096bn, cash+STI RMB 35.407bn, long-term investments RMB 38.526bn, minority interest RMB 2.839bn",
-    "2026-11-17 FMP income statements Q4-2025..Q3-2026: net income RMB 1.902 / 2.078 / 2.471 / 2.154bn; Q3 diluted weighted shares 1.580bn ADS",
-    "2026-11-30 FMP quotes: 1698.HK HK$41.96 (+7.87%), TME US$10.10, CNY/HKD 1.1762"
+    "2026-11-17 TME Q3 2026 results release (PRNewswire 302941810): revenue RMB 8,941m; cash 22,633m + term deposits 12,719m and 16,140m; notes 10,034m, borrowings 5,878m and 5,855m, leases 329m; minority interests 2,839m; diluted ADS 1,579.9m; 34.7m ADS bought back for US$300m",
+    "2026-11-17 TME Q3 2026 earnings call (FMP transcript): advertising headwinds, Ximalaya contribution not quantified, US$1bn notes issued in September 2026",
+    "2026-08-11 TME Q2 2026 earnings call (FMP transcript): Ximalaya contributed about RMB 0.4bn of revenue; US$400m bought back under the US$1bn programme; another round in preparation",
+    "2026-04-17 TME 2025 Form 20-F (FMP annual data): profit to shareholders RMB 11,056m"
   ]
 }

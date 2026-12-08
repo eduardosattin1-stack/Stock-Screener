@@ -1,0 +1,16 @@
+{
+  "symbol": "LRCX",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": "No finding breaks the thesis. (1) Down payments: the bear case says customer down payments fell. That is true, but total deferred revenue rose $227M to $2.66B in the same quarter because of higher sales volume, so it is not evidence of weaker orders. (2) Cause of the fall: no guide-down, demand reset or share loss was found. The stock fell 12% on 22 October after results and 16% on 5 November in a chip-sector rout, and fell again on 25 November on export-bill fears. December guidance was raised sequentially to $8.6B, and press coverage on 25 November says equipment estimates kept rising while multiples shrank. (3) Forward arithmetic holds: the $220 base uses about $37.8B of calendar-2027 revenue against roughly $38.6B built from consensus, at a 40.8% operating margin against 40.5% guided for December and a 16.5% tax rate, which gives about $10.3 a share. (4) Unpriced near-term risk: the MATCH Act is still not law, and the defense bill is its likely vehicle. The funding deadline is 11 December and the Trump-Xi meeting is 14-15 December. China was 35% of September revenue, and the base value's allowance of about 5% below consensus would not cover a servicing ban. (5) The bear value applies 19-20 times to downturn earnings. That is a generous multiple, so $115 is not a floor. This is a judgement, so no level was changed. (6) The stock traded near $186 on 7 December, 5% below the record's $196.50 and still above the $180 entry level. Limits of this check: the 10-Q text could not be opened (sec.gov returned 403) and web search was unavailable, so the filing figures come from FMP statements and the company's call transcript, and the export-bill status comes from press coverage.",
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-10-21 Lam Research September-quarter earnings call (FMP transcript): China 35% of revenue vs 26% in June and expected to be significantly lower in December; deferred revenue $2.66B, up $227M, partly offset by lower down payments; December guide $8.6B +/- $400M, operating margin 40.5%, EPS $2.33; tax rate 16.5%; preliminary 2027 equipment spending above $200B.",
+    "2026-10-22 Form 10-Q data for the quarter ended 2026-09-27 (via FMP statements): revenue $8.219B, diluted EPS $2.19, free cash flow $3.24B, cash $7.44B against debt $3.74B; trailing four-quarter GAAP EPS $6.71.",
+    "2026-11-05 Lam Research press release (PRNewswire): board approved a $25B share repurchase authorization and a $0.33 quarterly dividend.",
+    "2026-10-26 Form 4 (via FMP): CEO Archer exercised and sold 31,400 option shares at $227.02 on 2026-10-23; no open-market insider purchase in the 30 most recent Form 4 entries."
+  ]
+}

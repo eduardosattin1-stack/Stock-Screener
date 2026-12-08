@@ -1,72 +1,83 @@
 # Norwegian Air Shuttle (NAS.OL): a deep dive on management and the setup
 
-Debate date 2026-11-30. Live price NOK 13.285 (FMP quote, Oslo listing, 2026-11-30). Transcripts reviewed: Q1 2025 (2025-05-08), Q3 2025 (2025-10-22), Q4 2025 (2026-02-13), Q2 2026 (2026-07-14) and Q3 2026 (2026-10-28).
+Debate date 2026-12-07. Live price NOK 13.465 (FMP quote, Oslo listing, 2026-12-07). Calls reviewed: Q1 2025 (2025-05-08), Q3 2025 (2025-10-22), Q4 2025 (2026-02-13), Q2 2026 (2026-07-14) and Q3 2026 (2026-10-28). This time we also read the company's own Q3 2026 interim report (2026-10-28) and its November traffic release (2026-12-04).
 
-**The takeaway:** management is credible on what it controls: operations, unit costs and the balance sheet. It has little control over what drives the share price: fuel, fares and competition. Over the last six quarters the story has moved from balance-sheet repair to expansion through the Nordic Leisure Travel Group (NLTG) deal. At the same time the tone on pricing has turned defensive and 2027 fuel is mostly unhedged. Nothing company-specific has been published since our last look on 2026-11-09.
+**The takeaway:** management is credible on operations, unit costs and the balance sheet. Its "underlying" earnings comparison is more generous than its own report supports. Strip out currency translation gains and aircraft-purchase gains, and the group earned about NOK 2.1 billion of operating profit over the last twelve months, against about NOK 2.5 billion in 2025. The headline for 2025 was NOK 3.7 billion.
 
 ## 1. NARRATIVE ARC
 
-- **2025 (Q1-Q4 2025 calls):** the story was recovery and self-help. Management stressed the Widerøe integration, the "Program X" cost work, buying out leased aircraft (which produced aircraft-purchase gains in 2025) and repaying the government's retained-claim bonds. The investment case was a cleaner balance sheet plus a normal cycle.
-- **Q2 2026 (2026-07-14):** the story turned to growth by acquisition. Norwegian agreed to buy NLTG (package tours and hotels, including Ving and Sunclass) for SEK 3.5 billion in cash plus 300 million new shares, announced 2026-06-16. In the same quarter, fuel spiked after the Middle East conflict and management admitted fare increases "didn't stick".
-- **Q3 2026 (2026-10-28):** the tone was more defensive and the message was demand. The CEO said "there is nothing wrong with demand" (about 15% more tickets sold on 3% more capacity), but also announced 25-40% less capacity over the winter, 5-6% less in Q1 2027, about 25% of 2027 fuel hedged, and continued yield pressure. The CFO gave his last presentation.
-
-The story has widened (an airline plus a tour operator) at the same moment the core airline's pricing power has been shown to be thin.
+- **2025: repair and self-help.** The story was the Widerøe integration, the "Program X" profit programme, buying out 13 leased aircraft, repaying legacy bonds and paying a first dividend.
+- **Q4 2025 (2026-02-13): confidence.** Management called 2025 "historically strong" and pointed to a weaker dollar as a tailwind.
+- **Q2 2026 (2026-07-14): shock and expansion.** Fuel spiked, fare increases "didn't stick", and the group booked a NOK 733 million loss on an old emissions-allowance case. In the same quarter it agreed to buy Nordic Leisure Travel Group (NLTG), a package-tour and hotel company.
+- **Q3 2026 (2026-10-28): demand is fine, price is not.** Bookings were well ahead, but management cut Q1 2027 capacity, acknowledged fare pressure and said 2027 fuel is about 25% hedged (bought forward at a fixed price).
+- **November traffic (2026-12-04):** the load factor (share of seats filled) was 86.7%, up 1.3 points and a November record, on flat capacity. Widerøe filled 73.2%, up 3.0 points. The release gave no fare data.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 
+All figures are from the Q3 2026 interim report unless stated. EBIT means operating profit.
+
+| NOK million | FY2025 | First nine months 2025 | First nine months 2026 | Last twelve months |
+|---|---|---|---|---|
+| Reported EBIT | 3,732 | 3,711 | 1,905 | 1,926 |
+| Other losses (gains) | -409 | -501 | +197 | +289 |
+| Gain on buying leased aircraft | -858 | -858 | -95 | -95 |
+| **Recurring EBIT** | **2,465** | **2,352** | **2,007** | **2,120** |
+
+The 2025 figures still include some Boeing delay compensation, which the report does not quantify.
+
 | Management claim | What the numbers show | Read |
 |---|---|---|
-| Q3 2026 EBIT (operating profit) of NOK 2.7 billion is "more or less in line with the underlying result" a year earlier (2026-10-28) | Q3 2025 included aircraft-purchase gains and delivery compensation. TTM diluted EPS is NOK 0.86 against NOK 2.49 for FY2025, and latest-quarter EPS is down 27% year on year | Plausible on an underlying basis, but reported earnings are falling. The FY2025 EPS of NOK 2.49 overstates recurring power |
-| Balance sheet repaired: liquidity NOK 11.2 billion, equity ratio 20.6% (2026-10-28) | Cash NOK 11.26 billion, borrowings NOK 4.71 billion, capitalised leases NOK 12.61 billion (2026-09-30). Net debt including leases is NOK 6.06 billion; excluding leases it is net cash of about NOK 6.55 billion | Matches. The ex-lease net-cash figure flatters: leases are real debt for an airline |
-| Flat CASK (cost per available seat kilometre) for 2026 versus 2025 | Guidance held through Q3. Gross margin 16.3% in FY2025 versus 20.1% in FY2023 | Cost delivery is credible; the margin pressure is on fuel and fares, not on the controllable cost base |
-| "Nothing wrong with demand" | Load factor 88.5% in Q3 2026, passengers +5%, but yield (revenue per passenger kilometre) -1% (-3% from a stronger krone) | Volume is strong; price is weak. Demand at a lower price is not the same as pricing power |
-| The NLTG deal is complementary and value-adding | No NLTG numbers given on the call; when asked how NLTG traded through the summer, the CEO said "We don't know" (2026-10-28) | Unsupported. About 28% dilution for an asset management will not describe |
+| Q3 2026 is "more or less in line with the underlying result" a year earlier | EBIT before other gains was NOK 2,392 million against NOK 2,991 million. Remove last year's NOK 269 million aircraft gain and the fall is about 12%. The remaining one-offs implied by the CFO's bridge (up to about NOK 160 million) would narrow it to about 7% | Generous. The quarter also carried NOK 336 million of other gains, mostly currency translation |
+| Costs are under control | Flat underlying unit cost excluding fuel is still guided for 2026. The CFO put the Q3 underlying rise at 4% | Credible for the year |
+| The balance sheet is repaired | Net interest-bearing debt including leases is NOK 6,061 million, down from NOK 8,362 million a year earlier. Cash is NOK 11,222 million and the equity ratio 20.6% | Verified. Part of the equity gain is the market value of fuel hedges, which will roll off |
+| Cash generation is strong | Trailing free cash flow of NOK 5.2 billion includes about NOK 1.0 billion of working-capital inflow, and it is before lease repayments | Flattered. Do not capitalise it |
+| NLTG will lift earnings | The company expects earnings accretion in 2027 and about 2 points more operating margin. It gave SEK 17 billion of revenue but no profit figure in the material we could read | Unproven |
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
 
-Rating: **stable on operations, declining on pricing.**
-- 2025 calls: confident and offensive (fleet ownership, the Widerøe synergies, the dividend capacity).
-- Q2 2026: on fuel and fares, management turned defensive ("didn't stick"), and said it would "most likely put on more hedges for 2027 shortly".
-- Q3 2026: still defensive on pricing ("customers were not willing to pay", competitors "very aggressive on pricing ... especially here in Norway"), cautious on the NLTG approval ("absolutely no guarantee"). Hedging for 2027 at USD 1,500-1,600 a tonne was called "not very attractive", so the Q2 hedging intention was not carried out.
+Rating: **stable on operations, declining on pricing.** The Q4 2025 call was offensive in tone. By July 2026 the CEO opened by saying the quarter was weaker than expected. In October he was upbeat on volume but guarded on fares, and declined to characterise competitors ("I should be a little bit careful").
 
 ## 4. GUIDANCE CREDIBILITY
 
-- **Delivered:** the flat CASK guide for 2026, the repayment of the retained-claim bonds, the capacity plans and the operational targets (Widerøe on time 84.4% to 93.5%, Norwegian top 5 in Europe in August-September 2026).
-- **Missed or slipped:** fare increases to offset fuel (Q2 and Q3 2026); the 2027 hedging intention stated on 2026-07-14 (only about 25% hedged on 2026-10-28, below the company's own 50% policy); the NLTG close moved from "second half of 2026" to "by the end of this year", subject to EU clearance.
-- The screener shows earnings beats in 5 of 7 quarters (71%). **Reliability: Medium.** Management is high on the controllables, low on anything that depends on the market.
+- **Delivered:** flat 2025 unit cost; bond repayment; dividends; aircraft deliveries; and a Program X target raised from over NOK 1 billion to over NOK 1.25 billion a year by the end of 2026. Of the NOK 1.3 billion that programme delivered in 2025, management itself called NOK 900 million non-recurring.
+- **Missed:** fare increases to cover fuel, and the July 2026 intention to add 2027 hedges "shortly". The hedge level remains below the company's own policy of 50% twelve months ahead.
+- **Open:** NLTG completion by year-end. We found no approval announcement on the company's press page on 2026-12-07.
+- The screener shows earnings beats in 5 of 7 quarters. **Reliability: Medium.**
 
 ## 5. ANALYST PRESSURE POINTS
 
-- **Hedging** (Nordea, 2026-10-28): the 2027 hedge ratio is well below peers and below policy. The answer was a preference, not a plan.
-- **Fares and competitive aggressiveness** (ABG): the CEO declined to characterise competitors ("I should be a little bit careful").
-- **NLTG trading and approval** (Barclays): no trading data, and the approval process was described as "challenging" with "a lot of questions from the commission".
-- **2027 unit costs** (DNB Carnegie): no guide yet; the cost programme has ended and only a "performance program" continues.
-- **Labour:** pilot talks are open in Denmark and Norway.
+- **Hedging (Nordea, Barclays):** the answer is a preference, not a plan. Existing hedges sit near USD 660 a tonne; the CEO cited USD 1,500-1,600 as the market price in October.
+- **Fares (ABG, Danske):** no number was given for booked fourth-quarter yields (revenue per passenger-kilometre).
+- **NLTG (Barclays):** asked how it traded through the summer, the CEO said "We don't know".
+- **2027 unit cost (DNB Carnegie):** guidance deferred.
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-- Red flag (Q2-Q3 2026): fare increases failed twice, so fuel costs do not pass through.
-- Red flag (Q3 2026): 2027 is about 25% hedged, below the 50% policy and against the Q2 intention.
-- Red flag (Q2 2026 onward): the NLTG deal issues 300 million shares (about 28% dilution) plus SEK 3.5 billion in cash for an asset management could not describe; the EU review is described as challenging.
-- Red flag (Q3 2026): the CFO has left; a new CFO will set 2027 guidance.
-- Red flag (2026): the NOK 733 million ETS (EU emissions trading) loss in Q2 2026 and rising emissions costs are a structural cost headwind.
-- Green flag (Q3 2026): liquidity NOK 11.2 billion after repaying the government bonds; equity ratio 20.6%.
-- Green flag (2025-2026): operations are top tier, and NPS (net promoter score, a customer-satisfaction measure) is above 50 with Reward above 10 million members.
-- Green flag (Q3 2026): forward bookings are ahead on every month, and capacity discipline is in place for the winter (25-40% cut).
+Red flags:
+- Recurring operating profit fell about 15% in the first nine months of 2026 (Q3 2026 report).
+- A 10% rise in jet fuel adds NOK 677 million of cost over twelve months after hedges, roughly a third of trailing recurring operating profit (Q3 2026 report).
+- Cheap hedges shielded 2026, by more than NOK 500 million in Q2 alone. Cover drops from about 55% to about 25% in 2027.
+- The CFO who led the balance-sheet repair gave his last presentation in October 2026.
+- Aircraft purchase commitments total NOK 43 billion through 2031.
+
+Green flags:
+- The group stayed solidly profitable through a fuel shock that cut easyJet's headline pre-tax profit by 89% in the year to September 2026.
+- Net debt including leases fell NOK 2.3 billion in a year, and legacy bonds are gone.
+- Record October and November load factors at both airlines.
+- Widerøe earns about NOK 2.25 billion a year from public-service contracts (FY2025), a steadier revenue base.
 
 ## 7. HIDDEN SIGNALS
 
-- "Underlying" has become the key word for comparing earnings with 2025: a sign the reported numbers are now going backwards.
-- Capacity language has shifted from growth to "adjustments" and "follow the market", which is defensive.
-- Management positions Norwegian "in between the ultra-low-cost companies and the legacy companies" and sees both moving towards it: a sign the middle ground is getting crowded.
-- The CFO's exit just before the 2027 guidance and the NLTG integration removes the person who led the balance-sheet repair.
+- "Underlying" now carries the earnings story, and it is applied more readily to last year's gains than to this year's currency gains.
+- The contingent 30 million NLTG shares start to be issued only if the share price is between NOK 17 and NOK 20 in the fourth quarter. At today's price they are out of reach, so dilution is 300 million shares, not 330 million.
+- Widerøe will fly part of Norwegian's network next summer, freeing larger aircraft for leisure routes. That is a real network benefit.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-**Trajectory: STABLE.** The balance sheet and operations improved; reported earnings power and pricing weakened; the NLTG deal adds a new and less visible business.
+**Trajectory: STABLE.** A stronger balance sheet and operation are offset by lower recurring earnings and thinner fuel cover.
 
-**The single most important thing to weigh:** 2027 earnings are a bet on the fuel price. With about 75% of 2027 fuel unhedged and fares that do not pass costs on, each move in Brent (USD 91.6 on 2026-11-30, versus a 52-week high of about USD 119) flows straight into EBIT. The equity is a thin slice on top of NOK 6.06 billion of net debt including leases, so small changes in EBIT swing the per-share value widely.
+**The single most important thing to weigh:** today's price already assumes recovery. At NOK 13.465 the group is valued at about 9.5 times trailing recurring operating profit, counting lease debt.
 
-**Moat:** a narrow but real moat from scale-cost and network density in the Nordics (the largest direct route network out of Scandinavia, Widerøe's regional franchise including public-service routes, and a loyalty base). It is narrow because return on invested capital is near zero (0.4% reported) and gross margin fell from 20.1% (FY2023) to 16.1-16.3% (FY2024-25), but the fall is fuel- and cycle-driven rather than structural share loss. Moat trend: stable. No secular force threatens terminal value: short-haul air travel in the Nordics has no substitute, and the emissions costs are an industry-wide cost, not displacement. So the cheapness is cyclical fuel fear plus leverage, not a structurally shrinking base. The risk is a cyclical one, which is manageable.
+**Moat:** narrow, from network density in the Nordics, Widerøe's contracted regional routes and a loyalty programme with over 10 million members. The evidence is thin. FMP puts return on invested capital at 9.2%, 6.6% and 9.4% for 2023 to 2025, and the 2025 figure is flattered by one-offs. That is close to an airline's cost of capital, with no clear downward trend. The 0.4% in our screen does not match those figures and we do not use it. Failed fare increases show little pricing power. We see a cyclical, commodity-like business rather than a structurally shrinking one: passenger numbers are growing and short-haul flying in this geography has few substitutes. Emissions costs are a rising but industry-wide burden.
 
 CREDIBILITY_SCORE: 3 | TRAJECTORY: STABLE | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: manageable

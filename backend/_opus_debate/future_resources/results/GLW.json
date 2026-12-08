@@ -51,9 +51,9 @@
   "transcript_source": "fmp",
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
-    "G1A_PRICE_MISMATCH(53%)"
+    "G1A_PRICE_MISMATCH(48%)"
   ],
   "computed": {
-    "price_drift_pct": 52.6
+    "price_drift_pct": 48.34
   }
 }
