@@ -218,11 +218,16 @@ earnings / cash-flow baskets held in about 2 of 167 entries. Results: `_opus_deb
 
 ### Value-book trim-out, ledger fills, manual runs (2026-11-30, Bruno)
 
-- **Trim-out (value Director rubric, rule 1b).** A held seat at or above its trim line (`trim_line_hit`,
-  price >= 85% of fair value) is trimmed out when a replacement is graded buy-now on a full debate <=21
-  days old, sits >=15 points deeper in `sop_mos_pct`, and breaks no sector / theme / cluster limit counted
-  after the seat leaves. Smallest discount out first, at most 2 per run, no replacement = KEEP. This is a
-  membership rule on the real-money book: change the numbers only on Bruno's call.
+- **Trim-out (value Director rubric, rule 1b; amended 2026-12-14).** A held seat at or above its trim line
+  (`trim_line_hit`, price >= 85% of fair value) MAY be trimmed out with or without a replacement (Bruno: "if the
+  director has changed his mind, trimming is ok"). A newcomer in its place must be graded buy-now on a full debate
+  <=21 days old, sit >=15 points deeper in `sop_mos_pct`, and break no sector / theme / cluster limit counted after
+  the seat leaves; one newcomer may replace two trimmed seats when it needs both to fit. At most 2 per run.
+- **Flip-flop rule (rule 2, 2026-12-14).** What Bruno wants to avoid is add / drop / add again without numbers.
+  A name dropped or added within 56 days may move back only when a number moved (price >=10% below the exit,
+  fair value >=10% higher or lower on a dated filing, thesis break, gate, forensic / solvency flip, skeptic kill,
+  trim line), written on the decision line. No override. Prompt-only: no code check yet.
+  These are membership rules on the real-money book: change the numbers only on Bruno's call.
 - **Director ledger carries the tracker's fills.** `write_director_ledger` prints each held seat's buy
   price, date, last mark and return, and resolves a pending order whose gate is already met (the tracker
   only books a fill at publish, after the Director has written).
