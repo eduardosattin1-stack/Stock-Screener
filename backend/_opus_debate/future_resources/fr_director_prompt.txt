@@ -1,4 +1,4 @@
-AS OF 2026-12-07 - every metric row in fr_grade_input.json carries this date.
+AS OF 2026-12-14 - every metric row in fr_grade_input.json carries this date.
 
 === HOUSE VOICE — applies to every sentence of prose you write ===
 You are writing for an intelligent newcomer: someone with a brokerage account but no
@@ -88,5 +88,5 @@ The fr_memo MUST: (a) state the rubric weighting and that valuation acted only a
 PRIOR-RUN MEASURED CORRELATIONS (2y weekly log returns; argue your commodity-factor stress AGAINST these real numbers, do not merely assert 'barely co-move'). avg pairwise=0.37, max={'a': 'KEYS', 'b': 'NVT', 'corr': 0.71}. Pairs >=0.6:
   KEYS-AME: 0.65
   KEYS-NVT: 0.71 [BREACH]
-  AME-PH: 0.7
+  AME-PH: 0.7 [BREACH]
   AME-NVT: 0.63

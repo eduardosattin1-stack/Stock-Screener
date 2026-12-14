@@ -3,6 +3,7 @@
  "verdict": "CONFIRMED",
  "kill_fact": null,
  "corrections": [
+  "Re-checked 2026-12-14: FMP stock-news and press-release feeds show no new MGNS.L announcement since the 2026-12-07 check (Nov 1 - Dec 14 window empty), so the 2026-07-23 half-year and 2026-11-05 trading-update anchors stand. Live price 4,360p (FMP quote 2026-12-14). No level moves.",
   "The inputs the record carried forward unverified now check out against the full text of the half-year report (23 July 2026). Capital employed at 30 June 2026 was 566.4m in Partnership Housing and 167.4m in Mixed Use Partnerships. Net cash was 418.3m after 73.3m of overdrafts, leases were 68.2m (24.2m plus 44.0m), diluted shares 49.1m, and central costs 12.4m for the half. No level moves.",
   "Building-safety dispute settled in the record's favour. The group provision is 51.8m, less a 17.5m building-safety receivable = 34.3m net, which matches the record's 34m. The second model's 71.4m equals ALL provisions (88.9m) less that receivable. It therefore adds self-insurance, contract and other provisions, which the company's own definition already nets inside divisional capital employed. The 57.7m figure is the gross provision including joint ventures; deducting the extra 5.9m as well would cost only about 12p a share.",
   "Both cases add up. Base: 1,080 + 378 + 328 + 509 + 142 - 200 + 265 = 2,502m, less 102m = 2,400m over 49.1m shares = 4,888p. Adverse: 1,602m = 3,263p. Live price 4,348p on 7 December 2026.",
@@ -20,7 +21,7 @@
   "Morgan Sindall RNS, half-year results, 2026-07-23 (full text, investegate 9682975): net cash 418.3m; capital employed 566.4m housing and 167.4m mixed use; building-safety provision 51.8m (57.7m including joint ventures) and receivable 17.5m; Fit Out target raised to 100-130m average annual profit; 180m of committed facilities undrawn.",
   "Morgan Sindall RNS, Trading and Outlook for 2026, 2026-11-05 (full text, investegate 9859105): full year slightly ahead; Fit Out slightly ahead of 139.9m; Partnership Housing below previous expectations with average capital 550-580m; daily average net cash 400m, of which 51m restricted, low point 273m; 75m buyback; 2027 in line with current expectations.",
   "FMP half-year statements to 2026-06-30 (MGNS.L): cash 491.6m, total debt 141.5m including leases, net income 87.1m, diluted shares 49.1m; they agree with the company's report.",
-  "FMP quote 2026-12-07: 4,348p, 52-week range 3,794-5,730p."
+  "FMP quote 2026-12-14: 4,360p, 52-week range 3,794-5,730p, 50-day average 4,195p; FMP news/press-release search 2026-11-01..2026-12-14 returned no new items."
  ],
  "carried_from_book": "regime"
 }

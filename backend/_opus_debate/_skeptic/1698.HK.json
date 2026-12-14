@@ -3,20 +3,19 @@
  "verdict": "CONFIRMED",
  "kill_fact": null,
  "corrections": [
-  "No load-bearing number moved. The Q3 2026 release (2026-11-17) verifies: revenue RMB 8,941m (+5.6%), operating profit before interest income and other gains RMB 2,291m, social entertainment revenue -15.7%, gross margin 42.8% vs 43.5%, cash and term deposits RMB 51.49bn, debt and leases RMB 22.10bn, so net cash RMB 29.4bn; minority interests RMB 2,839m; 1.580bn diluted ADS = 3.16bn shares. These are post-Ximalaya figures, so the anchor is not stale. The bear arithmetic recomputes to HK$29.6 at CNY/HKD 1.1743.",
-  "Trailing profit to shareholders: the RMB 8.92bn in the dossier holds up, and the RMB 8.60bn in the 2026-11-30 skeptic file was wrong. FY2025 profit of RMB 11,056m in the 20-F data does not reconcile with the data vendor's Q4 2025 row (RMB 1,902m). This is a footnote: the bear value uses RMB 6.4bn of clean earnings, not this figure.",
-  "Strongest bear finding, not a kill: the core probably shrank. Management put Ximalaya's partial second-quarter contribution at about RMB 0.4bn; a full quarter at that pace exceeds the whole RMB 478m third-quarter revenue increase. The third-quarter contribution was not disclosed, so the size of the organic decline is an estimate. A Goldman Sachs question about organic subscription revenue got no number on 2026-11-17.",
-  "Buyback support is running down: US$700m of the US$1bn March 2025 programme was used in the second and third quarters of 2026, so at most US$300m remains. Management said in August 2026 it was preparing another round; no new programme appears in the company press releases checked through 2026-12-07. The cash balance rose in the third quarter partly because of US$1bn of new notes, which net cash already offsets."
+  "Load-bearing Q3-2026 figures verify against the 2026-11-17 filing: revenue RMB 8,941m (+5.6%), gross profit RMB 3,823m (42.8%), operating income RMB 2,291m, interest income RMB 256m, profit to shareholders RMB 2,154m, total debt RMB 22,096m, minority interest RMB 2,839m, ~1.58bn diluted ADS-equivalents (= ~3.16bn ordinary shares). No stale anchor, no new disqualifier found in news to 2026-12-14.",
+  "Net cash of RMB 29.4bn is NOT verifiable from the vendor balance sheet split alone: cash + short-term investments = RMB 35.4bn (vendor netDebt only -RMB 0.5bn); the remaining ~RMB 16bn must come from long-term term deposits buried in long-term investments (RMB 38.5bn, which also holds equity stakes). Plausible per the results release, but the backstop leans on that classification.",
+  "Caution, not a number change: ~RMB 1bn a year of interest income sits inside the RMB 8.92bn trailing profit. Any valuation that capitalises total profit AND adds the full net cash counts the cash twice (~RMB 10bn, ~HK$3.7/share at 10x). The bear schedule (clean earnings x9 + haircut cash) avoids this."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "2026-11-17 TME Q3 2026 results release (PRNewswire 302941810): revenue RMB 8,941m; cash 22,633m + term deposits 12,719m and 16,140m; notes 10,034m, borrowings 5,878m and 5,855m, leases 329m; minority interests 2,839m; diluted ADS 1,579.9m; 34.7m ADS bought back for US$300m",
-  "2026-11-17 TME Q3 2026 earnings call (FMP transcript): advertising headwinds, Ximalaya contribution not quantified, US$1bn notes issued in September 2026",
-  "2026-08-11 TME Q2 2026 earnings call (FMP transcript): Ximalaya contributed about RMB 0.4bn of revenue; US$400m bought back under the US$1bn programme; another round in preparation",
-  "2026-04-17 TME 2025 Form 20-F (FMP annual data): profit to shareholders RMB 11,056m"
+  "TME Q3-2026 unaudited results, PRNewswire/HKEX 1698, 2026-11-17: revenue RMB 8.94bn, +5.6% y/y",
+  "TME 6-K quarterly income statement and balance sheet to 2026-09-30, filed 2026-11-17 (via FMP): operating income RMB 2,291m, interest income RMB 256m, cash+ST investments RMB 35.4bn, total debt RMB 22.1bn, minority interest RMB 2.84bn",
+  "TME Q2-2026 income statement, filed 2026-09-01 (via FMP): profit to shareholders RMB 2,471m, operating income RMB 3,035m",
+  "FMP quote 1698.HK 2026-12-14: HK$41.98 (52-week range 30.36-72.75)"
  ],
  "carried_from_book": "regime"
 }

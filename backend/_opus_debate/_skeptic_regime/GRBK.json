@@ -1,0 +1,20 @@
+{
+  "symbol": "GRBK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Minor: from the Q3 2026 10-Q (FMP balance sheet, filed 2026-10-28), common equity is $2,018.2M less $47.6M preferred = $1,970.6M over about 42.4M shares (market cap / price), or about $46.4 per share. The record uses the company's $46.10, a gap under 1% that changes no level.",
+    "The load-bearing numbers check out against the filings: diluted EPS by quarter Q4-25 $1.78, Q1-26 $1.40, Q2-26 $1.70 and Q3-26 $1.35 sum to the record's $6.23 TTM. Q3-26 EPS was $1.35 vs $1.77 a year earlier (-24%). Debt is $338.0M ex leases against $100.0M of cash, so net debt is about $238M ($245.5M including $7.5M of leases). Preferred is $47.6M and minority interest $75.1M, both as the record states.",
+    "Bear case attacked and not broken. Earnings are falling with the cycle (Q3 gross margin 28.6%, EPS -24% y/y), but the $62 base is about 1.34x book and 11.5x the 2027 consensus EPS of $5.37. That multiple is consistent with a builder earning 14.5% on equity. There is no stale anchor (no spin-off or divestiture, and the record is built on trailing and forward EPS, not a peak). FMP news through 2026-12-08 shows no litigation, covenant problem, dilution or regulatory action. The thesis carries no hard catalyst (SOFT_EXTENDED), and the base is only about 15.6% above $53.64, below the entry bar. Both are pricing and timing issues, not a kill."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "GRBK Form 10-Q Q3 2026, filed 2026-10-28 (via FMP balance-sheet-statement): cash $99.97M, short-term debt $33.4M, long-term debt $304.7M, leases $7.46M, preferred stock $47.6M, minority interest $75.1M, stockholders' equity $2,018.2M",
+    "GRBK Q3 2026 results press release, Business Wire 2026-10-28: net income $59M, $1.35 per diluted share vs $78M / $1.77 in Q3 2025; net new orders 926, +3% y/y",
+    "FMP quarterly income statements (10-Q/10-K filings 2026-02-25, 2026-05-11, 2026-07-29, 2026-10-28): diluted EPS 1.78 / 1.40 / 1.70 / 1.35; Q3 2026 revenue $448.2M, gross profit $128.2M",
+    "FMP quote 2026-12-14: price $53.64, 52-week range $53.15-$83.18, market cap $2.276B"
+  ]
+}

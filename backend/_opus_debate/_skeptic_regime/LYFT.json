@@ -1,28 +1,22 @@
 {
   "symbol": "LYFT",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
-  "kill_fact": "No filed fact breaks the thesis, but the adverse case is too generous and the share of cash flow that comes from the insurance float keeps rising. The filed cash-flow statements for Q4 2025 to Q3 2026 show trailing free cash flow of about $1,162m. About $926m of that (80%) is working-capital inflow, mostly the insurance-reserve build, up from about 73% a quarter ago. In Q3 2026 alone the build was $245m of $295m free cash flow. Free cash flow excluding the build is about $236m before stock pay. The record's adverse case says 'about $700m adjusted EBITDA less capital spending and stock pay = about $550m', but that arithmetic does not foot. Capital spending was about $103m over the trailing year and stock pay about $217m over just the last three quarters (roughly $290m annualised), so $700m less those two is about $305m, not $550m. At the record's own 6x plus net cash of about $0.64bn, the adverse case is about $6.55 a share, not $10.40. The net cash figure does verify (Q3 2026 cash and short-term investments $1,904.9m less total debt including leases $1,261.0m = $644m). The base case of $18.95 still needs the float to keep growing with bookings. Q3 2026 revenue growth of 8.1% against bookings growth of 17%, the Lyft Go 8% credit, and buybacks shrinking quarter by quarter ($300m, then $100m, then $50m) all point the other way. Upside to the base case is about 12%, below the 20% bar. The catalyst stays SOFT_EXTENDED.",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
   "corrections": [
-    "Adverse-case arithmetic: $700m adjusted EBITDA less about $103m trailing capital spending (filed Q4 2025 to Q3 2026: $18.6m + $20.4m + $30.3m + $33.8m) less about $290m annualised stock pay (filed Q1 to Q3 2026: $86.9m + $76.6m + $53.9m = $217.3m) is about $307m of owner cash flow, not $550m. At 6x that is $1.84bn. Add $0.644bn net cash for $2.49bn, divided by about 379m shares, gives about $6.55 a share (previously $10.40).",
-    "Float dependence has worsened. Trailing working-capital inflow is $926m of $1,162m free cash flow (80%), against about 73% at the Q2 2026 read. Free cash flow excluding the float build is about $236m before any deduction for stock pay. The base case is valid only while bookings, and therefore the reserve build, keep growing at mid-teens rates.",
-    "Verified as stated: net cash of about $0.64bn (cash and short-term investments of $1,904.9m less total debt including leases of $1,261.0m at 2026-09-30) and a share count of about 379m. The Q3 2026 net loss was $9.7m and Q3 buybacks were $50m.",
-    "Watch items, not disqualifiers: the CFO transition (Brous effective 2026-09-28, with Q3 2026 his first print) and the law-firm fiduciary-duty solicitations (Kehoe, 2026-09-23). No filed suit or regulatory action was found."
+    "No load-bearing number moved. Net cash verifies at about $0.64B (Q3 2026 10-Q: cash $1.309B + short-term investments $0.596B = $1.905B against total debt incl. leases $1.261B). The separate $1.357B of long-term investments is NOT counted and should stay uncounted (it backs insurance reserves).",
+    "Share count verifies: market cap $5.638B / $14.92 = about 378M shares.",
+    "Cash-flow quality caveat confirmed and sharper than prose suggests: trailing four-quarter working-capital inflow (mostly insurance-reserve build) is $925M (Q4-25 $317M, Q1-26 $176M, Q2 $187M, Q3 $245M) against trailing operating cash flow of $1.27B, i.e. about 73% of OCF is reserve build. If that build slows (California insurance reform, slower ride growth), reported FCF falls sharply. The base fair value only holds if it rests on owner cash flow well below the reported $1.16B FCF.",
+    "Q3 2026 GAAP net loss of $9.7M and the 2025 $2.84B net income being a one-off tax-allowance release (Q4-25 deferred tax -$2.90B) both verify; neither should anchor value.",
+    "Catalyst is SOFT (buyback pace, Q4 results); no hard dated event. The robotaxi share-loss risk is a real terminal-moat question, but no new company-level fact since 2026-11-10 - the December moves are broker opinions (UBS neutral $18, Wells Fargo bearish, MoffettNathanson cautious; Morgan Stanley raised to $20)."
   ],
-  "correction_severity": "material",
-  "kill_scope": "numbers",
-  "revised_fv_px": 18.95,
-  "corrections_typed": [
-    {
-      "field": "bear_px",
-      "from": 10.4,
-      "to": 6.55,
-      "basis": "The record's own adverse schedule re-footed on filed cash flows (FMP, 10-Q filed 2026-11-06 plus prior quarters): $700m adjusted EBITDA less $103m TTM capital spending less about $290m annualised stock pay = about $307m x 6 = $1.84bn, plus $0.644bn net cash (Q3 2026 balance sheet), divided by about 379m shares = about $6.55"
-    }
-  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
   "evidence": [
-    "Lyft 10-Q for Q3 2026 (filed 2026-11-06), via FMP: cash and short-term investments $1,904.9m, long-term investments $1,357.4m, total debt including leases $1,261.0m; operating cash flow $328.4m including $245.2m working-capital inflow; capital spending $33.8m; free cash flow $294.7m; stock pay $53.9m; buyback $50.0m; net loss $9.7m",
-    "Lyft 10-K and 10-Q cash-flow statements for Q4 2025, Q1 2026 and Q2 2026 (filed 2026-02-11, 2026-05-08 and 2026-08-07), via FMP: free cash flow $260.9m, $287.3m and $319.6m; working-capital change $317.3m, $176.4m and $187.0m; buybacks $58.0m, $300.0m and $100.0m",
-    "Lyft press release, 'Lyft Reports Strong Q3 2026 Results' (Business Wire, 2026-11-05), and the Lyft Go launch release (Business Wire, 2026-11-05): $9.99 a month membership with DashPass that pays ride credits",
-    "Lyft press release, 'Lyft Names Michael Brous Chief Financial Officer' (Business Wire, 2026-09-09): effective 2026-09-28; Brewer retiring, advisor through 2026-12-15"
+    "Lyft 10-Q for Q3 2026 (filed 2026-11-06, period 2026-09-30) via FMP balance sheet: cash $1,308.9M, short-term investments $596.0M, long-term investments $1,357.4M, total debt incl. leases $1,261.0M, accrued expenses $1,880.6M, other current liabilities $2,827.0M.",
+    "Lyft 10-Q/10-K cash-flow statements via FMP (Q4-2025 filed 2026-02-11 through Q3-2026 filed 2026-11-06): OCF $279M/$308M/$350M/$328M, change in working capital $317M/$176M/$187M/$245M, SBC Q1-Q3 2026 $87M/$77M/$54M, buybacks $58M/$300M/$100M/$50M.",
+    "FMP quote 2026-12-14: price $14.92, market cap $5.638B, 52-week range $12.46-$20.52.",
+    "FMP news 2026-12-08 to 2026-12-11: UBS neutral $18 (Proactive, 2026-12-08), Morgan Stanley target raised / MoffettNathanson cautious 2027 (Benzinga, 2026-12-09), Wells Fargo bearish on robotaxi share (MarketWatch, 2026-12-11) - opinion, not company facts."
   ]
 }

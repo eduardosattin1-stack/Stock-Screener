@@ -1,20 +1,28 @@
 {
   "symbol": "LBRT",
-  "verdict": "CONFIRMED",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
   "kill_fact": null,
   "corrections": [
-    "No load-bearing number moved. The Q3 2026 10-Q balance sheet (filed 2026-10-22) matches the record: cash $119.0M (down from $555.4M on 2026-06-30), total debt $1,603.5M including $313.0M of leases, net debt $1,484.6M. Share count of about 163.2M ties to FMP market cap $2,000.7M at $12.26 (2026-11-30).",
-    "Catalyst stays SOFT: no signed AI-lab energy service agreement (ESA), no capital raise and no project-debt financing found in company press releases or news from 2026-10-22 to 2026-11-30. The only company releases are the Q3 results (2026-10-21) and the 11% dividend raise (2026-10-20). The roughly 500 MW ESA is still only 'targeted' by December 2026, and the thesis depends on it.",
-    "Footnote: payables rose from $417M to $739M while accrued expenses ($257M on 2026-06-30) show as 0 in the Q3 FMP line. This is most likely the two lines being merged in classification, not a $322M build in true payables. Read the 'payables flattered operating cash flow' bear point as a smaller working-capital tailwind than it looks. It does not change any level."
+    "sop_bear deducts 'net debt including leases of about $1.60B', but $1.60B is GROSS debt incl. leases (borrowings $1.29B + leases $0.31B = $1.604B). Net of $119M cash it is $1.485B (10-Q 2026-09-30). Re-running the record's own bear schedule: $1.68B + $0.77B + $0.10B - $1.485B = $1.065B equity / ~163.2M shares (common stock $1.632M at $0.01 par) = ~$6.5, not $5.8 -> $6. Minor; the bear case stays deep.",
+    "Load-bearing bear facts VERIFY against the Q3 2026 10-Q (filed 2026-10-22): cash $119.0M (from $699.1M on 2026-03-31), FCF -$148.6M / -$90.8M / -$403.1M Q1-Q3 2026, Q3 capex $626.0M, net debt incl. leases $1.485B vs $1.058B on 2026-06-30, Q3 GAAP net loss $39.1M.",
+    "Q3 operating cash flow ($222.9M) was flattered by +$86.4M working capital (payables +$74.6M); underlying OCF ~$136M against a capex run-rate that exceeded 'about $1B' for 2026 after three quarters. Liquidity is the live risk, not a kill: no equity raise, covenant event or new financing disclosed through 2026-12-14.",
+    "The 'first ~500MW ESA executed by December 2026' target from the Q3 call is NOT evidenced: no Liberty press release after the 2026-10-21 results/2026-10-20 dividend releases as of 2026-12-14. Catalyst stays soft (SOFT_EXTENDED is the correct tag); if Q4 results (late Jan 2027) arrive with no executed ESA, the bear's own confirmation test fires."
   ],
   "correction_severity": "minor",
   "kill_scope": "catalyst",
   "revised_fv_px": null,
-  "corrections_typed": [],
+  "corrections_typed": [
+    {
+      "field": "bear_px",
+      "from": 6.0,
+      "to": 6.5,
+      "basis": "10-Q 2026-09-30: total debt incl. leases $1.604B less cash $0.119B = net debt $1.485B (record used $1.60B gross); $1.68B+$0.77B+$0.10B-$1.485B = $1.065B / 163.2M shares = $6.53"
+    }
+  ],
   "evidence": [
-    "Liberty Energy Form 10-Q Q3 2026 balance sheet (filed 2026-10-22, via FMP): cash $118.97M, long-term debt $1,278.7M, short-term debt $11.9M, leases $312.96M, net debt $1,484.6M, accounts payable $739.1M vs $417.3M on 2026-06-30",
-    "Liberty Energy press release 2026-10-21 (Business Wire): Q3 2026 revenue $1.2B (+26% y/y), net loss $39M ($(0.24)/sh), adjusted net income $10M ($0.06), adjusted EBITDA $142M",
-    "Liberty Energy press release 2026-10-20 (Business Wire): quarterly dividend raised to $0.10, payable 2026-12-18; no later company release announcing a signed ESA or a financing up to 2026-11-30",
-    "FMP quote 2026-11-30: price $12.26, market cap $2.0007B, 52-week range $10.62-$34.48"
+    "LBRT 10-Q Q3 2026 (filed 2026-10-22) balance sheet: cash $118.97M, long-term debt $1,278.7M, short-term debt $11.9M, lease obligations $313.0M, total equity $1,920.7M, long-term investments $127.3M (vs $191.3M on 2026-06-30)",
+    "LBRT 10-Q Q3 2026 cash-flow statement: OCF $222.9M incl. +$86.4M working capital, capex $626.0M, FCF -$403.1M; Q1/Q2 2026 FCF -$148.6M / -$90.8M (10-Qs filed 2026-04-23, 2026-07-23)",
+    "Liberty Energy press release 2026-10-21 (Business Wire): Q3 2026 revenue $1.2B (+26% y/y), net loss $39M ($-0.24/sh), adjusted EPS $0.06, adjusted EBITDA $142M",
+    "Liberty Energy press releases through 2026-12-14: last releases are 2026-10-20 (dividend +11% to $0.10) and 2026-10-21 (Q3 results); no executed ESA, financing or equity offering announced; price $11.52 (2026-12-11 close), market cap $1.88B"
   ]
 }

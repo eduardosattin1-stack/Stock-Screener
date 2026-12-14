@@ -1,48 +1,59 @@
-# NORION.ST - Norion Bank AB (formerly Collector Bank) - forensic dossier, 2026-11-25
+# Norion Bank (NORION.ST) - a deep dive on management and the setup (2026-12-14)
 
-Source note: no earnings-call transcript is available (FMP has none for this listing, and the web-search budget for this run was exhausted, so no transcript reprint could be located). This dossier works from the bank's own release feed on MFN (read 2026-11-25), the third-quarter 2026 interim report (published 2026-10-22), the 2026-10-30 release on the reduced share count, the FMP quarterly balance sheets to 2026-09-30 and the live FMP quote (SEK 67.50, 2026-11-25, Nasdaq Stockholm). There are no management quotes from a call, so none are given. This is a continuation of coverage last updated 2026-11-16.
+Source note: no earnings-call transcript was available for this listing from FMP or the web this run. This deep dive therefore rests on the bank's own dated releases (the third-quarter 2026 interim report of 2026-10-22, the share-cancellation release of 2026-10-30, and the two releases of 2026-12-04 on the loan-sale closing and the new buyback), the screener's multi-year financials and the FMP balance sheet. No management quotes are invented; where we describe management's message we paraphrase their releases.
 
 ## 1. NARRATIVE ARC
 
-Norion is a Swedish niche bank: corporate and real-estate lending, consumer credit and payments, funded mostly by retail deposits. The 2026 story has three threads. First, an earnings dip earlier in the year: nine-month net profit of SEK 931 million against SEK 1,121 million a year earlier, mostly from one-off costs, including the SEK 90 million administrative fee the Swedish Financial Supervisory Authority (the bank regulator) imposed on 2026-05-28 for anti-money-laundering shortcomings, and acquisition costs (adjusted nine-month operating profit SEK 1,346 million). Second, a strong third quarter: net profit SEK 397 million (SEK 340 million a year earlier), earnings per share SEK 2.18 (SEK 1.70), return on equity 16.4%, credit losses steady at 1.6% of loans, loan book up 16% to SEK 56.9 billion. Third, capital recycling: about SEK 1 billion of buybacks in nine months, the cancellation of 16,993,100 treasury shares (registered 2026-10-30, leaving 172,789,434 shares), a SEK 6.2 billion gross non-performing-loan sale to Brocc Finance (announced 2026-08-03, above book), a new SEK 300 million issue of additional tier 1 notes (2026-05-19), and two asset-manager purchases forming a wealth arm.
+Norion (renamed from Collector Bank) has told one consistent story through 2025-26: a deposit-funded Swedish niche lender (corporate and real-estate lending, consumer finance, payment solutions) that grows its loan book in the mid-teens, keeps its cost-to-income ratio near 30%, and returns surplus capital through buybacks. In 2026 the story added a capital-optimisation chapter: about SEK 1 billion of buybacks in the first nine months, the cancellation of about 17 million repurchased shares (registered 2026-10-30), and the sale of a SEK 6.2 billion gross portfolio of non-performing loans (bad loans) to a Brocc Finance subsidiary, announced 2026-08-03.
 
-What is new since 2026-11-16: nothing about the business. The release feed shows no announcement after 2026-10-30 - the loan sale has still not been reported as closed and the next buyback of up to SEK 500 million has not started.
+The newest chapter landed on 2026-12-04: the loan sale closed (purchase price about SEK 2.6 billion against a book value of about SEK 2.5 billion), lifting the core capital ratio (common equity tier 1, the regulator's main measure of loss-absorbing capital) by about 1.5 points, adding about SEK 900 million of surplus capital and, per the bank, avoiding about SEK 700 million of future capital deductions under the EU's backstop rule for old bad loans over the next three years. The same morning the bank started a new buyback of up to SEK 500 million. What has been quietly de-emphasised: diversification via the two asset-manager purchases, which have no record yet.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 
-| Claim | Evidence | Read |
+| Claim (from releases) | Evidence | Read |
 |---|---|---|
-| Lending growth is back | Loans SEK 56.9bn vs 49.1bn (+16%); Q3 income SEK 1,042m vs 919m | Matches |
-| Profitability has recovered | Q3 return on equity 16.4%; nine months 12.6% reported, about 14% adjusted | One strong quarter; the nine-month adjusted figure is the honest base |
-| Credit is under control | Credit-loss level 1.6% (1.7%) | Stable but high - a high-yield lender |
-| The loan sale strengthens capital | Expected +1.5 points on core capital, about SEK 900m surplus; about SEK 100m of operating profit lost over 12 months | Plausible; completion still not announced as of 2026-11-25 |
-| Capital is ample | Core (CET1) capital 13.1% (16.1%); total capital 16.1% (18.1%) | Buybacks and growth used the cushion; next buyback is conditional |
+| Compounding loan growth | Loans up 16% to SEK 56.9 billion at Q3 2026; revenue SEK 3.0B (2021) to SEK 5.5B (2025) | Matches |
+| High returns | Q3 2026 return on equity 16.4%; nine-month 2026 net profit SEK 931m vs SEK 1,121m a year earlier (reported about 12.6%, about 14% adjusted) | One strong quarter, not yet a trend |
+| Disciplined credit | Credit losses about 1.6% of loans, steady | High in absolute terms for a lender with a large real-estate book |
+| Loan sale above book strengthens capital | Closed 2026-12-04; about SEK 2.6B price vs about SEK 2.5B book; +1.5 points core capital | Delivered, as promised |
+| Capital returned per share | Annual EPS 3.47 (2021) to 7.12 (2025); about 17m shares cancelled; new SEK 500m buyback | Matches; per-share growth is real |
+| Strong capital position | Core capital ratio 13.1% at Q3 2026 vs 16.1% a year earlier, before the +1.5-point lift | The cushion was spent on buybacks and growth; the sale restores part of it |
 
-Balance-sheet check: FMP shows total equity SEK 9,370m, intangibles SEK 372m and issued debt SEK 3,801m at 2026-09-30, against SEK 10,008m equity including a SEK 793m hybrid line at 2026-06-30. A second model reads the bank's own balance sheet as issued debt securities SEK 1,904m plus subordinated tier 2 SEK 1,097m (SEK 3,001m) with the SEK 800m additional tier 1 notes still inside equity. The two readings reconcile: SEK 3,001m plus about SEK 800m equals FMP's SEK 3,801m, so FMP has simply moved the hybrid notes from equity into debt. Either way, common tangible equity is about SEK 9,000m (total equity excluding the hybrid notes, less intangibles), about SEK 52 per share on 172.8 million shares. The hybrid notes carry a coupon of roughly SEK 60m a year that is charged to equity, but it is already deducted in reported earnings per share (Q3 net profit SEK 397m versus earnings per share of SEK 2.18 implies roughly SEK 15m of deductions in the quarter).
+The screener's "TTM FCF -200M" and Altman-Z of 0.5 are artefacts of applying industrial measures to a bank (loan growth flows through operating cash flow) and carry no forensic signal here. The "net debt SEK 3.80B" line is issued senior and subordinated debt (including about SEK 0.8 billion of additional tier 1 hybrid notes that FMP has moved from equity into debt) - a funding liability already netted out of shareholders' equity, not a liability to subtract again in a bank valuation.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
 
-No transcript, so tone is read from actions: management keeps returning capital but has made the next buyback conditional on the loan sale, the cancellation (now done) and regulator approval - capital is the binding constraint. Rating: stable.
+Stable. The releases have been specific and matter-of-fact: the loan sale was announced with its price, capital effect and conditions in August, and the December closing release repeated the same numbers rather than revising them. The tone remains offensive (growth plus capital return) rather than defensive, though the regulator's SEK 90 million anti-money-laundering fee and remark (2026-05-28) introduced a compliance cost line.
 
 ## 4. GUIDANCE CREDIBILITY
 
-The bank sets financial targets rather than earnings guidance. The loan-sale effects were quantified in advance and are checkable at the fourth-quarter report (early February 2027). The screener shows beats in 3 of the last 7 quarters - mixed. Reliability: medium.
+Medium-High. Norion does not give a numeric earnings guide; its commitments are operational. Each was delivered: the share cancellation (approved at the 2026-10-20 extraordinary meeting, registered 2026-10-30), the loan-sale closing (announced 2026-08-03, closed 2026-12-04 with unchanged terms), and the buyback that was conditional on that closing (started 2026-12-04). The screener's quarterly earnings-beat rate of 3 of 7 (43%) reflects analyst estimates rather than company guidance and is unremarkable.
 
 ## 5. ANALYST PRESSURE POINTS
 
-How much of the third quarter repeats after the loan sale removes about SEK 100m of yearly income; why the loan sale, announced 2026-08-03, has not closed nearly four months later; real-estate stage-2 and stage-3 trends; the 13.1% core capital ratio against the requirement plus the management buffer; the extra compliance cost after the regulator's anti-money-laundering remark; payback on the wealth purchases. No analyst price targets could be sourced.
+Without a transcript we cannot quote analysts. The obvious pressure points from the numbers are: (1) whether the 16% third-quarter return on equity repeats once the bad-loan portfolio's income is gone; (2) the core capital trajectory after the buyback; (3) credit quality in the Swedish commercial real-estate book; (4) compliance remediation costs after the regulator's remark. Published analyst targets found this run are dated and below the price (a 2026-11-05 average of about SEK 72.50; SB1 Markets SEK 73 on 2026-08-26), and none is newer than the December events.
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-Green: loan growth +16%; Q3 return on equity 16.4%; cost-to-income under 30%; loan sale above book; share count down about 9% (cancellation registered 2026-10-30).
-Red: core capital down 3 points in a year; nine-month profit down 17%; a regulator fine and remark for anti-money-laundering failures (2026-05-28); credit losses at 1.6% of loans; loan-sale closing still unannounced; net interest income grew about 10% in Q3 against a 16% larger book, so lending yields are thinning.
+Green:
+- Loan-sale closing on unchanged terms (2026-12-04) - execution delivered.
+- Per-share compounding: about 17m shares cancelled (2026-10-30), a further SEK 500m buyback started (2026-12-04).
+- Earnings per share up from SEK 3.47 (2021) to SEK 7.12 (2025); Q3 2026 earnings per share SEK 2.18 vs 1.70 a year earlier.
+
+Red:
+- Core capital fell from 16.1% to 13.1% in a year (Q3 2026) before the sale's lift; buybacks are now running at a price about 1.45 times tangible book, which helps earnings per share but slightly dilutes tangible book per share.
+- Nine-month 2026 net profit below the prior year; the 16% return is one quarter.
+- SEK 90m regulator fee and remark (2026-05-28).
+- Credit losses of about 1.6% of loans with real-estate concentration.
 
 ## 7. HIDDEN SIGNALS
 
-The silence on the loan-sale closing is the signal worth watching: the next buyback, the capital rebuild and the per-share compounding all wait on it. The regulator's remark adds a compliance cost line that will not show in one quarter but trims returns at the margin.
+The December release links the sale and the buyback explicitly: the buyback's stated aim is to return capital above the bank's target, so management is signalling that it now considers itself over-capitalised after the sale. The mention of avoided backstop deductions (about SEK 700 million over three years) shows the sale was as much a capital-efficiency move as a credit clean-up. No management changes were announced; a nomination committee for the 2027 meeting was appointed 2026-10-29 (routine).
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-A competent, shareholder-friendly lender recycling capital hard. At SEK 67.50 the shares trade at about 1.3 times common tangible book of about SEK 52, which already prices a sustained return on tangible equity of about 14%. The improvement is in the price; nothing dated since 2026-11-16 changes that.
+Trajectory: STABLE. Capital allocation is shareholder-friendly and has been executed as promised, but it is now being done at a price above what we believe the franchise is worth: at SEK 75.20 the shares trade at about 1.45 times common tangible book of about SEK 52, pricing a sustained return on tangible equity of roughly 15% - the single-quarter high, not the nine-month average. The most important thing to weigh before sizing: the stock has already re-rated on the December events (up about 12% since 2026-11-25), so the value case is a question of price, not of business quality.
+
+Moat: a narrow regulatory-licence and niche-underwriting moat (a banking licence with cheap deposit funding plus know-how in segments big banks avoid). Returns are stable to slightly rising (return on equity mid-teens, earnings per share compounding) with no sign of structural erosion, but competition in Nordic specialty lending is intense and the advantage is not wide. Secular threat: manageable - fintech lenders and payment disintermediation compete at the consumer edge, but the corporate and real-estate lending core is relationship-based. The cheapness the screener sees is model noise (industrial valuation models applied to a bank), not a fear-print.
 
 CREDIBILITY_SCORE: 3 | TRAJECTORY: STABLE | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: manageable

@@ -1,76 +1,60 @@
-# Liberty Global (LBTYK): event dossier, 7 December 2026
+# Liberty Global (LBTYK) - a deep dive on management and the setup (event lens)
 
-**Bottom line.** The planned separation of Ziggo Group is real, well advanced and likely to happen in the second quarter of 2027. It is a company target rather than a binding commitment, and the value shareholders receive is highly uncertain because the business carries so much debt. The downside floor on our watch board is wrong.
+As of 14 December 2026. Live price $11.48 (Nasdaq close, 11 December 2026). Event: the spin-off (a distribution of a subsidiary's shares directly to the parent's shareholders) of Ziggo Group, which combines VodafoneZiggo in the Netherlands and Telenet in Belgium.
 
-## 1. How the story has evolved
+## 1. NARRATIVE ARC
 
-Liberty Global is dismantling itself. It separated Sunrise, its Swiss business, in November 2024. In February 2026 it agreed to buy Vodafone's half of VodafoneZiggo, combine it with Telenet in Belgium, and distribute the result as Ziggo Group.
+The story has narrowed from "a holding company that trades below its parts" to one concrete, scheduled event. On 18 February 2026 Liberty Global agreed to buy Vodafone's half of VodafoneZiggo for about 1.0 billion euros in cash plus a 10% stake in the new company, to fold it together with Telenet into Ziggo Group, and to distribute its 90% to its own shareholders with a listing in Amsterdam. The first timetable said only "2027". In July it became "as early as mid-2027". The Q3 release of 3 November said "on track for Q2 2027", and the 1 December filing said the shares are expected to list on Euronext Amsterdam and Nasdaq in the second quarter of 2027. At a Morgan Stanley conference on 18 November, chief executive Mike Fries named May as the target. The timeline has moved earlier twice; it has not slipped once.
 
-The timetable has moved forward. Management first pointed to the second half of 2027, changed that to the middle of the year on the July 2026 call, and to the second quarter on the November call. On 18 November chief executive Mike Fries said he was aiming for May.
+The groundwork is mostly finished. The Vodafone purchase closed in early August 2026. Ziggo Group's leaders were named in September (chief executive Stephen van Rooyen, finance chief Jany Fruytier, who ran finance at Sunrise through its 2024 spin-off). The 669 million euro sale of VodafoneZiggo's towers closed on 1 December 2026, with the money going to pay down debt. Goldman Sachs, ABN AMRO and BNP Paribas are the lead banks.
 
-The value claim has moved the other way. In July management suggested Ziggo Group could be worth up to $14 per Liberty share. In November the slides showed $5, $8 or $13 depending on the assumptions, and two weeks later Fries spoke of $5 to $10.
+## 2. CLAIMS vs FINANCIALS (forensic)
 
-## 2. Claims against the evidence
+| Claim | What the record shows | Read |
+|---|---|---|
+| "About $2.0 billion of corporate cash" (Q3) | $2,046.7 million is the consolidated figure; $1,665.3 million sits at the parent and its unrestricted subsidiaries. Year-end guide is about $1.8 billion after another $100 million of buybacks. | Overstated by roughly $380 million if read as parent cash |
+| Ziggo Group worth "$5 to $10 a share" of Liberty stock (Fries, 18 Nov) | Rests on a free cash flow and dividend valuation like Sunrise's. Free cash flow is about 120 million this year against a 2028 target of about 500 million. | Plausible but back-loaded; most of the value depends on a two-year plan |
+| Leverage to 4.5 times operating profit by 2028 | VodafoneZiggo was at 5.01 times (6.11 times with vendor financing) at 30 September. Fries called 4.5 times "aspirational" and said 4.8 to 4.9 times is possible. | Management itself has softened it |
+| Operations turning | VodafoneZiggo added broadband customers for a second straight quarter; Telenet for a sixth. Group operating profit (adjusted EBITDA, earnings before interest, tax, depreciation and amortisation) still fell 13.7% on a like-for-like basis in Q3. | Customer trend better, profit still falling |
+| Q3 earnings per share up 589% | Driven by a $652 million tax benefit, $326 million of derivative gains and a $122 million gain on the Vodafone deal. | Accounting, not operations |
 
-| Management claim | What the evidence shows |
-|---|---|
-| About $2.0 billion of corporate cash | $2,047 million is the consolidated balance. The parent and unrestricted subsidiaries held $1,665 million at 30 September 2026. |
-| No debt | True of the top company as management presents it. A loan of about $340 million is secured on part of the Wyre stake. |
-| Ziggo Group leverage falling to 4.5 times | That is a 2028 target. VodafoneZiggo stood at 5.01 times on the covenant measure and 6.11 times including vendor financing and other obligations. I estimate about 5.9 times after the tower sale. |
-| 500 million euros of free cash flow in 2028 | 2026 guidance is about 100 million at VodafoneZiggo and 20 million at Telenet. No detailed bridge has been published. |
-| Dutch turnaround | Supported on customers and revenue: 12,000 broadband additions and the first revenue growth since 2024. Not yet visible in operating profit, which fell 6.9% in the third quarter. |
-| Growth portfolio worth $2.9 billion | Externally valued, with two-thirds in five holdings. The EdgeConneX exit supports the marks: $177 million invested and $726 million returned. |
+## 3. TONE & CONFIDENCE TRAJECTORY
 
-## 3. Is the catalyst real, dated and binding?
+Rising on the event, guarded on the numbers. Fries is unusually specific about the process: file confidentially "in four weeks' time", capital markets day in "early to mid March", listing "around May", and "it's a spin, I don't have to build a book" (18 November). He is noticeably looser on the leverage and valuation targets, which shifts the burden of proof onto the March capital markets day.
 
-**Real: yes.** The Vodafone purchase has closed at a cost of about 1.0 billion euros plus a 10% stake. The Dutch towers were sold for 669 million euros on 1 December 2026. The banks and the leadership team are in place.
+## 4. GUIDANCE CREDIBILITY
 
-**Dated: partly.** The window is the second quarter of 2027. There is no record date or distribution date. Confidential filings with the United States and Dutch regulators were still described as upcoming on 1 December.
+Medium to high on corporate actions. Every structural step this year (Vodafone close, leadership, tower sale, regulatory clearance of the towers) landed on or ahead of schedule, and the 2024 Sunrise spin-off was delivered as promised. Operating guidance for VodafoneZiggo, Telenet and Virgin Media O2 was confirmed in Q3. The one open item: the December confidential filings with the Securities and Exchange Commission and the Dutch markets regulator were promised but, as of 14 December, I found no public confirmation that they were made. The 1 December filing still said "in the coming weeks". Confidential drafts are, by design, not public, so silence is not evidence of a slip.
 
-**Binding: no.** The company's filing lists shareholder approval as a condition and reserves the board's right not to proceed for any reason. The Sunrise separation followed the same route, with a shareholder meeting on 25 October 2024 and distribution on 12 November 2024.
+## 5. ANALYST PRESSURE POINTS
 
-Vodafone can sell its 10% stake to a third party if there is no spin-off within 18 months of completion. That is an incentive to stay on schedule, not an obligation.
+- Virgin Media O2, the UK joint venture Liberty owns half of, carries 5.56 times leverage including vendor financing. Its roughly 200 million pound 2026 payout to its owners is under review, with an update due in Q1 2027, and it has stopped its own fibre upgrade.
+- The UK competition regulator's final ruling on nexfibre's purchase of Netomnia is due by 15 December 2026. Its provisional finding (October) was that the deal harms competition, and the owners offered no remedies. A block is the likely outcome and is probably mostly priced in.
+- Ziggo's unsecured bonds were quoted near 59 cents on the euro in late October, roughly an 18% yield. Equity ranks behind those lenders.
+- Whether disposal proceeds reach the parent or stay inside the operating companies to pay debt. The company says they go to deleveraging.
 
-## 4. Management credibility
+## 6. RED FLAGS / GREEN FLAGS
 
-High on execution, medium on value. The same team completed the Sunrise separation in the year it was announced. The Vodafone purchase and tower sale both closed on the guided schedule.
+Red flags:
+- The distribution is not binding: it needs a shareholder vote, and the 1 December filing says the board may decide not to complete it for any reason.
+- No record date, no public registration statement yet.
+- About $340 million of borrowing is secured on the Wyre network stake, and the debt table shows $512.5 million of "other" debt outside the named operating companies.
+- The price has already moved: up 16% since our 20 November reference of $9.91 and about 57% from the 26 October intraday low of $7.32.
 
-The record on forecasts is more mixed. The year-end cash target went from $1.5 billion to $2.0 billion in July and back to $1.8 billion in November. The Virgin Media O2 dividend of about 200 million pounds, previously part of guidance, is now under review.
+Green flags:
+- No financing condition or partner approval stands between here and the listing; the Vodafone purchase is closed.
+- Insiders bought on weakness: executive vice president Enrique Rodriguez bought 211,313 shares at about $9.45 on 4 November (about $2.0 million).
+- The company bought back about 2.9% of its shares in Q3 and plans $100 million more in Q4.
+- Vodafone may sell its 10% to a third party if the spin is not done within 18 months of completion, which gives management a hard internal deadline around early 2028.
 
-The Sunrise result also needs stating plainly. Liberty closed at $21.09 the day before the distribution. On the first day of separate trading, one Liberty share plus one-fifth of a Sunrise share was worth $21.25, about 1% more. By 6 December 2024 the pair was worth about $23.52, or 11.5% more. The event was delivered, but the uplift was modest.
+## 7. HIDDEN SIGNALS
 
-## 5. Questions management did not fully answer
+The listing venue grew from Amsterdam alone to Amsterdam plus Nasdaq. That helps US holders keep the shares, but it also weakens the "forced selling clears, then index buying arrives" story that the watch board's event type assumes. Fries also left the door open to adding parent cash to Ziggo Group at separation if it lifts the price, which would move value from the parent's cash pile into the spun company.
 
-- **Will the parent put cash into telecom?** Management says it does not intend to at this time. Fries left open adding cash to Ziggo Group at the separation and declined to discuss a restructuring scenario at Virgin Media O2.
-- **How does leverage get from about six times to 4.5?** The finance chief said a route exists and deferred the detail to the capital markets day.
-- **What happens if the Netomnia deal is blocked?** No alternative plan for the debt has been published. An update is due in February 2027.
+## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-## 6. Warning signs and encouraging signs
+Trajectory: turning. The company is rebuilding itself around a separation, and the event is real, specific and on schedule. The single thing to weigh before sizing: the floor. The watch board's $9.50 floor is not a backstop; the shares traded below it for more than five weeks this autumn, and the level the market actually tested is about $7.30. With the shares at $11.48, the event can succeed and still deliver modest returns, because much of the plausible re-rating has already happened since October.
 
-**Warning signs**
-- Ziggo's unsecured 2032 notes were quoted at 59 cents, an 18% yield, on 23 October 2026. I found no later quote.
-- Virgin Media O2's unsecured bonds traded near a third of face value in October, with bondholders reportedly organising.
-- The United Kingdom competition regulator provisionally found against the Netomnia deal. Its final ruling is due by 15 December 2026 and had not been published on the case page when checked.
-- The Wyre stake sale has shortlisted bidders but no announced buyer.
+Moat: cable and mobile networks in the Netherlands and Belgium have a narrow, real moat from their scale, but fibre overbuild by rival networks is a material structural pressure. For this trade the moat is secondary; the event and the debt decide the outcome.
 
-**Encouraging signs**
-- Each operating company borrows on its own, and the owners are not obliged to support Virgin Media O2's debt.
-- Ziggo Group's main maturities start in 2029.
-- An executive vice president bought about $2.0 million of shares on 4 November at about $9.45.
-- The company retired 2.9% of its shares in the third quarter.
-
-## 7. The downside floor
-
-There is no contractual floor. The shares traded as low as $7.32 on 26 October 2026, and $7.30 is the best market-tested level. A stress test that values Ziggo Group and the United Kingdom at zero, cuts the investment portfolio by 30% and applies a 40% holding-company discount gives about $6.45. The $9.50 on our watch board is not supportable.
-
-## 8. Verdict for the director
-
-The trajectory is a company in transition. The underlying cable businesses have a narrow moat based on network scale, and fibre competition is wearing it down.
-
-The most important thing to weigh is the debt. The separation will probably arrive on time, but the equity inside it is so highly geared that a half-turn change in the valuation multiple moves it by roughly $3.50 to $4 per Liberty share.
-
-## Sources and limits
-
-Third-quarter 2026 results release, investor slides and call transcript (3 November 2026); Morgan Stanley conference excerpt filed 19 November 2026; tower sale filing (1 December 2026); the United Kingdom regulator's case page; Vodafone's sale announcement; FMP price data to 4 December 2026. Bond quotes come from search summaries of exchange pages and October commentary, not a live feed. Two assumptions are mine: that the year-end cash target is on the same consolidated basis as the September figure, and that the retained Wyre stake is worth about $1.00 a share after its loan.
-
-CREDIBILITY_SCORE: 4 | TRAJECTORY: PIVOTING | MOAT: NARROW | MOAT_TREND: ERODING | SECULAR_THREAT: material
+CREDIBILITY_SCORE: 4 | TRAJECTORY: PIVOTING | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: material

@@ -1,16 +1,22 @@
 {
-  "symbol": "PLX.PA",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
-  "kill_fact": "No kill found. Strongest attack: on the 2026-10-29 call the CFO put the Brazil pricing hit at about EUR 140M a year once fully phased, of which about EUR 110M is new in fiscal 2027, against Brazil revenue of EUR 404M. That cuts Brazil revenue by about 25%. Guided EBITDA of at least EUR 440M therefore depends on recovering more than half of the hit through growth elsewhere and a third year of flat costs, after the CFO said the easy savings are already taken. It does not break the thesis: my estimate of adjusted EPS on the EUR 440M floor is about EUR 1.35 (D&A 135, financial cost 8, tax 31.4%, minorities 18, 137.6M shares), so EUR 12.18 is about 9 times trough earnings and the EUR 15.0 base is about 11 times.",
-  "corrections": "(1) The EUR 53M gap between adjusted and reported net profit is not amortization of acquired intangibles, as the dossier says. Adjusted profit is struck after all D&A (EUR 128M). The gap comes from EUR 65M of other operating expenses: 33M legal and tax provisions, 17M impairment (mainly UK), 15M restructuring. (2) Legal items missing from the bear case: a Chilean antitrust claim filed 2026-05-18 seeking about EUR 33M (competition provisions rose EUR 19M in the year), a Brazilian CIDE tax provision of EUR 11M, an unprovisioned Indian tax demand of about EUR 35M, and damages suits by French merchants that Pluxee calls meritless. The EUR 126M French fine was already paid by January 2023 and is fully provisioned; the ruling upholding it was annulled on 2025-10-15 and sent back to the Paris Court of Appeal, so it is possible upside, not a new cash cost. Unprovisioned Chile and India exposure together is roughly EUR 0.35 a share at most. (3) France has moved since the debate: the Senate committee text of 2026-11-03 delays the power to cap merchant fees to 2028-07-01 and brings the ban on client discounts forward to 2027-01-01. Press reports say the Senate passed the bill on 2026-11-19, with a joint committee still to agree the final text. The cap is a power, not a set rate, and is not final. (4) Brazil: press reports say the TRF1 court on 2026-11-26 suspended an injunction that had exempted Pluxee and three peers from the decree. Guidance already assumes the reform applies to all programmes, so this removes a possible upside and adds no new hit. (5) Ex-float net debt of about EUR 0.73B verifies (1,281M gross debt less 548M non-float cash). (6) The shares go ex-dividend by EUR 0.65 on 2026-12-21, subject to shareholder approval; that price drop is mechanical. None of these moves the bear, base or bull value.",
-  "correction_severity": "minor",
-  "kill_scope": "numbers",
-  "revised_fv_px": 15.0,
-  "corrections_typed": [],
-  "evidence": [
-    "Pluxee Fiscal 2026 results press release, 2026-10-29 (pluxeegroup.com): recurring EBITDA EUR 488M, D&A 128M, other operating expenses 65M (33M legal and tax, 17M impairment, 15M restructuring), adjusted net profit 223M, adjusted EPS 1.58, gross debt 1,281M, non-float cash 548M, float liabilities 3,906M; fiscal 2027 target at least 440M EBITDA and at least 50% cash conversion.",
-    "Pluxee Fiscal 2026 earnings call, 2026-10-29 (FMP transcript): CFO states Brazil revenue EUR 404M, pricing hit 30M in H2 fiscal 2026 rising to about 140M a year, about 110M incremental in fiscal 2027; first-half decline steeper than the fourth quarter's -4.9%.",
-    "Pluxee Fiscal 2026 Annual Report, note 10 (year ended 2026-08-31): competition provisions EUR 146M (127M a year earlier); Chilean claim filed 2026-05-18 for about 33M; CIDE provision 11M; Indian tax demand about 35M not provisioned; French appeal ruling annulled 2025-10-15.",
-    "French Senate report no. 141 (2026-2027), committee vote 2026-11-03 (senat.fr/rap/l26-141): fee-cap power delayed to 2028-07-01, client-discount ban brought forward to 2027-01-01, cap level not set."
-  ]
+ "symbol": "PLX.PA",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "Minor: the FY2026 balance sheet also carries EUR 104M of minority interest (total equity 530M vs 426M attributable); minorities took about EUR 20M of FY26 earnings (191M continuing vs 171M attributable). Reported EPS 1.21 is already net of it, so the per-share levels are unaffected, but any EV-based or float-excluded net-debt bridge must deduct it.",
+  "Minor: gross debt is EUR 1,286M including EUR 41M leases (FMP FY26 balance sheet) vs the dossier's EUR 1,281M bond and bank debt - immaterial to the ~EUR 0.73B ex-float net debt.",
+  "Price is EUR 11.66 on 2026-12-14 (FMP quote), market cap EUR 1.60B, i.e. about 137.6M shares outstanding after buybacks vs 141.3M weighted average in FY26."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "FMP income statement FY ended 2026-08-31: revenue EUR 1,302M, net income attributable EUR 171M, EPS 1.21 (FY25: 1,287M, 197M, 1.35) - matches the bear's reported-EPS figures.",
+  "FMP balance sheet 2026-08-31: cash 2,228M + short-term investments 1,320M, other current liabilities 4,226M (voucher/value-in-circulation payables), total debt 1,286M, minority interest 104M - confirms the float-matched cash, no equity cash cushion.",
+  "Pluxee FY2026 results 2026-10-29 (per dossier, transcript read): FY27 guide at least EUR 440M recurring EBITDA (about -10%) and at least 50% cash conversion, no revenue guide.",
+  "FMP quote 2026-12-14: EUR 11.66, 52-week range 9.90-16.37, below 50d (13.09) and 200d (12.83) averages; FMP stock news 2026-11-01 to 2026-12-14 returns no new company event."
+ ],
+ "notes": "Bear attacked: (a) stale anchor - the base is not built on pre-rebase numbers if it uses the FY27 guide (>=440M EBITDA); FY26 EBITDA 488M would be stale. (b) numbers verify against FY26 filings. (c) the regulatory rebase (Brazil decree 2025-11-12, French fee-cap power from 2028-07-01) is a real structural headwind and the cheapness is partly priced, but no primary fact shows the guided floor breaking. (d) no litigation/covenant/dilution disqualifier found; the catalyst is soft (SOFT_EXTENDED), which already limits it. Thesis survives as a soft, rebase-dependent value case.",
+ "carried_from_book": "regime"
 }

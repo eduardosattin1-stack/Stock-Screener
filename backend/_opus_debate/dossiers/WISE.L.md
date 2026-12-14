@@ -1,6 +1,6 @@
 # Wise (WISE.L, also Nasdaq: WSE) - a deep dive on management and the setup
 
-As of 2026-12-07. Evidence: the calls of 2024-06-13, 2024-11-06, 2025-06-05, 2025-11-06 and 2026-10-15; the half-year results filed with the US regulator on 2026-11-13 (released 2026-11-12); and the annual report (Form 20-F) filed 2026-06-25. We had a published summary of the 2026-11-12 call, not its full transcript. The bundled transcripts are themselves shortened in the middle.
+As of 2026-12-14 (continuing coverage; the full review was 2026-12-07 and no material company news has appeared since, so the findings below are carried forward with two updates). Evidence: the calls of 2024-06-13, 2024-11-06, 2025-06-05, 2025-11-06 and 2026-10-15; the half-year results filed with the US regulator on 2026-11-13 (released 2026-11-12); and the annual report (Form 20-F) filed 2026-06-25. We had a published summary of the 2026-11-12 call, not its full transcript. The bundled transcripts are themselves shortened in the middle.
 
 The takeaway: management says what it will do on growth and then does it. What it has not yet shown under US accounting is profit growing as fast as revenue. This financial year's margin target needs a clear step up in the second half.
 
@@ -50,7 +50,7 @@ The open test is arithmetic. Guidance is for a full-year margin around the top o
 
 - **Second-half growth.** Asked in October 2026 whether tougher comparisons imply the lower half of the range, the finance chief listed customer metrics and did not answer.
 - **One-off costs.** Morgan Stanley asked what was in them beyond the listing. About 15 million dollars was the listing; the rest, of similar size, was described only as administrative items.
-- **US licences.** UBS asked about the state consent order. Management said every remediation point had been delivered and it was awaiting the states' response, with no timeline for reapplying for the federal charter refused on 2026-07-23.
+- **US licences.** UBS asked about the state consent order. Management said every remediation point had been delivered and it was awaiting the states' response, with no timeline for reapplying for the federal charter. The refusal letter from the Office of the Comptroller of the Currency (the US national bank regulator; decision no. 1381) is dated 2026-07-21; it became public on 2026-07-23. Our earlier record gave only the public date.
 - **Belgium.** The same answer confirmed that remediation with the National Bank of Belgium, the supervisor, is still under way.
 - **Who keeps higher interest.** On whether extra rate income reaches shareholders: "We might pass it, but that's a bit too early to say."
 
@@ -73,6 +73,12 @@ Green flags:
 The headline profit target changed shape. Wise used to guide to 13% to 16% underlying profit excluding most interest income; it now guides to 20% to 25% including it. That makes reported profit more dependent on central-bank rates, even as management says it does not want to rely on them.
 
 Barak Eilam joined as chair designate, a step toward US-style governance, though control stays with holders of the high-vote shares. The update of the bond programme in November 2026 suggests Wise may borrow again; the filing gave no amount.
+
+## 7b. WHAT CHANGED SINCE 2026-12-07
+
+Nothing company-specific. FMP's news and press-release feeds show no new announcements for 2026-12-05 to 2026-12-14; the stock-exchange filings found are routine (buyback transactions, director share dealings, voting rights). The shares closed at 905.6 pence on the 2026-12-12 session and trade at 915.0 pence on 2026-12-14, against 903.8 pence at the last review. On 2026-12-09 the US Federal Reserve raised its policy rate by a quarter point to 4.00-4.25%. That is market background, not company news: management's guidance already includes earlier rate increases but none beyond them, so a higher rate path is mildly helpful to the interest Wise earns on customer balances, if management keeps it rather than passing it to customers.
+
+An independent second model reviewed our 2026-12-07 record and verified its load-bearing figures (share count of about 1.0 billion, debt plus leases of about 375 million pounds, half-year segment revenue and profit, the Brussels settlement). Its one factual dispute, the date of the US charter refusal, is correct in substance: the decision letter is dated 2026-07-21 and the refusal became public on 2026-07-23. It does not change any number.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 

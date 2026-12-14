@@ -1,51 +1,47 @@
 # Inmocemento, S.A. (IMC.MC) - a deep dive on management and the setup
-*Prepared 2026-11-16. Price used: EUR 3.66 (Madrid listing, FMP live quote 2026-11-16).*
+*Prepared 2026-12-14. Price used: EUR 3.77 (Madrid listing, FMP live quote 2026-12-14). Realia (RLIA.MC) EUR 1.04 on the same feed.*
 
-**Source note.** No earnings-call transcript is available for this name: Inmocemento does not host a public analyst call that FMP or the usual transcript sites carry, and FMP returned no transcript or news for the ticker. This deep dive therefore tests management's written statements (the half-year and nine-month results releases, as summarised by Quartr, the Spanish financial press and the regulator's filings index) against the hard numbers. Quotes are limited to what those secondary summaries report; nothing below is presented as a verbatim call quote.
+**Source note.** No earnings-call transcript exists for this name: Inmocemento does not host a public analyst call that FMP or the usual transcript sites carry, and FMP returned no news for IMC.MC or RLIA.MC since 2026-11-10. Web searches on 2026-12-14 (Spanish press, aggregators, the regulator's filings index as surfaced by search) found no corporate announcement since the 30 October 2026 nine-month results. This deep dive therefore tests management's written statements (the half-year and nine-month releases, as summarised by Quartr and the Spanish financial press) against the numbers. Nothing below is presented as a verbatim call quote.
 
 ## 1. Narrative arc
-Inmocemento was carved out of the construction group FCC in November 2024 (first trading day 2024-11-12, debut price about EUR 4.25). It holds two things: Cementos Portland Valderrivas, the Spanish cement maker, and a controlling stake of roughly 70% in Realia, the listed Spanish property company (69.88% after the 2025 reverse merger of FCyC into Realia, per the merger documentation of May 2025). Its controlling shareholder is the Carlos Slim group, with the Koplowitz family also on the register; the free float is small.
-
-The story has moved in three steps:
-- **2025 - simplify and sell abroad.** The 45% stake in Giant Cement (United States) was sold to Heidelberg Materials in April 2025 (a gain of about EUR 132.6M), and Realia absorbed FCyC so the property arm sits in one listed vehicle.
-- **Early 2026 - finish the US exit.** The sale of Keystone Cement to Titan America (about USD 310M, announced January 2026) closed during 2026 and booked a EUR 42.4M gain in the nine months to September 2026.
-- **2026 - a cash-rich holding.** Management now talks about a "robust financial structure", moderate sustained cement growth in Spain and strong residential demand with limited supply (half-year release, 30 July 2026).
-
-What has quietly dropped out is any international growth story for cement; the business is now essentially Spain plus small foreign positions, with a property arm whose results swing on how many homes are handed over in a given period.
+Inmocemento was carved out of the construction group FCC in November 2024. It holds Cementos Portland Valderrivas (99.52%), the Spanish cement maker, and 69.88% of Realia, the listed Spanish property company (after Realia absorbed FCyC in 2025). The controlling shareholder is the Carlos Slim group; the free float is small.
+- 2025: sold the 45% of Giant Cement (US) to Heidelberg Materials (gain about EUR 132.6M); Realia/FCyC merger.
+- 2026: binding agreement to sell Keystone Cement (filed 2026-02-25), completed in the year (EUR 42.4M gain in the nine months); EUR 0.15 a share dividend out of share premium paid mid-July 2026.
+- Now: a cash-rich holding of Spanish cement plus a listed property stake. The international cement story has gone; nothing new has been announced since 30 October 2026.
 
 ## 2. Claims versus financials
 
 | Management claim | What the numbers show | Verdict |
 |---|---|---|
-| Strong cash generation and deleveraging | Net financial debt EUR 458.9M (Dec-2025) -> EUR 376.8M (Mar-2026) -> EUR 169.2M (Jun-2026) -> EUR 155.5M (Sep-2026), down 66% in nine months. Cash EUR 514.6M at June. | Corroborated, but a large part is asset-sale cash (Keystone), not operations. |
-| Growth in both businesses | Nine months to September 2026: revenue EUR 764.2M (+16.2%), EBITDA (earnings before interest, tax, depreciation and amortisation) EUR 259.7M (+12.1%). Half-year: real estate revenue +42.3%, cement +5.2%. | Corroborated. The property jump is home deliveries (Realia: 379 units in nine months versus 107), which is lumpy. |
-| Cement is the steady earner | Cement was 56% of half-year EBITDA; Spanish cement consumption grew about 7.5% in the first half of 2026 (sector data). | Corroborated for now. |
-| Profit growth | Attributable profit fell 26% to EUR 202.9M in the nine months because last year carried the bigger Giant gain. TTM diluted EPS EUR 1.25 includes disposal gains and property revaluations (EUR 27.1M in the half). | Reported profit overstates recurring earnings; recurring profit is closer to EUR 140-180M a year. |
+| Strong cash generation and deleveraging | Net financial debt EUR 458.9M (Dec-2025) -> EUR 169.2M (Jun-2026) -> EUR 155.5M (Sep-2026). Balance sheet at 2026-06-30: borrowings EUR 679M + leases EUR 16M vs cash EUR 531M (net debt EUR 165M incl. leases, EUR 148M ex-leases). | Corroborated, but much of it is Keystone sale cash, not operations. |
+| Growth in both businesses | Nine months to September 2026: revenue EUR 764.2M (+16.2%), EBITDA EUR 259.7M (+12.1%). | Corroborated; property growth is lumpy home deliveries (Realia 379 units vs 107). |
+| Cement is the steady earner | Cement about 56% of half-year EBITDA; cement revenue +5.2% in the half. | Corroborated for now. |
+| Profit growth | Attributable profit EUR 202.9M in nine months, down 26% on smaller disposal gains. TTM diluted EPS EUR 0.58 (FMP, to 2026-06-30). | Reported profit is disposal- and revaluation-heavy; recurring profit is lower. Return on invested capital about 3.7%. |
+
+The screen's "gross margin expanding to 97%" is a data-vendor reclassification (cost of revenue EUR 382.9M in FY2024 vs EUR 28.9M in FY2025), not pricing power.
 
 ## 3. Tone and confidence trajectory
-Stable to rising. The 2025 releases were defensive (revenue down 1.7% in the nine months to September 2025, falling land sales). The 2026 releases are confident and specific on balance sheet, qualitative on outlook ("moderate, sustained growth" in Spanish cement). There is no numeric guidance to hold them to.
+Stable to rising. The 2026 releases are confident on the balance sheet and qualitative on outlook ("moderate, sustained growth" in Spanish cement). No new communication since 30 October 2026.
 
 ## 4. Guidance credibility
-Medium. Management gives no quantified guidance, so there is nothing to beat or miss. The promises it did make - sell the US cement assets, cut debt, simplify the structure - were all delivered on the stated timetable (Giant April 2025, Realia/FCyC merger 2025, Keystone in 2026).
+Medium. No quantified guidance. The structural promises - exit US cement, cut debt, simplify - were delivered on schedule.
 
 ## 5. Analyst pressure points
-There is essentially no sell-side coverage (FMP has no price targets for the listing, and no dated broker target was found). The questions the market keeps asking, visible in retail forums and the one independent write-up (4 March 2026), are: why does the controlling shareholder not buy out the small free float, what happens to the cash pile, and whether Realia will be used for a larger Spanish property combination. None of these has a public answer.
+No sell-side coverage and no dated price target found (FMP has none; searches 2026-12-14 found none). The open questions from the market: will the controller buy out the free float, what happens to the cash, and will Realia be used in a larger property deal. None has a public answer; no tender offer appears in the regulator's records beyond Realia's 2015 offer.
 
 ## 6. Red flags and green flags
-- Red: Very thin trading (about 18,000 shares a day, roughly EUR 65,000) - a holder of size cannot exit quickly.
-- Red: Control by one shareholder. Minority investors have no say on the cash, on deals, or on the price of any future buy-out.
-- Red: European carbon costs. Free emission allowances for cement are being phased out from 2026 and an 8 November 2026 Spanish press report says six national cement makers are under financial strain from the carbon rules and the border carbon levy.
-- Red: Reported profit is flattered by disposal gains and revaluations; return on invested capital is only about 3.7%.
-- Green: Net debt down two-thirds in nine months; the cement-and-holding level now holds net cash.
-- Green: Nine-month EBITDA up 12% with both arms growing; Realia's nine-month profit rose 62.5% to EUR 100M (29 October 2026).
-- Green: Free cash flow of about EUR 586M over the last twelve months (boosted by disposals) against a market value of about EUR 1.66B.
+- Red: very thin trading (4,504 shares on 2026-12-14, about EUR 17,000).
+- Red: single controlling shareholder sets the timing of any value-crystallising event.
+- Red: EU free carbon allowances phasing out from 2026; 8 November 2026 press report of six Spanish cement makers under strain.
+- Red: low return on capital (about 3.7%); profit flattered by gains.
+- Green: holding-level net cash (group net debt EUR 155.5M vs Realia's own EUR 504.7M).
+- Green: nine-month EBITDA +12%; Realia nine-month profit +62.5% to EUR 100M (2026-10-29).
+- Green: Realia's quote rose from EUR 1.005 (2026-11-16) to EUR 1.04 (2026-12-14), lifting the look-through value.
 
 ## 7. Hidden signals
-The group keeps converting foreign cement into cash and keeping it, not distributing a special dividend. That reads as a war chest for a Spanish property transaction or for a buy-out of minorities rather than a return of capital - which could cut either way for an outside holder.
+The dividend was paid out of share premium, a sign the controller prefers to return cash in a tax-light form rather than deploy it - mildly encouraging for minorities. The absence of any buy-back with the stock at an apparent deep discount to parts says the controller is not in a hurry to capture that discount for itself either. Market value EUR 1.71B less the Realia stake (EUR 1.10B at EUR 1.04) and holding net cash (about EUR 349M, net of EUR 80M of capitalised holding costs about EUR 269M) leaves about EUR 350M for a cement arm earning roughly EUR 180M of EBITDA - under 2x.
 
-## 8. Capital-allocation verdict
-**Strengthening.** Disposals were done at sensible prices and the cash went to debt reduction. The single most important thing for the director is that this is a controlled, illiquid holding company: the discount to its parts is real and measurable, but nothing forces it to close, and the controlling shareholder decides when and at what price.
+## 8. Capital-allocation verdict (for the director)
+Management has been a disciplined seller and deleverager; it has not yet shown what it will do with the cash. The discount is real but structural (control, illiquidity, a discount on a discount through Realia), with no dated mechanism to close it. Underwrite the parts, buy only with a margin wide enough to be paid for waiting, and size for the thin trading.
 
-**Moat.** Cement has a regional scale-and-logistics advantage (heavy product, short haul radius, quarry and kiln permits are hard to replicate) - a narrow but real moat, stable rather than widening; returns are modest. The property arm has no moat beyond asset location. **Secular threat.** European decarbonisation (carbon permit costs, kiln investment) is a material, not terminal, pressure on cement margins; the border carbon levy partly shields Spanish producers from cheaper imports. The cheapness looks like a holding-company and illiquidity discount on a stable base, not a shrinking business.
-
-CREDIBILITY_SCORE: 3 | TRAJECTORY: STRENGTHENING | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: material
+CREDIBILITY_SCORE: 3 | TRAJECTORY: STABLE | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: material

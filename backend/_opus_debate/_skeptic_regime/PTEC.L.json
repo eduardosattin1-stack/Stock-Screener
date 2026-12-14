@@ -1,20 +1,20 @@
 {
   "symbol": "PTEC.L",
   "verdict": "REFUTED",
-  "kill_fact": "Moat erosion is not rebutted; the company's own 10-Nov-2026 trading update confirms it. Management raised 2026 adjusted EBITDA to more than EUR 300m but warned 2027 will be tougher: third-party PMR suppliers are taking more of the US wallet share (the Hard Rock Digital engine), the Brazil market shutdown will cost more in 2027, and the UK Remote Gaming Duty rise (21% to 40%, April 2026) has a full-year effect plus higher European taxes. 2027 consensus is about EUR 266m, below the 2026 figure, so 2026 is a peak-anchor year. Statutory accounts still do not confirm the adjusted earnings: the FY2025 continuing loss was EUR -166m (FY2024: EUR -136m) and FY2025 free cash flow was only EUR 49m against EUR 235m in FY2024. No primary source shows durable pricing power or returns above the cost of capital.",
+  "kill_fact": "Moat erosion is not disproved by the primary numbers. Statutory continuing operating profit was EUR 40.6m in H1 2026 on EUR 422m revenue (statutory EBITDA EUR 90.4m against the EUR 163m adjusted figure), after statutory operating losses of EUR -58.6m in H1 2025 and EUR -24.4m in H2 2025. Annualised, that is about EUR 80m of EBIT on about EUR 1.5bn of equity, roughly a 5% return, below the cost of capital. The rising 'adjusted' returns depend on items management excludes (exceptionals nearly half of H1 2026 adjusted EBITDA per the 2026-09-10 call) and on non-recurring World Cup Caliente distributions. Nothing shows durable pricing power. The company's own 2026-11-10 trading update guides 2027 lower: Brazil's betting shutdown, the first full year of the higher UK Remote Gaming Duty plus a new 25% UK remote-betting duty from April 2027, and US rivals copying its first-to-market player-account product, with consensus 2027 EBITDA about EUR 266m (-12%). That is an eroding franchise with regulated-market tax take rising and its product edge being copied, and the screen's terminal-erosion flag stands.",
   "corrections": [
-    "The bear case's Caliente/Mexico 50%-tax hit is not quantified in the 10-Nov-2026 update. Mexico and Colombia drove +14% LatAm B2B revenue (EUR 99.9m) in July-October, helped by the World Cup. Treat the Mexico damage as unproven rather than confirmed. The 2027 risk is better evidenced by US PMR wallet-share loss, Brazil and the UK duty.",
-    "Hidden disqualifier not in the bear record: the Brazil betting shutdown sits with Congress and the courts, and a Supreme Court justice has suspended the challenges. Its effect is open-ended into 2027.",
-    "Net debt check: the H1-2026 balance sheet shows cash of EUR 427m against debt of EUR 354m including leases, a net cash position of about EUR 72m. That is consistent with the bear's 'about zero after the Snaitech payments', so no level moves."
+    "Net cash on the 2026-06-30 balance sheet is EUR 72m (cash EUR 426.7m less EUR 354.4m debt including leases), not the EUR 39m company-defined figure; the bear SoP's 'net cash zero after Snaitech payments' is conservative but not a load-bearing level change.",
+    "Share count verified: FMP market cap GBP 1.047bn at 376.7p implies about 278m shares; H1 2026 weighted diluted 286.9m. The bear's 278m is consistent.",
+    "Live price 376.7p (2026-12-14) vs the record's 375.4p - immaterial."
   ],
   "correction_severity": "minor",
   "kill_scope": "moat",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "2026-11-10 Playtech RNS trading update (1 Jul-31 Oct 2026), via casinos.com and europeangaming.eu reporting of the RNS dated 2026-11-11: FY26 adjusted EBITDA above EUR 300m; tougher 2027 from PMR competition in the US, Brazil shutdown and the full-year UK RGD; 2027 consensus about EUR 266m. I could not open the RNS itself: the web-search budget for this turn ran out before I could search for it.",
-    "FY2025 annual report (period ending 2025-12-31), FMP statements: revenue EUR 750m, continuing net loss EUR -166m, operating cash flow EUR 94m, free cash flow EUR 49m (FY2024: EUR 235m).",
-    "H1 2026 balance sheet (2026-06-30), FMP statements: cash EUR 427m, total debt EUR 354m including leases, about EUR 72m net cash.",
-    "2026-03-26 Final Results RNS (lse.co.uk): the FY2025 statutory loss widened (also reported by AJ Bell)."
+    "Playtech H1 2026 interim accounts (period to 2026-06-30, via FMP income statement): revenue EUR 422.3m, statutory operating income EUR 40.6m, EBITDA EUR 90.4m; H2 2025 operating income EUR -24.4m, H1 2025 EUR -58.6m.",
+    "Playtech balance sheet 2026-06-30 (FMP): cash EUR 426.7m, total debt EUR 354.4m incl. EUR 39.3m leases, long-term investments EUR 1.147bn, equity EUR 1.509bn.",
+    "Playtech trading update 2026-11-10: FY2026 adjusted EBITDA > EUR 300m but 2027 to absorb the Brazil shutdown, the full-year UK Remote Gaming Duty increase and US competition for its player-account product; consensus 2027 EBITDA ~EUR 266m (per forensic dossier, sourced to the company update).",
+    "Playtech interim results call 2026-09-10: analyst noted exceptional items were nearly half of H1 2026 adjusted EBITDA (transcript, per forensic dossier)."
   ]
 }

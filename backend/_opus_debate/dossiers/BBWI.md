@@ -1,6 +1,13 @@
-# Bath & Body Works (BBWI): forensic dossier, 2026-12-07
+# Bath & Body Works (BBWI): forensic dossier, 2026-12-14 (continuing coverage)
 
-Price used: $18.08 (NYSE, US dollars, FMP quote). Fiscal 2026 ends January 2027. Sources: five earnings calls from November 2025 to November 2026 (the 2026 first-, second- and third-quarter calls read in full), FMP statements, and published summaries of the October 2026 quarterly filing. The SEC website refused our direct request, so the note-by-note debt balances come from a search summary of that filing. They reconcile with the FMP balance sheet.
+Price used: $15.88 (NYSE, US dollars, FMP quote, close of 2026-12-11). This is a re-read one week after the 2026-12-07 full debate, triggered by a 12% fall. The underlying forensic work below is carried from that dossier because no company filing, results release or guidance change has appeared since; the update section records what did change.
+
+## UPDATE SINCE 2026-12-07
+
+- **Price:** $18.08 on 2026-12-04 to $15.88 on 2026-12-11, a new 52-week low ($15.62 intraday). The fall came in two steps: about -5.8% on 2026-12-07, when JPMorgan cut the stock to underweight with a $16 target (from $23), citing holiday gross-profit risk and promotions, and about -5.8% on 2026-12-10, for which we found no company news. The retail sector did not fall with it (the S&P retail ETF and Sally Beauty were flat to up over the week), so this is a company-specific sentiment sell-off, not forced selling and not a sector de-rating.
+- **No new company facts:** no 8-K, release or guidance change since the 2026-11-19 results and 10-Q (FMP filing search, 2026-11-15 to 2026-12-14). The only company news is a Candle Day marketing release (2026-12-02).
+- **Primary-source checks this week (results release, 2026-11-19):** third-quarter adjusted earnings $0.26 a share (reported $0.19); US and Canada store sales down 4.3% to $1,169M; fourth-quarter reported earnings guided to $1.41-$1.61 on sales down 2.0% to 5.5%; full-year adjusted earnings held at $2.60-$2.80; full-year free cash flow forecast $600M ($815M operating cash flow less $215M capital spending). Balance sheet on 2026-10-31: long-term debt $3,367M, cash $318M, so net borrowings (excluding leases) were $3,049M that day; lease liabilities add a further $914M.
+- **Second model's net-debt correction:** verified. The $3,049M figure is right as a point-in-time number; our bear case now uses it.
 
 ## 1. NARRATIVE ARC
 

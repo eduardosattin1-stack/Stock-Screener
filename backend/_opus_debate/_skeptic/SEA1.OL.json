@@ -1,25 +1,23 @@
 {
-  "symbol": "SEA1.OL",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
-  "kill_fact": null,
-  "corrections": [
-    "Newbuild loan facility is $315m, not $350m (Q3 2026 and Q4 2025 company calls). $23m was drawn at 30 Sep 2026, about $85m is available before delivery, and the loan does not depend on the ships having charters. It runs five years from each delivery. The interest rate is not disclosed.",
-    "The programme cost can now be bounded. About $123m had been invested by 30 Sep 2026 ($74m to the Q4 2025 call plus $49m in 2026). About $25m of own cash and at most $292m of undrawn facility remain, so the total is at most about $440m. That is consistent with the record's assumed $420m. The contract price itself is still unpublished.",
-    "The bear claim of 'no spare cash' omits a $150m revolving credit facility, fully undrawn at 30 Sep 2026. It covers the $69m of short-term debt and the $25m of own cash still due to the yard. The near-term funding attack fails.",
-    "Leverage risk is understated in the record. If the whole facility is drawn and $25m of cash is paid, net debt is about $587m, or 3.8 times trailing EBITDA of $155m before any operating cash flow in between. The record says 'towards three times', which needs roughly $120m of retained cash flow through 2027.",
-    "Backlog: options are $522m, not $502m; total is close to $1.1bn. Firm backlog of about $573m is down from about $701m at the Q4 2025 call ($1,270m total less $569m options), a fall of about $128m in three quarters.",
-    "Anchor-handler weakness is more specific than the record says: management expects pressure on rates and utilisation for six to nine months, with no North Sea improvement until about Q2 2027. Sensitivity only, not applied: a 20% cut to the record's $42m anchor-handling EBITDA at 4.5 times takes about 2.4 kroner off fair value. The weaker krone (9.89 vs 9.64 per dollar) adds back about 0.8 kroner. Sea1 Dorado's firm contract also ends in April 2027, with an extension under negotiation.",
-    "Newbuild returns look thin, not broken. Management cited recent charters of about $70,000-80,000 a day and called them low. My estimate at $75,000, 90% utilisation and about $26,000 a day of running cost (assumed) is about $15m of EBITDA a ship, or about 7 times cost. The base case gives the $123m already invested no value while deducting all net debt, so it does not depend on the newbuilds earning a premium.",
-    "Not verified: the contingent-liability, tax-dispute and covenant notes in the 2025 annual report could not be opened. A search found only old Petrobras late-delivery penalties, with the $8m Siem Marataizes one already accrued before 2022. Absence of a hidden claim is therefore not confirmed."
-  ],
-  "correction_severity": "minor",
-  "kill_scope": "thesis",
-  "revised_fv_px": null,
-  "corrections_typed": [],
-  "evidence": [
-    "Sea1 Offshore Q3 2026 results call, 6 Nov 2026 (machine transcript, Inderes): $315m newbuild facility with $23m drawn and independent of charter commitments; $150m revolving facility undrawn; $49m invested in newbuilds year to date; backlog close to $1.1bn including $522m of options.",
-    "Sea1 Offshore Q4 2025 results call, Feb 2026 (machine transcript, Inderes): $74m invested in newbuilds to date; $315m facility, five-year term from each delivery, 11-year repayment profile; backlog about $1,270m including $569m of options.",
-    "FMP statements, period end 2026-09-30: cash $35.2m, borrowings $300.9m, leases $4.1m, net debt $269.8m, equity $439.3m, 153.544m shares, no preferred or minorities; operating profit plus depreciation over the last four quarters about $155m (data feed, not the filing itself).",
-    "FMP quotes 2026-12-07: SEA1.OL 26.90 NOK, 52-week range 22.00-36.35; USDNOK 9.889. Company investor page lists no exchange notice after the 6 Nov 2026 results, so no newbuild charter has been announced."
-  ]
+ "symbol": "SEA1.OL",
+ "verdict": "CONFIRMED",
+ "kill_fact": null,
+ "corrections": [
+  "Load-bearing balance-sheet inputs verify exactly against the Q3 2026 statements (FMP, period 30 Sep 2026): cash $35.2m, short-term debt $69.0m, total debt $305.0m incl. $4.1m leases, net debt $269.8m, 153.544m shares, no preferred, no minorities.",
+  "Trailing four-quarter EBITDA per the FMP statements is about $161m (Q4-25 35.4 + Q1-26 45.7 + Q2-26 41.2 + Q3-26 38.6), slightly above the record's ~$155m; net debt/EBITDA ~1.7x confirmed. Footnote only.",
+  "Q3 2026 EBITDA margin computes to ~48.5% on FMP's EBITDA line (38.6/79.7) vs the 51% the record quotes from the company summary; the direction (down from 52-54%) is the same. Footnote only; the sop_bear schedule does not hinge on it.",
+  "Q3 2026 EBITDA ($38.6m) is the lowest of 2026 and down from $45.7m in Q1 - the stalling momentum the bear cites is real but already in the record's adverse case.",
+  "No news, filing or company notice found between 1 Nov and 14 Dec 2026; price 26.10 NOK (14 Dec 2026) vs record 26.20 - no stale-anchor event, no new disqualifier. The undisclosed newbuild price and zero commercial commitments on the four newbuilds remain the main unverifiable risk, and the record already prices it (bear 18.5 NOK, idle-newbuild haircut)."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "thesis",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Sea1 Offshore Q3 2026 balance sheet (30 Sep 2026, via FMP statements): cash 35.222m, shortTermDebt 68.955m, longTermDebt 231.904m, leases 4.123m, netDebt 269.760m, equity 439.3m",
+  "Sea1 Offshore quarterly income statements Q3-2025..Q3-2026 (via FMP): Q3-26 revenue 79.7m, EBITDA 38.6m; Q2-26 41.2m; Q1-26 45.7m; Q4-25 35.4m; 153.544m shares",
+  "FMP quote SEA1.OL 14 Dec 2026: 26.10 NOK, 52w range 22.00-36.35, 50d avg 26.56",
+  "FMP stock-news search SEA1.OL 2026-11-01..2026-12-14: no items (no new event since the 6 Nov 2026 Q3 report)"
+ ],
+ "carried_from_book": "regime"
 }

@@ -1,23 +1,20 @@
 {
   "symbol": "SNEX",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
-  "kill_fact": "No fact found that breaks the thesis. The strongest finding is that the adverse case is too mild. It cuts corporate costs to $690 million from $805.4 million in fiscal 2026 and says lower bonuses explain the drop. The annual report shows corporate variable pay was only $92.1 million, so removing every dollar of it would still leave about $713 million. On the November 19 call the chief financial officer said costs should run near the September-quarter level.",
-  "corrections": "Adverse-case value falls from $25 to $21 per share. Corporate costs are reset to $755 million: $805.4 million, less about $40 million of variable pay (a cut of over 40%), less the $10 million of further merger savings management expects. The $755 million is a judgement; the filing only proves that bonuses alone cannot reach $690 million. At $755 million, pre-tax income is about $365 million and earnings are about $2.19 per share, not $2.58. The return on current equity would be about 9%, and $21 is below book value of $24.24, so book value should not be read as a floor. The following facts were checked and hold: fiscal 2026 net income of $525.4 million; commercial income of $801.2 million against $407.4 million and $407.6 million in the two prior years; net income of $174.3 million, $127.9 million and $84.2 million in the last three quarters; equity of $2,934.3 million on assets of $58,066.4 million; corporate borrowings of $2,230.8 million; 121.6 million shares outstanding on 2026-11-23; and a $36.4 million stock-award tax benefit. The Department of Justice subpoena is still open with no outcome that can be determined. The fair value already uses post-split shares and results through September 2026, so it is not stale. The $43 base value is left unchanged: no primary fact found here moves it, but its segment schedule was not opened under the bear-side-only rule, so its corporate-cost line is unchecked. The September quarter was also helped by about $10 million of legal-fee recoveries, and hurt by a $17.9 million unrealized loss on the client-cash investment portfolio.",
-  "correction_severity": "material",
-  "kill_scope": "numbers",
-  "revised_fv_px": 43.0,
-  "corrections_typed": [
-    {
-      "field": "bear_px",
-      "from": 25.0,
-      "to": 21.0,
-      "basis": "Form 10-K filed 2026-11-27, segment note: corporate costs $805.4m, of which variable pay only $92.1m, so $690m is not reachable through bonuses. At $755m (judgement): $7.89bn segment value - $755m x 7.05 = $2.57bn / 123.7m shares = $20.8, rounded to $21."
-    }
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "Footnote: book value per share on the 10-K balance sheet is about $24.1 (equity $2,934.3M / ~121.6M shares implied by the $4.44B market cap at $36.53), vs $24.24 in the record - immaterial. Tangible book is lower: goodwill+intangibles $733.4M leave ~$2.20B, about $18.1 per share, so the record's statement that book value is not a floor is, if anything, understated; the $21 bear still sits above tangible book.",
+    "Load-bearing figures verified against the FY2026 10-K (filed 2026-11-27): Q4 net income $84.2M, diluted EPS $0.66 on 124.61M diluted shares, pre-tax $119.6M, tax $35.4M (29.6%); total assets $58.07B, equity $2.93B, long-term corporate debt $2.23B. The quarterly net-income slide $174.3M -> $127.9M -> $84.2M is confirmed. No stale anchor (no spin/divestiture); the July-2026 split is already reflected in the 124.6M diluted count.",
+    "Peak-earnings risk is real but is already the record's bear case ($21) and is reflected in the price (8.8x FY26 EPS of $4.15, ~1.5x book, stock -27% on 2026-11-19 and near its $35.03 52-week low). The base $42 (~1.7x book, ~11.7x a normalized 15%-ROE EPS of ~$3.6) is not inconsistent with the verified numbers. No new filing, guidance change, regulatory action, dilution or covenant event since the 10-K; only news is the MST Financial acquisition (2026-12-01), small and in the normal course. The open DOJ subpoena was not re-verified beyond the 10-K legal note and remains a soft risk, not a kill."
   ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
   "evidence": [
-    "StoneX Form 10-K for fiscal 2026 (filed 2026-11-27, read as structured data through FMP), segment note: segment income commercial $801.2m, institutional $480.7m, retail $79.8m, payments $135.1m, corporate -$805.4m; corporate variable compensation $92.1m",
-    "Same Form 10-K, Commitments and Contingencies: the SEC ended its investigation without recommending enforcement; the Department of Justice subpoena remains open and its outcome cannot presently be determined",
-    "Same Form 10-K, balance sheet, debt and tax notes: equity $2,934.3m, total assets $58,066.4m, borrowings $2,230.8m, stock-compensation tax effect -$36.4m; cover page: 121,565,067 shares at 2026-11-23",
-    "StoneX fiscal Q4 2026 earnings call, 2026-11-19 (FMP transcript): costs expected to trend near the Q4 level; about $10m of legal-fee recoveries; $17.9m unrealized portfolio loss; a further $10m of merger savings expected in fiscal 2027"
+    "StoneX FY2026 10-K income statement, Q4 period ended 2026-09-30 (filed 2026-11-27, via FMP): net income $84.2M, diluted EPS $0.66, diluted shares 124,608,118; Q3 $127.9M, Q2 $174.3M",
+    "StoneX FY2026 10-K balance sheet 2026-09-30 (filed 2026-11-27, via FMP): total assets $58,066.4M, equity $2,934.3M, goodwill+intangibles $733.4M, long-term debt $2,230.8M, short-term debt $21,957.4M",
+    "FMP quote 2026-12-14: price $36.53, market cap $4.44B, 52-week low $35.03",
+    "StoneX press release 2026-12-01 (GlobeNewswire): acquisition of MST Financial, Australia - no new financing or equity issuance disclosed"
   ]
 }

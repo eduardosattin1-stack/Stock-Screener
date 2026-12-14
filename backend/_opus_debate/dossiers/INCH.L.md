@@ -1,6 +1,8 @@
 # Inchcape plc (INCH.L): a deep dive on management and the setup
 
-Prices are in pence on the London listing. The live quote is 678.5 pence (FMP, 2026-12-07). Sources: the transcripts of 2025-10-23, 2026-03-03 and 2026-07-28 (the last one read in full); FMP accounts to 2026-06-30; the company's web pages for the Q3 2026 update (2026-10-22), latest results, analyst consensus (as of 2026-11-26) and investor calendar; and Investegate summaries of the buyback notices. The full half-year statement and the Q3 call transcript exist only as PDFs that could not be read in this pass. The web-search allowance was used up, so no broader news search was possible.
+Prices are in pence on the London listing. The live quote is 690.5 pence (FMP, 2026-12-14), up from 678.5 pence at our last look on 2026-12-07.
+
+What changed since the last look (2026-12-07 to 2026-12-14): nothing dated. FMP returns no Inchcape news since 2026-12-01, and a web search found only the 2026-12-03 director-shareholding notice already covered below. A second model (week 2026-W50) argued that the moat does not hold up, citing the Deepal exit in Australia, BYD taking European distribution in-house, 15 contract exits in the first half of 2026 and the Q3 volume falls. Every one of those facts was already in this dossier; they support our view that the moat is narrow and eroding at the edges, and they do not change it. Sources: the transcripts of 2025-10-23, 2026-03-03 and 2026-07-28 (the last one read in full); FMP accounts to 2026-06-30; the company's web pages for the Q3 2026 update (2026-10-22), latest results, analyst consensus (as of 2026-11-26) and investor calendar; and Investegate summaries of the buyback notices. The full half-year statement and the Q3 call transcript exist only as PDFs that could not be read in this pass. The web-search allowance was used up, so no broader news search was possible.
 
 ## 1. Narrative arc
 
@@ -65,6 +67,14 @@ Reliability is medium: good on cash, weak on Asia-Pacific.
 - "Portfolio management" now covers contracts won only recently, so headline contract wins overstate lasting growth.
 - A new Asia-Pacific head, Ian Burton, started around the beginning of August 2026. New leaders often reset expectations, and his first full-year results are due on 2027-02-25.
 - The Chief People Officer's transaction on 2026-12-03 was an award exercise with shares sold to cover tax and costs. It carries no signal.
+
+## 7b. The second model's moat case, checked
+
+- Deepal in Australia: the exit was already recorded here (Q3 update, 2026-10-22). The second model dates the hand-over from 2026-10-21 to 2027-03-31; we could not read that schedule in a primary source.
+- BYD in-sourcing in larger European markets: confirmed in the 2026-03-03 call ("BYD continuing to in-source distribution in medium to large-scale markets in Europe"), and management called it "a BYD-only dynamic".
+- Contract exits: the 2026-07-28 call confirms exits, including the Geely contracts in the Americas.
+- Volumes and guidance: Asia-Pacific down 37%, Australia down 50%, Americas up 10% in a market up 24%, margin guidance cut to about 5.5% (2026-10-22). All already counted.
+These describe a narrow moat that is wearing at the edges. They do not show the core Americas and Europe and Africa franchises breaking.
 
 ## 8. Capital-allocation verdict
 

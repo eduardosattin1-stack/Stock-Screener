@@ -1,23 +1,22 @@
 {
  "symbol": "0175.HK",
- "verdict": "CONFIRMED",
+ "verdict": "CONFIRMED_WITH_CORRECTIONS",
  "kill_fact": null,
  "corrections": [
-  "The volume read is one month old. November 2026 (company filing, 1 December): 312,237 units, +1%; exports 107,295, +155%; sales in China (total less exports) 204,942 against 268,337, -24%. Same split as October, so the bear's one-channel dependence stands and did not worsen. Two new negatives: exports were flat on October (107,153), and plug-in hybrids fell 26% year on year. None of the bear's stated confirming events has occurred in the data seen: exports did not fall year on year, and the last reported gross margin was about 18.0% (third quarter), above the 17% line.",
-  "The full-year sales target of 3.45m units is out of reach: 2,857,901 sold in eleven months leaves 592,099 for December against a run rate near 312,000. Expect a miss of roughly 8%. The base value uses trailing profit, not the target, so no level moves.",
-  "Trailing profit sums to RMB 17.67bn on attributable quarterly figures (4,837 + 4,925 + 4,166 + 3,742m), against the record's 17.73bn. Worth under HK$0.10 a share; no level changed.",
-  "The bear's 2.5-2.8% return on capital does not fit reported profit: RMB 17.67bn against common equity of RMB 99.6bn at 30 September is about 18%. Supplier credit funds part of that (current liabilities exceed current assets by RMB 8.7bn), so the working-capital caveat stands.",
-  "Limits of this check: web search was unavailable, so the reported European limits on Chinese hybrids and the cause of the share-price fall from HK$13.14 (30 November) to HK$12.23 were not independently checked. The 30 September figures come from a data provider, not the filing itself. The record's sop_breakdown was also read, to test the fair-value inputs."
+  "The bear's 'return on invested capital about 2.5-2.8%' does not fit the reported numbers. First-half 2026 operating profit was RMB 8.77bn (about RMB 17.5bn annualised) and attributable profit RMB 8.97bn, against shareholders' equity of RMB 94.6bn and debt including leases of RMB 13.0bn at 30 June 2026. That is a return on capital in the mid-teens before any credit for net cash, not under 3%. The 'earns below its cost of capital' line of attack does not hold. The real weakness is that profit is flat: first-half profit of RMB 8.97bn was down about 3.5% on the RMB 9.29bn of the first half of 2025.",
+  "Net cash: the strict figure of RMB 35.87bn at 30 September (cash RMB 48.99bn less bank debt, bonds and leases, with pledged deposits excluded) stands. The 30 June balance sheet shows cash and short-term investments of RMB 69.5bn against debt of RMB 13.0bn, and current liabilities RMB 15.0bn above current assets. So the drop in the third quarter and the supplier-funded working capital are both real. The adverse case already halves the cash. No level moves.",
+  "New negative not in the bear case: the US House passed a ban on Chinese-made cars on 2026-12-10. Geely has almost no sales in the United States, so this changes little directly. It adds to the trade-barrier pattern, alongside the European hybrid quota.",
+  "Limits of this check: web search was unavailable (the shared budget for this turn was used up). The European hybrid quota (Regulation (EU) 2026/2614, 191,780 cars, 2026-12-01 to 2027-06-18) and the November sales figures were therefore taken from the dossier and the 2026-12-07 skeptic pass (HKEX filing of 2026-12-01) and not re-fetched today. The balance-sheet and profit figures come from FMP statement data, not the filing itself."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "Geely Automobile HKEX filing, 'Unaudited sales volume in November 2026', 2026-12-01: total 312,237 (+1%), exports 107,295 (+155%), plug-in hybrids 62,902 (-26%), eleven-month total 2,857,901 (+3%), eleven-month exports 1,012,118 (+166%)",
-  "Geely Automobile HKEX next day disclosure return, 2026-12-07: 10,786,595,597 shares in issue excluding 63,212,000 treasury shares; the only change was 67,500 employee option shares at HK$9.56. The 11.073bn diluted count in the valuation is conservative",
-  "Geely Automobile HKEX filing, 2026-11-24: RMB 2.5bn two-year unsecured notes at 1.44%, investor put after one year, proceeds for a subsidiary's working capital. Neutral to net cash at issue; no sign of funding stress",
-  "StockAnalysis quarterly statements (secondary source), 30 September 2026: third-quarter net income RMB 4,837m, gross margin 17.97%, cash RMB 48,990m, debt including leases RMB 13,124m, so net cash RMB 35.87bn, matching the record. FMP first-half 2026 statement agrees on the diluted share count of 11.073bn; FMP quote 2026-12-07 HK$12.23, 52-week low HK$11.76"
+  "FMP statements (Geely interim results), 2026-06-30 half-year: revenue RMB 171.2bn, operating income RMB 8.77bn, net income RMB 8.97bn, diluted shares 11.073bn; equity RMB 94.6bn, total debt RMB 12.98bn, current liabilities RMB 189.8bn vs current assets RMB 174.7bn",
+  "Geely Automobile HKEX filing, 'Unaudited sales volume in November 2026', 2026-12-01 (cited via the 2026-12-07 skeptic pass and the 2026-12-14 dossier): 312,237 units (+1%), exports 107,295 (+155%), domestic about -24%",
+  "FMP quote 2026-12-14: HK$14.47 (+7.1% on the day), 52-week range HK$11.76-25.62, 200-day average HK$17.90",
+  "New York Post via FMP news, 2026-12-10: US House passed a ban on Chinese-made cars"
  ],
  "carried_from_book": "regime"
 }

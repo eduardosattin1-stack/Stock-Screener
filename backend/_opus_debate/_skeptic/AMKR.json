@@ -1,20 +1,27 @@
 {
- "symbol": "AMKR",
- "verdict": "REFUTED",
- "kill_fact": "No primary-source proof of durable pricing power or returns above cost of capital, so the deterministic moat-erosion flag stands. Per FMP's filing-derived data, ROIC was 14.96% in FY2021 and 14.79% in FY2022, then fell to 6.84% (FY2023), 6.23% (FY2024) and 5.98% (FY2025). The TTM figure to 2026-09-30 is only 7.64%, below a roughly 9-10% cost of capital even at the best margin quarter in the file (Q3-2026 gross margin 18.3%, operating margin 11.3%). Capex is 22.4% of TTM revenue and 2.37x depreciation, and management guides 2026 capex to over 30% of sales (2026-10-26 call). The Arizona commitment is about $12B across both phases, against a $7.88B market cap. TTM free cash flow is negative (FCF yield -2.0%) and total debt rose from $1.52B (2026-03-31) to $2.59B (2026-09-30). The customer advance payments and the $3B NVIDIA multi-year agreements (disclosed 2026-10-21) fund capacity. They are not evidence of contracted price floors, so they do not prove pricing power. A commodity OSAT is reinvesting more than its market value at sub-WACC returns, which is the terminal-erosion pattern, not mispriced cheapness. The stock is at $31.81 against a 52-week high of $96.68 (down 8.6% on 2026-11-24), which shows the market is repricing exactly this risk.",
- "corrections": [
-  "Bear-case inputs verify against the 2026-09-30 10-Q (filed 2026-10-27). Total debt is $2.595B (including $127M of leases) and cash plus short-term investments are $2.376B, so net debt is $218M, matching the record. Diluted shares are 249.5M (record ~248M) and Q3 revenue is $1.991B. No numeric correction is needed.",
-  "The 'returns falling' description is multi-year, measured from the 2021-22 peak. TTM ROIC (7.6%) is up off the FY2025 trough (6.0%) but is still below the cost of capital, so the uptick does not rebut the moat flag."
- ],
- "correction_severity": "minor",
- "kill_scope": "moat",
- "revised_fv_px": null,
- "corrections_typed": [],
- "evidence": [
-  "AMKR 10-Q for the quarter ended 2026-09-30 (filed 2026-10-27, via FMP balance sheet and income statement): total debt $2,594.6M vs $1,522.9M at 2026-03-31; cash plus short-term investments $2,376.2M; Q3 revenue $1,990.6M, gross profit $363.5M (18.3%), operating income $224.7M, diluted EPS $0.76, diluted shares 249.5M.",
-  "FMP key metrics from 10-K filings for FY2021-FY2025 and TTM to 2026-09-30: ROIC 14.96% / 14.79% / 6.84% / 6.23% / 5.98% / TTM 7.64%; TTM capex/revenue 22.4%, capex/depreciation 2.37x, FCF yield -1.98%.",
-  "Q3-2026 earnings call, 2026-10-26: capex 'over 30% of sales, while historically, it has been in the low to mid-teens'; customers 'providing advance payments tied to future capacity requirements' (capacity financing, not price).",
-  "FMP quote, 2026-11-24 close: $31.81 (down 8.6% on the day), market cap $7.88B, 52-week range $29.95-$96.68; 50-day average $43.50, 200-day average $56.14."
- ],
- "carried_from_book": "regime"
+  "symbol": "AMKR",
+  "verdict": "REFUTED",
+  "kill_fact": "The $40 base fair value (about 14.5x consensus 2027 EPS of $2.75) only holds if Amkor's growth spending creates value, which needs a return above its cost of capital. The primary record says it does not yet. Trailing ROIC is 7.6% against a roughly 9-10% cost of capital for a cyclical OSAT. Capex is 2.4x depreciation, and capex of $2.5-3.0bn in 2026 is over 30% of sales (CFO, Q3 call 2026-10-26). Trailing free cash flow is -$156m. Management itself warns that 2028 gross and operating margin will carry an underused Arizona plant (2026-07-27). No contract-level pricing power is disclosed: there are no take-or-pay terms and no price floors. The advance payments are prepayments that are returned as services are delivered, which makes them a liability and not a price guarantee. Without that proof, the no-growth earnings-power value is the right anchor. On the record's own numbers it is about $29, below the $30.55 price. The four -100% model reads are partly an artefact of treating growth capex as maintenance capex, but correcting that input does not rescue $40. Even the analyst-friendly EPV on 2027 consensus EBIT lands under the price.",
+  "corrections": [
+    "Base fair value re-derived on earnings power with no value credited to growth, because trailing ROIC of 7.6% is below the cost of capital. 2027 consensus EBIT $887m (FMP estimates, 7 analysts, read 2026-12-14). Tax at about 13%, matching the trailing effective rate of $88.5m on $710.9m pre-tax over the four quarters to 2026-09-30. That gives NOPAT of about $772m. Capitalized at 9.5%, the firm is worth about $8.13bn. Less net debt of about $0.8bn expected at end-2027 (the record's own bear schedule; it was $0.218bn at 2026-09-30 = $2.595bn debt less $2.376bn cash and short-term investments) and $0.04bn minority interest, equity is about $7.29bn. Over 249.5m diluted shares that is about $29.2, so $29.",
+    "Price anchor in risk_reward is stale: $31.81 (2026-11-24) vs a live quote of $30.55 (2026-12-14).",
+    "Moat alert not cleared: margins rose (gross margin 11.9% to 18.3%), but the only measure of returns is ROIC, and it is still below the cost of capital. The return on the $12bn Arizona build is unproven by management's own account."
+  ],
+  "correction_severity": "material",
+  "kill_scope": "numbers",
+  "revised_fv_px": 29.0,
+  "corrections_typed": [
+    {
+      "field": "base_fv_px",
+      "from": 40.0,
+      "to": 29.0,
+      "basis": "No-growth EPV, because trailing ROIC of 7.6% (FMP key-metrics TTM, 2026-12-14) is below the cost of capital. 2027 consensus EBIT $887m x (1-13%) = $772m NOPAT; /9.5% = $8.13bn; less ~$0.8bn end-2027 net debt (net debt was $0.218bn in the 10-Q at 2026-09-30) and $0.04bn minority interest = $7.29bn; /249.5m diluted shares = $29."
+    }
+  ],
+  "evidence": [
+    "10-Q for the quarter to 2026-09-30 (filed 2026-10-27): revenue $1.991bn, operating income $224.7m, diluted EPS $0.76; total debt $2.595bn (current $149.5m) vs cash plus short-term investments $2.376bn; minority interest $36.5m; 249.5m diluted shares.",
+    "Q3-2026 earnings call, 2026-10-26: CFO says capex is 'over 30% of sales' vs a historical 'low to mid-teens', peaking in 2028-29, and gives no normalized level; the Arizona commitment is about $12bn across both phases. Q2 call, 2026-07-27: 2028 to carry 'underutilized Arizona manufacturing in both gross margin and operating margin'; advance payments are 'returned back to the customer as we provide the services'.",
+    "FMP key-metrics TTM read 2026-12-14: ROIC 7.6%, capex 2.37x depreciation, free-cash-flow yield -2.1%. FY2021-2025 10-K cash flows: free cash flow averaged about $318m a year on net income averaging about $500m, even when capex was only $0.74-0.91bn.",
+    "FMP analyst estimates read 2026-12-14: 2027 EPS $2.75 avg (range $2.39-3.07), EBIT $887m; 2028 EPS $3.20. Live quote 2026-12-14: $30.55."
+  ]
 }

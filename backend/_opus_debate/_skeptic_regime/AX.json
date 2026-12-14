@@ -2,15 +2,19 @@
   "symbol": "AX",
   "verdict": "CONFIRMED",
   "kill_fact": null,
-  "corrections": "None load-bearing. Tangible book verifies: 2026-09-30 equity $3,288.8M less goodwill/intangibles $271.5M = $3,017M over ~56.7M shares (market cap $4.94B / $87.10) = ~$53.2/share, matching the record's $52.7-53.2 anchor; P/TBV ~1.64x, P/B ~1.50x. Q1 FY27 GAAP diluted EPS $2.25 (adjusted $2.34) vs $1.94 a year earlier; FY26 EPS $8.48 -> base $105 is ~12x a forward run-rate of ~$9 or ~2.0x TBV for a ~16% ROE lender, not a stale peak anchor. The September-quarter credit event (two syndicated cash-flow loans charged off, ~$67.5M net, reserve ~1.36% -> ~1.16%) is confined to a $459M book of $25.9B loans and is already in the bear case at $66 (1.25x TBV); no evidence found of further charge-offs, regulatory action, dilution or litigation since the 2026-10-29 print. Residual risk (unproven, not a kill): the reserve drawdown makes the January 2027 print the real test of whether this was a one-off.",
+  "corrections": [
+    "Earnings quality caveat (not a level change): the Sep-2026 quarter's net income of $129.6M was held up by a roughly $43M fall in the loan-loss reserve that absorbed about $67.5M of net write-offs on two syndicated cash-flow loans. Without that reserve release, pre-tax earnings would be about $30-40M lower, roughly $0.45-0.55 a share after tax. The record's trailing EPS of about $8.78 (2.25+2.16+2.15+2.22) is therefore a little flattering, but the base of $104.6 is about 11.9x trailing EPS and about 1.97x tangible book for a bank earning about 16-17% on equity, which still holds after a normalization of about $0.5.",
+    "Tangible book checks out against the 10-Q balance sheet dated 2026-09-30: equity $3,288.8M less $271.5M goodwill/intangibles = $3,017M over about 56.7M shares, which is about $53.2 a share. That matches the record's $52.7-53.2, so the bear level of $65.6 (about 1.25x TBV) is internally consistent.",
+    "No hidden disqualifier was found in FMP news or press releases from 2026-10-29 to 2026-12-14: no new litigation, regulatory action, dilution or capital raise. The stock sits at its 52-week low of $79.23-79.50 (50-day average $88.6), so the market is pricing credit fear rather than a newly disclosed event."
+  ],
   "correction_severity": "minor",
-  "kill_scope": "thesis",
-  "revised_fv_px": null,
+  "kill_scope": "numbers",
+  "revised_fv_px": 104.6,
   "corrections_typed": [],
   "evidence": [
-    "2026-10-29 Axos Financial 10-Q / balance sheet for quarter ended 2026-09-30 (filed 2026-10-29, via FMP): total equity $3,288.8M, goodwill $271.5M, no preferred stock, total assets $30.84B",
-    "2026-10-29 Business Wire, Axos Financial Reports First Quarter Fiscal Year 2027 Results: net income $129.6M, diluted EPS $2.25 vs $1.94 (Q1 FY26)",
-    "2026-10-29 Axos Q1 FY2027 earnings call: two syndicated cash-flow loans charged off, syndicated cash-flow book $459M, low-to-mid-teens FY27 loan growth guidance with $2.8B pipeline",
-    "2026-11-25 FMP quote: AX $87.10, market cap $4.94B, 52-week range $80.18-$105.74"
+    "Axos Financial 10-Q, quarter ended 2026-09-30, filed 2026-10-29 (FMP balance sheet): total equity $3,288.8M, goodwill+intangibles $271.5M, total assets $30.84B",
+    "Axos Financial press release, Business Wire 2026-10-29: Q1 FY2027 net income $129.6M, diluted EPS $2.25 (vs $1.94 a year earlier)",
+    "FMP quarterly income statements, filings 2026-01-29 / 2026-04-30 / 2026-08-20 / 2026-10-29: diluted EPS 2.22 / 2.15 / 2.16 / 2.25, about $8.78 trailing",
+    "FMP quote 2026-12-14: AX $79.50, year range $79.23-105.74, market cap $4.51B"
   ]
 }

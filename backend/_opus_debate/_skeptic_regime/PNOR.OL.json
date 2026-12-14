@@ -1,23 +1,21 @@
 {
   "symbol": "PNOR.OL",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "Second unprovided legal claim, missing from the bear case: Hemla Africa Holding AS (the indicted subsidiary that holds the Congo stake) is also the defendant in a Norwegian civil lawsuit for compensation. The 2025 annual report (Note 26) gives no amount, books no provision and calls it a contingent liability. No level is moved because no amount is disclosed.",
-    "The court case will probably not be settled within the 12-month horizon. The annual report expects a trial of about 10 weeks from late 2026, a ruling in 2027, and an appeal by either side as the most probable next step. A first ruling should not be treated as the end of the legal discount.",
-    "The net current assets are less liquid than they look. At year-end 2025, USD 14.4M of the USD 15.1M of inventory was materials and supplies, not crude oil. Inventory was USD 15.7M at 30 September 2026 (its mix at that date was not read). Giving it no value removes about USD 13.2M after minorities, or NOK 0.9 a share: the base case would be about NOK 13.0 and the adverse case about NOK 5.8. This is a stress test, not a correction, because spares reduce future field spending.",
-    "The open question in the 2026-11-30 skeptic note is largely resolved. The Congo clean-up provision of USD 29.6M at year-end 2025 is matched by USD 31.7M already advanced to an operator-managed escrow account, held outside current assets. No further deduction is needed for Congo on those figures.",
-    "Not verified in this run: the Q3 2026 report and presentation (20 November 2026) are PDFs our tools could not render and the web-search allowance was used up. The Q3 output figure, the May 2027 cargo date, whether the trial has started, the size of any penalty sought and the Aje sale status therefore remain unconfirmed. The USD 20M and USD 45M legal charges are judgements with no filing behind them.",
-    "Process note: while checking the numbers this skeptic also read the record's sop_breakdown and second_opinion_check fields, which are outside the bear-only field list. The bull thesis was not read."
+    "No load-bearing number moved. FMP Q3 2026 balance sheet (2026-09-30) confirms zero debt, cash USD 72.86M, minority interest USD 20.33M, equity attributable to the parent USD 146.8M (about NOK 10.3 a share at USD/NOK 10.004 and ~142.4M shares implied by FMP market cap NOK 1.609bn / NOK 11.30). Fair value NOK 14.0 is about 1.36x attributable book, which is not stretched for a no-debt producer with pre-funded decommissioning (USD 48.6M long-term investments incl. escrow vs USD 40.1M non-current liabilities).",
+    "The cash balance fell USD 12.9M in Q3 2026 (85.7M -> 72.9M) with no cargo lifted; with no lifting expected before about May 2027, cash will keep draining through overhead and capex, so the payout catalyst is genuinely SOFT and 5+ months out. This is already in the record (catalyst_status SOFT_EXTENDED) and does not break the arithmetic.",
+    "Unverified, not a kill: the Hemla Africa Holding gross-corruption trial status and the USD 24.68M alleged-payment figure could not be checked against Okokrim or the company (web search budget exhausted this run, no FMP news for the listing). The record already carries a USD 20M legal charge in base and USD 45M in the bear case; a confiscation plus fine at the upper end would push value toward the NOK 6.7 bear, not below it.",
+    "Thesis weakness noted but priced: a depleting asset (~8 years of reserves, 14% 2025 reserve replacement), ~59% net-of-state-take barrels, and a non-operated position. This is a harvest/run-off value case, not a compounding one; the discount to NOK 14 is modest and the adverse case (-41%) exceeds the upside to fair value (+24%)."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "PetroNor E&P Annual Report 2025 (reserves statement dated 29 April 2026, read in full text from filings.xbrl.org): gross proven and probable oil of 86.9 million barrels, 14.6 million net to PetroNor at 16.83%, stated before royalties and taxes; 14% of 2025 output replaced; 1,110,370 barrels kept after royalty, cost oil and tax oil. Royalty and tax oil of USD 50.0M is consistent with the roughly 59% share in the record.",
-    "PetroNor E&P Annual Report 2025, Notes 11, 12, 19, 26 and 27: inventory USD 15.1M, of which materials and supplies USD 14.4M; clean-up advances USD 31.7M against a provision of USD 29.6M; Aje receivable USD 13.5M; civil lawsuit against Hemla Africa Holding; no provision or contingent liability recognised for the January 2026 indictment.",
-    "FMP balance sheet at 30 September 2026: cash USD 72.9M, no debt, current assets USD 89.3M against current liabilities of USD 24.1M (net USD 65.2M); 142.36M weighted shares. The adverse case recomputes: 120 - 6 + 57 - 30 - 45 = USD 96M, or NOK 6.7 a share at USD/NOK 9.885.",
-    "FMP quotes 2026-12-07: PNOR.OL NOK 11.86, USD/NOK 9.884, Brent USD 92.06. The company's press-release page, read 2026-12-07, lists nothing after the 20 November 2026 interim report: no trial outcome, Aje sale or payout announced."
+    "FMP balance-sheet-statement PNOR.OL Q3 2026 (period end 2026-09-30): cash USD 72,858,935; total debt 0; minorityInterest USD 20,331,227; totalStockholdersEquity USD 146,820,233; longTermInvestments USD 48,632,764; otherNonCurrentLiabilities USD 40,133,084",
+    "FMP balance-sheet-statement PNOR.OL Q2 2026 (period end 2026-06-30): cash USD 85,724,523 (Q3 cash decline USD 12.9M with no cargo)",
+    "FMP quote PNOR.OL 2026-12-14: price NOK 11.30, market cap NOK 1,608,632,462 (implies ~142.4M shares), 52-week range NOK 9.65-18.58",
+    "PetroNor 2025 annual report (dated 2026-04-30), Note 26 and reserves statement, as cited in dossiers/PNOR.OL.md: civil claim against Hemla Africa Holding undisclosed in size, no provision; 14% reserve replacement; Okokrim indictment 2026-01-26"
   ]
 }

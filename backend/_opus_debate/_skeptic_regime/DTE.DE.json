@@ -1,0 +1,21 @@
+{
+  "symbol": "DTE.DE",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Net debt EUR 137.5bn incl. leases at 2026-09-30 verifies against the Q3 2026 balance sheet (total debt EUR 145.7bn, cash EUR 8.2bn, lease liabilities EUR 35.7bn). Minority interest on the group balance sheet is EUR 28.4bn - the look-through SoP correctly values only the ~54.5% T-Mobile stake rather than consolidated free cash flow.",
+    "Footnote: the bear SoP's T-Mobile leg ($79.6bn at $130) implies ~1.12bn T-Mobile shares; FMP's market cap at $158.27 implies ~1.06bn. If the lower count is right the bear leg is ~EUR 0.7/share lower (bear ~EUR 24.0 vs 24.7). Not adopted as a typed correction because T-Mobile's share count is ambiguous across vendor snapshots and the gap is inside the stress-case noise.",
+    "The Starlink/800 MHz threat is already in the tape: T-Mobile trades at $158.27 vs a 52-week high of $224.75 (~-30%), and DTE at EUR 27.24 is near the middle of its 23.53-34.36 range; management said on 2026-11-05 investors are already pricing the SpaceX threat. The bear case at T-Mobile $130 is a further -18% stress, not the current mark.",
+    "Q3 2026 (2026-11-05) raised 2026 EBITDA AL guidance (~EUR 47.6bn) and FCF (~EUR 20.1bn), proposed EUR 1.10 dividend and up to EUR 2bn 2027 buyback - no hidden disqualifier (no covenant, dilution or regulatory action found). German broadband line losses remain the weakest operating claim."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP balance sheet DTE.DE Q3 2026 (period end 2026-09-30): totalDebt EUR 145.694bn, cash EUR 8.22bn, netDebt EUR 137.474bn, lease liabilities EUR 35.714bn, minorityInterest EUR 28.396bn",
+    "FMP quotes 2026-12-14: DTE.DE EUR 27.24 (52w 23.53-34.36); TMUS $158.27 (52w 143.75-224.75); EURUSD 1.0753",
+    "Reuters 2026-11-05: Deutsche Telekom lifts 2026 outlook, plans up to EUR 2bn buyback; Reuters 2026-11-05: Deutsche Telekom says investors already pricing in SpaceX wireless threat",
+    "Business Insider 2026-11-06: Hoettges on Starlink mobile needing land-based network spend to compete"
+  ]
+}

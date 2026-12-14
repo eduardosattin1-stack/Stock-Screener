@@ -3,119 +3,48 @@
  "generated_for": 1,
  "dossiers": [
   {
-   "symbol": "BBIO",
+   "symbol": "DBVT",
    "catalyst_live": true,
    "catalyst_status": "PENDING_HARD",
-   "dated_milestone": "2026-11-27 FDA PDUFA target action date, BBP-418 NDA for LGMD2I/R9. Priority Review, no advisory committee planned. Reconfirmed in the Q3-2026 release dated 2026-10-29.",
-   "fair_value_target": 83,
-   "downside_floor": 70,
-   "kill_risk": "The event is real but only a small part of BridgeBio's value, and most of the approval looks priced in. BBP-418 is filed on a 12-month interim read of a surrogate marker (glycosylated alphaDG) plus motor and lung data. A CRL, a delay, or a narrow accelerated-approval label (for example a demand for confirmatory 36-month FORTIFY data; EU regulators have reportedly already asked for 36-month data, pushing the EU filing to 1H-2028) would take roughly $8-10 a share off. Approval adds only about $4, because Attruby revenue ($253M in Q3) drives the stock and the shares already ran from $66.8 to $79.2 into the date. The setup is sell-the-news shaped: the payoff is asymmetric the wrong way even at a high approval probability.",
+   "dated_milestone": "2027-09-29",
+   "thesis_summary": "On 30 Nov 2026 the FDA accepted the VIASKIN Peanut BLA for children aged 4-7 (filed 29 Sep 2026) under STANDARD review, not the Priority Review DBV asked for. The PDUFA target date is 29 Sep 2027. That turns the approval decision into a dated, binding event, but it is 289 days away, past the 183-day new-seat window, and lands at the end of the company's stated cash runway (\"into Q3 2027\", $165.7M cash on 30 Sep 2026). The filing-acceptance gate the board relied on has fired, and it came out the worse way (standard clock): the stock is $8.57 against the board's $15.70 and a $10.27 reference in the skeptic note. The nearer dated gate is 1 Feb 2027. By then Fareva Amboise, the sole commercial manufacturer, must pass an independent mock pre-approval inspection under Amendment No. 1 of the 30 Sep 2026 letter of intent. That is a manufacturing gate, not an approval. Binary: an approval leg worth about $17 per ADS on a fully diluted, post-financing count, against a failure leg of about $2.",
    "resolution_driver": "FDA_approval_decision",
    "staging": false,
-   "thesis_summary": "The FDA decision on BBP-418 (LGMD2I/R9, the first potential therapy for the disease) is dated 2026-11-27, 17 days out. It is binding, has not fired, and resolves on its own facts. The basis: Phase 3 FORTIFY met all primary and secondary endpoints at the 12-month interim, the review is Priority, no AdCom is planned, and October data showed cardiac and disease-marker normalization. The company has said it is launch-ready, with more than 600 genetically confirmed patients identified and the US field force deployed. The downside is cushioned by a commercial franchise: Attruby US net revenue was $253.2M in Q3-26 and cash is $1.5B. The other side of that cushion is that BBP-418 is a minority value driver in a $15.4B market cap, so the approval leg is small.",
    "valuation_method": "binary_prob",
-   "win_prob": 0.88,
+   "fair_value_target": 17,
+   "downside_floor": 2,
+   "win_prob": 0.55,
+   "kill_risk": "Load-bearing claim: the dated 29 Sep 2027 PDUFA resolves on the product's own merits. Two things can stop it. (1) Manufacturing: the sole commercial site, Fareva Amboise, reportedly carries FDA warning-letter history and must pass a mock pre-approval inspection by 1 Feb 2027. Failing that, or the real FDA inspection, points to a CRL on manufacturing grounds whatever the clinical data say. DBV already received a CRL in 2020. (2) Financing: the runway ends inside Q3 2027, so a dilutive raise before the PDUFA is near-certain (going-concern doubt is in the 10-Q; about $100M of ATM capacity is left). At current prices that adds roughly 20-30M ADS, and an unfavourable raise could push the per-ADS win leg below $15.",
    "discrepancies": [
-    "live_price: board 66.8 -> live 79.2. Per the FMP quote on 2026-11-10 the stock is up 18.6% since the June board mark (50d avg 69.79, 200d avg 72.68, 52-wk range 62.06-93.42), so much of the approval appears priced in.",
-    "dated_milestone: board null -> 2026-11-27 PDUFA. The date sat only in the stale debate block; the Q3-26 release (2026-10-29) reconfirms it. No major-amendment extension was found; one third-party aggregator labels it 'extended' but its own page lists 11-27, and no company or FDA source backs an extension.",
-    "valuation_method: board null -> binary_prob. A single dated FDA decision.",
-    "fair_value_target: board null -> 83 (win leg). Arithmetic: ~194.8M shares ($15.43B / $79.2). BBP-418 risk-free NPV is about $3.3B, roughly $17/share, assuming ~$0.6-0.8B peak in an ultra-rare indication. The market already prices about 85% of it, so approval adds about 15% x $17 = ~$2.5, plus a ~$1.3 de-risking re-rate: 79.2 + 3.8 = ~83.",
-    "downside_floor: board null -> 70 (lose leg). A CRL more likely means delay or resubmission than an outright kill, so it takes about 50-60% of the $17/share BBP-418 value, or ~$9: 79.2 - 9.2 = ~70. The Attruby franchise and $1.5B cash keep the stock well above the June max-fear print (~62-67), which is likely stale-low for the floor.",
-    "win_prob: board null -> 0.88. Priority NDA, every endpoint met, no AdCom, and the company says it is launch-ready; capped below 0.9 because the approval rests on an interim surrogate (accelerated-approval path).",
-    "Cash: skeptic's figure of $940.2M (3/31/26) -> $1.5B at 9/30/26 per the Q3 release. Attruby: $180.6M Q1 -> $253.2M Q3."
+    "catalyst_status: board SOFT_EXTENDED (debate) -> live PENDING_HARD - the FDA accepted the BLA on 30 Nov 2026 with a PDUFA target of 29 Sep 2027 (company press release), so the approval date is now binding. The acceptance / priority-review gate the board used (around 28 Nov 2026) has FIRED, and it came out standard review, not priority.",
+    "dated_milestone: board null (debate: 'around 28 Nov 2026 filing acceptance') -> live 2027-09-29 PDUFA - acceptance happened 30 Nov 2026. The secondary dated gate, the Fareva mock pre-approval inspection on 2027-02-01, is noted but is not the resolving event.",
+    "live_price: board 15.70 (as of 2026-06-23) -> live 8.57 (FMP quote 2026-12-14; 52-week range 7.46-26.19, 200-day average 15.17) - the board price is stale by about 6 months and fell further after the standard-review news.",
+    "valuation_method: board null -> binary_prob - the outcome is a single FDA approve / CRL event.",
+    "fair_value_target: board null (debate implied about $22; skeptic about $19) -> 17 - starts from the record's own $2.0-2.1B equity value after the launch raise. The skeptic's share count is used: 10-Q Note 16 shows 142.6M warrant shares, which gives about 95M fully diluted ADS at 5 ordinary shares per ADS. Add about 25M ADS for the raise that standard review now makes certain before the PDUFA ($200M at about $8). 2.05B / ~120M = about $17.",
+    "downside_floor: board null (debate $2.50; skeptic $2.20) -> 2 - the record's $180-240M wind-down value divided by about 95-120M ADS gives $1.5-2.5. The midpoint is about $2.",
+    "win_prob: board null -> 0.55 - the VITESSE Phase 3 met its primary endpoint. The probability is cut for manufacturing CRL risk at the sole site (Fareva Amboise) and for DBV's 2020 CRL history.",
+    "days_to_milestone: board null -> 289 (2026-12-14 to 2027-09-29) - outside _basket13_inject.MAX_MILESTONE_DAYS (183)."
    ],
-   "dossier_note": "Live record (FMP quote and press releases, plus web search, 2026-11-10). The PDUFA date is still 2026-11-27, reconfirmed in the Q3-26 release of 10-29. No CRL, extension, or AdCom has been announced, and the catalyst has not fired. Days to milestone: 17.\n\nBinary R:R at $79.2:\n- Win leg 83: +3.8, about +4.8%.\n- Lose leg 70: -9.2, about -11.6%.\n- Payoff ratio about 0.41.\n- EV = 0.88 x 3.8 - 0.12 x 9.2 = +2.2/share, about +2.8%.\n- Breakeven win probability is about 71%.\nThe asymmetry is unfavorable because BBP-418 is an ultra-rare asset (LGMD2I, ~7k US+EU patients) inside a $15.4B company whose value is driven by Attruby. Idiosyncrasy holds, but the dated event explains only a fraction of the share price.\n\nTAKEOUT LENS (bio):\n- BBIO is a commercial-stage, multi-asset company with three near-term PDUFAs. Beyond BBP-418, infigratinib for achondroplasia has a PDUFA of 2027-02-04 (Priority Review), and encaleret for ADH1 is filed. That makes it strategically scarce for large-cap cardio-renal or rare-disease buyers; Novartis and Amgen are illustrative.\n- No named comparable deal was verified in this pass, so the win leg is NOT lifted for takeout. It is undated optionality only.\n- The regime caveat applies: XBI at a 5-year high means the ~85-88% approval probability is already rich in the price.\n\nOther notes:\n- Board live_price 66.8 dates from June.\n- The October 5 BBP-418 cardiac-marker release (HS troponin normalization) strengthens the label case.\n- The EU path has slipped, reportedly to a 36-month-data filing in 1H-2028. That is irrelevant to the US date but signals regulator appetite for longer data.\n\nSources: FMP quote and press releases (BBIO, 2026-11-10); GlobeNewswire Q3-26 release (2026-10-29); musculardystrophynews.com 'FDA to decide on potential first therapy for LGMD2i by late November'; biospace.com acceptance release (2026-05-27)."
+   "dossier_note": "Live record (2026-12-14). FMP quote: $8.57, basic market cap $538.5M, which implies about 62.8M basic ADS. DBV press release of 30 Nov 2026: BLA accepted, Standard Review, PDUFA 29 Sep 2027. The 4-7 age filing was submitted 29 Sep 2026 with a priority request, which the FDA declined. So the approval decision moved from the board's priority-case \"around late May 2027\" to 29 Sep 2027 (SLIPPED in substance), but it is now dated and binding, hence PENDING_HARD. WINDOW FLAG for the CRO: 289 days out, over the 183-day new-seat limit, and the PDUFA falls at the end of the cash runway (Q3-26 release: $165.7M cash, funding \"into Q3 2027\"; Q3 net loss about $64.5M). Nearest dated gate: 2027-02-01, when Fareva Amboise must pass the independent mock pre-approval inspection (no critical findings, no repeat observations, every finding closed) under LOI Amendment No. 1 (30 Sep 2026). It is binding but is a manufacturing gate, not the resolving event. ARITHMETIC. Share count: 314.4M ordinary + 142.6M warrant shares = about 457M ordinary / 5 = about 91.4M ADS, about 95M with options and RSUs (accepting the skeptic's 10-Q Note 16 reading). Assumed raise before the PDUFA: about $200M at about $8, so +25M ADS, about 120M in total. Win leg: $2.0-2.1B equity / 120M = $16.7-17.5, call it $17. Lose leg: $180-240M wind-down / 95-120M = $1.5-2.5, call it $2. EV at p=0.55: 0.55*17 + 0.45*2 = $10.25 against $8.57, about +20% gross over about 9.5 months before further dilution. Upside $8.43 against downside $6.57, about 1.3:1. TAKEOUT LENS: the product has pivotal data and a filed BLA, but it has a single manufacturing site and enters a crowded market (Xolair holds a food-allergy label). Nearest comparable: Nestle / Aimmune (Palforzia oral peanut immunotherapy), announced Aug 2020 at about $2.6B equity just after approval. Palforzia then failed commercially and Nestle sold it to Stallergenes Greer in 2023, so the comp argues against a takeout premium. I did not lift the target. Plausible acquirers: Nestle Health Science, ALK-Abello, Stallergenes Greer. All are speculative, and none creates or moves a milestone. No new financing or Fareva news after 30 Nov turned up in FMP news or the web search (the 8 Dec voting-rights notice only). The share count from that notice was not re-read. Sources: GlobeNewswire 2026-11-30 (BLA acceptance), 2026-10-28 (Q3-26 results); Benzinga 2026-11-30; BioPharm International (PDUFA set for September 2027)."
   }
  ],
  "cro": [
   {
-   "symbol": "BBIO",
-   "verdict": "TRADE_WITH_CONDITIONS",
-   "live_price": 79.22,
-   "live_edge_check": "Live price $79.22 (FMP quote 2026-11-10; IBKR last 79.23, bid/ask 79.19/79.27). This is the same price the dossier used ($79.2), so the edge has not shrunk since the dossier. Against the dossier legs (win 83, lose 70): upside +3.78 (+4.8%), downside -9.22 (-11.6%), payoff ratio 0.41, EV = 0.88 x 3.78 - 0.12 x 9.22 = +2.22/share (+2.8%), breakeven win probability about 71%. The edge is positive only through the 0.88 probability, and the payoff is the wrong way round (risk $2.4 to make $1). One CRL wipes out about 2.4 approvals' worth of gain. At ~$76.5 the R:R is about 1:1 (+6.5/-6.5) and EV is about +4.9/share (+6.4%), and today's low was $76.60, so that level is reachable. Entering at $79.2 means a thin, probability-dependent edge. A limit closer to 1:1 keeps the edge clearly positive even if the approval probability is a little rich.",
+   "symbol": "DBVT",
+   "verdict": "NO_TRADE",
+   "live_price": 8.57,
+   "live_edge_check": "FMP quote 2026-12-14: $8.57 (prev close 8.26, day range 8.30-8.89, 52w 7.46-26.19). This matches the dossier's own repriced figure. The board's $15.70 (as of 2026-06-23) is stale by about 45%. Dossier binary legs are $17 win and $2 loss at p=0.55. Upside is +$8.43 (+98%) against downside -$6.57 (-77%), so R:R is about 1.28:1. EV is 0.55*17 + 0.45*2 = $10.25, about +20% gross over about 9.5 months. The $17 win leg already assumes a pre-PDUFA raise of about $200M at about $8; a raise below that pushes the win leg under $15 (dossier kill_risk). At p=0.55 the breakeven win leg is about $13.94, so about one more unfavourable raise erases the edge. The edge exists on paper, but it is thin and it is exposed to a dilution event that lands BEFORE the catalyst and is near-certain.",
+   "tradeability_note": "Equity: about 440k ADS today on NASDAQ, about $3.8M notional. That is adequate ADV for a sleeve-sized position, and no short leg is needed. A binary-outcome option expression would need an expiry past 29 Sep 2027 (Oct 2027 or a Jan 2028 LEAP). On a $540M-cap ADR those strikes are likely thin, and I did not verify their open interest. Tradeability is not the binding constraint; the window and financing are.",
+   "window_note": "FAILS. The resolving event is the PDUFA on 2027-09-29 (standard review; the FDA declined priority on 30 Nov 2026). That is 289 days out, past _basket13_inject.MAX_MILESTONE_DAYS (183), so the inject layer rejects it as a new seat. The date has already slipped in substance, from the priority-case late May 2027 to late Sep 2027. The PDUFA also falls at the end of the stated cash runway ('into Q3 2027', $165.7M cash, going-concern doubt in the 10-Q), so a dilutive raise lands inside the window before the event resolves. The only gate within 183 days is the Fareva Amboise mock pre-approval inspection on 2027-02-01. It is a manufacturing gate, not the resolving event, and its passing does not by itself pay out the spread. Revisit once the PDUFA is inside 183 days (about 2027-03-30), after the financing has printed and the Fareva mock-inspection result is known.",
+   "driver_confirmed": "FDA_approval_decision, confirmed: the BLA was accepted 30 Nov 2026 with a PDUFA of 29 Sep 2027. There is a secondary manufacturing gate (Fareva mock PAI, 1 Feb 2027). No other name is in this batch, so there is no same-driver overlap.",
    "conditions": [
-    "Equity only, with a limit of $76.50 or lower (about a 1:1 payoff against the 83/70 legs). Do not chase above $77.50, where the payoff ratio falls below about 0.75 and EV falls below about +4%.",
-    "Entry must fill before 2026-11-25. Do not open a new position in the last 2 sessions before the 2026-11-27 PDUFA.",
-    "Exit on the FDA action: take profit on approval (target ~$83, sell-the-news shaped). On a CRL or extension, exit and do not average down. If a 3-month major-amendment extension is announced before entry, the trade is void.",
-    "Do not use options for this trade (see tradeability). Do not lift the win leg for takeout optionality; it is undated and was not comp-verified in the dossier."
-   ],
-   "tradeability_note": "Equity is easy to trade: 90-day average dollar volume is about $214M a day, the quoted spread is 1 bp (79.19/79.27), and no short leg or borrow is needed. Options are NOT acceptable. In the Jan-15-2027 chain, the 80 call is 3.80/7.80 (about 69% wide, OI 152) and the 80 put is 4.30/6.80 (about 45% wide, OI 278). Midpoint IV is about 40-44% against 38% 30-day realized vol. The quoted markets are too wide to express a binary of +4.8%/-11.6%.",
-   "window_note": "PDUFA is 2026-11-27 (Priority Review, no AdCom planned), 17 days out, reconfirmed in the Q3 release of 2026-10-29. It has not slipped: no major-amendment extension was found, and the single aggregator 'extended' label is unbacked. The instrument is equity, so expiry does not matter. For reference, the first monthly past the date with margin would be Jan-15-2027 (Dec-18 is only 3 weeks after). That expiry exists but is untradeable on spread. The risk to the window is an FDA extension of the action date (+3 months), not timing against an expiry.",
-   "driver_confirmed": "FDA_approval_decision confirmed: the FDA action on the BBP-418 NDA (LGMD2I/R9) resolves on its own facts. This is the only name in the batch, so there is no same-driver overlap to flag."
+    "Re-nominate only when the 2027-09-29 PDUFA is within 183 days (on/after about 2027-03-30)",
+    "Only after the pre-PDUFA financing has priced: recompute the per-ADS win leg on the post-raise count, and it must stay >= about $15",
+    "Only if Fareva Amboise passed the 2027-02-01 mock pre-approval inspection with no critical or repeat findings",
+    "Weekly-diagnosis skeptic (REFUTED, 27.8d old, not fresh) must be refreshed; it also flagged 1.1:1 R:R on the larger share count"
+   ]
   }
  ],
- "survivors": [
-  "BBIO"
- ],
- "director": {
-  "picks": [],
-  "watchlist": [
-   {
-    "symbol": "BBIO",
-    "blocked_by": "No cap is full; caps were abolished on 2026-08-11. Two things block it. (1) Expression gate: valuation_method=binary_prob allows only defined-risk structures, and the CRO found the only usable options untradeable (Jan-15-2027 80C quoted 3.80/7.80, about 69% wide; 80P about 45% wide; Dec-18 too close to the date and thin). The CRO's only acceptable trade is equity, which the binary gate forbids. (2) Entry price: at the live $79.2 the payoff is inverted (+4.8% / -11.6%, payoff ratio 0.41, EV +2.8%, breakeven win probability about 71%), so it does not clear the median held seat.",
-    "would_enter_if": "Before 2026-11-25 (no new entry in the last 2 sessions before the 2026-11-27 PDUFA), price trades at or below $76.50, where the payoff against the 83/70 legs is about 1:1 and EV about +6.4%, AND a defined-risk structure becomes quotable at a sane width, for example a Dec-18-2026 or Jan-15-2027 call spread with a combined bid/ask under about 15% of the debit. If the FDA extends the action date by 3 months before entry, the trade is void.",
-    "intended_weight_pct": 12.5,
-    "note": "Promotion run. The thesis is intact: Priority NDA, FORTIFY met every endpoint, no AdCom, the date was reconfirmed on 10-29, and Attruby plus $1.5B cash cushion a CRL. The trade is not intact: the stock ran from 66.8 to 79.2 into the date, so most of the approval (about 85%) is priced in, and BBP-418 is about $17/share of a $79 stock. The name stays tracked to its 2026-11-27 resolution so this call can be scored.",
-    "stance_change_rationale": "I nominated BBIO first-in-line at $66.8 in June. At $79.2 the live re-check shows the approval leg mostly priced in (risk $2.4 to make $1), and the binary gate requires defined risk while the option markets are too wide. So I am de-prioritizing it on price and expression, not on the science, rather than forcing a seat that would dilute AGIO, SVRA and ANNX for a +2.8% EV."
-   },
-   {
-    "symbol": "PVLA",
-    "blocked_by": "No cap is full. It waits only on a fresh CRO survivor dossier; there is no current catalyst record in the repo.",
-    "would_enter_if": "A fresh dossier and CRO TRADE survivor with a live-price check and a dated milestone inside 2026.",
-    "intended_weight_pct": null,
-    "note": "Carried unchanged. This promotion run supplied no fresh dossier.",
-    "stance_change_rationale": null
-   },
-   {
-    "symbol": "MGNI",
-    "blocked_by": "No cap is full. It waits only on a fresh CRO survivor trade.",
-    "would_enter_if": "A fresh CRO survivor trade with a live-price check.",
-    "intended_weight_pct": null,
-    "note": "Carried unchanged. This promotion run supplied no fresh dossier.",
-    "stance_change_rationale": null
-   },
-   {
-    "symbol": "CLVT",
-    "blocked_by": "No cap is full. It waits only on a fresh CRO survivor dossier.",
-    "would_enter_if": "A fresh CRO survivor dossier.",
-    "intended_weight_pct": null,
-    "note": "Carried unchanged and still de-prioritized. This promotion run supplied no fresh dossier.",
-    "stance_change_rationale": null
-   },
-   {
-    "symbol": "EYPT",
-    "blocked_by": "No cap: FDA_clinical_readout and FDA/biotech carry no cap and there is no seat count. It is blocked only because this run had no fresh CRO survivor dossier or live-price check.",
-    "would_enter_if": "A fresh CRO survivor dossier with a live-price check and a milestone inside 2026.",
-    "intended_weight_pct": null,
-    "note": "Carried unchanged and still de-prioritized.",
-    "stance_change_rationale": null
-   },
-   {
-    "symbol": "DBVT",
-    "blocked_by": "No cap: the driver and cluster are uncapped and there is no head-count cap. It waits on a fresh CRO dossier.",
-    "would_enter_if": "A fresh CRO survivor dossier.",
-    "intended_weight_pct": null,
-    "note": "Carried unchanged and still de-prioritized.",
-    "stance_change_rationale": null
-   },
-   {
-    "symbol": "GERN",
-    "blocked_by": "No cap: the head-count cap was abolished on 2026-07-28, and the driver and cluster are uncapped. It waits on a fresh CRO dossier.",
-    "would_enter_if": "A fresh CRO survivor dossier.",
-    "intended_weight_pct": null,
-    "note": "Carried unchanged and still de-prioritized.",
-    "stance_change_rationale": null
-   },
-   {
-    "symbol": "PVLA_PLACEHOLDER_REMOVED",
-    "blocked_by": "n/a",
-    "would_enter_if": "n/a: this is a placeholder row, not a tradeable ticker.",
-    "intended_weight_pct": null,
-    "note": "Carried unchanged because promotion mode says to re-nominate non-promoted names as they are. Flagged for the operator: this is a data artifact and should be removed from the on-deck ledger by hand.",
-    "stance_change_rationale": null
-   }
-  ],
-  "passed": [],
-  "memo": "Promotion run, no seat added; the held book is unchanged: AGIO, SVRA and ANNX, each at 16.67% of NAV, all in FDA/biotech. The only survivor was BBIO, my own first-in-line nomination. It fails two separate tests at today's price and window. First, edge: at $79.2 (up 18.6% since the June $66.8 mark) the 83/70 legs give +4.8% / -11.6%, a payoff ratio of 0.41 and an EV of only +2.8%, carried entirely by the 0.88 approval probability. That is sell-the-news shaped and not as good as the median seat already held, so adding it would shrink every held seat to 12.5% for a thinner bet. Second, expression: it is a binary_prob name, so the hard gate allows only defined-risk structures, but the CRO priced the options as untradeable (Jan-27 80C about 69% wide, 80P about 45% wide) and approved equity only. There is no compliant structure. I kept BBIO on the watchlist as de-prioritized, with a concrete re-entry (at or below $76.50 plus a quotable defined-risk spread, filled before 11-25), so the call is scored at the 11-27 PDUFA rather than silently dropped. The other carried names are re-nominated unchanged, with no stance change, because this run supplied no fresh dossiers on them. Operator flag: 'PVLA_PLACEHOLDER_REMOVED' is a placeholder artifact in the on-deck ledger and should be cleaned up by hand. Cluster mix: 100% FDA/biotech across 3 seats (2 approval decisions, 1 clinical readout). This concentration is a judgement call, not a rule breach, and I would welcome driver diversity from the next full run. Regime notes: the M&A/XBI regime block is dated 2026-07 and is stale as of today (2026-11-10), so I ignored it. I did not lift the BBIO win leg for takeout. The DISCIPLINE phase is advisory only. It would actually favour BBP-418, an approval with near-term launch revenue that pays cash soon, so the pass is driven by price and expression, not by the phase."
- }
+ "survivors": [],
+ "director": null
 }

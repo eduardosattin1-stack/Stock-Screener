@@ -1,19 +1,16 @@
 {
   "symbol": "SMIN.L",
   "verdict": "REFUTED",
-  "kill_fact": "There is no value edge to underwrite: at the live 2,646p (FMP quote 2026-11-10) the record's own base fair value of 2,900p sits only about 9.6% above the price, while its adverse case of 2,200p is about 17% below, so the base-case discount is roughly half the 20%+ entry floor and the downside to the adverse case exceeds the upside to base. The load-bearing inputs verify (net cash GBP 1.76bn at 2026-07-31, about 282m shares after the buyback, continuing headline operating profit GBP 399m, organic growth 1.2% vs a 3-4% guide that was cut), which means the market already pays a fair multiple for a 1-2% grower with two growth misses, a GBP 20m Middle East drag guided through H1 FY27 and an unpriced US asbestos-liability transfer. The moat screen (erosion=CAP, below cost of capital) is not overturned by primary evidence: the only pricing-power proof is a +30bp John Crane margin and a management-defined 23.5% ROCE, a non-GAAP figure that does not establish durable returns above cost of capital on the continuing two-division group. The net cash is earmarked for the GBP 1.5bn structured return and buybacks, so it is not hidden upside.",
-  "corrections": [
-    "Share count about 282m confirmed (FMP market cap GBP 7.470bn / 2,646p = 282.3m), consistent with sop_bear; down from about 295m in October as the buyback ran.",
-    "Net cash GBP 1.761bn at 31 July 2026 (cash GBP 2.956bn less debt GBP 1.195bn) - sop_bear's GBP 1.76bn less ~GBP 0.1bn leakage is consistent; no level moves."
-  ],
+  "kill_fact": "No value edge at the live price: FMP quote 2,796p (2026-12-14) sits ABOVE the record's own 2,750p base fair value, with ~740p downside to the 2,050p bear against ~360p upside to bull, so the value-lane cheapness is fully priced. The pricing-power defence the moat alert demands is not confirmed by the primary numbers: on the FY26 statements (period to 2026-07-31) continuing gross margin FELL from 42.2% (FY25: 801/1,898) to 39.9% (FY26: 772/1,937) and statutory continuing operating profit fell from GBP 347m to GBP 303m on +2% revenue; the only pricing-power evidence is management's own 'pricing more than offset inflation' line and its self-defined 23.5% ROCE. Organic growth was flat in Q1 FY27 (quarter to 2026-10-31, John Crane -3%), a third straight quarter below guide, leaving the 4% FY27 guide back-end loaded.",
+  "corrections": "Moat screen partly an artifact: 'earns_below_cost_of_capital' is distorted by the GBP 1.8bn disposal gain and GBP 2.96bn cash on the 2026-07-31 balance sheet (operating capital ex-cash is only ~GBP 0.8bn, so continuing returns are not below cost of capital); but the screen's 'gross margin expanding' is wrong in the other direction (42.2% -> 39.9%). Share count: FMP market cap GBP 7.45bn / 2,796p implies ~266m shares vs ~282m in sop_bear; because the buyback spends the same net cash, the bear level is roughly unchanged (~2,000-2,140p) - no typed level moved. Net cash GBP 1,761m verified against the FY26 balance sheet.",
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "FMP live quote 2026-11-10: price 2,646p, market cap GBP 7.470bn, 52-week range 2,088-2,885p, 50-day average 2,671p",
-    "FMP balance sheet, FY ended 2026-07-31: cash GBP 2,956m, total debt GBP 1,195m, net cash GBP 1,761m",
-    "Smiths Group FY26 results call 2026-09-22: continuing headline operating profit GBP 399m, margin 20.6%, organic +1.2%, John Crane margin 23.9% (+30bp), ROCE 23.5% (company definition), CFO guides similar ~GBP 20m Middle East drag through H1 FY27, asbestos-liability divestment process launched",
-    "Smiths Group Q3 FY26 trading update 2026-05-21: FY26 organic growth guidance cut from 3-4% to around 2% on Middle East disruption"
+    "FMP quote SMIN.L 2026-12-14: price 2,796p, market cap GBP 7.45bn, 52w range 2,088-2,885p",
+    "FMP income statement FY26 (period end 2026-07-31) vs FY25: continuing revenue GBP 1,937m vs 1,898m; gross profit 772m vs 801m (GM 39.9% vs 42.2%); operating income 303m vs 347m; discontinued gain GBP 1,815m drives reported EPS 6.26",
+    "FMP balance sheet 2026-07-31: cash GBP 2,956m, total debt 1,195m, net cash 1,761m, goodwill+intangibles 624m, equity 2,605m",
+    "Smiths Group Q1 FY27 trading statement 2026-11-18 (as summarised in the forensic dossier; web re-check blocked by search budget): organic revenue flat, John Crane -3% organic, FY27 ~4% organic guide held, back-end loaded"
   ]
 }

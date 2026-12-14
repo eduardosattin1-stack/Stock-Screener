@@ -183,5 +183,44 @@
     "value"
    ]
   }
+ },
+ "2026-W51": {
+  "scope": "debated",
+  "exported_at": "2026-12-14T15:11:58",
+  "books": {
+   "000270.KS": [
+    "value"
+   ],
+   "0175.HK": [
+    "apex",
+    "value"
+   ],
+   "2601.HK": [
+    "apex",
+    "value"
+   ],
+   "2618.HK": [
+    "value"
+   ],
+   "ADBE": [
+    "apex",
+    "value"
+   ],
+   "BCRX": [
+    "value"
+   ],
+   "DECK": [
+    "value"
+   ],
+   "MGNS.L": [
+    "value"
+   ],
+   "STRA": [
+    "value"
+   ],
+   "SWON.SW": [
+    "value"
+   ]
+  }
  }
 }

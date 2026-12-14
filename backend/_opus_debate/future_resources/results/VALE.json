@@ -50,9 +50,9 @@
   "numeric_gate": "REJECT",
   "numeric_gate_reasons": [
     "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
-    "G1A_PRICE_MISMATCH(39%)"
+    "G1A_PRICE_MISMATCH(41%)"
   ],
   "computed": {
-    "price_drift_pct": 38.88
+    "price_drift_pct": 40.67
   }
 }

@@ -1,0 +1,16 @@
+{
+  "symbol": "PLAB",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No load-bearing number moved. FY2026 10-K figures (period ended 2026-10-31, filed 2026-12-09) verify the record's bear inputs: cash + short-term investments $639.9M, total debt $3.9M (leases only), noncontrolling interest $474.4M on the balance sheet, consolidated net income $178.1M vs $122.7M attributable (minorities take $55.4M = 31%), diluted EPS $2.09, revenue $871.4M, gross margin 32.9%. Parent equity $1,341M over ~59.0M shares = ~$22.7 book per share, so bear $16 = ~0.70x book and base $24 = ~1.06x book, consistent with the record. Price $19.63 confirmed (52-wk $18.75-$56.00). The weaknesses are real but already in the record's bear case and priced: the headline net cash overstates the shareholder claim by ~40% (JV cash at 50.01% ownership), FY2027 CapEx $300-350M exceeds FY2026 operating cash flow (~$302M), the fiscal Q1 2027 guide (adj EPS $0.26-0.39) annualizes to ~$1.30, putting base $24 at ~18x trough EPS - a stretch that rests on recovery, and the Korea 8nm payoff slipped to fiscal 2028. Catalyst is soft (SOFT_EXTENDED) and the MATCH Act China export exposure is unsized - a live, unquantified risk, not a confirmed disqualifier. No litigation, covenant breach (new $100M revolver is undrawn as described), or dilution found that breaks the thesis.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Photronics FY2026 balance sheet (10-K, period 2026-10-31, filed 2026-12-09, via FMP): cash+STI $639.9M, total debt $3.9M, minority interest $474.4M, parent equity $1,341.4M",
+    "Photronics FY2026 income statement (10-K filed 2026-12-09, via FMP): revenue $871.4M, gross profit $286.6M (32.9%), net income incl. NCI $178.1M, attributable $122.7M, diluted EPS $2.09, diluted shares 58.6M",
+    "Photronics fiscal Q4 2026 earnings call 2026-12-09 (per dossier): fiscal Q1 2027 guide revenue $203-223M, op margin 14-18%, adj EPS $0.26-0.39; FY2027 CapEx $300-350M; new $100M credit line; Korea 8nm revenue 'really in 28'",
+    "Nasdaq quote 2026-12-14 (FMP): PLAB $19.63, market cap $1.158B (~59.0M shares), 52-week range $18.75-$56.00"
+  ]
+}

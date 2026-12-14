@@ -1,21 +1,18 @@
 {
   "symbol": "CHWY",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
-  "kill_fact": null,
+  "verdict": "REFUTED",
+  "kill_fact": "No value-lane edge left after the catalyst fired: at the 2026-12-14 close of $26.72 (market value $10.50B, up from a 50-day average of $21.13) the record's own base fair value is $26.50, i.e. zero margin of safety. The cheapness is priced, not mispriced: TTM free cash flow $609.7M less $226.6M stock-based pay leaves ~$383M for owners, a ~3.6% yield on equity value, while net debt including leases is $499M at 2026-11-01 and the cash cushion was spent on $708M of buybacks and $553M of acquisitions funded partly by $592M of new borrowing (TTM to 2026-11-01). The $200M BC Partners repurchase at $24 (2026-12-11) adds roughly $200M more net debt and confirms the sponsor is still a seller into strength. The load-bearing bear inputs all verify; nothing in the filing supports a base above the price.",
   "corrections": [
-    "Stock-based pay is understated. The record says about $220M a year (1.7% of revenue). The FY2025 10-K cash-flow statement (filed 2026-03-25) shows $297.9M, and the FY2026 quarters are running higher: Q1 $66.9M (10-Q 2026-06-10) and Q2 $83.5M (10-Q 2026-09-09). Trailing stock pay is about $300M, roughly 2.3-2.4% of revenue. Trailing FCF of $568.1M verifies (89.5 + 70.8 + 232.0 + 175.8), so FCF after stock pay is about $268M, not $350M. At the $7.85B market cap that is about 29x, not 22x. The value cheapness is thinner than the record states.",
-    "The sop_bear FCF cross-check falls from about $13.5 to about $10.0 ($268M x 17 = $4.56B, less $0.508B net debt, divided by 402M shares). The record's chosen adverse level of $15.0 uses its gross-profit method, and those inputs verify (TTM gross profit $3.91B, net debt $507.9M, about 402M shares implied by market cap / price), so bear_px is left unchanged. The FCF path now points below it.",
-    "The claim that buybacks absorb the stock-pay dilution needs a qualifier. FY2026 H1 buybacks of $453.3M ($253.3M + $200.0M) came in the same half as $552.8M of acquisitions (Modern Animal, SmartPak) and $591.7M of new long-term debt (Q2 FY2026). The dilution offset is now partly debt-funded, and net debt went from about zero (ex-leases) to $507.9M including leases.",
-    "Catalyst: Q3 FY2026 results are due 2026-12-09 (Business Wire, 2026-11-18). This is a dated, binary print, not a hard catalyst. SOFT_EXTENDED stays appropriate."
+    "None numeric. Verified against the 10-Q for the quarter ended 2026-11-01 (filed 2026-12-09): cash plus short-term investments $612.5M vs debt $592.2M before leases (net cash ~$20M), capital leases $517.8M, FMP net debt incl. leases $499.3M; TTM FCF $609.7M, SBC $226.6M, buybacks $708.3M, acquisitions $552.8M, net debt issuance $591.7M. Bear arithmetic re-checked: 15 x $430M = $6.45B less ~$0.18B net debt = $6.27B / ~394M shares (402.2M diluted less 8.3M bought from BC Partners) = ~$15.9."
   ],
-  "correction_severity": "material",
+  "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "CHWY 10-K FY2025 (period ended 2026-02-01, filed 2026-03-25), cash-flow statement: stock-based compensation $297.9M, operating cash flow $691.6M, capex $129.2M, buybacks $262.5M (via FMP statements)",
-    "CHWY 10-Q Q2 FY2026 (period ended 2026-08-02, filed 2026-09-09): stock-based compensation $83.5M, acquisitions $378.0M, net debt issuance $591.7M, buybacks $200.0M, long-term debt $588.7M, lease liabilities $527.2M, cash $611.0M, net debt $507.9M (via FMP statements)",
-    "CHWY 10-Q Q1 FY2026 (period ended 2026-05-03, filed 2026-06-10): stock-based compensation $66.9M, acquisitions $174.8M, buybacks $253.3M (via FMP statements)",
-    "Chewy press release on Business Wire, 2026-11-18: fiscal Q3 2026 results to be reported 2026-12-09 before the market opens; FMP quote 2026-11-25: $19.52, market cap $7.85B, 52-week range $17.40-$37.34"
+    "Chewy 10-Q, quarter ended 2026-11-01, filed 2026-12-09 (SEC CIK 0001766502, via FMP balance sheet and TTM cash flow): cash $610.7M, ST investments $1.8M, LT debt $587.7M, ST debt $4.5M, capital leases $517.8M; TTM FCF $609.7M, SBC $226.6M, buybacks $708.3M, acquisitions $552.8M, debt issuance $591.7M",
+    "Chewy press release 2026-12-09 (Business Wire): Q3 FY2026 net sales $3.38B +8.3% (+6.4% excluding SmartPak and Modern Animal), gross margin 30.1%, net income $77.4M",
+    "Chewy press release 2026-12-11 (Business Wire): $200M repurchase of Class A shares from BC Partners affiliates at $24 per share, executed alongside a secondary block trade",
+    "FMP quote 2026-12-14: price $26.72, market cap $10.50B, 50-day average $21.13, 52-week range $17.40-$34.85"
   ]
 }

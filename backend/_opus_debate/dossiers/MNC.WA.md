@@ -1,8 +1,18 @@
 # Mennica Polska (MNC.WA) - a deep dive on management and the setup
 
-As of 2026-11-16. Price used: 38.00 zloty (PLN) on the Warsaw Stock Exchange, from the live FMP quote. Earlier committee review: 2026-10-26.
+As of 2026-12-14. Price used: 38.10 zloty (PLN) on the Warsaw Stock Exchange, from the live FMP quote (previous close 38.10, 52-week range 35.60-59.00). Last full committee review: 2026-11-16 at 38.00 zloty.
 
-**Source note.** Mennica Polska does not publish earnings-call transcripts, and FMP holds none for this listing (checked 2026-11-16). This dossier therefore rests on the company's filed numbers: FMP quarterly income, balance-sheet and cash-flow statements through 30 September 2026, the consolidated nine-month report published on 28 October 2026 (headline table read through money.pl), the company's current reports noted at our 2026-10-26 review, and press coverage of earlier quarters. No management quote appears below because none could be sourced. Where we infer a cause from the statements, we say so.
+**Source note.** Mennica Polska does not publish earnings-call transcripts, and FMP holds none for this listing (FMP stock news for MNC.WA since 2026-11-10 is empty, checked 2026-12-14). This dossier rests on the company's filed numbers: FMP quarterly statements through 30 September 2026, the nine-month report of 28 October 2026, and the company's current reports (ESPI) listed on money.pl and bankier.pl through 2026-12-04. No management quote appears below because none could be sourced. Where we infer a cause from the statements, we say so.
+
+## 0. WHAT IS NEW SINCE 2026-11-16 (dated current reports)
+
+- **2026-12-02, current report 47/2026:** the National Bank of Poland placed its annual order for circulation coins for delivery in 2027, worth 158.95 million zloty, paid within 14 days of each batch. The order for 2026 was 178.69 million zloty, so the 2027 order is about 11% smaller. This is a routine yearly order under the 2007 framework agreement, not new business, and its fall is in line with slowly shrinking cash use.
+- **2026-12-03:** the company reported that its offer in the Guatemalan central bank tender (990 million quetzal coins, total bid 25.26 million dollars, lodged 19 October 2026) was only PARTLY selected. The value of the selected part was not readable in the sources we could reach; at most it is about 25 million dollars (roughly 90 million zloty) of revenue spread over the delivery period, at mint margins - a few tenths of a zloty a share of profit at best.
+- **2026-11-27:** the company and a related entity signed an amendment to a bank credit line. Terms not readable; we read it as routine refinancing of the bullion and buy-out debt, not as a sign of stress (Altman Z-score 3.2).
+- **2026-11-18 to 2026-12-04:** five notices of share transactions by people with managerial responsibilities (MAR article 19). The direction, volume and price were not readable in the sources we could reach, so we give them no weight either way. Earlier 2026 notices concerned Multico, an entity linked to supervisory board chair Zbigniew Jakubas.
+- No property sale, no write-down, no dividend decision and no new periodic report since 28 October 2026. The next periodic report is the full-year 2026 report in spring 2027.
+
+None of these facts touches the load-bearing point of the earlier review: the screen's 9.77 zloty of 2025 earnings is mostly a non-cash property remeasurement, and recurring profit is far lower.
 
 ## 1. NARRATIVE ARC
 
@@ -50,6 +60,7 @@ Red flags:
 - Return on invested capital fell from 11.0% in 2023 to about 4.7% in 2025, our earlier estimate. The screen shows 8.3%, inflated by the remeasurement.
 
 Green flags:
+- The National Bank of Poland's yearly coin order for 2027 arrived on schedule (2026-12-02, 159.0 million zloty), and part of the Guatemala tender was won (2026-12-03): the mint franchise keeps working, though the home order is about 11% smaller than last year's.
 - Net debt eased from 680.5 to about 666-673 million zloty in the third quarter of 2026, as 41.2 million of debt was repaid.
 - The mint licence is real, and foreign coin contracts keep arriving (Colombia, 30 September 2026).
 - The property is real Warsaw land and buildings, and Mennica Towers and Residence were fully let in the first quarter of 2026.

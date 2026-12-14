@@ -49,12 +49,10 @@
   "trajectory": "STRENGTHENING",
   "source": "opus_fr_mod",
   "transcript_source": "fmp",
-  "numeric_gate": "WARN",
-  "numeric_gate_reasons": [
-    "G1A_PRICE_DRIFT(6%)"
-  ],
+  "numeric_gate": "PASS",
+  "numeric_gate_reasons": [],
   "computed": {
-    "price_drift_pct": 6.4,
+    "price_drift_pct": 1.77,
     "bear_return_pct": -21.93,
     "floor_distance_pct": 21.93,
     "rr_ratio": 0.71,

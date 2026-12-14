@@ -3,21 +3,20 @@
  "verdict": "CONFIRMED_WITH_CORRECTIONS",
  "kill_fact": null,
  "corrections": [
-  "Minor: the bear case says underlying earnings are not growing. Company-compiled consensus (2026-11-26) has adjusted pre-tax profit falling from 443m pounds in 2025 to 417m in 2026, then rising to 439m in 2027 and 464m in 2028. Net profit is flat in 2027 (298m to 299m) because the tax charge returns from about 28% to about 31%. So 2026 is a dip, not a forecast multi-year decline. No level changes.",
-  "Minor: buyback cash since June is about 141m pounds on the programme totals (205.5m at 2026-12-04 less 64.5m at 2026-07-03), not about 143m. The Peru and Costa Rica purchase, due to complete in Q1 2027, is not in net debt; its price was not found and the businesses had revenue of only about 48.7m in 2025. Both effects look small, so no level is restated.",
-  "Checked: 674m pounds of net debt, 73m of minority interests (2026-06-30) and 330.98m shares in issue (2026-12-04). The arithmetic for the 767 pence base and 325 pence adverse case adds up. The sop_breakdown field was read only to check the net-debt and per-share sums.",
-  "Not verified: the one-off tax benefit and the Deepal exit in the Q3 2026 statement, because only summaries of it could be read. The consensus tax rate is consistent with a one-off benefit. The price paid for Silver Star (70m pounds in the record) and the UK motor-finance indemnity (40m base, 75m adverse) are estimates, not disclosures. Each extra 10m pounds of liability takes about 3 pence off the value. The web-search allowance was used up, so no wider litigation search was possible.",
-  "Not a kill, but serious: Q3 2026 volumes rose 3% in a market up 9%, the Americas rose 10% in a market up 24%, and Australia fell 50% in a market up 1%. The full-year margin guide was cut to about 5.5%. At 680.5 pence the discount to the 767 pence base case is about 11%, which is a thin margin for a business losing share in two of three regions."
+  "Minor: 'underlying earnings are not growing' overstates it. Company-compiled consensus (2026-11-26) has adjusted pre-tax profit 443m (2025) -> 417m (2026) -> 439m (2027) -> 464m (2028); 2027 net profit is flat (298m -> 299m) only because tax normalises from ~28% to ~31%. 2026 is a dip, not a forecast multi-year decline. No level changes.",
+  "Minor: buyback cash since June is ~141m GBP (205.5m at 2026-12-04 less 64.5m at 2026-07-03), not ~143m. Shares in issue 330.98m (2026-12-04) vs 336.4m diluted used in the SoP - the adverse case is conservative on share count. Net debt 674m and minorities 73m at 2026-06-30 verified on FMP; the 760m adverse net-debt figure is an estimate including post-June buyback cash and is reasonable.",
+  "Unverified estimates, not disclosures: Silver Star purchase price, UK motor-finance indemnity (75m adverse), and the one-off tax benefit size (Q3 statement only readable via summaries). Each extra 10m GBP liability is ~3p of value.",
+  "Not a kill but serious: share loss in two of three regions (Q3 2026 APAC volumes -37% vs market +5%, Americas +10% vs market +24%), margin guide cut to ~5.5% twelve weeks after reaffirming ~6%, and the 691p price (FMP 2026-12-14) sits only ~10% below the 767p base case. No new dated news since 2026-12-01 (FMP news search empty)."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "Inchcape analyst consensus page, as of 2026-11-26: 2026 adjusted operating profit 549m, net interest 134m, pre-tax profit 417m, tax 116m, net profit 298m; 2027 pre-tax profit 439m, tax 136m, net profit 299m (GBP)",
-  "Inchcape latest-results page, Q3 2026 update (2026-10-22): 2026 operating margin about 5.5%, adjusted EPS growth about 10%, further action in Australia; H1 2026 adjusted net debt 329m GBP before leases, leverage 0.5x. Regional Q3 volumes are from the Investegate summary of the same update",
-  "FMP balance sheet INCH.L 2026-06-30: total debt 1,390m, cash 716m, net debt 674m, minority interest 73m, inventory 2,043m, trade payables 2,865m (GBP)",
-  "Investegate summary of the RNS buyback notice, 2026-12-07: 27,231,749 shares bought for 205.46m GBP since 2026-03-03; 330,976,487 shares in issue"
+  "Inchcape analyst consensus page, as of 2026-11-26: 2026 adj. operating profit 549m, net interest 134m, PBT 417m, tax 116m, net profit 298m; 2027 PBT 439m, net profit 299m (GBP)",
+  "Inchcape Q3 2026 trading update (2026-10-22): 2026 operating margin ~5.5%, adj. EPS growth ~10%, further action in Australia; regional Q3 volumes via Investegate summary",
+  "FMP balance sheet INCH.L 2026-06-30: total debt 1,390m, cash 716m, net debt 674m, minority interest 73m (GBP); FMP quote 2026-12-14: 691p",
+  "RNS buyback notice 2026-12-07 (Investegate summary): 27,231,749 shares bought for 205.46m GBP since 2026-03-03; 330,976,487 shares in issue"
  ],
  "carried_from_book": "regime"
 }

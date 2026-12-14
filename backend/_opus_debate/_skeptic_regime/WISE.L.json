@@ -3,19 +3,18 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "Price: WISE.L traded at 913.8p on 2026-12-07, against 903.8p in the record. At that price the 1,050p fair value is about 15% above and the 660p adverse case about 28% below. The fair value is unchanged, but the entry is slightly worse than the record says.",
-    "Strongest attack, which does not break the thesis: profit is not following revenue, and interest on customer balances after customer payouts (463.6m minus 112.7m = 350.9m dollars) exceeds the whole of half-year income before tax (334.9m). The full-year margin target needs about 27% in the second half. The company's revenue guidance already includes recent central-bank rate increases and assumes no change in the share of interest paid to customers, so neither is a cushion.",
-    "Own cash of about 80p to 85p per share is not free cash: a licensed payments group must hold regulatory capital. The half-year release text I could read gives no own-cash or capital-requirement figure, so I could not verify this number or the surplus, and I have not changed any level for it.",
-    "Not re-verified in this pass: the state consent-order status, the National Bank of Belgium remediation and the current status of the US class actions. These rest on the dossier and our earlier check. The web-search budget was used up, so a search for newer adverse news was limited to the company-news feed and recent SEC filings."
+    "Live price 912.2p (FMP quote 2026-12-14) vs 915.0p in the record - immaterial; ratios unchanged.",
+    "Bear case already carries the known disqualifiers (US securities class action filed Sept 2026, OCC charter refusal 2026-07-21, NBB remediation, US state consent orders); no new disqualifier found in FMP news through 2026-12-10.",
+    "Load-bearing margin/interest risk stands: Q2 FY27 net revenue +21% to $739.1m with take rate cut 3bps to 0.49% while FY27 IBT margin guide is only 'around the top of 20-25%' - profit growth lagging revenue, as the bear says. Share count ~1,019m (FMP diluted WASO 1,018.9m) matches the per-share schedule; the ~771m feed figure in older periods is a data artefact, not dilution."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "Wise Group plc Form 6-K filed 2026-11-13 (sec.gov, 0000950142-26-003018), half-year to 2026-09-30: net revenue 1,453.1m dollars (+23%), income before tax 334.9m (+9%, 23% margin), net income 249.2m (+6%). Technology +51%, marketing +46%, administration +41%, servicing +40%. Transaction expense -12% to 229.7m, with a non-comparable 28m currency item in the prior year. The anchor is current and the bear's figures verify.",
-    "Same 6-K: guidance for the year to March 2027 is net revenue growth of 17.5% to 20% at constant currency and a margin before tax around the top of 20% to 25%. The Brussels prosecutor matter is fully settled with no admission of wrongdoing; no amount is given in the filing. A MarketBeat call summary (2026-11-12, secondary source) says management called it not material.",
-    "Form 6-K filed 2026-12-01 (sec.gov, 0001654954-26-010250): buyback of up to 405m pounds is running, with 557,639 Class A shares bought 23-27 November 2026 and held in treasury. Form 6-K filed 2026-11-19: note programme updated, no issue size stated.",
-    "FMP data feed, read 2026-12-07 (secondary source): WISE.L 913.8p, GBP/USD 1.299, about 1,019m weighted shares. Recomputed adverse case: 3.3bn dollars of revenue x 20% margin x (1 - 25% tax) / 1,019m shares / 1.299 = about 37.4p of earnings; at 17.5 times that is about 654p, which supports the record's 660p."
+    "Wise Group plc Q2 FY27 trading update, GlobeNewswire 2026-10-15: net revenue $739.1m (+21% YoY), cross-border take rate 0.49% (-3bps), customer holdings $43.5bn, FY27 revenue growth upper half (17.5-20%) cc, IBT margin around top of 20-25%.",
+    "Wise Group plc H1 FY27 results, GlobeNewswire 2026-11-12 (headline via FMP press-releases; full text 403 here): H1 net revenue +23% to ~$1.5bn, guidance reiterated.",
+    "Pomerantz LLP notice, GlobeNewswire 2026-09-29: securities class action filed against Wise Group plc (NASDAQ: WSE) - already in the record's bear_thesis.",
+    "FMP quote WISE.L 2026-12-14: 912.2p, 52w range 754-1101.5p; FMP income statement WSE FY27 Q2 diluted WASO 1,018.9m."
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "symbol": "WTFC",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No load-bearing number moved. The deterministic moat-erosion flag (gross-margin eroding, earns below cost of capital) is a bank-accounting artefact: gross margin and ROIC (FMP shows 3.6%, built on a negative 'invested capital') are meaningless for a deposit-funded bank. On the bank measures that matter, returns are RISING, not eroding: ROE 10.4% (FY2021) -> 11.0% (FY2024) -> 11.3% (FY2025) -> about 12.5-13% annualized 9M-2026 (net income $700.1M on ~$7.3-7.5B equity); return on tangible common equity about 15%, above a ~10-11% cost of equity. Pricing power evidence: net interest margin held 3.50-3.59% for 11 straight quarters through a rate-hiking cycle while deposits grew ~8% annualized. Bear-side facts verify: tangible book per share = ($7,289.5M equity - $425M preferred - $914.7M goodwill/intangibles) / 67.6M shares = about $88.0 at 2026-09-30 (vs about $92 at 2026-06-30); AOCI widened from -$420.8M to -$863.8M in Q3-2026; bear $100 = ~1.14x that TBV, consistent. Residual bear risks (lagged CRE losses in a hiking cycle, AOCI sensitivity to the 10-year near 5%, insider selling, no buyback, sector-wide drawdown) are priced and already in the record's bear case; the 17% upside to $155 fails the regime's 20% entry bar at $132.15, which the record already states.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Wintrust press release 2026-10-19 (GlobeNewswire, 'Reports Record Net Income'): 9M-2026 net income $700.1M / $9.89 diluted EPS vs $600.8M / $8.25 in 9M-2025; pre-tax pre-provision income $1.0B.",
+    "Wintrust Q3-2026 10-Q balance sheet (filed 2026-11-04, via FMP): total equity $7,289.5M incl. $425M preferred, goodwill+intangibles $914.7M, AOCI -$863.8M (Q2-2026 10-Q filed 2026-08-05: AOCI -$420.8M, equity $7,525.1M).",
+    "Wintrust FY2021-FY2025 10-K data (via FMP key-metrics): ROE 10.4%, 10.6%, 11.5%, 11.0%, 11.3% - returns flat-to-rising, not eroding.",
+    "Wintrust Q3-2026 earnings call 2026-10-20: net interest margin 3.51%, within 3.50-3.59% for the last 11 quarters; provisions $20-30M for seven consecutive quarters; loans and deposits +8% annualized."
+  ]
+}

@@ -1,1 +1,21 @@
-{"symbol": "GPP.WA", "verdict": "SKIPPED_LOW_CONVICTION"}
+{
+  "symbol": "GPP.WA",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Nine-month 2026 net profit attributable to shareholders is PLN 197.4m (Q1 62.7 + Q2 65.6 + Q3 69.1), not PLN 201.2m; 201.2m is profit from continuing operations INCLUDING minorities (63.9 + 67.0 + 70.3). Attributable 2026 EPS with a Q3-like Q4 is ~PLN 3.87 on 68.9m shares, so the bear's ~PLN 3.80 and PLN 50 bear level stand; arithmetic intact.",
+    "The bear's 'Q4 similar to Q3' is generous to the bull: Q4 is seasonally the weakest quarter (Q4 2025 net profit PLN 54.4m vs Q3 2025 64.7m). A seasonal Q4 (~PLN 59m) gives 2026 EPS ~PLN 3.72, within rounding of the record's anchor - no level moved.",
+    "Net cash verifies: 2026-09-30 cash + short-term investments PLN 214.4m vs total debt PLN 153.4m (incl. PLN 30.0m leases) = ~PLN 61m, ~PLN 0.9/share, under 2% of a PLN 58.6 price - the bear's 'no structural floor' is correct.",
+    "Price verified at PLN 58.6 (+7.1% on 2026-12-14, 52-week high 59.4, low 37.0); FMP stock news returned nothing for the move. Reward-to-risk at the record's own levels (+21% to 71 vs -15%..-37% to bear 50) is thin, but that is a sizing/entry question the record already discloses, not a broken fact."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP quarterly income statements (Grupa Pracuj reported results), Q1-Q3 2026: revenue PLN 209.4m / 216.1m / 222.6m; net profit attributable PLN 62.7m / 65.6m / 69.1m; Q1 2025 net profit PLN 64.7m (Q1 2026 decline confirmed); Q4 2025 net profit PLN 54.4m; weighted shares 68,898,190.",
+    "FMP balance sheet 2026-09-30 (Q3 2026 report): cash PLN 207.4m, short-term investments PLN 7.0m, total debt PLN 153.4m incl. non-current leases PLN 30.0m, goodwill PLN 474.6m, deferred revenue PLN 271.4m.",
+    "FMP quote 2026-12-14: PLN 58.6, +7.13% on the day, day high = 52-week high PLN 59.4, 52-week low PLN 37.0, market cap ~PLN 4.04bn.",
+    "Grupa Pracuj Q3 2026 results release 2026-11-19 (per dossier, revenue PLN 222.6m +8.5% y/y, adjusted EBITDA PLN 106.5m +9.3%) - revenue figure cross-checks to FMP Q3 2026 line; the 2030 strategy (2025-05-27) PLN 1.0bn 2027 organic revenue target needs ~+15-18% growth from ~PLN 845m TTM (sum of last four quarters PLN 845.1m verified)."
+  ]
+}

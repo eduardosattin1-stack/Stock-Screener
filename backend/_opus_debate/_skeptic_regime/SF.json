@@ -1,0 +1,16 @@
+{
+  "symbol": "SF",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "The deterministic TERMINAL-EROSION flag (earns below cost of capital, returns falling) does not survive the 10-Q: for a broker-bank, FMP's ROIC runs on a NEGATIVE invested capital (deposit-funded balance sheet, investedCapital -26.3B at FY2025), so the 6.9% ROIC is an artifact. On the Q3 2026 10-Q (filed 2026-11-04): tangible common equity = 6,046M equity - 685M preferred - 1,549M goodwill/intangibles = 3,812M; trailing four-quarter common net income (Q4-25 255M + Q1-26 251M + Q2-26 217M + Q3-26 225M) = 948M, so return on tangible common equity is about 25% and on common equity about 18%, well above a ~10-11% cost of equity and UP from FY2025 reported ROE of 11.4% (which carried the Q1-2025 legal accrual). Returns are rising, not falling; moat alert refuted. Minor: Q3 2026 diluted shares are 160.1M (record's sop_bear uses ~158M) - moves the US$44 bear case by under US$1, not typed. The bear's strongest live points stand as risks, not kills: the 30% fall matches the broker peer group (a factor drawdown, not a company-specific mispricing), institutional revenue -14% y/y in Q3 2026, slightly negative Q3 wealth net new assets, ~US$3.6B of 2026 loan growth tilted to fund banking into a Fed hike, and a soft catalyst (no takeover floor). No litigation, covenant, dilution or regulatory disqualifier found in recent filings/news.",
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "SF Form 10-Q Q3 2026 (filed 2026-11-04, via FMP statements): total equity 6,046.2M, preferred 685.0M, goodwill+intangibles 1,548.6M -> TCE ~3,812M; Q3 common NI 224.8M, diluted EPS 1.40, diluted shares 160.1M",
+    "SF Forms 10-Q Q1/Q2 2026 (filed 2026-05-04, 2026-08-05) and 10-K FY2025 (filed 2026-02-24): common NI 251.4M, 217.2M, Q4-2025 255.0M -> TTM ~948M, ROTCE ~25%",
+    "FMP key-metrics FY2022-FY2025 (annual filings): ROE 12.4% / 9.9% / 12.9% / 11.4%; investedCapital negative every year (bank balance sheet) - the source of the spurious below-cost-of-capital ROIC",
+    "FMP quote 2026-12-14: US$62.51, 52-week range 62.14-89.83, at the low"
+  ]
+}

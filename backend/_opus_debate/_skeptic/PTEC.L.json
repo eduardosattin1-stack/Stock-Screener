@@ -1,24 +1,21 @@
 {
-  "symbol": "PTEC.L",
-  "verdict": "REFUTED",
-  "kill_fact": "The moat flag stands: there is no primary-source proof of durable pricing power or durable returns above the cost of capital, and the newest company statement points the other way. On 2026-11-10 Playtech said rival suppliers of the Past Motor Racing product at Hard Rock Digital are now expected to have a more material impact on its wallet share into 2027. That product drove the 2026 profit jump, and the customer is adding competitors within about a year of launch. The same statement gives 2027 analyst consensus adjusted EBITDA of EUR 266m, against more than EUR 300m guided for 2026, and warns of a larger Brazil hit if the market shutdown is not lifted and a full year of higher UK duty. Statutory returns are still thin even in the record half: H1 2026 profit before tax was EUR 113.0m, but EUR 69.0m was fair-value gains on equity stakes and EUR 11.7m gains on derivative options. The remaining EUR 32.3m is about 4% a year before tax on roughly EUR 1.5bn of equity. This is a failure to prove a moat, not a valuation break: the arithmetic behind the 490p base value survives the check.",
-  "corrections": [
-    "The record is stale on a load-bearing event. It says no November 2026 trading update was found, but one was released on 2026-11-10: FY2026 adjusted EBITDA above EUR 300m (was above EUR 270m), with explicit 2027 headwinds from Past Motor Racing competition, Brazil and UK duty. The bear thesis does not mention the new Hard Rock suppliers or the Brazil shutdown.",
-    "Hard Rock Digital stake: the half-year accounts carry it at EUR 246.7m (third-party valuation, 2026-06-30), against EUR 80m in the base case and EUR 50m in the bear case. It is an unrealised private-company mark.",
-    "Net cash: EUR 39.2m at 2026-06-30. About EUR 30m of Snaitech-related payments remain, due in H1 2027 (CFO, 2026-09-10). A fully provided EUR 28.9m NorthStar loan guarantee also has to be funded, so adjusted net cash is about EUR -20m, not EUR +10m.",
-    "Net effect on the base value is about zero, so no level is moved. With core EBITDA cut from EUR 220m to EUR 195m (total EUR 250m, below the EUR 266m 2027 consensus): 5.5 x 195 = 1,073, plus investment income 330, plus Hard Rock stake 247, less 20 = EUR 1,630m; over 278m shares at 0.835 = about 489p, against 490p in the record. This relies on accepting the full Hard Rock mark.",
-    "Adjusted EBITDA leaves out real staff costs: EUR 15.9m of share options and EUR 13.4m of incentive arrangements in H1 2026. Reported EBITDA was EUR 86.8m against EUR 162.5m adjusted. The company's free cash flow figure (EUR 101.0m) starts from adjusted EBITDA, so it leaves out the EUR 36.3m of incentive payments made in the half.",
-    "In the other direction, adjusted profit before tax was EUR 111.9m in H1 2026, about 15% a year on equity before tax. Returns did rise; what is missing is proof that they last, given the company's own 2027 warnings.",
-    "Litigation: the previous skeptic file said Playtech had been named as a defendant. That was wrong. The New Jersey court denied Evolution's motion to add Playtech on 2026-06-05, without prejudice, and no claim had been served when the half-year results were approved. Trade press reports a hearing on the motion to dismiss on 2026-11-17; no ruling was found."
-  ],
-  "correction_severity": "minor",
-  "kill_scope": "moat",
-  "revised_fv_px": null,
-  "corrections_typed": [],
-  "evidence": [
-    "Playtech plc Trading Update RNS, 2026-11-10 (investis newsid 2120859): FY2026 adjusted EBITDA expected above EUR 300m; 2027 consensus EUR 266m; third-party Past Motor Racing suppliers expected to have a more material impact on wallet share into 2027; larger Brazil impact in 2027 if the shutdown is not lifted; first full year of the higher UK Remote Gaming Duty in 2027.",
-    "Playtech plc interim results RNS, 2026-09-10 (proactiveinvestors.com/rns/details/1935026): adjusted EBITDA EUR 162.5m, reported EBITDA EUR 86.8m, profit before tax EUR 113.0m including EUR 69.0m equity-investment and EUR 11.7m derivative fair-value gains; free cash flow EUR 101.0m; net cash EUR 39.2m; Hard Rock Digital stake EUR 246.7m; Caliente carrying value EUR 706.3m; one Mexico customer 14.1% of revenue; UK revenue down 8%; NorthStar guarantee provision EUR 28.9m; Evolution matter a contingent liability with no claim served.",
-    "Playtech H1 2026 results call, 2026-09-10 (FMP transcript): Hard Rock contribution to 'trend toward a lower but more sustainable level' as it introduces other suppliers in Florida; EBITDA and margin to normalise in H2 and to an extent into 2027; about EUR 90m of Snaitech outflows remained at end-2025, over EUR 60m paid in H1 2026, the rest due in H1 2027.",
-    "FMP quote, 2026-12-07: 374.8p, market cap GBP 1,041m (about 278m shares), 52-week range 261-456p."
-  ]
+ "symbol": "PTEC.L",
+ "verdict": "REFUTED",
+ "kill_fact": "Moat erosion is not disproved by the primary numbers. Statutory continuing operating profit was EUR 40.6m in H1 2026 on EUR 422m revenue (statutory EBITDA EUR 90.4m against the EUR 163m adjusted figure), after statutory operating losses of EUR -58.6m in H1 2025 and EUR -24.4m in H2 2025. Annualised, that is about EUR 80m of EBIT on about EUR 1.5bn of equity, roughly a 5% return, below the cost of capital. The rising 'adjusted' returns depend on items management excludes (exceptionals nearly half of H1 2026 adjusted EBITDA per the 2026-09-10 call) and on non-recurring World Cup Caliente distributions. Nothing shows durable pricing power. The company's own 2026-11-10 trading update guides 2027 lower: Brazil's betting shutdown, the first full year of the higher UK Remote Gaming Duty plus a new 25% UK remote-betting duty from April 2027, and US rivals copying its first-to-market player-account product, with consensus 2027 EBITDA about EUR 266m (-12%). That is an eroding franchise with regulated-market tax take rising and its product edge being copied, and the screen's terminal-erosion flag stands.",
+ "corrections": [
+  "Net cash on the 2026-06-30 balance sheet is EUR 72m (cash EUR 426.7m less EUR 354.4m debt including leases), not the EUR 39m company-defined figure; the bear SoP's 'net cash zero after Snaitech payments' is conservative but not a load-bearing level change.",
+  "Share count verified: FMP market cap GBP 1.047bn at 376.7p implies about 278m shares; H1 2026 weighted diluted 286.9m. The bear's 278m is consistent.",
+  "Live price 376.7p (2026-12-14) vs the record's 375.4p - immaterial."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Playtech H1 2026 interim accounts (period to 2026-06-30, via FMP income statement): revenue EUR 422.3m, statutory operating income EUR 40.6m, EBITDA EUR 90.4m; H2 2025 operating income EUR -24.4m, H1 2025 EUR -58.6m.",
+  "Playtech balance sheet 2026-06-30 (FMP): cash EUR 426.7m, total debt EUR 354.4m incl. EUR 39.3m leases, long-term investments EUR 1.147bn, equity EUR 1.509bn.",
+  "Playtech trading update 2026-11-10: FY2026 adjusted EBITDA > EUR 300m but 2027 to absorb the Brazil shutdown, the full-year UK Remote Gaming Duty increase and US competition for its player-account product; consensus 2027 EBITDA ~EUR 266m (per forensic dossier, sourced to the company update).",
+  "Playtech interim results call 2026-09-10: analyst noted exceptional items were nearly half of H1 2026 adjusted EBITDA (transcript, per forensic dossier)."
+ ],
+ "carried_from_book": "regime"
 }

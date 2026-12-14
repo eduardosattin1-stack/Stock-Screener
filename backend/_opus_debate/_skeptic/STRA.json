@@ -3,24 +3,19 @@
  "verdict": "CONFIRMED",
  "kill_fact": null,
  "corrections": [
-  "No valuation level moves. The share count of 21.88M is right: live market cap of $1,131.5M / $51.707 = 21.88M, and common stock of $219K at 9-30 is consistent with it. The 2026-11-30 skeptic file's change to 21.4M shares used a weighted average and should not be carried forward.",
-  "Net cash: cash and securities of $138.6M less $102.9M of leases is $35.7M. The record uses about $9M, which is $26.7M (about $1.20 a share) more cautious. I did not trace that deduction; the unpaid back-pay reserve of about $13.9M explains roughly half. It errs against the stock, so it is left unchanged.",
-  "Stale-anchor check: passed. The adverse case is built on reduced 2027 operating income ($151M), below my rough reading of guidance. Flat revenue of about $1.29B and operating expenses up 2% imply about $178M if the 2026 cost base includes the Australian back-pay charge, or about $192M if it does not. These are my estimates, not company figures.",
-  "Strongest surviving attack: the $72 base value needs about 8.2 to 8.8 times that 2027 operating income. Perdoceo trades at about 4.5 to 5 times trailing operating income, depending on how debt and leases are counted. This is a judgement about the multiple, not a wrong number, so no fair value is restated.",
-  "Forecast credibility is poor. On 2026-07-29 the chief executive was 'more than confident' of 200 basis points of margin expansion over 2026 and 2027, and expected revenue growth to return to about 5% within a year. On 2026-11-05 he guided 2027 revenue flat and margins down in all three segments. The promised return to growth in 2028 is a soft catalyst.",
-  "Wording note on the bear case: 'missed in all three quarters' needs care for Q2 2026. Reported adjusted earnings of $1.76 included the $13M Australian charge; an analyst on the call said results beat expectations on a like-for-like basis. Management also gave a direction on U.S. new students (net growth expected in 2027), though no current figure.",
-  "Not independently verified: the High Court refusal of 2026-08-06, the second back-pay suit of 2026-09-10, the 87.98% federal revenue share at Strayer, and the cyber class actions. SEC.gov refused the filing download and the web search budget was used up. These rest on the dossier's reading of the 10-Q and 10-K. The $15M allowance for the second suit is an assumption and the true exposure is unknown.",
-  "Why not refuted: the company reported nine-month free cash flow of $137M, up 8%, with no debt drawn. The Q3 loss came from a $134M non-cash Australian write-down. I found no covenant, preferred stock or dilution problem. The securities-fraud item found is a law-firm solicitation, not a filed complaint."
+  "Net cash note (not a level move): the 10-Q for 2026-09-30 (filed 2026-11-05) shows cash $126.6M + short-term investments $5.0M + long-term investments $7.0M = $138.6M, no drawn debt, leases $102.9M. Net of leases that is about $36M, not the ~$9M the bear SoP uses before its $15M suit allowance. The gap is about $1.2/share, inside the rounding of the adverse case, so no typed correction.",
+  "Share count verifies: FMP market cap $1,074.9M / $49.12 = 21.88M shares, matching the record. Q3 GAAP loss of -$4.68/share is driven by the non-cash $134M Australian goodwill/intangible write-off, not by the operating anchor the SoP uses; the anchor is not stale.",
+  "Price verifies: $49.12 close (2026-12-11), 52-week low $48.79, 50-day average $65.54 - the market is already pricing the 2026-11-05 reset."
  ],
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "Q3 2026 earnings call, 2026-11-05 (FMP transcript): 2027 revenue most likely flat; about $50M of investment, nearly half offset, operating expenses up 2%; technology-services margin down 300-400bp; technology-services revenue +12%; U.S. enrollment -1% to about 84,700; Australian enrollment -9%; visa approvals down as much as 80% in some months; nine-month free cash flow $137M; $139M of cash and securities, no debt.",
-  "10-Q for the quarter ended 2026-09-30, filed 2026-11-05 (balance sheet via FMP, not the SEC page): cash $126.6M, short-term investments $5.0M, long-term investments $7.0M, lease liabilities $102.9M, no borrowings, common stock $219K.",
-  "Q2 2026 earnings call, 2026-07-29 (FMP transcript): $13M Australian back-pay charge kept inside adjusted results; 'more than confident' on 200bp of margin expansion over 2026 and 2027; High Court appeal then pending.",
-  "Perdoceo 10-Q filed 2026-11-05 (via FMP) and live quotes 2026-12-07: cash and investments $776.9M, trailing operating income $215.0M, market cap $1,738.9M; STRA $51.71, market cap $1,131.5M."
+  "2026-11-05 Form 10-Q (Q3 2026, period ended 2026-09-30) via FMP balance sheet: cash $126.575M, ST inv $4.999M, LT inv $7.0M, total debt 0 ex-leases, leases $102.912M, goodwill+intangibles $1,385M after impairment",
+  "2026-11-05 Form 10-Q via FMP income statement: Q3 revenue $325.1M, operating loss -$87.6M incl. impairment, diluted EPS -$4.68, 21.03M weighted shares",
+  "2026-12-11 FMP quote: price $49.12, market cap $1,074.85M (implies 21.88M shares), year range $48.79-$89.73",
+  "2026-11-05 Q3 2026 earnings call (per forensic dossier dated 2026-12-07, re-checked 2026-12-14): 2026 outlook withdrawn, 2027 revenue guided flat, ~$50M new spend, tech-services growth 12%, 87.98% federal-revenue share (2025 10-K filed 2026-02-27), unreserved second Australian back-pay suit filed 2026-09-10"
  ],
  "carried_from_book": "regime"
 }

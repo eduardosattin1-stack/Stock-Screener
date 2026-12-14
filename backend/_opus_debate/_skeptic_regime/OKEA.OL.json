@@ -1,18 +1,19 @@
 {
   "symbol": "OKEA.OL",
   "verdict": "REFUTED",
-  "kill_fact": "Moat screen not cleared: OKEA is a price-taking, late-life Norwegian Continental Shelf producer with no pricing power and no primary-source evidence of durable or rising returns. Q3 2026 gross margin fell to 37.9% (120.8m/318.6m USD) from 47.7% in Q2 (149.2m/313.1m) even though production and unit cost improved, and the 78% marginal tax turned 107.2m of Q3 pre-tax profit into 29.4m net. Book equity is only 138m USD against about 1.0bn of decommissioning-type non-current liabilities, so returns depend on the oil price, not on a durable franchise. The 2026 earnings recovery came at a Q3 realised liquids price of about 95 USD/bbl that has since fallen as Brent dropped from about 115 to about 93 USD (record's own bear case), so the base fair value of 52 NOK is anchored on a peak-price quarter. The deterministic flags (eroding gross margin, returns below cost of capital through the cycle given recurring Statfjord write-downs of 94m in Q2 and 33m in Q3) stand unrebutted.",
+  "kill_fact": "Moat screen not cleared, and no primary source shows durable pricing power or rising returns. OKEA is a price-taking, late-life Norwegian shelf producer; the record's own dossier rates the moat NONE. FMP annual key metrics show after-tax ROIC of 5.1% (2021), 6.3% (2022), -8.5% (2023), 2.8% (2024) and ROE of -96% in 2025, so returns have sat below any reasonable cost of capital through a cycle that included 2022's price peak. Recurring Statfjord write-downs (94m USD Q2 2026, 33m Q3 2026) confirm the capital-destruction pattern. On 3 Dec 2026 the company spent its net-cash cushion (190m USD, about 25.7 USD per 2P barrel) on more Brage exposure from a financially distressed seller, cut dividend visibility from four quarters to two, and raised 2027 capex to 300-360m USD. Meanwhile Brent has fallen to 85.6 USD (FMP, 14 Dec 2026) versus a 50-day average of 99.6 and 200-day of 95.9, so the base case of 52 NOK is anchored on a price deck the tape has already left. The deterministic erosion flags (eroding gross margin, returns below cost of capital) stand unrebutted.",
   "corrections": [
-    "Net cash: the 180m USD headline is the company's bond-only definition. Including leases (62.9m) and short-term debt (16.9m), FMP's Q3 2026 balance sheet shows cash plus short-term investments of 471.6m against total debt of 373.3m, so net cash is about 98m USD (about 9 NOK/share at 9.64 NOK/USD), consistent with the record's own inputs. Minor: does not move the record's levels.",
-    "Part of the Q3 jump in net cash was the one-off Mistral licence sale and tax-payment timing, not repeatable free cash flow (already acknowledged in the record)."
+    "Stale anchor: the Q3 2026 earnings recovery that supports the 52 NOK base came at realised liquids of about 95 USD/bbl; Brent is now 85.6 USD (FMP 14 Dec 2026), well below its 50-day (99.6) and 200-day (95.9) averages. The record's base case is not re-derived here because the moat failure is the kill, not the level.",
+    "Net cash: the 180m USD headline is the bond-only definition; including leases and short-term debt it was about 98m USD at 30 Sep 2026, and the company itself says it will likely not be net cash after the Lime deal settles (3 Dec 2026). Already reflected in the record's bear case; does not move the levels."
   ],
   "correction_severity": "minor",
   "kill_scope": "moat",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "FMP quarterly income statements (OKEA.OL, USD), Q3 2026 (period ending 2026-09-30): revenue 318.6m, gross profit 120.8m, pre-tax 107.2m, tax 77.7m, net income 29.4m; Q2 2026: revenue 313.1m, gross profit 149.2m, net income 14.0m; Q4 2025: net loss 17.7m.",
-    "FMP quarterly balance sheet (OKEA.OL), 2026-09-30: cash and short-term investments 471.6m, total debt 373.3m (long-term 293.5m, leases 62.9m, short-term 16.9m), total equity 138.3m, other non-current liabilities 973.5m; shares 103.91m.",
-    "FMP quote 2026-11-16: OKEA.OL 46.55 NOK, market cap 4.84bn NOK, 52-week range 19.58-50.70 (stock near its high while the record's bear case cites Brent falling from about 115 to about 93 USD since 26 Oct 2026)."
+    "FMP annual key metrics (OKEA.OL), retrieved 2026-12-14: ROIC 2021 5.1%, 2022 6.3%, 2023 -8.5%, 2024 2.8%; FY2025 ROE -95.6%, FCF yield -2.2%, tangible asset value negative.",
+    "FMP quotes 2026-12-14: OKEA.OL 45.45 NOK (52-week range 20.60-50.70, 200-day avg 39.16); Brent (BZUSD) 85.57 USD, 50-day avg 99.59, 200-day avg 95.93, year high 119.4.",
+    "OKEA ASA releases 3 Dec 2026 (company investor news, as recorded in the dossier): Lime Petroleum Brage/Bestla stake bought for 190m USD cash; 2027 capex raised to 300-360m USD; dividends set only for Q1-Q2 2027, later 'assessed later'; company 'likely not net cash' after settlement; seller's financial situation adds uncertainty to approval and timing.",
+    "OKEA Q3 2026 report, 3 Nov 2026 (as recorded by the committee 16 Nov 2026): Statfjord impairment 33m USD in Q3 after 94m in Q2; net cash 180m USD bond definition, about 98m including leases."
   ]
 }

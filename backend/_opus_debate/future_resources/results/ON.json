@@ -54,7 +54,7 @@
     "G1A_PRICE_DRIFT(4%)"
   ],
   "computed": {
-    "price_drift_pct": 4.25,
+    "price_drift_pct": 3.58,
     "bear_return_pct": -44.71,
     "floor_distance_pct": 44.71,
     "rr_ratio": 0.31,

@@ -1,3 +1,5 @@
+> **Update 2026-12-14 (continuing coverage).** No company filing, press release or stock-specific news was found between 2026-12-07 and 2026-12-14 (FMP press-release and stock-news feeds; web search shows only the $0.60 dividend paid 2026-12-07). The shares closed at $49.12 on 2026-12-11, down from $51.70, while peers also fell (Grand Canyon $106.64, at its 52-week low; Perdoceo $26.89, near its low). An independent second model (Week 50) argued the moat does not hold, citing the slowdown in technology services, falling Workforce Edge referrals, the 2027 margin guide, the 87.98% federal-funding share, Australian visa pressure, the $134M impairment and the unreserved suits. Each of those facts is already in this dossier and was dated on or before 2026-11-05; they were re-checked against the 2026-11-05 call transcript and are accurate. The forensic read below is unchanged.
+
 # Strategic Education (STRA): a deep dive on management and the setup
 
 Dated 2026-12-07. Sources: five earnings calls (Q3 2025 to Q3 2026), the 10-Q filed 2026-11-05, the 2025 10-K filed 2026-02-27, and the latest quote of $51.70 (the 2026-12-04 close).

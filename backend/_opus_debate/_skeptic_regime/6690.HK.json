@@ -3,21 +3,21 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "No valuation level moved. The company's own Q3 2026 report (29 Oct 2026) matches the record: Q3 core net profit RMB 3.52bn (-32.2%), nine-month core RMB 12.82bn (-24.1%), one-off tax/accounting-rule gain RMB 1.49bn in Q3 and RMB 2.00bn over nine months, operating cash flow RMB 10.67bn (-39.0%), capital spending RMB 7.43bn, R&D RMB 7.87bn vs 9.22bn. This replaces the 10 November check, which used headline EPS of RMB 1.86 and missed the one-off gain.",
-    "The debt figure holds. Loans and bonds are RMB 44.37bn (20.29 short-term + 5.37 due within a year + 15.20 long-term + 3.50 bonds), plus 4.50bn of leases, less 44.60bn of cash and trading assets: net debt about RMB 4.3bn. FMP's larger debt total also counts RMB 28.5bn of bills owed to suppliers. There are no preference shares or perpetual bonds.",
-    "Strongest bear point, not a kill: the base value of HK$22.20 is RMB 18.90, or about 12.0x trailing core earnings of RMB 1.58 per share, against about 9.2x trailing reported earnings for Gree. It therefore needs profit to recover, and Q3 shows no recovery yet. At HK$21.66 the gap to base is only about 2.5%. The Q4-2025 core profit inside the RMB 1.58 figure (about RMB 1.7bn implied) was not checked against a filing.",
-    "Caveat on the dossier's 'down roughly 17%' underlying figure: it adds back about RMB 0.5bn pre-tax of supply-chain costs to core profit. Core profit already excludes RMB 0.27bn of net non-operating costs in Q3, and the report does not say whether the two overlap. If they do, the underlying fall is somewhat worse than 17%.",
-    "Open question: the cash-flow statement shows RMB 5.55bn received from capital contributions over nine months (RMB 0.06bn a year earlier). The report explains it only as more investment funds received, and does not say who paid or on what terms. Without it, cash would have fallen by about RMB 12.2bn, not 6.6bn.",
-    "No hidden disqualifier found: guarantees are only between the company and its subsidiaries (RMB 6.98bn, 5.9% of net assets), and the visible part of the company's announcement list shows no litigation notice. That list was cut off, FMP news returned nothing and web search was unavailable, so the litigation check is partial."
+    "No valuation level moved. The company's Q3 2026 report (29 Oct 2026) matches the record's load-bearing figures: Q3 core net profit RMB 3.52bn (-32.2%), nine-month core RMB 12.82bn (-24.1%), Q3 reported profit RMB 4.68bn, so about RMB 1.16bn of net one-offs in the quarter (a RMB 1.49bn tax/accounting gain less RMB 0.27bn of non-operating costs and other items). FMP's Q3 income statement agrees: net income RMB 4.682bn, 9.23bn weighted shares.",
+    "Trailing core EPS of about RMB 1.58 checks out in shape: FMP shows Q4 2025 reported net income of only RMB 2.15bn (EPS 0.23), so the implied Q4-2025 core of about RMB 1.7bn is plausible; 12.82 + ~1.7 = ~RMB 14.5bn over ~9.23bn shares = ~RMB 1.57. The Q4-2025 one-off split itself was not checked against the annual report.",
+    "Debt holds: loans and bonds RMB 44.37bn plus RMB 4.50bn of leases, less RMB 44.60bn of cash and trading assets, net debt about RMB 4.3bn at 30 Sep 2026; no preference shares or perpetual bonds. FMP's larger debt total includes RMB 28.5bn of bills owed to suppliers.",
+    "Strongest bear point, not a kill: base value HK$22.20 is about RMB 18.93 at HK$1.1726/RMB, or about 12.0x trailing core EPS, against about 9.2x trailing reported earnings for Gree. The base needs earnings to stop falling; Q3 shows acceleration (-32% vs about -21% in H1) and the record already prices the stock at fair value (HK$22.36 vs HK$22.20), so there is no claimed cheapness left to kill. The bear case (RMB 1.60 x 8.5 = RMB 13.60 = about HK$15.95) is arithmetically sound.",
+    "Open question carried from the prior check: RMB 5.55bn received from capital contributions over nine months is not explained by counterparty or terms; without it cash would have fallen about RMB 12.2bn, not 6.6bn. Dividend floor of RMB 10.755bn exceeds a 58% payout of likely 2026 core profit, so it is partly balance-sheet funded.",
+    "No hidden disqualifier found: guarantees are intra-group only (RMB 6.98bn); FMP stock news since 1 Nov 2026 returned nothing; no litigation notice seen. Litigation check remains partial."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "Haier Smart Home 2026 Third Quarter Report, 29 Oct 2026, pp. 2 and 7 (unaudited): core net profit, non-recurring items table, operating cash flow; https://smart-home.haier.com/media/21vfayr1/e_32014_ad-2-haier-smart-home-_ess.pdf",
-    "Same report, pp. 5-6 and 12-19: China gross margin fell on commodity prices and price competition, overseas margin helped by a one-off tax refund; balance sheet at 30 Sep 2026; capital contributions received RMB 5.55bn",
-    "FMP quotes, 7 Dec 2026: 6690.HK HK$21.66, CNY/HKD 1.1743, Gree (000651.SZ) RMB 40.98 with market cap RMB 228.9bn",
-    "FMP income statements, Gree, four quarters to 30 Sep 2026: net income 7.54 + 6.08 + 7.20 + 4.00 = RMB 24.8bn, so about 9.2x trailing earnings"
+    "Haier Smart Home 2026 Third Quarter Report, 29 Oct 2026 (unaudited): core net profit RMB 3.52bn Q3 / 12.82bn 9M, non-recurring items table, balance sheet at 30 Sep 2026, capital contributions RMB 5.55bn; https://smart-home.haier.com/media/21vfayr1/e_32014_ad-2-haier-smart-home-_ess.pdf",
+    "FMP quarterly income statements 6690.HK, accessed 14 Dec 2026: Q3-2026 net income RMB 4.682bn, Q2 5.641bn, Q1 4.652bn, Q4-2025 2.148bn; weighted shares 9.23bn",
+    "FMP quote 6690.HK, 14 Dec 2026: HK$22.36 (52-week range 18.40-28.20)",
+    "FMP income statements Gree (000651.SZ), four quarters to 30 Sep 2026: net income about RMB 24.8bn vs market cap about RMB 229bn, about 9.2x trailing"
   ]
 }

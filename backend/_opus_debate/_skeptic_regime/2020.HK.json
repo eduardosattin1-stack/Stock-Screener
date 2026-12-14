@@ -3,18 +3,18 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "Bear-case net cash of nil is harsher than the balance sheet supports: at 2026-06-30 cash plus short-term investments were RMB44.06B against total debt RMB32.99B (incl. RMB4.25B leases) = RMB11.07B, and RMB41.59B of long-term investments include the long-term deposits the company counts toward its RMB39.1B net-cash figure, plus H2 free cash flow is not credited. Netting only the ~RMB11.3B Puma payment leaves the adverse case conservative, not wrong; no level moved.",
-    "Stake marks re-checked at 2026-11-16 prices: Puma market value EUR3.82B x 29.06% = EUR1.11B (vs EUR1.51B paid, ~26% below cost) - matches the record. Amer Sports market value US$17.33B; the bear's HK$9.40/share after a 45% holdco discount implies a ~35% stake, consistent with the post-dilution holding.",
-    "The Q3 2026 retail-sales declines (ANTA brand mid-single-digit down, FILA low-single-digit down) are sourced from press readings of the 2026-10-21 operating update, not the IR release itself; FMP carries no transcript or news for this listing, so these could not be checked against the primary text. They do not drive the valuation levels."
+    "Minor: the Amer Sports stake value is sensitive to Amer's price. Amer closed at USD30.43 (market cap USD17.70B) on the latest FMP quote, below its 200-day average of USD32.59. At roughly one third ownership that is about HK$16-18 a share, so the record's HK$18 sits at the top of the range. The bear's HK$13 (a 30% discount) still holds.",
+    "Minor: the first-half 2026 operating profit of RMB11.76B (+33% on revenue up 12%; attributable profit RMB9.49B vs RMB7.08B) grew much faster than gross profit. I could not tell from FMP whether that includes one-off other income. If it does, the trailing core profit of about RMB15.5B (TTM attributable is about RMB16.0B) is flattered, as the 2024 base was. This is not quantified, so no level moves.",
+    "Minor: minority interests take about RMB2.1B a year (FY2025 continuing net profit RMB15.66B vs attributable RMB13.59B; balance-sheet minorities RMB7.77B at 2026-06-30). The core multiple must be applied to attributable profit only. The record's RMB15.5B trailing base is consistent with attributable profit, so nothing changes."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "FMP balance sheet 2020.HK, period ending 2026-06-30 (CNY): cash+ST investments 44.06B, total debt 32.99B, long-term investments 41.59B, net debt per FMP 15.76B ex ST investments",
-    "FMP income statement 2020.HK FY2025 (CNY): revenue 80.22B, operating income 19.09B, net income 13.59B vs FY2024 15.60B (Amer one-off gains reversing) - corroborates the record's warning not to capitalise trailing EPS",
-    "FMP quotes 2026-11-16: 2020.HK HK$80.65 (mkt cap HK$223.4B); PUM.DE EUR25.94 (mkt cap EUR3.82B); AS US$29.79 (mkt cap US$17.33B)",
-    "ANTA 2026 interim results, 2026-08-26 (company IR, as cited in dossier): H1 revenue RMB43.5B +12.9%, operating margin 27.0%, underlying profit ex RMB1.55B Amer dilution gain RMB7.94B"
+    "FMP balance sheet 2026-06-30 (interim): cash + short-term investments RMB44.06B vs total debt incl. leases RMB32.99B = net cash RMB11.07B (matches the record); minority interest RMB7.77B",
+    "FMP income statements FY2025 / H1 2026: FY2025 attributable RMB13.59B, diluted EPS RMB4.80 (FY2024 RMB5.41, matches the record); H1 2026 attributable RMB9.49B, operating profit RMB11.76B on revenue RMB43.51B",
+    "FMP quote 2026-12-14: PUM.DE EUR19.905, market cap EUR2.93B, so the 29.06% stake is worth about EUR0.85B (matches the record's EUR0.85B vs about EUR1.5B paid); AS USD30.43, market cap USD17.70B",
+    "FMP quote 2026-12-14: 2020.HK HK$82.80 (record live_price 82.8), 52-week range 66.85-88.80; the bear value of HK$66 sits at the 52-week low"
   ]
 }

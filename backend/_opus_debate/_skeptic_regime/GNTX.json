@@ -1,22 +1,16 @@
 {
   "symbol": "GNTX",
-  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "verdict": "CONFIRMED",
   "kill_fact": null,
-  "corrections": [
-    "Missing from the bear case: on the 2026-10-23 call the CEO gave an early view of 2027 gross margin at 33-34%, below the 34.0-34.5% guided for 2026. He said precious-metal costs are harder to recover from customers than electronics costs. The margin squeeze is therefore a 2027 issue too, not only a fourth-quarter timing gap.",
-    "That margin does not break the $24.20 base value. Skeptic's own check with no growth: revenue $2.65B x 33.5% gross margin = $888M, less about $405M operating costs and $25M other losses, taxed at 16.5%, on about 203M shares = about $1.88 a share. At 12 times plus $1.21 of cash and tradable bonds = about $23.80, within 2% of the record. The 12 times multiple is an assumption: at 11 times the same earnings give about $21.90, so most of the discount rests on the multiple.",
-    "Write-downs are broader than the bear case says. The nine-month 2026 cash flow statement shows $16.9M on investments, $5.8M on intangible assets and $13.3M of credit-loss reserves on loans, of which $8.2M came in the third quarter alone. That totals $36.0M, or roughly $0.14 a share after tax. Reported earnings already include it; adjusted earnings may not.",
-    "Not resolved: the record says mirror shipments fell 15% in the third quarter. On the call the CEO said units were down about a million, almost all from China and the Volkswagen loss. The shipment table was not accessible to this check (SEC and GlobeNewswire refused access), so the 15% and 21% figures are not independently confirmed here.",
-    "No disqualifier found: no revolver balance, covenants met, and the 10-Q contingencies note describes only ordinary-course matters. The law-firm 'investigations' of 2026-10-23 to 2026-10-30 are client solicitations; no filed complaint was found in the news checked. The catalyst is soft: the 2027 revenue target of $2.80-2.90B needs 6-9% growth after two quarters of revenue below expectations."
-  ],
+  "corrections": "No load-bearing number moved. Verified against the Q3-2026 10-Q (filed 2026-11-06) via FMP: trailing four-quarter diluted EPS 0.42+0.46+0.54+0.43 = $1.85 (about $1.78 ex the ~$18M Q2 tariff refund, as the record states); zero debt; cash + short-term investments $145.7M plus marketable long-term bonds, of which $110M of the $233.6M long-term investments are non-marketable tech stakes, so the record's ~$1.21/share liquid floor stands. Q3 gross margin 33.4% (216.3/647.7) and reported EPS fell $0.46 -> $0.43 y/y, both as the bear case says. Share count is ~205M at the current market cap ($4.12B / $20.06) against 210.6M weighted in Q3 - buybacks continue, a small tailwind, not a correction. Bear arithmetic checks: $1.60 x 9.2 = $14.72 + $1.21 = ~$16. The strongest attack is the moat layer: mirror units -15% in Q3 (-21% international), China -44%, Volkswagen program lost - the core product is in unit decline and the base case leans on new products (sun visor late 2027, monitoring, VOXX audio) and a 2027 revenue target needing 6-9% growth into flat-to-down production. That is a real risk to the base, but it is priced: ~11x ex-one-off earnings, no debt, steady buybacks and dividend, and no hidden disqualifier (no litigation, covenant, dilution or regulatory action found in FMP news/press releases 2026-11-15 to 2026-12-14). Catalyst is soft (SOFT_EXTENDED), and the record itself concedes the setup is roughly symmetric ($16 / $24.20) with entry price doing the work - thesis survives only as a modest-discount quality name, not a lopsided bet.",
   "correction_severity": "minor",
-  "kill_scope": "thesis",
+  "kill_scope": "moat",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "Gentex Form 10-Q for Q3 2026, filed 2026-11-06 (structured filing data via FMP): revenue $647,709,651; gross profit $216,330,677 (33.4%); diluted EPS $0.43; 205,326,516 shares outstanding at 2026-10-23; cash and tradable securities $249,082,628; technology investments $110.0M; no revolver balance.",
-    "Same 10-Q, nine-month cash flow statement and loans note: investment impairments $16,907,942; intangible impairments $5,800,000; reserve for credit losses $13,324,582 (2025: $4,778,334), with $8.2M added in Q3.",
-    "Gentex Q3 2026 earnings call, 2026-10-23 (transcript via FMP): 2026 gross margin 34.0-34.5%, including $10-15M of extra Q4 cost recovered in the first half of 2027; early 2027 gross margin view 33-34%; 2027 revenue outlook $2.80-2.90B, stated as 6-9% growth, which implies a 2026 base of about $2.65B (the transcript's '$2.5 billion' is a transcription error).",
-    "Gentex filings of 2026-02-24, 2026-05-06, 2026-08-04 and 2026-11-06 (via FMP): diluted EPS $0.42 + $0.46 + $0.54 + $0.43 = $1.85 trailing."
+    "Gentex 10-Q for Q3 2026, filed 2026-11-06 (via FMP income statement / balance sheet): revenue $647.7M, gross profit $216.3M (33.4%), diluted EPS $0.43 vs $0.46 in Q3 2025, total debt $0, cash $136.4M + ST investments $9.2M, long-term investments $233.6M",
+    "Gentex quarterly filings 2025-12-31 (10-K filed 2026-02-24), 2026-03-31 (filed 2026-05-06), 2026-06-30 (filed 2026-08-04): diluted EPS $0.42 / $0.46 / $0.54 -> TTM $1.85",
+    "Gentex press release 2026-11-30 (GlobeNewswire): Q4 2026 dividend unchanged at $0.12; press release 2026-11-18: PACE award for dimmable sun visor - no guidance change or adverse event since the 2026-10-23 Q3 release",
+    "FMP Nasdaq quote 2026-12-14: price $20.06, market cap $4.119B (~205M shares), 52-week range $18.63-$26.48"
   ]
 }

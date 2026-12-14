@@ -1,0 +1,20 @@
+{
+  "symbol": "SSPG.L",
+  "verdict": "REFUTED",
+  "kill_fact": "Terminal-erosion screen not rebutted: no primary-source evidence of durable pricing power was found. SSP is a concession operator that takes the landlord's rent and the local wage as given, and on a statutory basis it has earned below its cost of capital for two years running: an IFRS net loss of GBP -74.4m in FY25 and GBP -25.9m in FY26 (EPS -3.3p) after GBP 143m of FY26 impairments, the third straight year of large non-underlying charges. Equity attributable to shareholders is NEGATIVE (GBP -88.0m at 2026-09-30; total equity of GBP 85.7m exists only because of GBP 173.7m of minorities), and net debt including leases is GBP 1.97bn against a GBP 1.22bn market value. The company's 20% pre-IFRS 16 ROCE treats about GBP 400m a year of rent as an operating cost and is not evidence of pricing power. The one test management set itself, the cash conversion promise, failed: free cash flow before dividends and buybacks of GBP 54.7m against a 'more than GBP 100m' target reaffirmed on 2026-05-19. The CEO departs at the 2027-01-26 AGM, no successor has been named and FY27 guidance carries no figures. The 215p fair value relies on a margin and cash recovery that the record of the last three years does not support.",
+  "corrections": [
+    "The deterministic 'gross margin eroding' flag is partly a reclassification artefact. FMP gross margin falls from 47.1% (FY24) to 31.1% (FY25) and 31.1% (FY26) because costs moved from 'other expenses' into cost of revenue. This does not rescue the moat: the case rests on the statutory loss, the negative attributable equity and the missed cash target, not on that ratio.",
+    "Verified against FMP FY26 statements (period end 2026-09-30): total debt GBP 2,249.7m, cash GBP 283.6m, net debt including leases GBP 1,966.1m. This matches the bear thesis's GBP 1.97bn. Market cap is GBP 1,215m at 163.3p.",
+    "No numeric level is corrected. The bear case of 128p is consistent with the verified balance sheet, so the kill is on the moat and thesis layers, not on the numbers."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "moat",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement, FY ended 2026-09-30 (SSP Group plc, GBP): revenue 3,819.0m; net income -25.9m; EPS -0.0333. FY ended 2025-09-30: net income -74.4m.",
+    "FMP balance sheet at 2026-09-30: total stockholders' equity -88.0m; minority interest 173.7m; total debt 2,249.7m; net debt 1,966.1m; capital lease obligations (non-current) 997.7m.",
+    "FMP quote 2026-12-14: price 163.3p, market cap GBP 1,215.5m, 52-week range 145.6p to 219.4p.",
+    "SSP FY26 results RNS of 2026-12-08, as summarised in the repo dossier (backend/_opus_debate/dossiers/SSPG.L.md): FCF before dividends and buybacks GBP 54.7m vs the >GBP 100m target reaffirmed at the 2026-05-19 half-year call; GBP 143m impairments; CEO Coveney to step down at the 2027-01-26 AGM. This source is a secondary reproduction and was not re-fetched from the primary RNS."
+  ]
+}

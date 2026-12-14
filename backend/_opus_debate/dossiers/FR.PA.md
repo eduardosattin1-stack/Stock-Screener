@@ -1,6 +1,6 @@
 # Valeo SE (FR.PA) - a deep dive on management and the setup
 
-*Prepared 2026-12-07. Sources: earnings-call transcripts of 2024-03-01 (full-year 2023 results, the "Move Up" plan) and 2026-07-22 (first-half 2026 results, the "Elevate '28" plan); the screener's financial trajectory; annual and half-year statements via FMP; Valeo's web summaries of its 2025 results, first-half 2025 and 2026 results and third-quarter 2026 sales; Valeo's financial calendar. Only two calls are available, so the quarters between them are read through results, not tone. The detailed tables and notes in Valeo's PDF reports could not be read here. Live price EUR 11.585 on Euronext Paris (FMP quote, 2026-12-07).*
+*Prepared 2026-12-14 (continuing the 2026-12-07 look). Sources: earnings-call transcripts of 2024-03-01 (full-year 2023 results, the "Move Up" plan) and 2026-07-22 (first-half 2026 results, the "Elevate '28" plan); the screener's financial trajectory; annual and half-year statements via FMP; Valeo's web summaries of its 2025 results, first-half 2025 and 2026 results and third-quarter 2026 sales; Valeo's financial calendar. Only two calls are available, so the quarters between them are read through results, not tone. The detailed tables and notes in Valeo's PDF reports could not be read here. Live price EUR 11.815 on Euronext Paris (FMP quote, 2026-12-14). No company financial release since the 2026-10-22 third-quarter sales; news since 2026-12-07 is product and rating items only (CDP double-A rating 2026-12-08, Wayve assisted-driving and parking partnership 2026-12-10).*
 
 **Bottom line:** Valeo's management is credible on cost and cash, not on sales. Operating margin rose from 3.8% (2023) to 5.0% (first half of 2026) and free cash flow after interest more than doubled to EUR 242M, while sales shrank in 2024 and 2025 and fell again in the third quarter of 2026. This look also corrects our own last one: we had subtracted lease repayments from a cash figure that, on the evidence below, already has them taken out. Owner cash is about EUR 1.50 per share, not EUR 1.05. That makes the stock less expensive than we said a week ago, but still not cheap.
 
@@ -66,6 +66,12 @@ The receivables balances in step 3 are the second model's and were not checked a
 - The plan optimises for cash over market share. That suits lenders first and shareholders only if sales stabilise.
 - The finance chief is candid about tax and the timing of compensation, which supports the cash numbers.
 - The second model reversed itself: in late November it argued the cash figure was struck before lease repayments, and on 2026-12-01 that it was struck after them. We accepted the first claim too readily. The accounts support the second.
+
+## 7b. SECOND OPINION (Gemini week 2026-W50, generated 2026-12-08)
+
+- **Moat challenge:** it says the moat does not hold, citing a 3.6% return on invested capital against a 5.5-6%+ cost of capital and original-equipment sales down 3.8% in the third quarter of 2026 against a market down 1.6%. Both figures match our own record; they are not new. We agree returns sit below the cost of capital and say so above. We do not accept "terminal erosion": operating margin has risen every year since 2023 (3.8% to 5.0%), which is the opposite of an eroding franchise. The moat stays narrow and the low return is already why our conviction is low.
+- **Pensions and receivables sold:** it says the 2025 accounts show EUR 746M of net pension provisions (about EUR 560M after tax, against our EUR 400M estimate) and EUR 61M of one-off receivables sold. The filing it names exists (AMF D.26-0184, 2026-03-31) but its PDF tables could not be read here. FMP's 2026-06-30 balance sheet shows EUR 1,049M of other long-term liabilities, which is room for a pension line of that size but does not prove it. Unverified; it would cut our base value by about EUR 0.30 per share and changes no decision.
+- **Their fair value EUR 14.7 against our EUR 9.35:** a difference of judgement, not a corrected input. Not adopted.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 

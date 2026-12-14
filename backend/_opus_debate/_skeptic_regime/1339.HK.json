@@ -3,21 +3,19 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "No load-bearing number moved. The third-quarter 2026 filing confirms attributable equity of RMB 335,973M (RMB 7.60 a share on 44,224M shares), a quarterly attributable loss of RMB 4,928M, a nine-month property-and-casualty combined ratio of 95.8%, and life first-year regular premiums down 35.2%. The parent company's RMB 21.0B of liabilities are covered by about RMB 23.5B of cash and financial investments. The listed property-and-casualty stake (about 69% of a HK$382.8B market value) works out at about HK$5.97 per group share, above the HK$5.025 price.",
-    "Share placement checked: RMB 15B of new A shares to the Ministry of Finance, priced in principle at no less than the 20-day average A-share price, with a five-year lock-up. At RMB 7.36 that is about 2.04B new shares (4.6%), and book value per share moves only from RMB 7.60 to about RMB 7.59. It is not a hidden dilution kill. It still needs registration by the securities regulator as of the 2026-11-11 notice, and the parties may cancel it by agreement if conditions change sharply.",
-    "Footnote, missing from the bear case: 42 large lawsuits were open against the group at 2026-06-30. Fourteen of them, claiming about RMB 6.47B, carry no provision. A total loss would cost at most about RMB 0.15 (HK$0.17) a share before tax and minority interests.",
-    "Footnote, missing from the bear case: the group raised RMB 10B from other equity instruments in the first nine months of 2026. They are not shown in parent shareholders' equity, so they appear to sit in minority interests and do not inflate the RMB 7.60 book value. They are a further sign that capital is being raised, not returned.",
-    "Main remaining risk, already in the record: the fair value of HK$6.30 depends on PICC Property and Casualty holding its price. At that company's 200-day average of HK$15.60 the stake is worth about HK$5.41 per group share. There is no hard catalyst to close the holding-company discount.",
-    "Not independently re-verified in this pass: the year-end 2025 carrying and market values of the two bank stakes, the first-half underwriting profit behind the 98.2% third-quarter combined ratio, the cut in the exchange's disclosure rating and the small regulatory fine. Web search was unavailable."
+    "Attributable P&C book is slightly higher than the record's ~RMB 207B: 2328.HK equity RMB 303.63B at 2026-06-30 x 69.0% (15.343B of 22.238B shares) = RMB 209.5B; bear SoP at 0.85x moves 176B -> ~178B, about HK$0.03/share - footnote only, bear_px HK$4.00 (set on the 0.45x group-book cross-check) unchanged.",
+    "No stale anchor: group book RMB 335.97B / 44.224B shares = RMB 7.60 at 2026-09-30 (post-Q3 loss) matches the record; price HK$5.03 and 2328.HK HK$16.62 verified 2026-12-14, so look-through stake value HK$5.77/share is correct.",
+    "Residual weakness already disclosed in the bear case: the base FV (HK$6.10) sits only ~6% above the listed P&C stake alone, so it implies a light holdco discount (~13%) on stake + other holdings for a state holdco that historically traded at deep discounts; the thesis is effectively a levered, discounted proxy on 2328.HK plus a ~6% dividend. Not a kill - the group traded at 1.03-1.16x the stake within the last 12 months.",
+    "RMB 15B MoF placement priced at no less than the A-share average (~RMB 7.2, near book RMB 7.60, ~1.7x the H-share price) is ~4.7% dilution and roughly book-neutral / accretive to H holders - not a hidden disqualifier."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "PICC Group third-quarter 2026 report (Shanghai filing dated 2026-10-30, published 2026-10-31, cninfo 1225648849): attributable equity RMB 335,973M; Q3 attributable loss RMB 4,928M; nine-month attributable profit RMB 31,817M (-32.0%); property-and-casualty underwriting profit RMB 16,545M and net profit RMB 25,954M; parent-company liabilities RMB 21,007M; other equity instruments issued RMB 10,000M.",
-    "PICC Group share subscription agreement notice 2026-029 (2026-09-06, cninfo 1225550315) and exchange approval notice 2026-040 (2026-11-11, cninfo 1225667322): RMB 15B, 20-day average price floor in principle, five-year lock-up, securities regulator registration still required.",
-    "PICC Group reply to the Shanghai exchange inquiry (2026-10-14, cninfo 1225605574): 42 open large cases at 2026-06-30, 14 of them without provision with about RMB 6,469M claimed (1.90% of attributable equity); 374 fines of RMB 100,000 or more since 2023 totalling RMB 145.7M, judged by the sponsor and counsel not to be major violations.",
-    "FMP batch quote 2026-12-07: 1339.HK HK$5.025; 601319.SS RMB 7.36; 2328.HK HK$17.21, market value HK$382.8B, 52-week high HK$17.89, 200-day average HK$15.60; CNY/HKD 1.175."
+    "FMP balance sheet 1339.HK 2026-09-30 (Q3 report): total stockholders' equity RMB 335.973B, common stock 44.224B shares -> RMB 7.60/share",
+    "FMP balance sheet 2328.HK 2026-06-30 (interim): total stockholders' equity RMB 303.632B, share capital 22.238B",
+    "FMP quotes 2026-12-14: 1339.HK HK$5.03, 2328.HK HK$16.62",
+    "Dossier (company Shanghai filings): MoF RMB 15B placement registered by CSRC 2026-12-09; SSE disclosure rating cut A->B 2026-11-27; Q3 2026 attributable loss RMB 4.9B"
   ]
 }

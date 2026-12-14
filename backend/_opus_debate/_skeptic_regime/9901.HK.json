@@ -1,0 +1,17 @@
+{
+  "symbol": "9901.HK",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": "Load-bearing balance-sheet facts verify against the Q1 FY27 filing (period 2026-08-31, filed 2026-10-28): cash + short-term investments US$5.158B, long-term investments US$0.852B (total US$6.01B), deferred revenue US$2.121B, lease obligations US$0.864B, no bank debt, minority interest US$0.360B; ADS count ~155.4M (market cap US$7.32B / US$47.11). HK line = ADS/10 at ~7.78 HKD/USD checks. Correction: the record's adverse case is internally inconsistent - it says cash is taken 'less all customer prepayments, leases and minority cash and a haircut' yet lands on US$3.5B, while 6.01 - 2.12 - 0.86 = US$3.03B BEFORE the minority and repatriation deductions (the record's own structural-floor line uses 3.03B). Using 3.03B as the bear cash: US$2.8B + 3.03B = US$5.83B / 155.4M ADS = US$37.5 per ADS = ~HK$29.2 per share, not HK$31.7. Base fair value is not affected by this finding. Not a kill: no debt, no dilution, cash verified, Q1 FY27 net income +13.5% on revenue +23.1% confirms the margin-dilution bear point but not an earnings collapse. Catalyst remains soft (SOFT_EXTENDED); policy (double-reduction precedent) and onshore-RMB cash remain unpriced tail risks rather than disqualifiers.",
+  "correction_severity": "minor",
+  "kill_scope": "numbers",
+  "revised_fv_px": 45.6,
+  "corrections_typed": [
+    {"field": "bear_px", "from": 31.7, "to": 29.2, "basis": "Q1 FY27 balance sheet (2026-08-31, filed 2026-10-28): cash+ST 5.158B + LT inv 0.852B - deferred revenue 2.121B - leases 0.864B = US$3.03B (record used 3.5B despite claiming further minority/haircut deductions); (2.8B + 3.03B) / 155.4M ADS = US$37.5/ADS x 7.78 / 10 = HK$29.2"}
+  ],
+  "evidence": [
+    "New Oriental Q1 FY27 results release, PRNewswire 2026-10-28: revenue US$1,874.5M, +23.1% y/y",
+    "Q1 FY27 balance sheet (period 2026-08-31, filed 2026-10-28, via FMP): cash+ST investments US$5.158B, LT investments US$0.852B, deferred revenue US$2.121B, leases US$0.864B, zero bank debt, minority interest US$0.360B",
+    "FMP quote 2026-12-12: EDU US$47.11, market cap US$7.32B (~155.4M ADS); 9901.HK HK$36.96"
+  ]
+}

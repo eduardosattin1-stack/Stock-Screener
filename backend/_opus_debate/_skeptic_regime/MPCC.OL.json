@@ -3,18 +3,17 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "Minor, no level moved: the $1.70B net asset value sits at the top of what the company disclosed. Management only said leverage at market value is 'closer to 20%'. Debt of $444.9M at exactly 20% implies assets of $2,224M and, after $537.0M of total liabilities, net asset value of $1.69B (about NOK 34.2 a share). At 21% it is $1.58B (about NOK 32.0). Each point of leverage is worth about NOK 2 a share before any discount, so the asset value is an estimate with more room below than above.",
-    "Not verified: the $595.5M still owed on the 16 newbuildings. The Q3 2026 report PDF could not be read with the permitted tools and web search was unavailable. The record already marks this figure as unverified. In August management said most of the newbuilding programme was financed or in advanced financing talks, after signing a $375M loan.",
-    "Checked and correct: net cash of $43M plus $54M of sale proceeds, less $340M and $35.5M of purchases, with about $34M of assumed deposits already paid, gives net debt of about $245M. The deposit is an assumption and the delayed ships now cost slightly less than $340M (reduction not disclosed). Adjusted EBITDA fell 19% ($60.8M against $74.9M). The downside arithmetic of NOK 17.0 reproduces at 488.1M shares and USD/NOK 9.89."
+    "Net cash at 2026-09-30 per the FMP balance sheet is about $55M (cash $393.1M + short-term investments $106.5M less total debt $444.9M), against the record's $43M; the gap is likely the record's own cash definition. It does not move any valuation level.",
+    "Context the base case leans on: book equity is $1,131.4M on 487.6M shares = $2.32 a share (NOK 23.2 at 9.99). The live NOK 21.90 is 0.94x book, above the 0.65-0.81x peer range the bear cites. The base NOK 27.2 is about 1.17x book and depends on the fleet's market value exceeding book by about $0.5B, and that value is measured near a cycle high in ship prices. This is a cyclical-anchor risk, not a number error."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "Company Q3 2026 results release, mpc-container.com, 2026-11-25: EBITDA $69.9M (Q3 2025 $83.5M); adjusted EBITDA $60.8M ($74.9M); leverage 26.7%; 28 debt-free vessels; 16 newbuildings on order; charter cover 100% for 2026, 90% for 2027, 66% for 2028, 42% for 2029; FY2026 EBITDA guidance of $280-300M reaffirmed.",
-    "Q3 2026 earnings call (FMP transcript), 2026-11-25: net cash about $43M; leverage 'closer to 20%' at fleet market value; pro forma liquidity about $540M after the remaining payments for five vessels; deliveries of new ships peak in 2028-29; Suez transits back to nearly three-quarters of pre-crisis levels; 8.5% of fleet capacity absorbed by delays in September. This supports the cycle risk but shows no funding gap on the agreed purchases.",
-    "FMP balance sheet, 2026-09-30: equity $1,131.4M, total debt $444.9M, cash and short-term investments $499.6M, total liabilities $537.0M, no preferred stock. Book value is about NOK 22.9 a share, so the shares trade at about 1.0 times book.",
-    "FMP quote, 2026-12-07: NOK 22.93, market cap NOK 11.19B (about 488.1M shares), USD/NOK 9.886. Q3 2026 cash flow shows $105.1M of net share issuance, matching the July placement already in the share count."
+    "FMP balance sheet, MPCC.OL Q3 2026 (2026-09-30): total equity $1,131.4M, total debt $444.9M, cash plus short-term investments $499.6M",
+    "FMP income statement, MPCC.OL Q3 2026 (2026-09-30): revenue $114.1M, EBITDA $59.8M (Q3 2025 $88.2M reported), EPS $0.0933, weighted shares 487.6M (Q2 2026 443.7M, so about 9.9% dilution)",
+    "FMP live quote 2026-12-14: NOK 21.90, 52-week range 16.83-30.14, market cap NOK 10.69B",
+    "FMP stock news search 2026-11-20 to 2026-12-14: no new company events after the 2026-11-25 Q3 release"
   ]
 }

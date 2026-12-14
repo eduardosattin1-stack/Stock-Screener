@@ -3,18 +3,17 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "No load-bearing number moved. FY26 (to 2026-05-31) figures verify against the filed annual accounts via FMP: revenue GBP659.7m, pre-tax profit GBP275.7m, diluted EPS 623p, diluted shares 33.09m; net cash GBP126.9m (cash GBP182.9m less GBP56.0m lease liabilities) = ~383p/share, matching the record's ~384p overlay. FMP market cap GBP5.587bn / 16,890p implies ~33.08m shares, consistent.",
-    "Strongest bear point is valuation, not a broken fact: at 16,890p the record's own base fair value (16,500p) sits ~2% BELOW the live price, i.e. the name has no margin of safety today; ~27x a flat FY27 (Edison est. EPS ~611p, PBT ~GBP270m). It is a quality hold, not an entry - the record already says the buy case appears only near ~13,700p. Stock is 28% off its 52-week high (23,540p) and below its 200-day average (18,493p), so de-rating is in progress, consistent with the bear.",
-    "Could not independently verify the late-November 2026 half-year trading update (not yet in FMP news; web search budget exhausted). Cost items (GBP13m US tariffs, plastic inflation, GBP120m dividend buffer) are sourced from the 2026-07-28 results as relayed by the dossier/Edison, not re-read from the RNS. No litigation, covenant, dilution or regulatory disqualifier found; balance sheet carries zero financial debt."
+    "No load-bearing number moved. Net cash 126.9m GBP (cash 182.9m less 56.0m lease debt, FY to 2026-05-31) / 33.08m shares = about 384p, as the record states. FY26 EPS 624p basic, so the 628p forward EPS assumes almost no FY27 EPS growth despite H1 pre-tax profit +6.5%; if anything that is conservative.",
+    "Caveat: the 2026-12-08 H1 trading-update figures (core revenue >=345m, PBT >=150m, licensing ~16m flat) could not be checked against the RNS itself in this pass (FMP carries no news for this listing and the web-search budget was exhausted); they are carried from the dossier unverified, not contradicted.",
+    "Bear case is a multiple de-rating (premium unwinding as growth slows to ~9% H1, <5% FY expected), not a structural break: 72.5% gross margin, ~42% pre-tax margin, ROIC ~51%, no debt beyond leases. No litigation, covenant, dilution or regulatory disqualifier found. Catalyst is soft (2027-01-12 interim), correctly labelled SOFT_EXTENDED."
   ],
   "correction_severity": "minor",
   "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "FMP income statement FY ended 2026-05-31 (annual report): revenue GBP659.7m, PBT GBP275.7m, net income GBP206.0m, diluted EPS 6.23 GBP, diluted shares 33.093m.",
-    "FMP balance sheet 2026-05-31: cash GBP182.9m, total debt GBP56.0m (all leases), net cash GBP126.9m, no long-term borrowings.",
-    "FMP quote 2026-11-16: price 16,890p, market cap GBP5.587bn, 52w range 15,640-23,540p, 200-day avg 18,493p.",
-    "Games Workshop FY26 results 2026-07-28 (per dossier, Edison note 2026-07-29): core revenue GBP626.8m, ~GBP13m new US tariffs for FY27, dividend cash buffer raised to GBP120m."
+    "FMP balance sheet FY ending 2026-05-31: cash 182.9m GBP, total debt (leases) 56.0m GBP, net debt -126.9m GBP, no preferred, no minorities",
+    "FMP income statement FY ending 2026-05-31: revenue 659.7m GBP, PBT 275.7m, net income 206.0m, EPS 6.24 GBP, weighted shares 33.01m (share count 33,079,475 confirmed 2026-11-02 per dossier)",
+    "FMP quote 2026-12-14: price 14,520p, 52-week range 14,400-23,540p, 200-day average 18,397p (record's 14,530p live price verified)"
   ]
 }

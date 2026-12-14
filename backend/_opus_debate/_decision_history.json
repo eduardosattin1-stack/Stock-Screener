@@ -779,6 +779,13 @@
         "conviction": 76,
         "rationale": "Held since 3 November 2026 at $84.09 (now about $80.31, about 4% under water); the thesis holds, the debate says buy now and the second model agrees within about 1%, so it remains the book's highest-q",
         "size_units": 0.75
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": 72,
+        "rationale": "Held since 3 November 2026 at $84.09 (now $75.66, about 10% under water); the thesis holds and today's debate grades it buy now, but its $67 downside price now sits within 15% of today's price, so the",
+        "size_units": 0.5
       }
     ],
     "BSX": [
@@ -1028,6 +1035,13 @@
         "decision": "KEEP",
         "conviction": 52,
         "rationale": "Held since 27 November 2026 at $7.58 (now about $7.54, about 1% under water); the thesis holds, but today's full debate cut the worth from $9.18 to $8.81 and moved it to wait for a better price, so no",
+        "size_units": 0.4
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": 52,
+        "rationale": "Held since 27 November 2026 at $7.58 (now $7.22, about 5% under water); today's full debate grades it buy now, but only two of five models see it as cheap, so our fair value is the main evidence and i",
         "size_units": 0.4
       }
     ],
@@ -1627,6 +1641,13 @@
         "conviction": 62,
         "rationale": "Held since 20 October 2026 at HK$10.26 (now about HK$8.50, about 17% under water); the thesis holds and today's full debate, which checked the second model's figures against company filings, still say",
         "size_units": 0.5
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": 62,
+        "rationale": "Held since 20 October 2026 at HK$10.26 (now about HK$8.90, about 13% under water); the debate of 7 December still grades it buy now, all five models call it cheap and the second model confirmed it, so",
+        "size_units": 0.5
       }
     ],
     "MGNS.L": [
@@ -1678,6 +1699,13 @@
         "conviction": 62,
         "rationale": "Held since 27 October 2026 at 4,054 pence (now about 4,346 pence, about 7% ahead); the thesis holds, but the return on offer is below the 20% entry bar, so not a buy here - adds near 4,073 pence. At i",
         "size_units": 0.5
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": 60,
+        "rationale": "Held since 27 October 2026 at 4,054 pence (now 4,354 pence, about 7% ahead); it sits at its trim line and the code moved its grade to wait for a better price near 4,073 pence, but the two trim-outs al",
+        "size_units": 0.5
       }
     ],
     "000270.KS": [
@@ -1707,6 +1735,13 @@
         "decision": "KEEP",
         "conviction": 74,
         "rationale": "Held since 17 November 2026 at 92,100 won (now about 97,900 won, about 6% ahead); the thesis holds and the debate says buy now, so it stays at half a unit as one of three car-cycle seats under a share",
+        "size_units": 0.5
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": 74,
+        "rationale": "Held since 17 November 2026 at 92,100 won (now 97,400 won, about 6% ahead); the debate of 25 November still grades it buy now, all five models call it cheap and the second model confirmed a slightly h",
         "size_units": 0.5
       }
     ],
@@ -1738,6 +1773,13 @@
         "conviction": 54,
         "rationale": "Held since 17 November 2026 at CHF 8.55 (now about CHF 8.39, about 2% under water); the thesis holds and the debate says buy now, but only just above the 20% entry bar. It covers interest about 4 time",
         "size_units": 0.3
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": 54,
+        "rationale": "Held since 17 November 2026 at CHF 8.55 (now CHF 7.89, about 8% under water); the debate of 7 December grades it buy now, but only two of five models see it as cheap, so the fair value is the main evi",
+        "size_units": 0.3
       }
     ],
     "STRA": [
@@ -1761,6 +1803,13 @@
         "conviction": 62,
         "rationale": "Held since 27 November 2026 at $54.12 (now about $51.70, about 4% under water); the thesis holds and the debate says buy now; today's full debate rejected most of the second model's $64 worth but cut ",
         "size_units": 0.5
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": 62,
+        "rationale": "Held since 27 November 2026 at $54.12 (now $49.12, about 9% under water); today's full debate still grades it buy now and the skeptic confirmed it, but its downside price of $42 sits within 15% of tod",
+        "size_units": 0.5
       }
     ],
     "2601.HK": [
@@ -1777,6 +1826,13 @@
         "conviction": 64,
         "rationale": "Held since 1 December 2026 at HK$27.54 (now about HK$26.16, about 5% under water); the thesis holds and the debate says buy now after today's full debate adopted the second model's lower life-insuranc",
         "size_units": 0.5
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": 62,
+        "rationale": "Held since 1 December 2026 at HK$27.54 (now HK$26.54, about 4% under water); today's full debate grades it buy now with all five models cheap, and the second model's value (HK$36.00) is within 1% of o",
+        "size_units": 0.5
       }
     ],
     "ADBE": [
@@ -1786,6 +1842,22 @@
         "conviction": 64,
         "rationale": "Dropped on 21 June 2026 at $195.16 and re-added as the replacement for Stride, which is at its trim line: graded buy now on a full debate dated today, 24.4 points deeper in discount, and it takes Stri",
         "size_units": 0.4
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": 50,
+        "rationale": "Held since 8 December 2026 at $220.58 (now $207.89, about 6% under water); today's full debate cut the fair value from $300 to $255 and moved the grade to wait for proof, but the price is well above t",
+        "size_units": 0.4
+      }
+    ],
+    "0175.HK": [
+      {
+        "date": "2026-12-14",
+        "decision": "ADD",
+        "conviction": 70,
+        "rationale": "Never held; it replaces Tencent Music and Inchcape, both at their trim lines, and it fits both the Consumer Cyclical limit and the 1.5-unit China limit only once both have left; graded buy now on a fu",
+        "size_units": 0.5
       }
     ]
   },
@@ -3517,6 +3589,14 @@
         "size_units": 0.8,
         "expected_return_pct": 58.3,
         "live_price": 15.56
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "RE-ADD",
+        "conviction": 74,
+        "rationale": "Dropped 2026-12-07 by the numeric gate (thinly supported on the downside), not by a broken thesis; this week's full debate (2026-12-14) leaves grade A buy-now with the gate at PASS and a 27% gap to th",
+        "size_units": 0.6,
+        "expected_return_pct": 42.36
       }
     ],
     "PTEC.L": [
@@ -3636,6 +3716,15 @@
         "size_units": 0.7,
         "expected_return_pct": 37.71,
         "live_price": 27.54
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": 70,
+        "rationale": "Held since 2026-12-01 at HK$27.54 (last mark HK$26.54, -3.6%); grade A buy-now, thesis INTACT, gate PASS, skeptic verified, with corrections (minor); the only change since 2026-12-07 is a 0.5% fair-va",
+        "size_units": 0.7,
+        "expected_return_pct": 37.26,
+        "live_price": 27.54
       }
     ],
     "ADBE": [
@@ -3646,6 +3735,15 @@
         "rationale": "First-time seat, runner-up last week; both of its triggers are met (LRN leaves an ai-displacement slot, and the price is below $228), it is grade A at conviction 4 on a full debate dated 2026-12-07, g",
         "size_units": 0.5,
         "expected_return_pct": 37.24
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": 58,
+        "rationale": "Held since 2026-12-08 at $220.58 (last mark $207.89, -5.8%); the 2026-12-09 guide impaired the growth leg but the cash leg held and the price is far above the $160 break, so the thesis is IMPAIRED not",
+        "size_units": 0.5,
+        "expected_return_pct": 22.66,
+        "live_price": 220.58
       }
     ]
   },
@@ -3855,6 +3953,13 @@
         "conviction": null,
         "rationale": "Nothing broke: the live $244.34 is about 14% above the $215 break and fair value sits about 23% above the price; held at 0.55 because a stale record may not grow.",
         "size_units": 0.55
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Nothing broke: the live $225.93 is about 5% above the $215 break and today's re-debate still puts fair value 15% higher; trimmed to 0.50 because the fair value and adverse case both fell and the break",
+        "size_units": 0.5
       }
     ],
     "HBM": [
@@ -4062,6 +4167,13 @@
         "conviction": null,
         "rationale": "Pricing-power evidence intact and the live $933.45 is far above the $680 break; trimmed to 0.25 because it trades further above fair value, counts toward two chains and measures a 0.70 correlation wit",
         "size_units": 0.25
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Pricing-power evidence intact and the live $935.62 is about 38% above the $680 break; trimmed to 0.20 because it trades above fair value and counts toward two chains that both sit at their caps.",
+        "size_units": 0.2
       }
     ],
     "GMED": [
@@ -4287,6 +4399,13 @@
         "conviction": null,
         "rationale": "Nothing broke: the live $286.28 is far above the $225 break; held at 0.80, with its 0.71 measured correlation to nVent handled by a combined cap.",
         "size_units": 0.8
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Nothing broke: the live $295.76 is about 31% above the $225 break; trimmed to 0.65 because the price has risen to within about 1% of fair value.",
+        "size_units": 0.65
       }
     ],
     "RIO": [
@@ -4387,6 +4506,13 @@
         "conviction": null,
         "rationale": "Nothing broke: the live $79.95 is about 14% above the $70 break with cost position and balance sheet intact; trimmed from 0.70 to 0.60 because copper is about 16% below the level in the 6 October cycl",
         "size_units": 0.6
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Nothing broke: today's re-debate kept the cost position and balance sheet intact and the live $79.06 is about 13% above the $70 break; trimmed 0.60 to 0.55 because copper fell again and the adverse ca",
+        "size_units": 0.55
       }
     ],
     "NVT": [
@@ -4487,6 +4613,13 @@
         "conviction": null,
         "rationale": "The thesis holds - the live $111.13 is about 17% above the $95 break; held at 0.30 because its 0.71 measured correlation with Keysight is the one pair over the limit.",
         "size_units": 0.3
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "The thesis holds - the live $110.49 is about 16% above the $95 break; held at 0.30 because its 0.71 measured correlation with Keysight is the pair over the limit.",
+        "size_units": 0.3
       }
     ],
     "SYK": [
@@ -4524,6 +4657,13 @@
         "conviction": null,
         "rationale": "Nothing broke - clean price check and the live $316.78 is far above the $250 break; the small pullback restores some headroom but not enough to rebuild size.",
         "size_units": 0.5
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Nothing broke - the live $300.61 is about 20% above the $250 break and the fall restores about 10% headroom to fair value; held at 0.50 because the robotics chain cap binds.",
+        "size_units": 0.5
       }
     ],
     "AME": [
@@ -4547,6 +4687,13 @@
         "conviction": null,
         "rationale": "Nothing broke: margins are expanding and the live $236.10 is far above the $170 break; held at 0.30 because the price has moved past fair value.",
         "size_units": 0.3
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Nothing broke: margins are expanding and the live $228.97 is about 35% above the $170 break; held at 0.30 because it trades at fair value.",
+        "size_units": 0.3
       }
     ],
     "SOLS": [
@@ -4569,6 +4716,13 @@
         "decision": "KEEP",
         "conviction": null,
         "rationale": "Held on the stale-price exception: the stock has risen to $71.27, well above the $50 break, and the contract book is intact; trimmed to 0.40 because the price has passed fair value.",
+        "size_units": 0.4
+      },
+      {
+        "date": "2026-12-14",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Held on the stale-price exception: the live $69.79 is about 40% above the $50 break and the contract book is intact; held at 0.40, may not grow until a fresh debate reconciles the record.",
         "size_units": 0.4
       }
     ]
@@ -4711,6 +4865,13 @@
         "conviction": null,
         "rationale": "Held since 4 August 2026, bought at $1,019 and marked at $699.33, down 31.4%, and the thesis is not broken: the order book grew from $150 billion to about $197 billion while the price fell by a third ",
         "size_units": 0.35
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Held since 4 August 2026, bought at $1,019 and marked at $735.31, down 27.9%, and still not broken: the order book grew to $197 billion with orders up 96% organically, gross margin widened 5.6 points,",
+        "size_units": 0.3
       }
     ],
     "TEL": [
@@ -4783,6 +4944,13 @@
         "conviction": null,
         "rationale": "Held since 4 August 2026, bought at $217.19 and marked at $208.71, and nothing in this file breaks it: orders of $22.2 billion against $19.9 billion of sales in the year to September 2026 and a fourth",
         "size_units": 0.9
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Held since 4 August 2026, bought at $217.19 and marked at $220.37, up 1.5%, and nothing in this file breaks it: the 2026 financial year closed on 25 September with records on revenue, earnings, margin",
+        "size_units": 0.7
       }
     ],
     "HII": [
@@ -4929,6 +5097,13 @@
         "conviction": null,
         "rationale": "Held since 4 August 2026, bought at $375.41 and marked at $399.05, the one seat in the book showing a gain, and not broken: the third quarter of 2026 placed 546 systems, lifted the installed fleet to ",
         "size_units": 0.65
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Held since 4 August 2026, bought at $375.41 and marked at $430.18, up 14.6% - the best-performing seat in the book - and not broken: the third quarter of 2026 placed 546 systems against 427 and widene",
+        "size_units": 0.6
       }
     ],
     "EMR": [
@@ -5012,6 +5187,13 @@
         "conviction": null,
         "rationale": "Added 13 October 2026, bought at $512.60 and marked at $440.81, and not broken seven weeks later: a record $4.6 billion order book at 1.23 times annual revenue, orders at 1.11 times shipments, and $22",
         "size_units": 0.95
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Added 13 October 2026 at $512.60 and marked at $453.45, down 11.5%, with nothing in this week's file broken: the order book is a record $4.6 billion, orders ran at 1.11 times shipments in the third qu",
+        "size_units": 0.75
       }
     ],
     "FORM": [
@@ -5049,6 +5231,13 @@
         "conviction": null,
         "rationale": "Added 2 November 2026, bought at $87.53 and marked at $73.02, and not broken twenty-nine days later: the September 2026 quarter printed a 54.7% gross margin against our own proxy's 39.3%, with $367 mi",
         "size_units": 0.55
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Added 2 November 2026 at $87.53 and marked at $74.39, down 15.0%, and not broken: the 1,750 basis points of margin expansion over five quarters and the two-supplier position in advanced probe technolo",
+        "size_units": 0.55
       }
     ],
     "TDY": [
@@ -5079,6 +5268,13 @@
         "conviction": null,
         "rationale": "Added 6 November 2026, bought at $658.23 and marked at $598.56, with nothing in this file against it: a funded order book of nearly $5.3 billion at 0.80 times the revenue guide, twelve consecutive qua",
         "size_units": 1.05
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Added 6 November 2026 at $658.23 and marked at $645.51, down 1.9%, with nothing against it: the funded order book of nearly $5.3 billion stands, orders have beaten sales for twelve straight quarters, ",
+        "size_units": 0.75
       }
     ],
     "CMI": [
@@ -5127,6 +5323,13 @@
         "conviction": null,
         "rationale": "New to the book and the clearer of the two additions: $2.6 billion of fiscal 2026 orders against $1.2 billion the year before, an order book at about 2.1 times revenue with the converting capacity alr",
         "size_units": 0.45
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Added 1 December 2026 at $158.57 and one week old: the $2.6 billion of 2026 orders, the $2.7 billion book and the two-times book-to-bill published on 17 November 2026 all stand, and a seven-day price ",
+        "size_units": 0.4
       }
     ],
     "TT": [
@@ -5136,6 +5339,13 @@
         "conviction": null,
         "rationale": "New to the book and takes the power seat Cummins vacates: $12.5 billion of equipment-only orders at 30 September 2026, up 73%, with more than $8 billion dated to 2027 and beyond - against a seat whose",
         "size_units": 0.8
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Added 1 December 2026 at $416.45 and one week old at $413.50: the $12.5 billion order book and the more than $8 billion dated to 2027 and beyond, published on 29 October 2026, are unchanged, and the o",
+        "size_units": 0.65
       }
     ]
   },
@@ -5210,6 +5420,13 @@
         "conviction": null,
         "rationale": "Third-quarter 2026 revenue of $465 million against $252 million a year earlier at a company-reported adjusted margin of 84%, and the final $150 million revolver balance repaid in October 2026, so the ",
         "size_units": 0.75
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Third-quarter 2026 revenue of $465 million against $252 million a year earlier with the company's own adjusted cash margin at 84%, so the earnings behind the seat are bigger rather than merely better ",
+        "size_units": 0.75
       }
     ],
     "HBM": [
@@ -5282,6 +5499,13 @@
         "conviction": null,
         "rationale": "Full-year cash-cost guidance was improved twice, most recently to negative $0.55 to negative $0.35 a pound in the management discussion filed 13 November 2026, with a negative $0.19 consolidated cash ",
         "size_units": 0.5
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Full-year cash-cost guidance was improved twice in 2026, most recently to negative $0.55 a pound, so the bottom-of-curve position that earns the seat is verified even though the shares sit above the p",
+        "size_units": 0.45
       }
     ],
     "OR": [
@@ -5354,6 +5578,13 @@
         "conviction": null,
         "rationale": "The preliminary third-quarter release of 7 October 2026 held the cash margin at 96.8% on essentially flat volume of 20,237 gold-equivalent ounces, so the contract book is intact and what is missing is",
         "size_units": 0.65
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "The preliminary third-quarter release of 7 October 2026 held the cash margin at about 97%, but on 20,237 gold-equivalent ounces against 20,326 a year earlier, so the contracts are intact while the gro",
+        "size_units": 0.6
       }
     ],
     "AEM": [
@@ -5426,6 +5657,13 @@
         "conviction": null,
         "rationale": "Third-quarter 2026 all-in sustaining cost of $1,648 an ounce still sits several hundred dollars below Barrick at $1,911 and AngloGold Ashanti at $2,170, so the low-cost senior position that earns the ",
         "size_units": 0.45
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Third-quarter 2026 all-in sustaining cost of $1,648 an ounce still sits well below the realised price and the balance sheet is net cash, so the thesis holds, but that cost line rose 13% in a single qu",
+        "size_units": 0.4
       }
     ],
     "VALE": [
@@ -5469,6 +5707,13 @@
         "decision": "RE-ADD",
         "conviction": null,
         "rationale": "The third-quarter accounts filed on 29 October 2026 verify a $23.10 a tonne mine cash cost and a $60.40 all-in cost against an $85.10 realised price, and base-metals operating cash profit rose 61% yea",
+        "size_units": 0.35
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "The third-quarter accounts filed on 29 October 2026 verify a $23.10 a tonne mine cash cost with base-metals operating cash profit up 61% to $1.11 billion, so the low-cost ore base that earns the seat ",
         "size_units": 0.35
       }
     ],
@@ -5572,6 +5817,13 @@
         "conviction": null,
         "rationale": "Long-term commitments remain above 28 million pounds a year for five years against a 433-million-pound reserve base, and the third-quarter 2026 filing shows mined-pound costs of C$42.17 against a real",
         "size_units": 0.3
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Long-term commitments remain above 28 million pounds a year for five years with net cash behind them, so the order book that earns the seat is intact; the margin fall is a cost and mill-outage problem",
+        "size_units": 0.2
       }
     ],
     "RIO": [
@@ -5637,6 +5889,13 @@
         "conviction": null,
         "rationale": "Copper cash-cost guidance was cut in July 2026 to 30-50 US cents a pound from 65-75 cents and $870 million of productivity was banked by 30 June 2026 against a $650 million commitment, so the cost pos",
         "size_units": 0.75
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Copper cash-cost guidance was cut in July 2026 to 30-50 US cents a pound from 65-75 cents and $870 million of productivity was banked by 30 June 2026 against a $650 million commitment, so the cost pos",
+        "size_units": 0.75
       }
     ],
     "FCX": [
@@ -5676,6 +5935,13 @@
         "conviction": null,
         "rationale": "Fiscal-2026 revenue rose 14.6% to $58.76 billion with a 56% underlying operating margin and a sixth consecutive year as the lowest-cost major iron ore producer at $19.66 a tonne, so the test that won ",
         "size_units": 0.4
+      },
+      {
+        "date": "2026-12-08",
+        "decision": "KEEP",
+        "conviction": null,
+        "rationale": "Fiscal-2026 revenue rose 14.6% to $58.76 billion with the company's own underlying operating margin before depreciation widening from 53% to about 56% and $18.2 billion of copper operating profit at a",
+        "size_units": 0.45
       }
     ]
   }

@@ -1,1 +1,20 @@
-{"symbol": "MMT.PA", "verdict": "SKIPPED_LOW_CONVICTION"}
+{
+  "symbol": "MMT.PA",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "No load-bearing number moved. Live prices verify on FMP 2026-12-14: MMT.PA 12.14, TFI.PA 6.47, EN.PA 45.92. Re-running the record's consideration schedule at those prices (25.0m x 16.00 cash + 35.9m x 0.368 x 45.92 + 65.1m x 2.00 x 6.47 = about 1,849m euros over about 126m shares) gives about 14.67 euros, against the record's 14.69. Deal outcome 14.67 + 2.10 dividends = about 16.77, so the 16.80 bull level holds. The regulatory-break level of 10.50 (9.30 standalone + 1.19 fee) is internally consistent.",
+    "Strongest attack is the catalyst, not the numbers: about 78% of the consideration is paper in TF1 and Bouygues. TF1 issues about 130m new shares to M6 holders, about 60% of its own count, and a linear broadcaster's equity is the main currency. Completion needs four approvals (competition, Arcom change of control, Arcom licence surrenders, EU foreign-subsidies) with a long stop of 2028-12-31, and the 2022 TF1-M6 attempt died at the competition stage. None of this kills the record, because the record already prices it: its own risk_reward says 13.60 is only about 12% above 12.14, below the 20% entry bar, and sets 11.30 as the buy level. The thesis as written is a wait-for-price arb, not a buy-now call.",
+    "Verification limit, stated plainly: the MoU terms (16.00 cash, 0.368 Bouygues, 2.00 TF1, fees of 150m/40m, dividend caps 1.10/1.00, long stop 2028-12-31) could NOT be checked against the primary press release in this pass. FMP returned no news for MMT.PA/TFI.PA/EN.PA/RRTL.DE since 2026-12-01, and the web-search budget was exhausted. The terms rest on the dossier's cites (webdisclosure release, abcbourse 2026-12-10). They are consistent with the live TF1/Bouygues prices and with the stock's -4.4% reaction, but they are not independently confirmed. The Director should treat them as unverified-by-skeptic."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "catalyst",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP batch quote 2026-12-14: MMT.PA 12.14 EUR, TFI.PA 6.47 EUR, EN.PA 45.92 EUR (the consideration recompute is about 14.67 EUR per M6 share vs the record's 14.69)",
+    "Bouygues/TF1/RTL Group memorandum of understanding announced 2026-12-09 (press release on webdisclosure, per the dossier; not re-fetched by the skeptic)",
+    "M6 supervisory-board statement 2026-12-10 (abcbourse): ad hoc committee + independent expert before a reasoned opinion; M6 to seek alternatives to licence surrenders",
+    "M6 Q3 2026 revenue release 2026-11-03: revenue +9.4% to 294.5m EUR; nine-month EBITA 93.4m EUR (10.0% margin); net cash 130.1m EUR at 2026-09-30"
+  ]
+}

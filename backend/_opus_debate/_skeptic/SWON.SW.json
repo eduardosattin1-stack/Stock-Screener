@@ -1,32 +1,23 @@
 {
  "symbol": "SWON.SW",
- "verdict": "CONFIRMED_WITH_CORRECTIONS",
+ "verdict": "CONFIRMED",
  "kill_fact": null,
  "corrections": [
-  "Base earnings sit above what 2026 guidance supports. The record uses adjusted EBITDA of CHF 405m and capital spending of 6% of revenue = CHF 101m, which implies 2026 revenue of about CHF 1,683m. First-half 2026 revenue was CHF 818.3m and second-half 2025, with Crayon fully included, was CHF 756.8m, so CHF 1,683m needs about 14% growth in the second half. The third quarter grew 7.4% per the record. At 7.5% second-half growth, 2026 revenue is about CHF 1,630m; at the guided minimum margin of 24% that is about CHF 391m of EBITDA. Reaching CHF 405m needs a 24.8% margin, and the record's own nine-month margin is 23.7%. Same cash method: 391 less interest 50, tax 71, leases 25 and capital spending 98 = about CHF 147m; at the record's 6.35% yield, less 35 and 67, divided by 217.06m shares = about CHF 10.20, not 10.70. This uses the guidance minimum ('above 24%'), so it is a prudent level, not a forecast.",
-  "The main sensitivity is a judgement, not a fact: at a 7.0% yield the corrected cash flow gives about CHF 9.20. No primary source settles the yield, so it is not applied as a correction.",
-  "Verified: company net debt CHF 408m excluding leases and CHF 483.0m on the FMP balance sheet, 1.1x leverage, trailing operating cash flow CHF 271.6m, capital spending CHF 71.9m, diluted shares 217,061,070. Share-based pay (CHF 6.9m in the first half) is not among the adjusted EBITDA add-backs. The bear schedule recomputes to CHF 5.87 and CHF 5.69, so CHF 5.80 stands.",
-  "Factoring: the increase of about CHF 282m in 2025 is confirmed on the March 2026 call. On the August 2026 call, use was down CHF 12m like-for-like over twelve months, so the latest trailing cash flow was not inflated by more factoring. The June 2026 balance was not found.",
-  "Legal: the March 2026 call confirms preliminary proceedings into possible document forgery by individuals, not directed at the company. The half-year 2026 notes report no further significant change in contingent liabilities and no significant events after the balance-sheet date. Still open, not a kill.",
-  "Remaining integration cost is about CHF 40m before tax (about 20m in the second half of 2026 and 20m in 2027), against CHF 35m in the record. Immaterial after tax.",
-  "Not independently verified today: the 2026-11-11 third-quarter update (7.4% growth, channel 7.3%, nine-month margin 23.7%, guide above 24%). Web search was unavailable and the company site returned HTTP 429. These figures are taken from the record, and the CHF 10.20 relies on them. FMP news returned no items for 2026-11-01 to 2026-12-07, which is weak evidence that nothing happened."
+  "No new numeric correction. The base fair value of CHF 10.20 already carries the 2026-12-07 skeptic correction (from CHF 10.70: 2026 EBITDA of about CHF 391m at the guided minimum 24% margin on about CHF 1,630m revenue, not CHF 405m). Re-checked today; nothing moves it again.",
+  "Bear schedule still recomputes: CHF 338m stressed EBITDA x 5.5 = about CHF 1,859m, less CHF 483m net debt incl. leases (FMP balance sheet 2026-06-30), CHF 35m integration and CHF 67m extra capex = CHF 1,274m / 217.06m diluted shares = CHF 5.87; cash check CHF 5.69. CHF 5.80 stands. Remaining integration cost is about CHF 40m pre-tax vs CHF 35m in the record - immaterial.",
+  "Price has slipped from CHF 8.33 (2026-12-07) to CHF 7.975 (FMP quote 2026-12-14) with no company news or press release found in FMP for 2026-10-01 to 2026-12-14. A falling price with no news is not a kill fact; it widens the gap to the CHF 10.20 base.",
+  "Open risks that do not break the thesis: factoring of CHF 406.4m at 2025 year-end (leverage about 2.4x if counted as debt; like-for-like use was down CHF 12m over twelve months per the 2026-08-26 call); Microsoft margin cut from 2026-10-01 not yet in any reported quarter; preliminary legal proceedings into individuals (disclosed 2026-03-31; the H1 2026 notes report no significant change in contingent liabilities).",
+  "Not verified independently today: the 2026-11-11 Q3 update (7.4% growth, channel 7.3%, 9-month margin 23.7%, guide above 24%). Web search budget was exhausted and FMP holds no transcript or release for it; these figures come from the record."
  ],
  "correction_severity": "minor",
  "kill_scope": "numbers",
  "revised_fv_px": 10.2,
- "corrections_typed": [
-  {
-   "field": "base_fv_px",
-   "from": 10.7,
-   "to": 10.2,
-   "basis": "H1 2026 revenue CHF 818.3m (half-year report, 2026-08-26) + H2 2025 CHF 756.8m grown 7.5% = about 1,630m; x 24% guided minimum margin (2026-11-11, per record) = EBITDA 391m, not 405m; less 50 interest, 71 tax, 25 leases, 98 capex = 147m; / 6.35% - 35 - 67 = about 2,218m; / 217.06m shares = 10.2"
-  }
- ],
+ "corrections_typed": [],
  "evidence": [
-  "SoftwareOne Half-Year Report 2026 (report.softwareone.com/hyr26, definitions and notes; published 2026-08-26): reported EBITDA 185.4m, adjusted 203.8m, share-based pay 6.9m, IFRS 16 lease adjustment 14.4m, diluted shares 217,061,070, no significant subsequent events",
-  "SoftwareOne H1 2026 earnings call, 2026-08-26 (FMP transcript): net debt 408m, 1.1x leverage, trailing operating cash flow 271.6m, capex 71.9m, trailing adjusted margin 23.2%, 2026 revenue guide mid- to high-single-digit growth, factoring use down 12m",
-  "SoftwareOne FY2025 earnings call, 2026-03-31 (FMP transcript): factoring up about 282m in 2025, net debt 369.3m, preliminary legal proceedings into individuals disclosed, not directed at the company",
-  "FMP statements SWON.SW: H2 2025 revenue 756.8m; 2026-06-30 total debt 865.8m, cash 382.8m, net debt 483.0m; FMP quote 2026-12-07 CHF 8.33"
+  "SoftwareOne Half-Year Report 2026 (published 2026-08-26): adjusted EBITDA CHF 203.8m, diluted shares 217,061,070, no significant change in contingent liabilities and no significant subsequent events",
+  "SoftwareOne H1 2026 earnings call, 2026-08-26 (FMP transcript): net debt CHF 408m excl. leases, 1.1x leverage, trailing operating cash flow CHF 271.6m, factoring use down CHF 12m like-for-like",
+  "SoftwareOne FY2025 earnings call, 2026-03-31 (FMP transcript): factoring up about CHF 282m in 2025; preliminary legal proceedings into individuals, not directed at the company",
+  "FMP quote SWON.SW 2026-12-14: CHF 7.975 (52-week range 5.83-10.04); FMP stock news and press releases 2026-10-01 to 2026-12-14: none"
  ],
  "carried_from_book": "regime"
 }

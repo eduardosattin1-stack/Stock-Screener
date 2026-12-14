@@ -1,19 +1,20 @@
 {
   "symbol": "LEU",
-  "verdict": "CONFIRMED",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
   "kill_fact": null,
   "corrections": [
-    "Minor, no level moved: the $0.86B corrected net cash is a 2026-09-30 snapshot. It does not yet subtract about two months of Q4 capital spending (2026 guide $350-500M, accelerating) or the $85.3M of current deferred revenue, which is customer prepayment cash owed back as product. Spot net cash on 2026-11-30 is likely below $0.86B. The bear case already haircuts cash to $0.50B, so the $48 bear level absorbs this.",
-    "Share count check: the record uses about 22.6M shares. The 10-Q gives Q3 2026 weighted diluted shares of 22.41M (basic 20.63M), plus about 0.2M shares issued for Westerman, so 22.6M is consistent. FMP market cap $1.70B at $85.43 implies about 19.9M basic shares, which is the undiluted figure. The convertible notes (face about $1.21B) are treated as debt at face, which holds only while they stay out of the money."
+    "Net cash of about $0.86B is a 2026-09-30 figure (cash $2,236.1M less about $1.21B convertible face, $71M retiree obligations, $95M Westerman cash). The 2026-12-07 raise of 2026 capital deployed to $500-650M against $236M of trailing capex implies roughly $250-400M more spending in Q4 2026, so year-end net cash is plausibly $0.5-0.6B (about $22-27 per share on ~22.6M diluted shares) before any DOE milestone receipts or HALEU prepayments. The record's bear case already haircuts net cash to $0.48B, so the $42 downside level holds; the base case must not lean on the September cash balance.",
+    "Load-bearing operating figures verify against the Q3 2026 10-Q (filed 2026-11-05): revenue $55.5M, gross loss $10.6M, GAAP net income $31.6M driven by non-operating items (operating loss $29.7M), trailing free cash flow -$295.5M, trailing equity issuance $931.3M, diluted weighted shares 22.41M. The earnings engine is negative at the operating line; the value case is the enrichment build-out option plus cash, not current earnings.",
+    "Thesis survives as a soft, long-dated option (first production 2029, Tenex supply ending about 2027-12-31, ~$2B of build funding contingent on warrants that are far out of the money at $70.94). No hard kill fact found; dilution risk is real but disclosed and priced into the bear level."
   ],
   "correction_severity": "minor",
-  "kill_scope": "catalyst",
+  "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "10-Q for 2026-09-30 (filed 2026-11-05, FMP statements): cash $2,236.1M; long-term debt (convertibles) $1,178.8M; deferred revenue $85.3M current; Q3 revenue $55.5M, cost of revenue $66.1M, gross profit -$10.6M, operating income -$29.7M, net income $31.6M; weighted diluted shares 22.412M.",
-    "Centrus press release 2026-11-04 'Centrus Reports Third Quarter 2026 Results': GAAP net income $31.6M vs non-GAAP adjusted net loss $9.4M; enrichment backlog of $5.4B described as contingent.",
-    "Centrus press release 2026-10-19: Westerman Holdings acquired for about $116M, made up of about $95M cash and $21M equity, which confirms the cash deduction in the bear case.",
-    "Centrus press release 2026-11-24: Investor Day on 2026-12-07 at Piketon. The 2027 capital and funding plan is unannounced, so the main risk is a binary funding or dilution event one week out, not a broken number. FMP quote 2026-11-30: $85.43, 52-week range $75.91-$345.60."
+    "Centrus 10-Q for quarter ended 2026-09-30 (filed 2026-11-05, via FMP statements): cash $2,236.1M, long-term debt $1,178.8M, Q3 revenue $55.5M, gross profit -$10.6M, operating income -$29.7M, diluted shares 22.412M",
+    "FMP TTM cash flow to 2026-09-30 (10-Q filed 2026-11-05): operating cash flow -$59.5M, capex -$236.0M, free cash flow -$295.5M, common stock issuance $931.3M",
+    "Centrus Investor Day press release, PR Newswire 2026-12-07 (8-K exhibit 99.1): 96-cascade target by 2033, 2026 revenue guidance raised ~10%, capital deployed guidance raised",
+    "FMP quote 2026-12-14: LEU $70.94, 52-week range $69.995-$345.60, 50-day average $104.09"
   ]
 }

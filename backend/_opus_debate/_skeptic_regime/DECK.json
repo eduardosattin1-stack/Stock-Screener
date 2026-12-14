@@ -3,20 +3,19 @@
   "verdict": "CONFIRMED",
   "kill_fact": null,
   "corrections": [
-    "Strongest bear point, not spelled out in the bear case and not a kill: the December 2026 quarter is guided to a profit decline once refunds are removed. Guided EPS of $3.52-3.60 includes about $0.24 of tariff refunds, so the recurring figure is $3.28-3.36 against $3.33 a year earlier, on roughly 9% fewer shares. My estimate (about 133.5M shares, 23% tax) is recurring operating profit of about $565M against $614M, down about 8%. Management put the gross margin drag at about 150 basis points, mostly freight with some promotion.",
-    "The full-year outlook depends on HOKA speeding up in the March 2027 quarter: HOKA is guided to low-to-mid single-digit growth in the December quarter but high single digits for the year, and management acknowledged that this implies an acceleration. A miss there would undercut the $1,226M recurring profit anchor.",
-    "The anchor checks out: 23% of about $5.71B of sales is about $1,313M, less $88M of refunds is about $1,226M, consistent with management's 'slightly better than 21.5%' margin without refunds. Fiscal 2026 operating profit sums to $1,263M, so the recurring decline is about 3%, as the record says. No stale anchor.",
-    "Net cash of $670M is after deducting $539.5M of lease liabilities; there is no borrowing. Cash fell from $1,907M to $1,210M in six months, with $637M spent on buybacks and a seasonal working-capital build. Shares implied by the quote are about 133.5M against 134.0M used. Neither changes a price level.",
-    "Not independently checked: the HOKA segment margins (39.8% to 35.2%) and the count of eight insider sales. SEC.gov refused the direct download and the web search budget was used up, so filing figures come through FMP."
+    "Net cash of $670M treats $540M of operating-lease liabilities as debt; Deckers has zero financial debt (10-Q 2026-09-30: cash $1,209.7M, short/long-term debt 0, lease obligations $539.5M). The record's net-cash figure is the conservative reading, not an error; using gross cash would lift every level by about $4/share. Not applied.",
+    "Share count: period-end shares about 133.7M (common stock $1.337M at $0.01 par, 10-Q 2026-09-30) vs 134.0M in sop_bear; Q2 diluted weighted 135.3M. Difference is under 0.3% and does not move the $67 bear level.",
+    "Bear arithmetic re-checked: $1,226M x 0.80 = $981M x 8.5 = $8,337M + $670M = $9,007M / 134.0M = $67.2. Verified."
   ],
   "correction_severity": "minor",
-  "kill_scope": "moat",
+  "kill_scope": "thesis",
   "revised_fv_px": null,
   "corrections_typed": [],
+  "attack_summary": "STALE-ANCHOR: none - the schedule is built on the 2026-10-22 fiscal-2027 outlook with the ~$88M one-off tariff refund already stripped, i.e. post-deceleration recurring profit, not the FY26 peak. NUMBER TRUTH: balance sheet, share count and Q2 FY27 revenue ($1,480.6M) verify against the 10-Q filed 2026-10-29. THESIS/MOAT: growth has genuinely decelerated (+3.5% Q2, HOKA losing share below $120, HOKA segment margin down two years), but returns stay far above cost of capital (58% gross margin, ~28% ROIC, TTM FCF ~$1.05B, net-cash balance sheet with buybacks); the $110 base implies roughly 11.5x recurring EBIT, not a heroic multiple. The weakness is a slowdown, not a melting business. HIDDEN DISQUALIFIER: none found - no litigation, covenant, dilution or regulatory action in filings or press releases 2026-10-01..2026-12-14 (only a routine board change and UGG holiday marketing). Catalyst is soft (2027-02-04 holiday print, UGG reorders not assumed), correctly labelled SOFT_EXTENDED. Residual risk stands as written in the bear case: a weak holiday print can break the $74.13 52-week low before any re-rating.",
   "evidence": [
-    "10-Q for the quarter ended 2026-09-30 (filed 2026-10-29, read via FMP statements): revenue $1,480.6M, operating income $389.5M, diluted EPS $2.31, diluted shares 135.3M; cash $1,209.7M, no borrowings, lease liabilities $539.5M, inventory $860.8M.",
-    "Company earnings call 2026-10-22 (CFO, FMP transcript): fiscal 2027 sales $5.70-5.725B, operating margin about 23% including about $88M of net tariff refunds and slightly better than 21.5% without them; EPS $7.80-7.95; December-quarter EPS $3.52-3.60 including about $0.24 of refunds; HOKA low-to-mid single-digit growth in that quarter.",
-    "Same call (2026-10-22): September-quarter HOKA +7%, UGG +4%; gross margin up 120 basis points without refunds; CEO said HOKA gains share above $120 and potentially loses share below it; $637M of buybacks in six months, $4.4B authorization remaining.",
-    "FMP quote 2026-12-07: $80.31, market cap $10,719.8M (about 133.5M shares). FMP filings list 2026-10-01 to 2026-12-07 shows no 8-K after 2026-10-22, and FMP news from 2026-11-15 to 2026-12-07 shows no litigation, regulatory action, dilution or guidance change."
+    "DECK Form 10-Q for quarter ended 2026-09-30, filed 2026-10-29 (via FMP statements): cash $1,209.7M, zero debt, lease obligations $539.5M, common stock $1.337M at $0.01 par (~133.7M shares), revenue $1,480.6M, operating income $389.5M.",
+    "Deckers Brands press release 2026-10-22 (Business Wire): Q2 fiscal 2027 results and updated full-year fiscal 2027 outlook (basis of the ~$1,313M reported / ~$1,226M recurring operating profit anchor).",
+    "Deckers Brands press release 2026-10-22: board appointment of Rati Sahi Levesque effective 2026-12-01 - the only corporate disclosure since the quarter; no adverse filing or event found through 2026-12-14.",
+    "FMP quote 2026-12-14: price $75.66, 52-week range $74.13-$122.29, 200-day average $95.19, market cap $10.10B."
   ]
 }

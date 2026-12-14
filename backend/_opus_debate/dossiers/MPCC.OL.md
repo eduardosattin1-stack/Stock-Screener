@@ -1,6 +1,8 @@
-# MPC Container Ships (MPCC.OL) - forensic dossier, 2026-12-07
+# MPC Container Ships (MPCC.OL) - forensic dossier, 2026-12-14
 
-Covers five earnings calls: Q2 2025 (2025-08-27), Q3 2025 (2025-11-27), Q4 2025 (2026-02-24), Q2 2026 (2026-08-26) and Q3 2026 (2026-11-25). The Q1 2026 call is not in the file, and the middle of most calls is cut. The company reports in US dollars; the shares trade in Norwegian kroner (NOK) in Oslo at NOK 22.95 today.
+Covers five earnings calls: Q2 2025 (2025-08-27), Q3 2025 (2025-11-27), Q4 2025 (2026-02-24), Q2 2026 (2026-08-26) and Q3 2026 (2026-11-25). The Q1 2026 call is not in the file, and the middle of most calls is cut. The company reports in US dollars; the shares trade in Norwegian kroner (NOK) in Oslo at NOK 21.90 today (2026-12-14, FMP live quote), after the $0.04 dividend came off the price on 2026-12-10.
+
+Since the last dossier (2026-12-07) there is no new company release: FMP news and a web search show nothing after the Q3 results of 2026-11-25 except the dividend, payable on or about 2026-12-17. The forensic picture below is unchanged; only the price and the exchange rate (9.99 kroner per dollar, against 9.886) moved.
 
 ## 1. NARRATIVE ARC
 

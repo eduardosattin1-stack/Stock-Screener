@@ -1,19 +1,20 @@
 {
   "symbol": "BKG.L",
   "verdict": "REFUTED",
-  "kill_fact": "The moat-erosion screen holds up against the primary filings, and no primary source shows durable pricing power or rising returns. In the FY2026 final results (24 Jun 2026), pre-tax return on equity fell from 14.9% to 12.5%, ROCE fell from 16.5% to 13.8% and gross margin fell from 26.6% to 25.1%. Cash due on forward sales fell from 1,403m to 1,006m GBP (down 28%), underlying reservations were 15% lower, the future margin in the land bank slipped from 24.7% to 24.4%, and the average selling price fell from 593k to 546k GBP. Management is cutting production by about 25% and guides 1.4bn GBP of pre-tax profit over FY27-30, about 350m GBP a year against FY26's 451m GBP. On equity of about 3.54bn GBP (90.28m shares x 3,917p NAV), that is roughly a 10% pre-tax and 7-7.5% after-tax ROE, below a 9-10% cost of equity. The 11 Sep 2026 trading statement gave no reservation, pricing or forward-sales figures and guided half-year net cash down to about 250m GBP. The record's base FV of 4,200p is about 1.07x NAV, which means paying above book for a business guided to earn below its cost of capital on a shrinking base. The upside depends on soft government policy (SDLT relief, planning) that Berkeley does not control.",
+  "kill_fact": "No primary-source evidence of durable pricing power or rising returns; every dated figure points the other way. H1 FY27 (to 2026-10-31) gross margin 23.9% (246.5m on 1,029.9m revenue) vs 27.0% a year earlier (319.0m on 1,179.5m); pre-tax profit 177.5m vs 254.0m; selling prices tracking ~2% below plan; reservations down ~25% in the latest three months; land-bank future gross margin down 433m in six months; FY27 PBT guidance cut ~41% to ~265m on 2026-12-02 with the four-year plan withdrawn and no FY28 number. On the 3,674.7m equity base, H1 annualised net return is ~6.8% and the FY27 guide (~265m PBT, ~190m after tax) implies ~5% ROE - below any reasonable cost of equity, with returns falling. The moat-erosion screen (earns below cost of capital, returns falling) is confirmed rather than rebutted, so a discount to book is earned, not an edge: the record's own bear (0.65x adjusted NAV, ~2,300p) is the rational anchor while FY28 earnings visibility is nil.",
   "corrections": [
-    "Net cash at 30 Apr 2026 is 363.3m GBP in the final results, not about 359m GBP (footnote level; the bear case already uses the guided half-year figure of about 250m GBP).",
-    "Shares net of treasury/EBT were 92.9m at 30 Apr 2026. The record's 90.28m is the later voting-rights count after buy-backs, which is consistent and needs no change.",
-    "FY26 pre-tax ROE is 12.5%. The bear's 'about 7% after-tax ROE' applies to the forward plan (FY27-30), not to FY26 (about 9.4% after tax). The direction is the same and the decline is confirmed."
+    "Minor: the bear's 10% inventory write-down (465m on 4,653.4m inventory) is ~515p per share PRE-TAX; after ~28% tax it is ~370-390p per share. This softens the bear slightly but the bear value is independently cross-checked at ~2,255p (11x ~205p trough EPS) and the 2026-12-02 intraday low of 2,260p, so the level is not moved.",
+    "Gross margin is NOT stable as the screen states: it fell from 27.0% (H1 FY26) to 23.9% (H1 FY27) - this strengthens the erosion read.",
+    "Verified intact: NAV ~4,076p (equity 3,674.7m / ~90.2m shares implied by 2,681m market cap at 2,974p), net cash ~331.6m (cash 969.2m less debt 637.6m) at 2026-10-31, price 2,974p, 52-week low 2,260p."
   ],
   "correction_severity": "minor",
   "kill_scope": "moat",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "Berkeley Group Final Results, year ended 30 April 2026 (RNS 24 Jun 2026, investegate.co.uk/announcement/rns/berkeley-group-holdings-the---bkg/final-results/9633027): PBT 451.4m GBP (FY25 528.9m), pre-tax ROE 12.5% (14.9%), NAVPS 3,917p, net cash 363.3m GBP, forward sales 1,006m GBP (1,403m), gross margin 25.1% (26.6%), land-bank future margin 24.4%, 1.4bn GBP PBT plan FY27-30.",
-    "Berkeley Group Trading Statement 1 May-31 Aug 2026 (RNS 11 Sep 2026, investegate.co.uk/announcement/rns/berkeley-group-holdings-the---bkg/trading-statement/9766632): no reservation or pricing data, buyers may defer until after the October Budget, half-year net cash about 250m GBP, production cut about 25% over four years, 171m GBP of buy-backs to date.",
-    "Berkeley Group Transaction in Own Shares / voting rights (RNS 26 Oct 2026): shares in issue 90,278,550."
+    "Berkeley Group interim results to 2026-10-31 (published 2026-12-09), via FMP quarterly statements: revenue 1,029.9m, gross profit 246.5m, PBT 177.5m, net income 125.8m; equity 3,674.7m, inventory 4,653.4m, cash 969.2m, total debt 637.6m",
+    "Berkeley Group interim results to 2025-10-31 via FMP: revenue 1,179.5m, gross profit 319.0m, PBT 254.0m (gross margin 27.0%)",
+    "Berkeley Group trading statement 2026-12-02 (as reported; dossier dossiers/BKG.L.md): FY27 PBT guidance ~265m vs 450m reaffirmed Dec-2025, four-year 1.4bn ambition withdrawn, reservations -15% YTD / -25% latest three months, prices ~2% below plan",
+    "FMP quote 2026-12-14: price 2,974p, market cap 2,681m GBP, 52-week range 2,260-4,442p"
   ]
 }

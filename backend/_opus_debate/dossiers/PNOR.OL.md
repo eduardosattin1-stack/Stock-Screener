@@ -1,8 +1,10 @@
 # PetroNor E&P (PNOR.OL) - a deep dive on management and the setup
 
-As of 2026-12-07. Price NOK 11.82 on Oslo Bors, USD/NOK 9.885 and Brent about USD 92 (FMP, 2026-12-07). This look rests on the audited 2025 annual report, read in full text from the official European filing index (the report is dated 30 April 2026 on the company site), and on FMP's quarterly figures to 30 September 2026.
+As of 2026-12-14. Price NOK 11.30 on Oslo Bors, USD/NOK 10.004 and Brent about USD 85.8 (FMP, 2026-12-14). This look rests on the audited 2025 annual report (dated 30 April 2026), FMP's quarterly figures to 30 September 2026, the company's own release list (read 2026-12-14) and our full look of 2026-12-07, which it updates.
 
-**What we could not read.** There is no earnings-call transcript for this listing on FMP, the Q3 2026 report (20 November 2026) is a PDF our tools could not render, and the web-search allowance was used up. Management's Q3 wording is therefore not quoted, and the Q3 output figure below comes from a second model's reading of that report.
+**What changed in the week.** The shares fell from NOK 11.86 on 2026-12-08 to NOK 11.26 on 2026-12-11. The last day traded about four times normal volume (462,621 shares), and Brent fell about 6% the same day (USD 90.18 to 84.77). The only company release since the Q3 report is the 2027 financial calendar of 8 December 2026 (Q4 report on 19 February 2027). We read the fall as a sector-wide oil sell-off, not company news.
+
+**What we could not read.** There is no earnings-call transcript for this listing on FMP, and the Q3 2026 report (20 November 2026) is a PDF our tools could not render. The web-search allowance was used up, and the prosecutor's news pages we could open carried no case details. We therefore could not confirm the second model's claims that the Hemla corruption trial opened on 27 November 2026 or that it concerns at least USD 24.68M of allegedly corrupt dividends. The civil compensation claim against the same subsidiary is real (2025 annual report, Note 26), but its size is not disclosed.
 
 **Identity note.** The peer file describes this company as Panoro Energy. That is wrong: Panoro trades as PEN.OL. PNOR.OL is PetroNor E&P.
 
@@ -38,7 +40,7 @@ These are inferred, since there is no transcript.
 - Who would buy Aje, and at what price.
 
 ## 6. RED FLAGS / GREEN FLAGS
-- Red: a gross-corruption indictment of the company that owns the Congo stake (Okokrim, 26 January 2026), with nothing provided for it.
+- Red: a gross-corruption indictment of the company that owns the Congo stake (Okokrim, 26 January 2026), with nothing provided for it, plus a civil compensation claim against the same company (2025 annual report, Note 26) with no amount disclosed. A second model reports the allegedly corrupt payments at no less than USD 24.68M; we could not verify that figure.
 - Red: only 14% of 2025 production was replaced by new reserves.
 - Red: no cargo, and so no sales cash, until about May 2027.
 - Red: buying more of Aje appears to have added about USD 6M of clean-up obligations in early 2026.
@@ -52,7 +54,7 @@ These are inferred, since there is no transcript.
 - The trial could not be confirmed as under way. The courts' public list, searched for corruption cases from 23 November to 20 December 2026, shows no Oslo hearing. Defendants are not named and the case may be listed under another heading, so this proves neither a start nor a delay.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
-Trajectory: stable. Management runs a small, debt-free company sensibly and returns cash, but controls neither the drilling nor the lifting calendar. The most important thing to weigh is that the value gap is small and the legal outcome is not. Our USD 20M legal charge is a judgement with no filing behind it.
+Trajectory: stable. Management runs a small, debt-free company sensibly and returns cash, but controls neither the drilling nor the lifting calendar. The most important thing to weigh is that the value gap is modest and the legal outcome is not. Our USD 20M legal charge is a judgement with no filing behind it. If the prosecutor seeks to confiscate the USD 24.68M a second model reports and adds a fine, the charge could double, which would take about NOK 1.4 a share off fair value and leave the discount below our 20% bar.
 
 Moat: none. PetroNor sells a commodity through a minority stake in someone else's operation. Its low costs come from the field and the operator. Secular threat: manageable, because roughly eight years of proven and probable oil will mostly be produced before falling oil demand bites. The low multiple is largely a fair price for a short-lived, legally clouded asset.
 

@@ -1,5 +1,7 @@
 # Currys plc (CURY.L) - a deep dive on management and the setup
-As of 16 November 2026. Price used: 147.9p (London listing, pence sterling; live quote 16 November 2026).
+As of 14 December 2026. Price used: 141.0p (London listing, pence sterling; live FMP quote 14 December 2026; day range 138.0p-142.8p, 52-week range 116.7p-169.5p).
+
+Update since the 16 November 2026 dossier: no new company results or trading statements. The interim results for the 26 weeks to 31 October 2026 are due on 17 December 2026 (three days out). Since 16 November: Panmure Liberum reiterated a buy and a 200p target on 30 November 2026; IG's 4 December 2026 preview put the mean analyst target at 186.5p (five strong buy, two buy, one hold). The shares have drifted from 147.9p to 141.0p on no company news, within a downtrend from the late-July 169.5p peak. The findings below stand unchanged.
 
 Source note: no earnings-call transcript for Currys is available in our licensed data feed, and none was bundled. This dossier is built from the company's dated regulatory announcements (the full-year results of 2 July 2026, the trading update of 10 September 2026, and the filings since), secondary summaries of those releases, and the screener's financial history. Quotations from calls are not reproduced because we could not source them verbatim; where we describe management's message, we describe what the published releases say.
 

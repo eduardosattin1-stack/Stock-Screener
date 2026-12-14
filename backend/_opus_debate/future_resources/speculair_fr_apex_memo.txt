@@ -1,76 +1,75 @@
-FUTURE RESOURCES - LANE A DIRECTOR'S MEMO, 7 DECEMBER 2026
+FUTURE RESOURCES - LANE A DIRECTOR'S MEMO, 14 DECEMBER 2026
 
 (a) HOW THE BOOK WAS SCORED
 Four pillars of roughly twenty-five points each, applied only to names that cleared the gates: (1) cost-curve position and the quality of the price leverage that comes with it (for the robotics and quantum names, the direction of gross margin instead); (2) the contract book and reserve life; (3) capital discipline and the balance sheet; (4) valuation, which acted only as a guard. The guard starts every name at full marks and deducts for danger. It trimmed sizes; it never moved a name up the ranking. The catalyst overlay is removed from this lane.
 
-No seat changes this week. All eight held names sit above their break levels at today's prices, taken during the trading session, and no eligible alternative is strictly better and orthogonal to the seat it would replace. Three sizes move, all downward: Rio Tinto 0.70 to 0.60 (copper has weakened), Solstice 0.50 to 0.40 and Parker 0.30 to 0.25 (both trade above fair value).
+No seat changes this week. All eight held names sit above their break levels at today's prices, and no eligible alternative is strictly better and orthogonal to the seat it would replace. Four sizes move, all downward: Constellation 0.55 to 0.50 (today's re-debate cut fair value from $300 to $260 and the price is only about 5% above the $215 break), Keysight 0.80 to 0.65 (the price has risen to within about 1% of fair value), Rio Tinto 0.60 to 0.55 (copper fell again) and Parker 0.25 to 0.20 (above fair value, and the trim keeps the power and robotics chains under 30%).
 
-The chain-cycle read on file dates from 6 October and is two months old: uranium, rare earths, power, robotics and quantum supportive, copper neutral. Copper trades near $5.56 a pound today against $6.65 in that read, about 16% lower. Inventories and the futures curve were not re-checked, so the neutral verdict stands, but it needs a refresh.
+The chain-cycle read on file still dates from 6 October and is now more than two months old: uranium, rare earths, power, robotics and quantum supportive, copper neutral. Copper trades near $5.39 a pound today against $6.65 in that read, about 19% lower. Inventories and the futures curve were not re-checked, so the neutral verdict stands formally, but the read is overdue and copper is the chain most likely to flip.
 
-Total book 3.70 units by size: power 29.7%, robotics 28.4%, quantum 21.6%, copper 16.2%, uranium 10.8% (Parker counts toward both power and robotics, so the shares sum above 100%). No chain holds more than three names (power: Constellation, nVent, Parker; robotics: Parker, Stryker, AMETEK). While the book publishes equal weights, those two chains read 37.5% each on that basis; these sizes are the audit record rather than the published weights.
+Total book 3.40 units by size: power 29.4%, robotics 29.4%, quantum 19.1%, copper 16.2%, uranium 11.8% (Parker counts toward both power and robotics, so the shares sum above 100%). No chain holds more than three names (power: Constellation, nVent, Parker; robotics: Parker, Stryker, AMETEK). While the book publishes equal weights, those two chains read 37.5% each on that basis; these sizes are the audit record rather than the published weights.
 
 (b) WHAT THE GATES REMOVED OR CAPPED
-- Deep-dive credibility gate, removed: Uranium Royalty - credibility two out of five; it also fails the price check (76% gap) and its fair value sits about 58% below the record price, past the 40% veto line.
-- Deep-dive credibility gate, capped near 50: Globus Medical and Boston Scientific (credible but worsening); neither carries a chain assignment this run, so neither is seatable.
+- Management-credibility gate, removed: Uranium Royalty - credibility two out of five; it also fails the price check (132% gap) and its fair value sits about 58% below the price, past the 40% veto line.
+- Management-credibility gate, capped near 50: Globus Medical and Boston Scientific (credible but worsening); neither carries a chain assignment this run, so neither is seatable.
 - No physical anchor in this run's chain map: Boston Scientific, Dover, Fabrinet, Corning, Globus Medical, nLight, SPX Technologies, Standex, TE Connectivity and Zimmer Biomet.
-- Price-arithmetic check, rejected (not held, so a stale record cannot add a seat): Argan (21% price gap), AXT (8%), Eaton (30%), Fabrinet (18%), Freeport-McMoRan (10%), Corning (48%), Hudbay (13%), IPG Photonics (8%), nLight (14%), Southern Copper (9%), SPX Technologies (54%), Sterling Infrastructure (47%), Standex (26%), Teck (10%), Vale (39%), Zimmer Biomet (14%).
-- Treated as rejected: Cameco and BHP - outside the nightly scan and no upside to fair value (Cameco's $44 is about 32% below today's $64.35; BHP's $74 is about 2% below today's $75.70).
-- Stale records on held seats (allowed on the stale-price exception, judged on today's price, may not grow): Constellation (9% gap, record 10 November, live $244.34 against a $215 break) and Solstice (12% gap, record 25 November, live $71.27 against a $50 break). In each the price gap is the only hard reason; both need a fresh debate. Rio Tinto no longer needs the exception.
-- Outside the nightly scan (informational only, not a block): nVent, Rio Tinto, Ero Copper, Medtronic and TE Connectivity.
-- Floor near the 52-week low (a warning only): Keysight and Cognex. No name carries a tiny or thin downside floor.
+- Price-arithmetic check, rejected (not held, so a stale record cannot add a seat): Argan (23% price gap), AXT (8%), Eaton (35%), Hudbay (10%), Materion (8%), Sterling Infrastructure (48%) and Vale (41%), plus the unanchored Fabrinet, Corning, nLight, SPX Technologies, Standex and Zimmer Biomet. Freeport-McMoRan, Southern Copper, Teck and IPG Photonics now pass the price check.
+- Stale record on a held seat (allowed on the stale-price exception, judged on today's price, may not grow): Solstice (10% gap, record 25 November, live $69.79 against a $50 break). The gap is the only hard reason; it needs a fresh debate. Constellation and Rio Tinto were re-debated today and reconcile cleanly.
+- Outside the nightly scan (informational only, not a block): nVent, Rio Tinto, BHP, Teck, Ero Copper, Medtronic and TE Connectivity. Cameco also sits outside the scan, but its record shows no upside (below).
+- Floor near the 52-week low (a warning only): Keysight. No name carries a tiny or thin downside floor.
 - Solvency gate: no name in the file reads weak on a funded-debt basis.
-- Valuation guard: Parker (fair value about 6% below the live price) trimmed to 0.25, Solstice (about 5% below) trimmed to 0.40, AMETEK (about 3% below) held at 0.30. Not seated because the record puts fair value below the price: Vicor (-13%), Intuitive Surgical (-8%), Materion (-4%) and Nordson (-2%).
+- Valuation guard: Keysight (about 1% headroom) trimmed to 0.65, Parker (fair value about 6% below the live price) trimmed to 0.20, Solstice (about 3% below) held at 0.40, AMETEK (at fair value) held at 0.30. Not seated because the record puts fair value below the price: Cameco (-26%; also dropped on 25 November with no documented thesis change), Freeport-McMoRan (-12%), Southern Copper (-12%), Vicor (-13%) and Nordson (-2%).
 - Headwind rule: no chain is formally in a headwind, so no seat was capped by it and none needed a written insulation case. Copper is the chain to watch.
-- Eligible but not seated: Century Aluminum (re-debated today: net cash, but tariff-dependent profit and no proven low-cost position), Emerson (re-debated today: about 5% to fair value, and it would add a fourth name to both power and robotics), Medtronic (pass for now), ESCO, Powell, GE Vernova and Teradyne (no clear advantage over a held seat, and the power and robotics chains are full), Teledyne and Cognex (gross margin compressing).
+- Eligible but not seated: BHP (re-debated today: about 3% to fair value with a 30% adverse case - not better than Rio Tinto), Teck (about 2% to fair value at the live $54), GE Vernova (re-debated today: about 1% to fair value, adverse case 45% lower), Intuitive Surgical (re-debated today: about 3% to fair value and gross margin compressing), Cognex (re-debated today: gross margin compressing), Emerson (about 11% to fair value at the live $154.38, but it would add a fourth name to both power and robotics), Century Aluminium, Vertiv, Hubbell, FormFactor and ON Semiconductor (bench, below), ESCO, Powell and Teradyne (no clear advantage over a held seat), Teledyne (gross margin compressing), Medtronic (pass for now), Ero Copper (dropped in August, no documented thesis change).
 
 (c) PER-SEAT DOWNSIDE TORQUE
-- Constellation: 31.5% of operating profit per 10% power and fuel price move - a 10% adverse move costs about 31.5% of profit (the legislated floor cushions the nuclear half); adverse value $175, about 28% below the live price.
-- Keysight: no commodity leverage (a 10% adverse commodity move costs about 0%); each 10% revenue miss costs about $34 a share; adverse value $190, about 34% below.
-- Stryker: no commodity leverage (about 0%); adverse value $245, about 23% below.
-- AMETEK: a 10% adverse commodity move costs only a few percent of profit; a 10% revenue fall removes about 11-12% of operating profit; adverse value $150, about 36% below.
+- Constellation: 31.5% of operating profit per 10% power and fuel price move - a 10% adverse move costs about 31.5% of profit (the legislated floor cushions the nuclear half); adverse value $155, about 31% below the live $225.93.
+- Keysight: no commodity leverage (a 10% adverse commodity move costs about 0%); a test-spending digestion gives $190, about 36% below the live $295.76.
+- Stryker: no commodity leverage (about 0%); adverse value $245, about 18% below the live $300.61.
+- AMETEK: a 10% adverse commodity move costs only a few percent of profit; a 10% revenue fall removes about 11-12% of operating profit; adverse value $150, about 34% below.
 - Parker: a 10% adverse commodity move costs well under 1% of profit; adverse value $525, about 44% below.
-- nVent: 13.5% of operating profit per 10% move in the screen's read - a 10% adverse move costs about 13.5%; the real downside is a hyperscaler pause, about 46% from $111.13 to $60.
-- Rio Tinto: 10.3% per 10% copper move on the screen, about 27% per 10% move across iron ore, copper and aluminium - a 10% adverse basket move costs about 27% of profit; adverse value $63, about 21% below.
-- Solstice: 2.7% of operating profit per 10% conversion and uranium price move - a 10% adverse move costs about 2.7% (about $2 a share); the real downside is refrigerant margins, about 35% to $46.
+- nVent: 13.5% of operating profit per 10% move in the screen's read - a 10% adverse move costs about 13.5%; the real downside is a hyperscaler pause, about 46% from $110.49 to $60.
+- Rio Tinto: 10.3% per 10% copper move on the screen, about 27% per 10% move across iron ore, copper and aluminium - a 10% adverse basket move costs about 27% of profit; adverse value $56, about 29% below.
+- Solstice: 2.7% of operating profit per 10% conversion and uranium price move - a 10% adverse move costs about 2.7% (about $2 a share); the real downside is refrigerant margins, about 34% to $46.
 
 (d) COMMODITY-FACTOR STRESS
-Argued against the measured two-year weekly correlations (average pair 0.37; highest Keysight-nVent 0.71, over the limit; then AMETEK-Parker 0.70, Keysight-AMETEK 0.65, AMETEK-nVent 0.63). Rio Tinto, Solstice and Constellation show no pair at or above 0.6; the clustering is in the machine and electrical names.
-- Global growth plus China demand (Constellation, Rio Tinto, nVent, Parker, AMETEK): kept with a cap of 2.00 units combined, down from 2.15. A China shock hits Rio Tinto hardest, the industrial legs next, Constellation least (contracted and floor-backed).
-- Hyperscaler power-contract appetite (Constellation, nVent, Parker): kept with a cap of 1.10 units. Vertiv, Hubbell and ON Semiconductor all re-cluster on the same axis, so a swap would not diversify. Vertiv and GE Vernova are each down more than 6% today, a reminder of how quickly this axis moves together.
-- Artificial-intelligence hardware spending (nVent, Keysight): kept with a cap of 1.10 units, sizing the 0.71 pair as one position. The alternative quantum-chain name, FormFactor, rides the same spending.
-- Industrial and hospital capital spending (Parker, Stryker, AMETEK): kept with a cap of 1.05 units. AMETEK and Parker measure 0.70 but together hold only 0.55 units; Stryker's hospital cycle is only loosely tied to the factory cycle.
-- Long-duration growth multiple (Keysight, Parker, Stryker, AMETEK): kept with a cap of 1.85 units - the rate-sensitive axis the machine chains import.
-- Measured-correlation cluster (Keysight, nVent, AMETEK, Parker): kept with a cap of 1.65 units, about 45% of the book. That share is up slightly from 43% because the trims fell mostly on the commodity names.
-- Utility contracting cycle: one name only (Solstice). Copper price: one name only (Rio Tinto).
+Argued against the measured two-year weekly correlations (average pair 0.37; highest Keysight-nVent 0.71, over the limit; then AMETEK-Parker 0.70, also over; Keysight-AMETEK 0.65; AMETEK-nVent 0.63). Rio Tinto, Solstice and Constellation show no pair at or above 0.6; the clustering is in the machine and electrical names.
+- Global growth plus China demand (Constellation, Rio Tinto, nVent, Parker, AMETEK): kept with a cap of 1.85 units combined, down from 2.00. A China shock hits Rio Tinto hardest, the industrial legs next, Constellation least (contracted and floor-backed).
+- Hyperscaler power-contract appetite (Constellation, nVent, Parker): kept with a cap of 1.00 unit, down from 1.10. Vertiv, Hubbell and ON Semiconductor all re-cluster on the same axis, so a swap would not diversify. Constellation fell about 3% today and GE Vernova about 1%, a reminder of how quickly this axis moves together.
+- Artificial-intelligence hardware spending (nVent, Keysight): kept with a cap of 0.95 units, sizing the 0.71 pair as one position. The alternative quantum-chain name, FormFactor, rides the same spending.
+- Industrial and hospital capital spending (Parker, Stryker, AMETEK): kept with a cap of 1.00 unit. AMETEK and Parker measure 0.70 but together hold only 0.50 units; Stryker's hospital cycle is only loosely tied to the factory cycle.
+- Long-duration growth multiple (Keysight, Parker, Stryker, AMETEK): kept with a cap of 1.65 units - the rate-sensitive axis the machine chains import.
+- Measured-correlation cluster (Keysight, nVent, AMETEK, Parker): kept with a cap of 1.45 units, about 43% of the book, down from 45% because the Keysight and Parker trims fell on this cluster.
+- Utility contracting cycle: one name only (Solstice). Copper price: one name only (Rio Tinto). No seat sits in the high-leverage, high-debt quadrant (Constellation's 0.315 leverage is below the 0.5 line), so no torque-times-leverage cap is needed.
 
-(e) RISE AND FALL VS THE 30 NOVEMBER SLATE
-- Constellation: score 75 unchanged, size held at 0.55 - price up from $238.10 to $244.34.
-- Keysight: 63 to 62, size held at 0.80 - price up to $286.28, headroom to fair value down to about 5%.
-- Stryker: 60 to 61, size held at 0.50 - price back below fair value at $316.78.
-- AMETEK: 60 unchanged, size held at 0.30 - price now about 3% above fair value.
-- Parker: 59 to 58, size 0.30 to 0.25 - price further above fair value.
-- nVent: 58 unchanged, size held at 0.30 - price up to $111.13.
-- Rio Tinto: 58 to 57, size 0.70 to 0.60 - price up to $79.95, but copper is well below the last cycle read.
-- Solstice: 56 to 55, size 0.50 to 0.40 - price up about 11% to $71.27, past fair value.
-No exits. On the bench, Century Aluminum replaces AXT, which now fails the price check.
+(e) RISE AND FALL VS THE 7 DECEMBER SLATE
+- Constellation: score 75 to 72, size 0.55 to 0.50 - price down from $244.34 to $225.93; today's re-debate cut fair value from $300 to $260 and the adverse case from $175 to $155.
+- Keysight: 62 to 59, size 0.80 to 0.65 - price up from $286.28 to $295.76, headroom to fair value down to about 1%.
+- Stryker: 61 to 62, size held at 0.50 - price down from $316.78 to $300.61, headroom up to about 10%.
+- AMETEK: 60 unchanged, size held at 0.30 - price down from $236.10 to $228.97, now at fair value.
+- Parker: 58 to 56, size 0.25 to 0.20 - price $935.62, still about 6% above fair value.
+- nVent: 58 unchanged, size held at 0.30 - price $110.49.
+- Rio Tinto: 57 to 55, size 0.60 to 0.55 - price $79.06; fair value re-debated today from $95 to $90.
+- Solstice: 55 to 54, size held at 0.40 - price down from $71.27 to $69.79, still slightly above fair value.
+No exits. The bench is unchanged: Vertiv, Hubbell, FormFactor, ON Semiconductor and Century Aluminium.
 
 (f) ROTATION (against the prior-decision ledger)
-- Constellation - KEEP (held since 14 July): nothing broke; stale-price exception, may not grow.
-- Keysight - KEEP (held since 14 July): nothing broke.
+- Constellation - KEEP (held since 14 July): nothing broke; the price is about 5% above the $215 break, which is the line to watch next week.
+- Keysight - KEEP (held since 14 July): nothing broke; trimmed on the valuation guard.
 - Stryker - KEEP (held since 10 November): nothing broke.
 - AMETEK - KEEP (held since 25 November): nothing broke.
-- Parker - KEEP (held since 14 July): nothing broke; trimmed on the valuation guard. Hubbell is cheaper, but cheapness alone may not decide a seat.
-- nVent - KEEP (held since 10 August): above its break.
-- Rio Tinto - KEEP (held since 10 August): above its break; trimmed on weaker copper.
-- Solstice - KEEP (held since 25 November): stale-price exception; trimmed on the valuation guard; still the only seatable uranium name.
+- Parker - KEEP (held since 14 July): nothing broke; trimmed on the valuation guard and the chain caps. Hubbell is cheaper, but cheapness alone may not decide a seat.
+- nVent - KEEP (held since 10 August): above its break; Vertiv is not orthogonal to it.
+- Rio Tinto - KEEP (held since 10 August): above its break after today's re-debate; trimmed on weaker copper. BHP is not strictly better.
+- Solstice - KEEP (held since 25 November): stale-price exception; still the only seatable uranium name.
 No ADD and no RE-ADD this week. Dover, Ero Copper, Globus Medical, Hudbay and Cameco stay dropped: none has a documented thesis change since its exit.
 
 (g) BEAR REBUTTAL (written before final sizing)
-- Constellation: the record is four weeks old and the stock is still about 8% lower, so the market may be pricing slower datacenter contracting than our $300 assumes.
-- Keysight: earnings sit near a cycle peak, and the 2023-24 slump (revenue down 9%, earnings down 41%) shows how fast test spending can digest.
-- Stryker: only about 4% of headroom after a recent write-down and heavy insider selling leaves little room for an execution miss.
+- Constellation: the market has taken the price down about 8% in a week to within 5% of our break, and our own debate just cut fair value by $40, so the slower-contracting story may already be underway.
+- Keysight: the price now sits at fair value on earnings near a cycle peak, and the 2023-24 slump (revenue down 9%, earnings down 41%) shows how fast test spending can digest.
+- Stryker: a 5% fall in a week after a recent write-down and heavy insider selling may be the first sign of the execution miss the thin headroom could not absorb.
 - AMETEK: investors are paying a peak multiple on peak margins after a debt-funded deal that earns about its cost of capital.
 - Parker: leverage is near three times just as the industrial cycle could turn, and the price sits about 6% above fair value.
 - nVent: five months of backlog and no take-or-pay contracts means a hyperscaler pause flows straight into earnings.
-- Rio Tinto: copper has dropped about 16% in two months and the $95 fair value was set before the latest part of that fall.
-- Solstice: the uranium link is about 6% of revenue, so this is really a refrigerant stock, now priced above what we think it is worth.
+- Rio Tinto: copper is down about 19% since the October cycle read and the fair value has been cut twice; the neutral copper verdict may be a headwind we have not yet measured.
+- Solstice: the uranium link is about 6% of revenue, so this is really a refrigerant stock, still priced above what we think it is worth.

@@ -1,91 +1,70 @@
-# BHP Group (NYSE ADR: BHP) — a deep dive on management and the setup
+# BHP Group (NYSE: BHP, American depositary receipt = 2 ordinary shares) — a deep dive on management and the setup
 
-*Prepared 2026-11-10. Source material: six results calls from February 2024 to February 2026 (prepared remarks plus partial analyst Q&A), the FY2026 full-year release of 18 August 2026 (web-verified), FMP statements, and the live quote. All per-share figures are per NYSE ADR, priced in US dollars. One ADR equals two ordinary shares. Live price: $80.82 per ADR (FMP quote, 2026-11-10).*
+As of 2026-12-14. Price used: US$73.93 per ADR (FMP live quote, NYSE). Transcripts covered: half-year and full-year calls of 2024-02-19, 2024-08-26, 2025-02-17, 2025-08-18 and 2026-02-17 (prepared remarks plus partial Q&A). The financial evidence is FMP's annual statements (fiscal years ending 30 June) plus the company's 2026-08-18 full-year release as summarised by the press.
 
-**Data warning for the committee.** The input bundle's "trailing twelve months" (TTM) block reads FCF (free cash flow, operating cash flow minus capital spending) of $21.27B and diluted EPS of $7.44. BHP reports every six months, not every quarter. The FMP filings for the fiscal year to 30 June 2026 show revenue of $58.76B, operating cash flow of $21.78B, capital spending of $9.85B, FCF of $11.93B and diluted EPS of $3.86 per ADR. The TTM block has therefore counted the same half-years twice: about $110B of "TTM revenue" against $58.8B actually reported. Ratios built only from that doubled block survive, because numerator and denominator are both doubled. Every absolute dollar figure in it is roughly twice the true number. This dossier uses the reported fiscal-year figures throughout.
+**Bottom line:** BHP is the rare miner whose words and numbers line up. Management guided to cost and volume and broadly delivered, kept the dividend tied to a published payout rule, and reshaped the portfolio toward copper as promised (copper went from roughly a fifth of earnings to over half). The forensic concern is not promotion; it is that the company is now spending into a growth cycle (Jansen potash over budget, Vicuña approved 16% over its guided range, an Escondida concentrator ahead) just as its two big price legs, copper and iron ore, are both falling from their 2026 highs.
 
 ## 1. NARRATIVE ARC
 
-Over two years the story has moved from "lowest-cost iron ore plus a diversified basket" to "the world's largest copper producer, with iron ore as the cash engine."
+- **Early 2024 (H1 FY24):** a steady-state message. "Our Western Australia Iron Ore business remains the lowest cost producer of iron ore in the world"; copper up 7%; coal hit by weather; nickel already in trouble. Jansen potash Stage 2 sanctioned.
+- **August 2024 (FY24):** the nickel business was suspended and impaired (US$2.7B non-cash charge) and a US$3.8B Samarco dam charge was booked. The failed bid for Anglo American was addressed in Q&A: "they elected to choose their own... We've continued on with our Plan A." The story pivots firmly to copper: the Lundin Mining joint venture in Argentina appears.
+- **February 2025 (H1 FY25):** EBITDA fell 11% on iron ore and coal prices, and the company leaned on the "world's largest copper resource" and a 2-million-tonne-a-year copper aspiration. Samarco settlement (BRL 170B on a 100% basis) signed.
+- **August 2025 (FY25):** the first defensive turn. Jansen Stage 1 slipped back to the original schedule with higher cost ("I'm disappointed. Clearly, this is not where we want to be"), Jansen Stage 2 was pushed two years, medium-term capex was cut by about US$1B a year, and the net debt target was raised to US$10-20B. Iron ore language shifted to "the market is becoming more competitive".
+- **February 2026 (H1 FY26):** the most confident call. Copper over half of earnings, margin 58%, interim dividend up 46%, and a new theme: "capital that could be unlocked" (a US$4.3B Antamina silver stream and a US$2B iron ore power-tariff deal, up to US$10B in total). Jansen Stage 1 cost re-set to US$8.4B.
 
-- **February 2024:** the pitch was operational. WAIO (Western Australia Iron Ore) was "the lowest cost producer of iron ore in the world," copper grew 7%, and nickel was a problem being managed. Potash (Jansen Stage 2 sanctioned) and the target of more than 305 Mt of iron ore were the growth items.
-- **August 2024:** the failed Anglo American approach hung over the call. Management insisted "we don't start from the perspective of it's cheaper to buy than build" and that it had "continued on with our Plan A." Nickel was suspended and impaired by $2.7B, and Samarco took a $3.8B charge.
-- **February 2025:** copper moved to centre stage. Management pointed to 24% copper growth over three years, the Vicuña joint venture with Lundin, a "2 million tonnes per year" aspirational pathway, and the data-centre and AI demand case, which appeared for the first time.
-- **August 2025:** the story turned defensive on capital. Management reported a Jansen Stage 1 cost overrun ("I'm disappointed. Clearly, this is not where we want to be"), a two-year deferral of Jansen Stage 2, about $1B a year less capital spending, and a higher net-debt target range of $10–20B. Iron ore language turned cautious: "Chinese steel production to plateau and eventually decline."
-- **February 2026:** copper was "just over half of our earnings." Management announced asset monetisations: a $4.3B Antamina silver stream (selling future silver output for cash today) and a $2B WAIO inland power tariff deal. It flagged "up to $10 billion in capital that could be unlocked" and raised the Jansen Stage 1 cost estimate to $8.4B.
-- **FY2026 results (18 August 2026, web-verified):** underlying EBITDA (earnings before interest, tax, depreciation and amortisation) of about $33B (+27%) at a margin near 60%. Copper contributed more than $18B (54%) at a 70% margin, and iron ore more than $14B at 61%. Underlying attributable profit was about $13B (+30%) and statutory profit nearly $10B after a $2.3B Jansen impairment. The final dividend was $0.99 per ordinary share and the full-year dividend $1.72 ($8.7B, a 72% payout). Net debt was $8.7B, or 0.3x EBITDA. FY2027 copper guidance is 1,650–1,800 kt, down because Escondida feed grade falls to about 0.70% from about 0.90%. FY2027 iron ore guidance is 260–272 Mt.
+What was dropped: nickel (suspended), decarbonisation spend (pushed into the 2030s), and the old "305 Mt by medium term" iron ore language became "by end FY28". What was added: monetising non-core streams and infrastructure, and Vicuña as a "top 5 copper and top 5 gold" asset.
 
-Quietly dropped or demoted: nickel (suspended, now being sold piecemeal, with the Kambalda concentrator going to Gold Fields per October 2026 reports), the operational decarbonisation spend (pushed into the 2030s), and Jansen Stage 2 timing.
+## 2. CLAIMS vs FINANCIALS
 
-## 2. CLAIMS vs FINANCIALS (forensic)
-
-| Claim | Evidence | Verdict |
+| Claim (quarter) | Evidence | Read |
 |---|---|---|
-| "Margins averaging above 50% over 25 years" (Feb-26) | FY24 54%, FY25 53%, H1 FY26 58%, FY26 about 60% (company-reported underlying) | Matches |
-| WAIO is the lowest-cost major iron ore producer | C1 cost (direct cash cost per tonne): $15.84/t in FY24, $17.50 in H1 FY25, $17.29 in FY25, $17.66 in H1 FY26. Target is below $17.50 in the medium term | Cost leadership holds, but the unit cost has drifted up about 11% since FY24, while the price is now near a 10-year low (iron ore about $91/t in October 2026 per UBS via Proactive Investors) |
-| Copper growth of 24–28% over three years | FY25 copper above 2 Mt and Escondida at 1.3 Mt (a 17-year high) | Delivered. FY2027 guidance then falls to 1,650–1,800 kt as Escondida grade drops, so the growth is lumpy and not compounding |
-| "We execute our projects more closely to plan than the industry" (Feb-25) | Jansen Stage 1: schedule slipped back to the original timetable, cost revised to $8.4B, and a $2.3B impairment taken in FY26 | Contradicted. This is the clearest gap between narrative and numbers |
-| Capital discipline: spending cut by $1B a year (Aug-25) | FY26 PP&E spending $9.85B vs $9.78B in FY25 (FMP). Escondida new concentrator received $0.5B pre-commitment funding | Broadly in line. The cut came by deferring Jansen Stage 2 rather than from leaner projects |
-| Strong balance sheet | Net debt $8.52B including leases ($5.96B excluding leases) at 30-Jun-26. Company-reported net debt $8.7B, 0.3x EBITDA | Matches. The input's 0.67x net-debt-to-EBITDA proxy overstates leverage (see below) |
-| Shareholder returns | FY26 dividends paid $6.76B, no buybacks; FY26 declared $8.7B at a 72% payout | Generous. The payout rose above the 50% minimum at a cyclical high in copper, which is the classic top-of-cycle reflex but is paid in cash, not buybacks |
+| "Industry-leading margins", >50% average (Feb-2025, Aug-2025) | Company-reported underlying EBITDA margin 51% H1 FY25, 53% FY25, 58% H1 FY26; FY26 underlying EBITDA ~US$32.9B on revenue of US$58.8B (~56%) | Matches |
+| Lowest-cost iron ore major (every call) | WAIO C1 (cash cost per tonne): US$15.84 FY24, US$17.50 H1 FY25, US$17.29 FY25, US$17.66 H1 FY26 | Matches the claim of leadership, but the cost per tonne has risen about 11% since FY24; "below US$17.50 in the medium term" is still a promise |
+| Copper growth "24% over 3 years" (Feb-2025), "28%" (Aug-2025) | Copper production >2.0 Mt FY25, 1,953 kt FY26 | Delivered — but FY27 guidance is 1,650-1,800 kt, a drop of roughly 12% at the midpoint as Escondida grades fall |
+| Net operating cash flow ">US$15B a year in all bar one of the past 15 years" (Feb-2025) | Operating cash flow US$18.7B FY23, US$20.7B FY24, US$18.7B FY25, US$21.8B FY26 (FMP) | Matches |
+| Dividend minimum 50% payout | FY26 total US$1.72 per ordinary share (US$3.44 per ADR), US$8.7B; dividends paid US$6.8B FY26 (FMP) | Matches; payout rose to 60% at the top of the price cycle |
+| "We execute our projects more closely to plan than the industry average" (Feb-2025) | Jansen Stage 1 re-costed to US$8.4B and schedule reverted (Jul-2025 / Jan-2026); Vicuña Stage 1 approved at US$8.7B vs a US$7-8B guide (Reuters, 2026-12-03) | Diverges — the two largest live projects are both over budget |
+| Net debt "around the top end of our range" (Feb-2025) | Net debt US$12.9B FY25 to US$8.7B FY26 (company); FMP balance sheet: borrowings US$24.6B + leases US$2.6B − cash US$18.6B = US$8.5B | Better than guided, helped by the stream and power-deal cash |
 
-**Proxy vs reported disagreements to flag:**
+## 3. TONE AND CONFIDENCE TRAJECTORY
 
-- The resource-metrics EBITDA margin proxy (48.5%) is below the company-reported underlying EBITDA margin (about 60%). They disagree by about 11 points, because the proxy uses statutory revenue and EBITDA, including third-party and exceptional items.
-- The leverage proxy of 0.67x disagrees with the reported 0.3x. On FMP FY26 EBITDA of $30.7B, $8.52B of net debt is 0.28x.
-- The FCF and EPS figures in the TTM block are double-counted, as explained in the data warning above.
-
-## 3. TONE & CONFIDENCE TRAJECTORY
-
-**Stable, with a defensive turn in August 2025 and a confident rebound in February 2026.**
-
-- Feb-24 and Aug-24 were confident and operational ("simple, clear strategy," "lowest cost"), with defensive notes on nickel and Queensland coal royalties ("done with disregard for the industry").
-- Feb-25 was expansive: the AI and data-centre copper narrative and an aspirational "over 2 million tonnes per year."
-- Aug-25 was the most defensive call: the Jansen apology, sequencing language ("refined the sequencing" appears repeatedly) and capital trimming.
-- Feb-26 was the most promotional: "Stability plus growth equals value," "whale-like asset" for Jansen, and "razor-sharp approach to capital portfolio." That buoyancy coincided with record copper and gold prices.
-
-The language around unit costs became more specific over time; the language around growth timing became vaguer ("FID 2027 or 2028," "as early as the end of this calendar year" for Vicuña). That combination is a mild warning sign at a price peak.
+Rating: **Stable, with a confident peak in February 2026.** Feb-2024 and Aug-2024 were measured ("disciplined cost management"). Feb-2025 leaned on long-term demand to offset an 11% EBITDA fall. Aug-2025 was the most defensive ("I'm disappointed"; capex cut; projects resequenced). Feb-2026 was offensive again ("Stability plus growth equals value"; "whale-like asset" for Jansen). The vocabulary swing from growth to "capital productivity" and back to growth followed commodity prices closely, which is normal for a miner and not a credibility issue on its own.
 
 ## 4. GUIDANCE CREDIBILITY
 
-**Reliability: High on operations, Medium on projects.**
-
-- Operations: management met production and unit-cost guidance at every asset in FY24 and FY25. In FY26, Escondida, Spence and Copper South Australia were guided to the bottom of their cost ranges and WAIO landed within range. Escondida's guidance was raised twice in FY26.
-- Projects: Jansen Stage 1 slipped and was re-costed twice, ending at $8.4B with a $2.3B impairment. Jansen Stage 2 was deferred two years. Copper South Australia's smelter final investment decision slid to FY2028. The Escondida concentrator decision remains "CY27–28."
-- No sandbagging pattern is visible in commodity-exposed guidance. The FY27 copper volume cut was disclosed early (the 16 July 2026 quarterly report).
+Operating guidance: **High.** FY24 "met final production and unit cost guidance at all of our assets"; FY25 "delivered on our full year guidance across our suite of businesses"; FY26 copper unit costs landed at the bottom of guidance (July-2026 operational review). Project guidance: **Medium.** Jansen (cost and schedule), and Vicuña's cost range was exceeded at approval. Overall reliability: **High on operations, Medium on capital projects.**
 
 ## 5. ANALYST PRESSURE POINTS
 
-- **M&A appetite** (Aug-24, Paul Young): analysts pressed on whether the Anglo bid signalled a willingness to overpay for copper. Management's answer, "opportunistic," "not driven to pursue acquisitions," is the kind of reassurance that tends to be tested at cycle highs.
-- **BMA coal:** analysts asked whether to run for value over volume. Management deflected to productivity, and coal remains a low-return drag on capital.
-- **Australian fiscal and industrial-relations drag:** "same job, same pay" and the Queensland royalties. These have since crystallised into Port Hedland wage arbitration (September 2026) and a union-funded class action covering up to 7,000 labour-hire workers (September 2026).
-- **Not addressed:** the size of the Samarco cash outflows relative to the payout, and the per-tonne economics of iron ore below $90.
+- **Mergers and acquisitions:** Goldman pressed on the Anglo bid and capital intensity (Aug-2024). Management's answer ("we don't start from the perspective of it's cheaper to buy than build") is reasonable, but the question keeps returning.
+- **Australian fiscal and labour policy:** UBS asked about returns in Australia versus offshore; the answer flagged "drag being created" by Queensland coal royalties and labour law.
+- **Coal (BMA):** Macquarie asked about running for value over volume; persistent operational issues and underground geotechnical problems (Feb-2026).
+- **What analysts are not pressing enough:** the FY27 copper volume drop and the concurrent rise in sulphuric acid and diesel costs at Escondida, and the sum of committed growth capex (about US$11B a year in FY26-27) running into falling prices.
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-- 🔴 **Jansen Stage 1** (Aug-25 to Feb-26 to the FY26 impairment): cost escalation, a delay and a $2.3B write-down at a project marketed as "whale-like." The project-excellence claim does not survive.
-- 🔴 **Asset monetisations at a commodity high** (Feb-26): selling Antamina silver and a WAIO power tariff for $6.3B upfront converts future cash into debt-like obligations. It is sensible financing, but it flatters near-term net debt.
-- 🔴 **Payout raised to 72%** (FY26) at peak copper and gold prices, while FY27 copper volume is guided down about 12% and iron ore sits near 10-year lows.
-- 🔴 **Rising labour friction:** an Escondida supervisors' strike threat (resolved by a preliminary deal, 14-Oct-26), Port Hedland arbitration and the class action.
-- 🟢 **Cost leadership is real and documented:** WAIO about $10/t more FCF than the nearest major competitor (Feb-26 claim) and an Escondida FY26 cost at the bottom of its range.
-- 🟢 **Copper share of EBITDA** went from about 25% to 54% in three years, delivered largely through brownfield expansion and the OZ Minerals deal rather than a mega-acquisition.
-- 🟢 **No share issuance:** weighted diluted share count was flat at about 2.54B ADR-equivalents from FY24 to FY26. There is no dilution pattern.
+- Red flag (Aug-2025, Jan-2026): Jansen Stage 1 cost overrun to US$8.4B and schedule slip — the company's own "project excellence" claim did not hold.
+- Red flag (Dec-2026): Vicuña Stage 1 approved at US$8.7B, 16% over the guided range, with first production in the second half of 2030.
+- Red flag (Jul-2026): FY27 copper guide of 1,650-1,800 kt, down from 1,953 kt, as Escondida grade falls.
+- Red flag (Nov-2026): a CFO change mid-growth-cycle (Adrian Wood, the Australian projects head, replaces Vandita Pant). Not a governance problem in itself, but continuity on capital allocation is now untested.
+- Red flag (ongoing): Samarco settlement outflows run for 20 years, weighted to the early years.
+- Green flag (every call): WAIO cost leadership defended through inflation; copper unit costs down about 10% at Escondida in FY26.
+- Green flag (Feb-2026): monetising non-core silver and power infrastructure (about US$6.3B) without selling operating control.
+- Green flag (FY26): net debt down to US$8.7B, below the target range, with net debt to EBITDA around 0.3x.
+- Green flag (FY25): no fatalities, after fatalities in FY24.
 
 ## 7. HIDDEN SIGNALS
 
-- The vocabulary moved from "growth" to "capital productivity," "sequencing" and "unlock capital," which is a CFO-led discipline language. That is healthy, but it pairs with monetising non-core streams, which is the playbook of a company protecting the dividend.
-- Management now quotes copper-equivalent production including by-products ("2.5 Mt copper equivalent by mid-2030s"). By-product framing flatters the copper story when gold and silver are near records. Copper South Australia's 50% unit-cost fall in H1 FY26 was driven by gold credits.
-- The chair succession (Ken MacKenzie to Ross McEwan, Feb-25) brought a banker-chair. Watch for a CEO transition: Mike Henry has served since 2020.
-- Iron ore language has shifted from "growth to 330 Mt" to an "option should market conditions warrant." That is a de facto shelving.
+- "Capital productivity" (Aug-2025) and "unlock capital" (Feb-2026) are new phrases: the company is financing growth with streams and tariffs rather than equity — sensible, but these are quasi-debt (a 25-year power tariff, a silver stream) that do not appear in reported net debt.
+- Iron ore language moved from "growth up to 330 Mt" to "the market is becoming more competitive" and "fiercer competition", an admission that Simandou and a Chinese steel plateau cap the price.
+- Production is increasingly quoted in "copper equivalent including byproducts": gold and uranium at near-record prices flatter Copper South Australia's 73% unit-cost fall. Those credits reverse if gold falls.
 
-## 8. CAPITAL-ALLOCATION VERDICT (for the director)
+## 8. CAPITAL-ALLOCATION VERDICT
 
-**Trajectory: stable.** The operating machine, cost leadership and balance sheet are intact and corroborated by the numbers. Project execution (Jansen) is the one area where words outran results.
+Trajectory: **STABLE.** The 50% minimum payout framework (since 2016) has held through two cycles, the balance sheet is the strongest among the majors, and growth spending is being phased rather than forced. The last real capital-allocation failure was the 2011-2015 era (shale oil and a progressive dividend that had to be cut in 2016); the current framework was built in response, and the behaviour since then corroborates it.
 
-**The single most important thing to weigh:** FY2026 was a peak-earnings year. Record copper and by-product prices met record Escondida grade, and the 72% payout reflects that peak. FY2027 brings 12% less copper volume at lower grade and iron ore near 10-year lows. The cheapness, a mid-single-digit EV/EBITDA multiple (enterprise value divided by EBITDA) on FY26 numbers, is partly a peak-earnings illusion.
+The single most important thing for the director: **the price is not cheap for where the cycle is going.** At US$73.93 the ADR trades at about 6 times FY26 underlying EBITDA plus net debt and about 14 times FY26 underlying earnings (US$5.20 per ADR), set at FY26 prices. Copper spot (US$5.37/lb on 2026-12-14) is down roughly 20% from its September peak, iron ore hit a two-year low near US$90/t in October, and FY27 copper volume is guided lower. The quality is real; the margin of safety is not.
 
-**Moat:** scale and cost, and it is wide. WAIO is the lowest-cost major producer and has held that position for six years. Escondida is the world's largest copper resource and mine, and through-cycle EBITDA margins have stayed above 50% across many years. Returns on capital have been steady in the 20s (26%, 27%, 20%, 21%, 24% across the calls) rather than falling, so the moat is stable rather than eroding.
-
-**Secular threat:** manageable. The structural risk is Chinese steel demand reaching a plateau and then declining, which management itself flags for the mid-to-late 2030s and which bears on 41% of revenue (iron ore), plus coal's energy-transition exposure (10% of revenue). Copper (49% of revenue) faces a secular tailwind. The lowest-cost position means BHP is the last producer standing in an iron ore decline, not a casualty, so this reads as a cyclical and secular headwind on one segment, not a terminal impairment.
+Moat: scale and cost advantage (WAIO's position at the bottom of the iron ore cost curve, Escondida's scale). Width: margins have held above 50% for two decades and returns on capital of 20-27% over FY24-FY26 show no structural decline, though WAIO unit costs are creeping up. Secular threat: manageable — Chinese steel demand plateauing in the 2030s and Simandou supply pressure iron ore (about 40% of revenue), but copper demand from electrification and data centres offsets this. The cheapness, where it appears, is cyclical, not a shrinking base.
 
 CREDIBILITY_SCORE: 4 | TRAJECTORY: STABLE | MOAT: WIDE | MOAT_TREND: STABLE | SECULAR_THREAT: manageable

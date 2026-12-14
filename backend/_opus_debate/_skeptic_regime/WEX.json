@@ -1,19 +1,19 @@
 {
   "symbol": "WEX",
   "verdict": "REFUTED",
-  "kill_fact": "No primary-source proof of durable pricing power or structurally rising returns to overturn the deterministic ERODING moat screen. Filed returns sit below a ~9-10% cost of capital: GAAP ROIC 5.5% (FY22), 7.3% (FY23), 8.1% (FY24), 7.6% (FY25, 10-K filed 2026-02-13). Annual gross margin fell from 61.8% (FY23) and 60.5% (FY24) to 54.9% (FY25). The 2026 rebound (Q3-26 GM 63.2%, operating income $238.8M vs $183.6M, 10-Q filed 2026-10-29) comes from the fuel-price spike, not from pricing: management's own Q3-26 call puts organic growth at 4.4% against 12.8% reported, organic growth has run 4.2-5.4% for five quarters, below its 5-10% target, and the only disclosed pricing lever is a ~$15M Mobility action (~0.5% of revenue). With Brent off ~$113 -> $92 in November, the return uplift is cyclical and reversing. The record's own base case is only ~13% above the $181.79 price, so the claimed cheapness is a fuel-inflated earnings base, not an edge.",
+  "kill_fact": "MOAT (terminal-erosion alert not cleared): no primary-source proof of durable pricing power or returns above cost of capital. FMP annual key metrics (from the 10-Ks) show ROIC 3.8% (FY2021), 5.5% (FY2022), 7.3% (FY2023), 8.1% (FY2024), 7.6% (FY2025) - below a ~9-10% cost of capital in every year and falling again in FY2025; the record's own 6.5% TTM ROIC confirms it. The Q3 2026 earnings supplement (SEC, 2026-10-28) shows the 2026 margin and EPS jump is fuel-price pass-through, not pricing: revenue +12.8% reported vs +4.4% ex-fuel/FX (Q2 +4.2%), at or below the bottom of management's own 5-10% target, with adjusted operating income +6.7% underlying vs +21.6% reported; the CFO said on 2026-10-29 not to expect margin expansion to accelerate in 2027. Fleet late-fee revenue (a key price lever) fell ~2pts when fuel spiked in Q2, credit losses are guided up to 17-22bp in Q4 from 12bp, OTR trucking volume is shifting to rail, and EV adoption erodes the fuel-spend fee base. Cheapness on 2026 earnings is a fuel-peak artifact plus a structural sub-cost-of-capital return profile, not edge.",
   "corrections": [
-    "Organic growth is 4.2-5.4% (Q1-26 was 5.4%), not 4.2-4.5% for five straight quarters; the bear framing still holds.",
-    "FMP's filed Q3-26 balance sheet shows total debt $5.32B (net $4.73B), including short-term/deposit-funded borrowings. The record's ~$3.9B corporate net debt is the company's leverage definition; it was left unchanged because the split could not be verified from the filing summary."
+    "Record ROIC 6.5% TTM is consistent with the 10-K series (7.6% FY2025, 8.1% FY2024) - no numeric correction, but it confirms returns below cost of capital rather than rising durably.",
+    "Price drifted from $191.74 (2026-12-02) to $167.83 (2026-12-14); no new company-specific disclosure found in FMP news for the period - no catalyst change."
   ],
   "correction_severity": "minor",
   "kill_scope": "moat",
   "revised_fv_px": null,
   "corrections_typed": [],
   "evidence": [
-    "WEX FY2025 10-K (filed 2026-02-13, via FMP): revenue $2,660.8M, gross profit $1,459.6M (54.9% GM vs 60.5% FY24 and 61.8% FY23); ROIC 7.6% (FY24 8.1%, FY23 7.3%, FY22 5.5%).",
-    "WEX Q3-2026 10-Q (filed 2026-10-29, via FMP): revenue $780.1M, gross profit $492.7M, operating income $238.8M, diluted EPS $3.88, weighted diluted shares 34.6M; total debt $5,321.1M, cash $593.2M.",
-    "WEX Q3-2026 earnings call (2026-10-29): revenue +12.8% reported vs +4.4% organic; FY26 guide assumes US fuel at $4.50/gal ($4.81 in Q4); CFO did not expect margin expansion to accelerate in 2027.",
-    "WEX Q2-2026 earnings call (2026-07-23): organic revenue +4.2% vs +14.2% reported; Mobility pricing actions worth ~$15M of revenue; leverage 2.9x."
+    "WEX Q3 2026 earnings supplement filed with SEC 2026-10-28 / Q3 2026 call 2026-10-29: revenue $780.1M +12.8% reported, +4.4% ex-fuel and FX; adjusted operating income +21.6% reported, +6.7% underlying; Q4 fleet credit loss guide 17-22bp vs 12bp in Q3; CFO: no acceleration of margin expansion expected in 2027",
+    "WEX FY2025 10-K (FMP key-metrics, FY ended 2025-12-31): ROIC 7.6%, net debt/EBITDA 4.0x, tangible asset value -$2.87B; FY2024 ROIC 8.1%, FY2023 7.3%, FY2022 5.5%",
+    "WEX Q2 2026 call 2026-07-23: revenue +14.2% reported vs +4.2% ex-fuel/FX; ~2pt Mobility drag from lower late fees when fuel spiked",
+    "WEX Q3 2026 10-Q / supplement 2026-09-30: leverage ratio 2.7x, corporate debt $3.46B, corporate cash $106M"
   ]
 }

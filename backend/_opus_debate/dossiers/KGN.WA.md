@@ -1,57 +1,42 @@
-# Kogeneracja S.A. (KGN.WA): a deep dive on management and the setup, 7 December 2026
+# Kogeneracja (KGN.WA) - a deep dive on management and the setup (14 December 2026)
 
-**Source note.** Kogeneracja, the Wrocław combined heat-and-power producer controlled by PGE, has no earnings-call transcript in the paid FMP feed, and the feed has no news for it. This note uses the company's stock-exchange reports (read on bankier.pl), two original meeting documents, BiznesRadar's financial tables, and FMP's statements and live quote. Web search was unavailable for this review, so broker targets could not be searched for; none is used. The full September-quarter PDF and the 27-page annual-meeting PDF could not be opened. There are no management quotes from calls. Prices are in Polish zloty on the Warsaw listing.
+No earnings-call transcript exists for this company. Kogeneracja does not hold public results calls, and the paid data feed has no transcript or news for this listing. This review relies on the company's regulatory reports (the ESPI feed, as listed by money.pl and BiznesRadar), the paid feed's financial statements, and our own committee record of 7 December 2026. All figures are in Polish zloty (PLN) on the Warsaw listing.
 
-**This note corrects three facts in our 30 November record.** No dividend was paid in 2026. The building phase is not over. Twelve-month operating earnings are lower than we stated.
+## 1. NARRATIVE ARC
+Kogeneracja runs the combined heat-and-power plants (plants that make electricity and city heat together) serving Wroclaw. It is about 58% owned by PGE Energia Ciepla, the heating arm of state-controlled PGE. The story through 2025 was a step-up in earnings from the Czechnica-2 gas unit, which started in May 2025. In 2026 the story moved to a second building phase. On 22 May 2026 shareholders approved up to 912 million zloty of new assets at the EC Wroclaw plant. On 11 June 2026 all three dividend proposals failed, and the whole 384.4 million zloty of 2025 parent-company profit was retained. Since November the reports are almost all about governance. Meetings were called for 16 December 2026 (report of 19 November). PGE added statute changes on 25 November and again on 11 December. It nominated a new supervisory board member on 10 December. On 9 December a further extraordinary meeting was called for 5 January 2027, and we could not read its agenda. The arc is a profitable subsidiary being pulled more tightly into its parent's investment plan, with minority holders shut out of the cash.
 
-## 1. Narrative arc
-
-The story has moved from "build one big gas plant" to "build the next one". The Czechnica-2 gas unit has run since May 2025 and lifted earnings. We described what followed as a harvest phase. That was wrong. On 22 May 2026 an extraordinary meeting approved up to 912 million zloty of new assets under the investment programme for the EC Wrocław plant. Up to 267 million of that is for five gas engines (AK6-10, 49.9 megawatts of power), conditional on winning a cogeneration premium, a regulated top-up on power sold from efficient heat-and-power plants.
-
-The company won that premium in the 22-24 June 2026 auction. The auction's support runs across 2029-2044, so the engines are a future project, not a current earner. The winning bids were 210-220 zloty per megawatt-hour; the company's own share of the total was not given in the article we read.
-
-## 2. Claims versus financials
-
-| Claim | Evidence | Read |
+## 2. CLAIMS vs FINANCIALS (forensic)
+| Claim / signal | Evidence | Read |
 |---|---|---|
-| The gas unit lifted earnings | Earnings before interest, tax, depreciation and amortisation (EBITDA): 448.0 million zloty in 2024, 579.1 million in 2025, 632.8 million over the twelve months to September 2026 (BiznesRadar, consistent with company estimates) | Holds |
-| Twelve-month EBITDA was 681.7 million (our last record) | FMP's quarterly figures do not match the company's. For the March 2026 quarter FMP shows 333 million against about 323 million in the company's estimate | Wrong; use 632.8 million |
-| A 2.58 zloty dividend was paid (our last record) | Proposals of 2.58, 6.71 and 9.40 zloty all failed on 11 June 2026. All 384.4 million zloty of the parent company's 2025 profit went to reserves | Wrong; the payout was zero |
-| Capital spending has peaked | About 123 million zloty in the first nine months of 2026, but up to 912 million is now approved | A pause, not a harvest |
-| The company is cash-rich | Current assets of 1,643.7 million zloty, including 1,342.5 million of "other receivables", against total liabilities of 1,733.0 million (30 September 2026) | The large receivable is matched by what the company owes |
+| Earnings stepped up with the new gas unit | EBITDA (operating earnings before depreciation) of 448.0m in 2024, 579.1m in 2025 and 632.8m in the twelve months to September 2026 (company estimates of 3 November 2026; the paid feed shows 681.7m, which we rejected last week) | Holds |
+| Profit is growing | Nine-month 2026 net profit 173.0m against 134.6m a year earlier. The September 2026 quarter lost 34.0m, against a 15m loss a year earlier (paid feed, quarterly report of 24 November 2026) | Holds, with a weaker seasonal low |
+| The balance sheet is strong | Equity 2,771.8m against total assets of 4,504.8m. Borrowings 304.0m, leases 85.7m, cash 29.6m. Other receivables of 1,342.5m, mostly the PGE group account, are offset by 986.8m of other current liabilities, including the carbon-allowance provision (30 September 2026) | Strong on paper. The cash sits with the parent, not with shareholders |
+| Minority holders share the profit | Zero dividend for 2025 (11 June 2026). Two lawsuits by Lemuria Partners (reports of 19 and 31 August 2026) | Fails |
+| The screen's fair value of 320 zloty | It uses free cash flow lifted by working capital and ignores the approved 912m programme | Rejected |
 
-FMP's dividend table lists a 6.71 zloty payment in June 2026. That was the pension fund's rejected proposal, not a payment. Group equity confirms it: it fell by 6.2 million zloty in the June quarter, exactly the quarter's net loss, which leaves no room for a dividend.
+## 3. TONE & CONFIDENCE TRAJECTORY
+Stable. There are no calls to judge tone. The written reports are terse and procedural. The board called both minority lawsuits groundless. The December reports are all shareholder-meeting procedure driven by the parent.
 
-## 3. Tone and confidence trajectory
+## 4. GUIDANCE CREDIBILITY
+The company gives no formal guidance. It does publish quarterly estimates ahead of results, and these have matched the final reports (the 3 November 2026 estimates against the 24 November quarterly report). Reliability: Medium-High for reported numbers; nothing to score on forecasts.
 
-Stable in tone, because the company says little. Reporting is prompt: estimates on 3 November 2026 and the full report on 24 November agreed on a 173 million zloty nine-month profit. In the estimates the company credited colder weather for an 8% rise in heat volumes, and flagged a 113 million zloty (32%) rise in the provision for carbon allowances.
+## 5. ANALYST PRESSURE POINTS
+We found no broker coverage and no price targets. The pressure comes from minority shareholders instead. Nationale-Nederlanden's pension fund asked for a 6.71 zloty dividend in May 2026 and lost. Lemuria Partners is suing over the profit decision and the investment programme. The open questions are how the 912m programme will be funded and timed, what share of profit PGE will release, and whether PGE intends to buy out the minority.
 
-## 4. Guidance credibility
+## 6. RED FLAGS / GREEN FLAGS
+- Red: zero dividend on 384.4m of distributable profit (11 June 2026).
+- Red: up to 912m of new spending approved (22 May 2026), with no 2026-2030 timetable published.
+- Red: statute changes writing PGE group membership into the company's rules, plus a board seat swap (reports of 25 November, 10 and 11 December 2026). A second extraordinary meeting is set for 5 January 2027 with an agenda we could not read.
+- Red: September 2026 quarter net loss of 34.0m, against 15m a year earlier. The carbon-allowance provision rose about 32% in nine months (estimates of 3 November 2026).
+- Green: EBITDA up about 41% from 2024 to the twelve months to September 2026, with nine-month net profit up 29%.
+- Green: low debt (borrowings 304m against equity of 2.77bn). Engines won a cogeneration premium (a regulated top-up for efficient heat-and-power output) in 2026 auctions.
 
-Medium. No numerical guidance was found. The early estimates have been reliable or cautious: 2025 net profit came in about 31 million zloty above an earlier company estimate.
+## 7. HIDDEN SIGNALS
+The flow of reports since 19 November is almost all parent-initiated statute and board changes. That points to tighter integration into PGE. It could precede a group restructuring, but nothing published says so. No report mentions a tender offer, squeeze-out (a forced buy-out of the remaining minority) or delisting. The share price fell from 108.60 on 10 December to 100.00 on 11 December, on about 52,600 shares, roughly ten times normal volume. The 11 December report was the extra statute resolution. No price-moving company news explains the drop. On 14 December the stock was at 102.80.
 
-## 5. Pressure points
+## 8. CAPITAL-ALLOCATION VERDICT (for the director)
+Trajectory: STABLE. The operating business is earning more. Capital allocation is set by the parent, and so far it favours reinvestment over minority holders. The single most important thing to weigh before sizing a position is this: the cash flows are real, but outside shareholders cannot reach them, and the next use of the cash is already committed.
 
-Minority holders are pressing openly, and losing. Two pension funds filed draft resolutions before the June meeting. Lemuria Partners, a Maltese fund, has sued to cancel both the decision to retain the 2025 profit (reported 31 August 2026) and the approval of the 912 million zloty programme (reported 19 August 2026). Management calls both suits groundless. No court date was found.
-
-## 6. Red flags and green flags
-
-- Red: zero dividend on 384.4 million zloty of parent-company profit.
-- Red: up to 912 million zloty of new spending, equal to about 56% of today's market value.
-- Red: September-quarter EBITDA of about 18 million zloty and a net loss of 34 million, against a 15 million loss a year earlier.
-- Red: on 16 December 2026 PGE's heating arm will propose statute changes stating that the company belongs to the PGE group, to improve cooperation within it.
-- Green: nine-month net profit rose to 173.0 million zloty from 134.6 million.
-- Green: twelve-month operating cash flow was 787.7 million zloty, so the programme looks fundable without new shares.
-- Green: borrowings are modest, and interest income exceeds interest cost.
-
-## 7. Hidden signals
-
-The statute change matters more than the gender-balance policy on the same agenda. It writes group membership into the company's rules. It is not a buy-out, and nothing in the published justification mentions a dividend, tender offer or delisting. Nationale-Nederlanden's pension fund, which proposed the 6.71 zloty dividend, trimmed its stake from 5.01% to 4.92% soon after losing the vote.
-
-## 8. Capital-allocation verdict (for the director)
-
-Trajectory: stable. Earnings are better than in 2024, but the cash is being kept and reinvested under the parent's control. The most important thing to weigh is that outside shareholders received nothing from a record of rising profit, and the next claim on the cash is already approved.
-
-The moat is narrow and comes from regulation and local position: the company supplies Wrocław's heating network. Returns on capital of about 6% show no pricing power beyond what the regulator allows. The energy transition is a material threat, because it forces repeated reinvestment to replace coal, but the city's need for heat does not disappear. The low multiple is mostly a discount for control and reinvestment, not a sign of a collapsing business.
+Moat: a regulatory-licence and local-network moat. Kogeneracja is the incumbent heat supplier on a city network, and heat tariffs are approved by the energy regulator (URE). The moat is narrow but real. Returns are modest (return on invested capital about 6%), and tariffs cap pricing power. Earnings rose over 2024-2026, so the moat is not eroding on the evidence. The energy transition is a material threat, not a terminal one. Coal and gas units must be replaced, and carbon costs are rising, but replacement spending in Polish district heating normally earns a regulated return. The low price is partly a real minority-access discount, not pure fear.
 
 CREDIBILITY_SCORE: 3 | TRAJECTORY: STABLE | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: material

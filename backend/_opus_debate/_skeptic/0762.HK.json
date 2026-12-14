@@ -1,5 +1,16 @@
 {
- "symbol": "0762.HK",
- "verdict": "SKIPPED_LOW_CONVICTION",
- "carried_from_book": "regime"
+  "symbol": "0762.HK",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No load-bearing number moved. Every bear-side input verified against FMP statement data drawn from the company's filings: Q3-2026 net profit RMB3.812bn vs RMB5.516bn in Q3-2025 (-31%); 2026-06-30 cash + short-term investments RMB75.44bn vs debt + leases RMB31.34bn = net cash RMB44.1bn; weighted shares 30.6-30.7bn; FY2025 FCF RMB22.53bn, dividends paid RMB13.47bn, other financing outflow RMB12.18bn. The FMP 2026-09-30 balance sheet is an empty/garbled record (net debt 0), so the June net-cash figure is the latest usable one. Price drift only: FMP live quote HK$5.065 on 2026-12-14 (52-week low HK$4.94 set today) vs HK$5.25 in the record - below the record's entry, closer to the HK$4.42 adverse case; not a valuation-level change. Strongest attack that did NOT kill: annualized 2026 profit (~RMB17bn on RMB373bn equity) is a ~4.5-5% ROE, below any reasonable cost of equity, and the only re-rating path is the board restoring the payout (final-dividend decision ~March 2027, a soft catalyst the record already labels SOFT_EXTENDED with 'no hard floor'). That is a priced, disclosed risk, not a hidden disqualifier. No litigation, dilution, covenant or regulatory action found; FMP returned no news after 2026-10-01.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-08-18 interim results (reported by The Standard, thestandard.com.hk/finance/article/340260): H1-2026 profit -34.6% to RMB9.5bn on the VAT increase and employee-benefit timing (+19.3%); no interim dividend declared vs RMB0.2841 a year earlier.",
+    "FMP income statement (quarterly, from company filings), Q3-2026 dated 2026-09-30: net income RMB3.812bn vs RMB5.516bn Q3-2025; FMP balance sheet 2026-06-30: cash+STI RMB75.44bn, total debt incl. leases RMB31.34bn.",
+    "FMP cash-flow statement FY2025 (dated 2025-12-31): OCF RMB90.18bn, capex RMB67.64bn, FCF RMB22.53bn, dividends paid RMB13.47bn, other financing -RMB12.18bn.",
+    "FMP dividends-company 0762.HK read 2026-12-14: last payment HK$0.15229 (ex 2026-06-03, 2025 final); no 2026 interim ex-date listed. FMP quote 2026-12-14: HK$5.065, year low HK$4.94, 200-day avg HK$6.46."
+  ]
 }

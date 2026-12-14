@@ -1,65 +1,38 @@
-# Polaris Media ASA (POL.OL) - deep dive on management and the setup
+# Polaris Media ASA (POL.OL) - a deep dive on management and the setup
 
-Prepared 2026-11-16. Live price used: NOK 60.00 (Oslo listing, FMP quote, 2026-11-16).
-
-Source note: no earnings-call transcript exists in FMP for this Oslo listing, and none could be found on the web. This dossier is built from the company's own quarterly press releases (Q4 2025 published 2026-02-12, Q2 2026 published 2026-08-14), third-party summaries of the Q3 2026 report (published 2026-11-05), the dividend notice for fiscal 2025, and FMP's quarterly statements through 2026-09-30. Quotes are from the press releases, not from a call. Where a figure comes from an AI-generated summary rather than the filing itself, it is flagged.
+Updated 2026-12-14. Price used: NOK 61.00 on Oslo Bors (FMP quote, 2026-12-14). No earnings-call transcript exists for this listing on FMP, and this run's web search budget was exhausted before a fresh search for news could be made, so this dossier works from FMP's quarterly statements (through 2026-09-30), the screener's metrics, and the dated company facts this committee recorded on 2026-11-16 (Q2 release 2026-08-14, Q3 release 2026-11-05, CEO appointment 2026-09-22). No management quotes are given because none were available; nothing here is invented.
 
 ## 1. NARRATIVE ARC
-
-Polaris Media is a Norwegian and Swedish regional newspaper group (Adresseavisen, the Polaris Media Nord-Vestlandet / Sor / Nord-Norge titles, and Stampen Media in western Sweden, now 100% owned). Over the past two years the story has moved through three chapters:
-
-- 2024-2025, "cash out the stake": the share price story was dominated by the group's holding in Schibsted's marketplace business (now Vend Marketplaces). Sales of those shares funded a NOK 1.0 billion dividend proposed in Q3 2024, a record payout in 2025 (about NOK 1.1 billion in total, including an extra NOK 20.40 per share), repayment of all bank debt and the buy-out of the rest of Stampen.
-- 2025, "fix Sweden": Q3 2025 carried NOK 27 million of Swedish restructuring charges (68 positions cut, targeting about SEK 88 million of annual savings) and the exit from Swedish parcel distribution, completed 31 May 2026.
-- 2026, "earnings growth from digital subscriptions": the last Vend shares were sold in June 2026 for NOK 759 million net, and management's message shifted fully to the operating business: "Veksten i digitale brukerinntekter er fortsatt den viktigste driveren for inntektsvekst" (digital user revenue growth remains the most important revenue driver, Q2 2026 release). A CEO succession was announced in September 2026: Oyulf Hjertenes takes over in Q1 2027.
-
-The holding-company angle is now gone. What remains is a plain regional publisher with a cash pile.
+Polaris is a Norwegian and Swedish regional newspaper group (Adresseavisen, iTromso, the Stampen titles in western Sweden and many local papers). For two years the story was a balance-sheet event: selling the stake in Vend Marketplaces (the former Schibsted classifieds business) and paying the proceeds out. The last of that stake was sold in June 2026 for about NOK 759m net. The story has since turned to the operating business: holding revenue flat while digital subscriptions grow (about 492,500 digital subscribers in Q2 2026, up 8%) and cutting print and overhead costs. A new chief executive, announced 2026-09-22, starts in early 2027, which makes capital allocation from 2027 an open question.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
-
-| Claim | Evidence | Verdict |
+| Claim | Evidence (FMP quarterly, NOK) | Read |
 |---|---|---|
-| Digital user revenue is the growth engine | Q2 2026: digital user revenues +16%, digital subscriptions 492,500 (+8%), 77% of the base. Q3 2026: adjusted digital revenue NOK 413m, +10% (summary). | Matches |
-| Cost cuts lift earnings | Q2 2026 operating costs -3%, Sweden -9% in local currency. Q3 2026 operating costs NOK 752m vs NOK 803m. Adjusted EBITDA year to date NOK 276m, +32%, margin 10.3%. | Matches |
-| Group revenue is growing | Revenue has been flat for five years (NOK 3.47bn in 2021, NOK 3.43bn in 2025). Q2 2026 revenue -2% (NOK 902m); Q3 2026 broadly flat. Print advertising and print subscriptions are still shrinking. | Story richer than numbers: this is a margin story, not a growth story |
-| Strong balance sheet | 2026-09-30: cash and short-term bond funds NOK 840m, bank debt about NOK 2m, lease liabilities NOK 530m. Net cash before leases about NOK 838m (about NOK 17 per share); after leases about NOK 309m. | Matches, with a caveat: about NOK 720m of current liabilities is mostly prepaid subscriptions, so part of the cash is customers' money that recurs rather than spare capital |
-| Earnings quality | Reported EPS has swung wildly: NOK 13.84 in 2024 (gains on the marketplace shares), NOK 0.15 in 2025, trailing twelve months (TTM) NOK 1.37 to Q3 2026. The operating line is cleaner: TTM EBIT about NOK 104m on FMP's data, Q3 2026 EBIT NOK 58-65m. | The trailing EPS is real but small; the 2024 figure was a one-off |
+| Earnings are recovering on cost cuts | EBIT Q3-25 3.0m -> Q3-26 65.3m; trailing four-quarter EBIT 103.6m (12.7 - 8.8 + 34.4 + 65.3) | Corroborated |
+| Revenue is stable | Q3-26 818.6m vs Q3-25 830.0m, down 1.4%; fiscal 2025 3.43bn vs 3.47bn in 2021 | Flat to slightly down, as the thesis assumes |
+| Debt-free with a cash pile | 2026-09-30: cash and bond funds 840m, bank debt about 2m, leases 530m, minorities 85m, associates 288m | Corroborated; part of the cash backs prepaid subscriptions |
+| Earnings per share recovering | Trailing EPS NOK 1.37 (Q4-25 0.09, Q1-26 -0.32, Q2-26 0.71, Q3-26 0.89) | Real, but the stock trades on about 44 times that |
+The reported 2024 profit (NOK 678m) was the Vend stake gain, not operations; the 89% "gross margin" in the scan is a presentation quirk of how costs are classified, not a pricing moat.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
-
-Rising. Q4 2025 was headlined "Sterk resultatforbedring" (strong earnings improvement); Q2 2026 "Sterk resultatvekst" (strong earnings growth) with growth in both countries; Q3 2026 delivered the highest adjusted EBITDA margin for a third quarter since 2021 (summary). The language is consistently defensive on revenue ("the advertising market remains challenging", "tight cost focus") and confident on margins. Outlook for 2027 (Q3 2026, summary): user revenue growth in both countries, advertising marginally up in Norway and slightly down in Sweden.
+Rising, judged from actions rather than words: cost lines fell for several quarters running (nine-month operating costs NOK 752m vs 803m a year earlier per the Q3 release), and the board kept paying dividends after the special distributions ended. No transcript is available to quote.
 
 ## 4. GUIDANCE CREDIBILITY
-
-The company gives no numeric guidance, so there is little to test. The qualitative calls (Swedish savings, digital growth, cost discipline) have been delivered across the last four quarters: adjusted EBITDA +54% in Q4 2025, +112% in Q1 2026, +23% in Q2 2026 and +22% in Q3 2026. The screener shows 4 of 7 quarters beaten (57%), which mostly reflects the noisy reported EPS. Reliability: Medium-High.
+Polaris gives little formal numeric guidance. The screener shows earnings beats in 4 of the last 7 quarters (57%), which is unremarkable. Delivery on the stated plan (sell the stake, clear bank debt, return cash, cut costs) has been good. Reliability: Medium-High.
 
 ## 5. ANALYST PRESSURE POINTS
-
-No call transcript is available, so this section rests on the releases. The open questions any analyst would push on: (a) what the board does with roughly NOK 840m of liquid assets now that the Vend stake is gone (extra dividend, buy-backs or acquisitions; the September 2026 buy-out of the minority in Polaris Media Sor shows acquisitions are on the table); (b) how long print decline keeps offsetting digital growth at the revenue line; (c) what the new CEO changes from Q1 2027. No sell-side price target for this listing could be found on FMP or the web.
+Coverage is thin; no analyst price target was found on FMP. The questions that matter: how much of the NOK 840m cash is truly free once prepaid subscriptions are netted off, whether it goes to dividends or to buying out minority partners in local papers (the minority line fell from NOK 200m to 85m in Q3 2026 with the Polaris Media Sor buy-out), and whether advertising holds up.
 
 ## 6. RED FLAGS / GREEN FLAGS
-
-Green:
-- Adjusted EBITDA up 32% year to date to September 2026 on flat revenue: the cost base is genuinely lower (Q3 2026).
-- Digital subscriptions growing 8% with digital now 77% of the base (Q2 2026).
-- Debt-free apart from leases; ordinary dividend raised to NOK 3.30 for fiscal 2025 (paid 20 May 2026) from NOK 2.00.
-- Margins held through the 2021-22 inflation (gross margin 80.4% in 2019 to 83.9% in 2022).
-
-Red:
-- Revenue has not grown in five years; group margin is only about 10% even after the cuts.
-- The cash return on the operating business is thin: return on invested capital about 1.5% on the screener's numbers (distorted by goodwill and by the cash pile, but not by much).
-- The large one-off gains are finished; there is no second marketplace stake to sell.
-- CEO transition in Q1 2027 adds execution uncertainty.
+- Red: revenue still not growing (Q3-26 down 1.4% year on year); the cash is partly being spent on buy-ins of local titles, which earn modest returns; the margin recovery is already in the price (operating value about 23 times trailing EBIT).
+- Red: leadership change in Q1 2027 leaves future capital allocation unknown.
+- Green: four quarters of rising operating profit; no bank debt; digital subscribers and digital user revenue growing (Q2 2026: +8% and +16%); margins held through the 2021-22 inflation (gross margin 80.4% to 83.9%).
 
 ## 7. HIDDEN SIGNALS
-
-- Vocabulary moved from "financial flexibility" (2024-25, when the Vend shares were the story) to "resultatvekst i mediehusene" (earnings growth in the media houses) in 2026: management now wants to be judged on operations.
-- The proceeds of the last Vend sale were parked "in low-risk bond funds and bank deposits" (Q2 2026) rather than paid straight out, which suggests the board is keeping the option to buy more local titles, as it did with Polaris Media Sor in September 2026.
-- Insider buying is nil on the screener (buy ratio 0.00).
+The shift from "monetise the stake" to "consolidate local papers" (buying out minorities) is the quiet capital-allocation change: cash that once went to shareholders now partly funds buy-ins. The chief executive change is the next signal to watch; the Q4 2026 report (scheduled around 2027-02-11, per the prior record) carries the board's dividend proposal for 2026.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
-
-Trajectory: strengthening at the margin line, flat at the revenue line. The single most important thing to weigh: the stock at NOK 60 already prices the recovery. Market value is about NOK 2.94bn; take out about NOK 838m of net cash and NOK 288m of associate holdings and add back the NOK 530m lease liability, and the operating business is valued at roughly 6.4 times TTM adjusted EBITDA of about NOK 377m (an IFRS-16 figure, meaning before lease costs) - a normal multiple for a regional publisher, not a discount.
-
-Moat: intangible brand plus local-scale. These are local news monopolies in Trondheim, the Norwegian west and north coast and Gothenburg, with loyal paying subscribers - a narrow but real moat. Margins are rising, not falling, so the moat is stable rather than eroding. The secular threat is material but not terminal: print revenue keeps shrinking and search/AI tools compete for readers' attention and for advertising, but paying digital subscribers for local news have proven sticky. The cheapness the screener flags (DCF and Graham fair values far below the price) is an artefact of the depressed reported earnings; on a cleaned-up basis the stock is roughly fairly priced, neither a fear-print nor a value trap.
+Trajectory: strengthening. The operating turnaround is real and the balance sheet is clean, but at NOK 61 the market already pays for it; the single thing to weigh is that there is no margin of safety at this price.
+Moat: a narrow but real moat - local-news franchises with regional brand and some subscription stickiness (intangible brand / local scale). Returns are low (ROIC about 1.5% on reported figures, better on an operating basis) but rising, not falling, so the moat is stable rather than eroding. Secular threat: material, not terminal - print decline and the shift of advertising to global platforms (and, more recently, AI summaries taking search traffic) keep pressure on revenue, but paying digital subscribers are growing. The modest valuation reflects a slow-shrinking print base rather than a mispricing.
 
 CREDIBILITY_SCORE: 4 | TRAJECTORY: STRENGTHENING | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: material

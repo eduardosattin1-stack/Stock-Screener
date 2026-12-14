@@ -1,0 +1,21 @@
+{
+  "symbol": "STX",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": [
+    "The break was not a company print. STX fell from $945.57 (2026-10-01) to $667.85 (2026-10-27) BEFORE the fiscal Q1 2027 report. After a beat it bounced to $700.47 (10-29), then fell to $460.99 (11-06) in the 2026-11-05 AI and semiconductor sell-off. This is sector multiple compression and fear about how AI capex is funded, not a guide-down. The structural risk is the calendar-2028 nearline repricing, which the record's bear case (~$330) already prices. So the 'temporary' framing holds only as far as estimates keep rising.",
+    "No sign that estimates are falling: FMP consensus EPS is FY2027 $40.46 (13 analysts) and FY2028 $65.72 (12 analysts). The 10-Q for the quarter ended 2026-10-02 confirms revenue of $4.233B, gross margin of 57.3%, GAAP diluted EPS of $7.59 (non-GAAP $7.68), 232M diluted shares and net debt of $1.093B ($2.351B debt less $1.258B cash). The record's sum-of-the-parts inputs (232M shares, $1.1B net debt) match.",
+    "The selling pressure is real but contained. The CEO's $50M Form 144 sale (2026-12-02) runs under a 10b5-1 plan adopted in February 2026, not a discretionary sale after the break. Insiders show no buying. On 2026-11-30 (UBS conference) the CFO reported no change in customer behaviour and larger buybacks. No hidden disqualifier was found: the company is investment grade, debt is falling, and there were no auditor or CFO changes around the event.",
+    "Diluted shares rose from 229M to 232M quarter over quarter despite the $400M buyback. This confirms the bear point; it does not change the base value."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "STX 10-Q, quarter ended 2026-10-02 (filed 2026-10-29), via FMP statements: revenue $4.233B, gross profit $2.427B, diluted EPS $7.59, 232M diluted shares, long-term debt $2.351B, cash $1.258B",
+    "FMP analyst financial-estimates pulled 2026-12-14: FY2027 EPS avg $40.46, FY2028 EPS avg $65.72, FY2029 EPS avg $89.85",
+    "FMP EOD prices: $945.57 (2026-10-01) -> $667.85 (2026-10-27, pre-print) -> $460.99 (2026-11-06) -> $509.54 (2026-12-11)",
+    "CEO Form 144 for a $50M sale under a 10b5-1 plan adopted February 2026, reported 2026-12-02; CFO remarks at the UBS conference on 2026-11-30 and the Barclays conference on 2026-12-09"
+  ]
+}

@@ -1,5 +1,5 @@
 # Electricite de Strasbourg (ELEC.PA) - deep dive on management and the setup
-*Updated 16 November 2026. Price used: 170.40 euros (Euronext Paris, live quote via our paid data feed, 16 November 2026).*
+*Updated 14 December 2026. Price used: 163.60 euros (Euronext Paris, live quote via our paid data feed, 14 December 2026). Continuing coverage: a search on 14 December 2026 of our paid news feed (no items since 1 November 2026) and of the web (company site, market regulator archive, French press) found no company publication dated after the 30 July 2026 half-year report, no offer from EDF and no geothermal restart notice. The record below is unchanged in substance from 16 November 2026; only prices are updated.*
 
 **Source note.** This company holds no earnings calls and publishes no transcripts, so there are no quarter-by-quarter management quotes to test. It reports twice a year in writing. This dossier rests on the written record: the full-year 2025 results release (board of 18 February 2026), the half-year 2026 financial report (board of 30 July 2026), the regulator's tariff decision of 21 May 2026, and a search on 16 November 2026 of the company's site, the market regulator's filing archive and French financial press, which found no company publication dated after 30 July 2026. No quotes below are invented; where we paraphrase, we say so.
 
@@ -36,7 +36,7 @@ There is effectively no sell-side coverage and no call to press management. The 
 - Green: management warned of the ARENH cliff in writing months ahead.
 
 ## 7. Hidden signals
-The energy bought for regulated-tariff customers comes from EDF at a state-set transfer price that applies to every local distributor, not at terms the parent chooses, which removes one governance worry. The shares fell about 17% the day after the half-year report (31 July 2026), drifted to a 152.60 euro low, and have since recovered to 170.40 euros between 3 and 16 November 2026 on thin volume (1,000-3,800 shares a day) with no company publication. We read the rebound as low-liquidity noise, not information.
+The energy bought for regulated-tariff customers comes from EDF at a state-set transfer price that applies to every local distributor, not at terms the parent chooses, which removes one governance worry. The shares fell about 17% the day after the half-year report (31 July 2026), drifted to a 152.60 euro low, and recovered to 170.40 euros by 16 November 2026, then eased to 163.60 euros on 14 December 2026 (718 shares traded that day), all with no company publication. We read the rebound as low-liquidity noise, not information.
 
 ## 8. Capital-allocation verdict
 Trajectory: stable. The earnings reset is the one management announced, and the regulated core is intact. The single most important thing to weigh before sizing: corrected for the data error, this is a roughly 9-10 times earnings regulated utility with large net cash and a probable dividend cut ahead - cheap, not the bargain the raw screen shows - and its 11% free float makes it hard to buy or exit in size.

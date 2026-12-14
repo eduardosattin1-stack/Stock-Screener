@@ -1,24 +1,21 @@
 {
- "symbol": "RDDT",
- "verdict": "CONFIRMED_WITH_CORRECTIONS",
- "kill_fact": null,
- "corrections": [
-  "Model dissent, which input is wrong: the five absolute models appear to be fed by annual statements, and Reddit's annual history is not its current earnings power. GAAP operating income was -$172M (2022), -$140M (2023), -$561M (2024, the IPO year) and +$442M (2025). Averaging or anchoring on those years gives roughly zero or negative value. The last four reported quarters sum to $908M of GAAP operating income, after stock pay, and $1.20B of free cash flow on under $7M of capex. The diagnosis is inferred from the filed numbers; the model code was not re-run.",
-  "Base fair value of $118, tested and defended: $118 on 206.3M fully diluted shares less $3.0B net cash is ~$21.3B for the business. 2026 GAAP operating income is ~$1.03B (nine months reported $676M, plus ~$350M for Q4 from the $495M EBITDA guide midpoint less ~$140M stock pay and D&A). A cross-check DCF that expenses all stock pay, taxes fully at 24% with no credit for tax losses, discounts at 10% and grows 3% at the end gives ~$118 when revenue growth fades 20%, 15%, 12%, 10% and then to 3%, with the operating margin rising from 31% to 35%. That is below the 2027 consensus growth of ~28%. So the number does not need the recent 50% growth to persist.",
-  "What $118 does NOT survive: on the same cross-check, 2027 growth of 10% fading to 3% gives ~$88, and ~$80 if margins also stay flat at 30%. Both are below the $97.39 reference price. At 20% growth with flat 30% margins it gives ~$105. The seat is a bet that 2027 growth holds near 20% while search traffic shrinks, and no filing settles that before the Q4 2026 print.",
-  "The bear case says management dropped the logged-in vs logged-out disclosure. That is wrong on the latest call: the CFO said 'we'll continue to report logged-in and logged-out DAUq by geography' (2026-10-29). The test the thesis depends on will be visible in the Q4 report.",
-  "The bear case says management 'guided' total daily users down a low double-digit percentage in Q4. The call framed it as conditional: 'if this rate of decline continues'. Logged-in and app users grew quarter on quarter in Q3 and carry over 80% of monetization. Management did concede that some of the search decline flows through to logged-in and app traffic.",
-  "Bear level: the record already carries the earlier share-count correction (bear $58, floor $14.7, on 206.3M shares), so no further change. The bear text still says about $60.",
-  "New since the last check, neither a disqualifier today: (1) TechCrunch (2026-12-03) reported that at least one bank's site sent applicants' Social Security numbers to Reddit's ad tracking tool. Reddit says it prohibits this and hashes the data; the article reports no regulator action or lawsuit against Reddit, but it is a privacy risk for an ad business that is over 60% performance-based. (2) The Google content licence (reported at ~$60M a year) is still under negotiation. All 'other' revenue was $48M in Q3, about 5% of sales, so a loss would hurt but not break the value. The CEO speaks at Wells Fargo after the close on 2026-12-07; that was not available for this check."
- ],
- "correction_severity": "minor",
- "kill_scope": "thesis",
- "revised_fv_px": null,
- "corrections_typed": [],
- "evidence": [
-  "Reddit Q3 2026 10-Q (filed 2026-10-30, figures via FMP): revenue $895.0M, GAAP operating income $261.6M, tax $5.8M on $289.0M pre-tax, stock pay $131.3M, free cash flow $362.6M, cash and investments $3.033B, lease debt $31.4M",
-  "Reddit 10-K for 2025 (filed 2026-02-06) and prior annual statements (via FMP): GAAP operating income -$172M (2022), -$140M (2023), -$561M (2024), +$442M (2025)",
-  "Reddit Q3 2026 earnings call (2026-10-29): Q4 guide revenue $1.00-1.03B and adjusted EBITDA $480-510M; 206.3M fully diluted shares; logged-in and app users up quarter on quarter, over 80% of monetization; logged-in/logged-out reporting continues; licensing in 'active discussions'",
-  "FMP quote 2026-12-07: $100.68 intraday, previous close $97.39; TechCrunch 2026-12-03 on bank data sent to Reddit's ad tools (secondary source)"
- ]
+  "symbol": "RDDT",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": "No kill fact. The five absolute models' -100% readings are an input defect, not a valuation: they cannot be reproduced from the primary filings. Reddit files TTM free cash flow of $1,198M (Q3-2026 10-Q, filed 2026-10-30), $3,033M cash + short-term investments, zero financial debt (leases $31M) and ~202M diluted shares. Even a zero-growth EPV on SBC-adjusted owner earnings (TTM FCF $1,198M - SBC $386M = ~$812M, or TTM pre-tax $1,008M taxed at a normalised 21% = ~$796M) capitalised at 9% = ~$8.9B, plus $3.0B net cash = ~$11.9B, gives ~$59/share - positive, not -100%. The likely bad input is the FY2024 annual statement (net loss -$484M and SBC $802M, driven by the March-2024 IPO RSU release; 10-K filed 2025-02-13), or a 0.0 cash-flow default, used as the earnings anchor. The $118 base is defensible: a 10% WACC DCF on ~$1.0B 2027 SBC-adjusted FCF growing ~15% a year for five years, 3% terminal, gives ~$21B EV + $3.0B net cash = ~$119/share. The $118 therefore rests entirely on ~15% compound growth continuing through the October-2026 shift to a logged-in-only product, which management itself guided would cut daily users by a low double-digit percent in Q4 2026. The no-growth floor ($59-60) matches the record's own bear case; that gap is the real risk, not the model dissent.",
+  "corrections": [
+    "The deterministic dissent screen is a broken input, not evidence against the seat: the models should use FY2025 or TTM cash flows (FY2025 FCF $684M, TTM FCF $1,198M), not the IPO-distorted FY2024 year (net loss -$484M, SBC $802M).",
+    "The base fair value is not a cash-flow multiple on today's earnings. On honest zero-growth owner earnings (TTM FCF minus SBC ~$812M) the stock is worth ~$59-60, and $118 needs ~15% a year growth for five years. Treat the seat as a growth bet that depends on Q4-2026 logged-in user retention, not as asset or earnings cover.",
+    "Bear-side inputs check out against the Q3-2026 10-Q: net cash ~$3.0B (~$15/share), diluted shares ~202M, quarterly SBC $131M, TTM buybacks $340M. Q3 tax expense was $5.8M on $289M pre-tax income (2%), so GAAP EPS of $1.40 is flattered by about 19 points of normal tax rate.",
+    "Hidden disqualifier check: only plaintiff-firm 'investigations' (Kirby McInerney, Block & Leviton, 2026-11-02 to 2026-11-17) after the 29% drop on the 2026-10-29 logged-in-only announcement. No filed class action, covenant or regulatory action was found. This is a watch item, not a kill."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "Reddit 10-Q for Q3 2026 (filed 2026-10-30): revenue $895.0M, operating income $261.6M, pre-tax $289.0M, tax $5.8M, diluted weighted shares 201.9M; cash $1,357.6M + short-term investments $1,675.8M, total debt $0 ex-leases $31.4M.",
+    "Reddit cash flows (10-Q Q3 2026, TTM to 2026-09-30): operating cash flow $1,204.7M, capex $6.6M, FCF $1,198.1M, SBC $385.8M, buybacks $340.0M.",
+    "Reddit 10-K FY2025 (filed 2026-02-06): net income $529.7M, FCF $684.2M; 10-K FY2024 (filed 2025-02-13): net loss -$484.3M, SBC $801.6M (IPO RSU release). This is the likely source of the models' -100% readings.",
+    "Plaintiff-firm notices dated 2026-11-10 (Business Wire) and 2026-11-17 (Newsfile) cite the 2026-10-29 announcement of a logged-in-only Reddit experience and the 29.2% share drop. They are investigations only; no complaint was found as of 2026-12-14. Live quote $94.78 (FMP, 2026-12-14)."
+  ]
 }

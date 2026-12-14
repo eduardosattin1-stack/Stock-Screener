@@ -1,61 +1,69 @@
 {
  "apex_basket": [
   {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
+   "wheel": {
+    "suits": false
+   },
    "symbol": "CEG",
    "sector": "Utilities",
    "chains": [
     "power_for_ai"
    ],
    "business_model": "producer",
-   "value_chain_position": "Nuclear-levered IPP layer; sells firm power under PPAs to hyperscalers and wholesale markets",
+   "value_chain_position": "Nuclear-levered independent power producer; sells firm power under long-term contracts to hyperscalers and wholesale markets",
    "physical_anchor": "Operates the largest US nuclear fleet, selling firm carbon-free electricity and datacenter PPAs",
-   "fr_score": 75,
-   "thesis": "The largest US nuclear fleet behind a legislated revenue floor and named 20-year datacenter power contracts; fair value about $300 against a live $244.34.",
-   "cost_curve": "A 27.0% trailing operating-profit margin, lowest-cost band of a twelve-name power group. The leverage cuts both ways: about 31.5% of operating profit per 10% move in power and fuel prices, so a 10% adverse move costs roughly 31.5% of profit (the legislated floor cushions only the nuclear half); measured two-year sensitivity to natural gas is near zero (0.05) because contracts and the floor damp it.",
+   "fr_score": 72,
+   "thesis": "The largest US nuclear fleet behind a legislated revenue floor and named 20-year datacenter power contracts; today's fresh debate cut fair value to $260, still about 15% above the live $225.93.",
+   "cost_curve": "A 27.0% trailing operating-profit margin, lowest-cost band of a twelve-name power group. Price leverage cuts both ways: about 31.5% of operating profit per 10% move in power and fuel prices, so a 10% adverse move costs roughly 31.5% of profit (the legislated floor cushions only the nuclear half); measured two-year sensitivity to natural gas is near zero (0.04) because contracts and the floor damp it.",
    "contracting_reserve": "Operating licences run to 2050 and beyond (the reactor version of reserve life); named 20-year contracts with Microsoft (Crane), Meta (Clinton) and Amazon (Calvert Cliffs), still covering only about a third of clean baseload, prices undisclosed.",
-   "capital_discipline": "Bought Calpine below replacement cost rather than building at the top; net funded debt 2.58 times operating profit, interest covered 8.0 times - the most indebted seat, moderate solvency, no weak funded-debt signal; price leverage 0.315 is below the 0.5 line, so it is not in the blow-up quadrant.",
-   "valuation_guard": "Fair value $300 is 13% above the record price and about 23% above the live $244.34 - guard passes; the 10 November record is 9% off the live quote, that gap is the only hard reason, so the seat is held on the stale-price exception and may not grow.",
+   "capital_discipline": "Bought Calpine below replacement cost rather than building at the top; net funded debt 2.58 times operating profit, interest covered 8.0 times - the most indebted seat, moderate solvency; price leverage 0.315 is below the 0.5 line, so it is not in the blow-up quadrant.",
+   "valuation_guard": "sop_mos +15% on today's re-debated $260 fair value (down from $300) - guard passes; the price check is now clean, but the live price is only about 5% above the $215 break, so trimmed 0.55 to 0.50.",
    "ebitda_margin_ttm": 0.2701,
    "fcf_torque_10pct": 0.315,
    "commodity_beta_2y": 0.04,
    "ndebt_ebitda": 2.58,
    "interest_coverage": 8.0,
    "funded_solvency": "moderate",
-   "sop_mos_pct": 13.2,
+   "sop_mos_pct": 15.1,
    "chain_regime": {
     "power_for_ai": "TAILWIND"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "global-growth-china-demand",
     "hyperscaler-ppa-appetite",
     "us-power-price-cycle"
    ],
-   "size_units": 0.55,
+   "size_units": 0.5,
    "thesis_break_px": 215.0,
-   "bear_fv_px": 175.0,
-   "entry_posture": "on_confirmation: a fresh re-debate that reconciles the 10 November record to the live price",
-   "wheel": {
-    "suits": false
-   },
-   "forensic_gate": "",
+   "bear_fv_px": 155.0,
+   "entry_posture": "wait_for_weakness",
    "decision": "KEEP",
-   "decision_rationale": "Nothing broke: the live $244.34 is about 14% above the $215 break and fair value sits about 23% above the price; held at 0.55 because a stale record may not grow.",
-   "whats_changed": "",
+   "decision_rationale": "Nothing broke: the live $225.93 is about 5% above the $215 break and today's re-debate still puts fair value 15% higher; trimmed to 0.50 because the fair value and adverse case both fell and the break is close.",
    "headwind_chain": false,
    "headwind_unjustified": false,
    "stale_anchor": false,
-   "size_units_effective": 0.55,
+   "size_units_effective": 0.5,
    "weight_pct": 12.5,
    "weight_basis": "equal",
    "corr_flag": false,
-   "entry_plan": "2 tranches / 2 wks",
+   "entry_plan": "3 tranches / 4 wks (knife: <5% above 52w low)",
    "trim_at_px": null,
    "exit_action": "HOLD"
   },
   {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
+   "wheel": {
+    "suits": false
+   },
    "symbol": "KEYS",
    "sector": "Technology",
    "chains": [
@@ -64,15 +72,15 @@
    "business_model": "equipment_services",
    "value_chain_position": "Test and control electronics toll-taker for quantum labs, a small share of a broad 5G/AI/aerospace revenue base",
    "physical_anchor": "Electronic test and measurement instruments including quantum control and cryo-characterization tools",
-   "fr_score": 62,
-   "thesis": "The test-and-measurement toll-taker on quantum and artificial-intelligence hardware with the cleanest management record in the book; fair value $300 against a live $286.28.",
-   "cost_curve": "Not a commodity producer, so the test is margin direction: gross margin up about 1.2 points over three years, revenue up about 33% with a 24.4% free-cash-flow margin - pricing power. No commodity leverage either way (a 10% adverse commodity move costs about 0% of profit); the symmetric number is operating leverage - each 10% revenue miss costs about $34 a share, and a test-spending digestion gives the $190 adverse value, about 34% below the live price.",
+   "fr_score": 59,
+   "thesis": "The test-and-measurement toll-taker on quantum and artificial-intelligence hardware with the cleanest management record in the book, now trading almost at its $300 fair value at $295.76.",
+   "cost_curve": "Not a commodity producer, so the test is margin direction: gross margin up about 1.2 points over three years, revenue up about 33% with a 24.4% free-cash-flow margin - pricing power. No commodity leverage either way (a 10% adverse commodity move costs about 0% of profit); the symmetric number is operating leverage - a test-spending digestion gives the $190 adverse value, about 36% below the live price.",
    "contracting_reserve": "A thin contract book (most orders inside six months); durability comes from measurement standards, workflow lock-in and a growing software mix. Quantum is only about 3% of revenue.",
    "capital_discipline": "About net cash (0.24 times operating profit), interest covered 10.1 times, about $1.75 billion of fiscal-2026 free cash flow; the blemish is cash moved from buybacks into acquisitions near a cycle high.",
-   "valuation_guard": "Fair value $300 against the live $286.28 (about +5%, down from +8% last week as the price rose) - guard passes; a 5% price drift and a downside floor near the 52-week low are warnings, not blocks.",
+   "valuation_guard": "Fair value $300 against the live $295.76 (about +1%) - headroom nearly gone, a deduction: trimmed 0.80 to 0.65; an 8% price drift and a floor near the 52-week low are warnings, not blocks.",
    "ebitda_margin_ttm": null,
    "fcf_torque_10pct": null,
-   "commodity_beta_2y": 0.93,
+   "commodity_beta_2y": 0.92,
    "ndebt_ebitda": 0.24,
    "interest_coverage": 10.1,
    "funded_solvency": "strong",
@@ -80,28 +88,20 @@
    "chain_regime": {
     "quantum": "TAILWIND"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "ai-hardware-capex",
     "long-duration-growth-multiple"
    ],
-   "size_units": 0.8,
+   "size_units": 0.65,
    "thesis_break_px": 225.0,
    "bear_fv_px": 190.0,
    "entry_posture": "wait_for_weakness",
-   "wheel": {
-    "suits": false
-   },
-   "forensic_gate": "",
    "decision": "KEEP",
-   "decision_rationale": "Nothing broke: the live $286.28 is far above the $225 break; held at 0.80, with its 0.71 measured correlation to nVent handled by a combined cap.",
-   "whats_changed": "",
+   "decision_rationale": "Nothing broke: the live $295.76 is about 31% above the $225 break; trimmed to 0.65 because the price has risen to within about 1% of fair value.",
    "headwind_chain": false,
    "headwind_unjustified": false,
    "stale_anchor": false,
-   "size_units_effective": 0.8,
+   "size_units_effective": 0.65,
    "weight_pct": 12.5,
    "weight_basis": "equal",
    "corr_flag": true,
@@ -110,48 +110,18 @@
    "exit_action": "HOLD"
   },
   {
-   "symbol": "SYK",
-   "sector": "Healthcare",
-   "chains": [
-    "robotics_automation"
-   ],
-   "business_model": "equipment_services",
-   "value_chain_position": "Surgical robotics layer: sells Mako robot platform plus implants pulled through it",
-   "physical_anchor": "Mako orthopedic surgical robot and Mako-linked implants/capital systems",
-   "fr_score": 61,
-   "thesis": "The Mako robotic-arm orthopaedic franchise - the robot is sold, the implants and disposables recur - with gross margin expanding; fair value $330 against a live $316.78.",
-   "cost_curve": "Not a commodity producer, so the test is margin direction: gross margin up about 4.1 points over three years, revenue up about 7.9% with a 17.4% free-cash-flow margin - pricing power, not commoditization. No commodity leverage either way (a 10% adverse commodity move costs about 0% of profit); the downside is execution plus the multiple, about 23% to the $245 adverse value.",
-   "contracting_reserve": "The Mako installed base locks surgeons and hospitals into Stryker implants (the reserve-life analogue) and the medical-surgical catalogue gives purchasing-contract scale; no take-or-pay contracts.",
-   "capital_discipline": "Net funded debt 2.01 times operating profit, interest covered 6.4 times (moderate) after the Inari and vascular deals; a $293 million Inari write-down within about 20 months is the capital-allocation scar.",
-   "valuation_guard": "Fair value $330 against the live $316.78 (about +4%) - guard passes with little headroom; held at 0.50.",
-   "ebitda_margin_ttm": null,
-   "fcf_torque_10pct": null,
-   "commodity_beta_2y": 0.2,
-   "ndebt_ebitda": 2.01,
-   "interest_coverage": 6.4,
-   "funded_solvency": "moderate",
-   "sop_mos_pct": 1.8,
-   "chain_regime": {
-    "robotics_automation": "TAILWIND"
-   },
    "headwind_justification": "",
    "growth_capex_fcf_negative": false,
    "torque_leverage_quadrant": false,
-   "exposure_axes": [
-    "industrial-and-hospital-capex-robotics",
-    "long-duration-growth-multiple"
-   ],
-   "size_units": 0.5,
-   "thesis_break_px": 250.0,
-   "bear_fv_px": 245.0,
-   "entry_posture": "wait_for_weakness",
+   "forensic_gate": "",
+   "whats_changed": "",
    "wheel": {
     "suits": true,
     "csp_strike": 250.0,
     "cc_strike": 330.0,
     "tenor_days": 35,
     "source": "qualitative",
-    "rationale": "There is no commodity upside to give away and the price sits near fair value, so a put at the break level and a call at fair value collect income on a seat held for steady compounding.",
+    "rationale": "There is no commodity upside to give away, so a put at the break level and a call at fair value collect income on a seat held for steady compounding.",
     "csp_premium": null,
     "csp_yield_annualized": null,
     "expiry": null,
@@ -159,10 +129,40 @@
     "delta": null,
     "iv": null
    },
-   "forensic_gate": "",
+   "symbol": "SYK",
+   "sector": "Healthcare",
+   "chains": [
+    "robotics_automation"
+   ],
+   "business_model": "equipment_services",
+   "value_chain_position": "Surgical robotics layer: sells the Mako robot platform plus implants pulled through it",
+   "physical_anchor": "Mako orthopedic surgical robot and Mako-linked implants/capital systems",
+   "fr_score": 62,
+   "thesis": "The Mako robotic-arm orthopaedic franchise - the robot is sold, the implants and disposables recur - with gross margin expanding; fair value $330 against a live $300.61.",
+   "cost_curve": "Not a commodity producer, so the test is margin direction: gross margin up about 4.1 points over three years, revenue up about 7.9% with a 17.4% free-cash-flow margin - pricing power, not commoditization. No commodity leverage either way (a 10% adverse commodity move costs about 0% of profit); the downside is execution plus the multiple, about 18% to the $245 adverse value.",
+   "contracting_reserve": "The Mako installed base locks surgeons and hospitals into Stryker implants (the reserve-life analogue) and the medical-surgical catalogue gives purchasing-contract scale; no take-or-pay contracts.",
+   "capital_discipline": "Net funded debt 2.01 times operating profit, interest covered 6.4 times (moderate) after the Inari and vascular deals; a $293 million Inari write-down within about 20 months is the capital-allocation scar.",
+   "valuation_guard": "Fair value $330 against the live $300.61 (about +10%) - guard passes; headroom rebuilt after a 5% fall this week, but size held at 0.50 to keep the robotics chain under 30%.",
+   "ebitda_margin_ttm": null,
+   "fcf_torque_10pct": null,
+   "commodity_beta_2y": 0.21,
+   "ndebt_ebitda": 2.01,
+   "interest_coverage": 6.4,
+   "funded_solvency": "moderate",
+   "sop_mos_pct": 1.8,
+   "chain_regime": {
+    "robotics_automation": "TAILWIND"
+   },
+   "exposure_axes": [
+    "industrial-and-hospital-capex-robotics",
+    "long-duration-growth-multiple"
+   ],
+   "size_units": 0.5,
+   "thesis_break_px": 250.0,
+   "bear_fv_px": 245.0,
+   "entry_posture": "scale_in",
    "decision": "KEEP",
-   "decision_rationale": "Nothing broke - clean price check and the live $316.78 is far above the $250 break; the small pullback restores some headroom but not enough to rebuild size.",
-   "whats_changed": "",
+   "decision_rationale": "Nothing broke - the live $300.61 is about 20% above the $250 break and the fall restores about 10% headroom to fair value; held at 0.50 because the robotics chain cap binds.",
    "headwind_chain": false,
    "headwind_unjustified": false,
    "stale_anchor": false,
@@ -175,6 +175,14 @@
    "exit_action": "HOLD"
   },
   {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
+   "wheel": {
+    "suits": false
+   },
    "symbol": "AME",
    "sector": "Industrials",
    "chains": [
@@ -184,11 +192,11 @@
    "value_chain_position": "Machine sensing and motion-control layer; sells instruments and electromechanical components",
    "physical_anchor": "Makes precision electronic instruments, sensors, power-quality/monitoring gear and motion-control components used in factory automation and power systems",
    "fr_score": 60,
-   "thesis": "A first-rate precision-instrument and motion-control operator with expanding margins and more than 100% cash conversion, held small because it trades slightly above fair value after a debt-funded acquisition.",
-   "cost_curve": "Not a commodity producer (about 12% commodity revenue share), so the test is margin direction: gross margin up about 1.5 points over three years, revenue up about 14% with a 23.6% free-cash-flow margin - pricing power. No commodity leverage worth crediting (a 10% adverse commodity move costs only a few percent of profit); the symmetric number is operating leverage - a 10% revenue fall removes about 11-12% of operating profit, and a cycle turn gives the $150 adverse value, about 36% below today.",
-   "contracting_reserve": "No contract book in the mining sense: orders grew 17% in the third quarter (slowing from 25%), sold into precision motion and instrumentation niches; durability comes from installed instruments and aftermarket.",
+   "thesis": "A first-rate precision-instrument and motion-control operator with expanding margins and more than 100% cash conversion, held small because it trades at fair value after a debt-funded acquisition.",
+   "cost_curve": "Not a commodity producer (about 12% commodity revenue share), so the test is margin direction: gross margin up about 1.5 points over three years, revenue up about 14% with a 23.6% free-cash-flow margin - pricing power. Commodity leverage is minor (a 10% adverse commodity move costs only a few percent of profit); the symmetric number is operating leverage - a 10% revenue fall removes about 11-12% of operating profit, and a cycle turn gives the $150 adverse value, about 34% below today.",
+   "contracting_reserve": "No contract book in the mining sense: third-quarter orders grew 17% (slowing from 25%) in precision motion and instrumentation niches; durability comes from installed instruments and aftermarket.",
    "capital_discipline": "Runs capex near 2% of sales and beat its own guidance every quarter on file, but the $5.0 billion Indicor purchase at about 14 times operating profit lifted true leverage to about 2.6 times (the 0.72 screen figure is stale); interest covered 23.9 times on the old base.",
-   "valuation_guard": "Fair value $230 against the live $236.10 (about 3% below the price) - a deduction, not a veto: held at 0.30 units for that reason and for the post-deal leverage.",
+   "valuation_guard": "Fair value $230 against the live $228.97 (about +0.5%) - no headroom, a deduction, not a veto: held at 0.30.",
    "ebitda_margin_ttm": null,
    "fcf_torque_10pct": null,
    "commodity_beta_2y": 0.49,
@@ -199,9 +207,6 @@
    "chain_regime": {
     "robotics_automation": "TAILWIND"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "global-growth-china-demand",
     "industrial-and-hospital-capex-robotics",
@@ -211,13 +216,8 @@
    "thesis_break_px": 170.0,
    "bear_fv_px": 150.0,
    "entry_posture": "wait_for_weakness",
-   "wheel": {
-    "suits": false
-   },
-   "forensic_gate": "",
    "decision": "KEEP",
-   "decision_rationale": "Nothing broke: margins are expanding and the live $236.10 is far above the $170 break; held at 0.30 because the price has moved past fair value.",
-   "whats_changed": "",
+   "decision_rationale": "Nothing broke: margins are expanding and the live $228.97 is about 35% above the $170 break; held at 0.30 because it trades at fair value.",
    "headwind_chain": false,
    "headwind_unjustified": false,
    "stale_anchor": false,
@@ -230,6 +230,14 @@
    "exit_action": "HOLD"
   },
   {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
+   "wheel": {
+    "suits": false
+   },
    "symbol": "PH",
    "sector": "Industrials",
    "chains": [
@@ -237,14 +245,14 @@
     "power_for_ai"
    ],
    "business_model": "equipment_services",
-   "value_chain_position": "Motion & control layer: actuators, valves, hydraulics, fluid connectors and thermal/filtration kit sold to OEMs (toll-taker, diversified).",
+   "value_chain_position": "Motion and control layer: actuators, valves, hydraulics, fluid connectors and thermal/filtration kit sold to equipment makers (toll-taker, diversified).",
    "physical_anchor": "Hydraulic, pneumatic and electromechanical motion-control components, filtration and engineered materials sold into factories, aerospace and power/datacenter cooling.",
-   "fr_score": 58,
+   "fr_score": 56,
    "thesis": "A best-in-class motion-control toll-taker whose margins keep stepping higher, held at its smallest size because it counts toward both the robotics and power chains and trades above fair value.",
-   "cost_curve": "Not a commodity producer: gross margin up about 3.8 points over three years, revenue up about 11.9% with a 17.2% free-cash-flow margin - pricing power. Commodity leverage is negligible (a 10% adverse commodity move costs well under 1% of profit); the symmetric risk is the industrial cycle plus the multiple, about 44% from the live $933.45 to the $525 adverse value.",
+   "cost_curve": "Not a commodity producer: gross margin up about 3.8 points over three years, revenue up about 11.9% with a 17.2% free-cash-flow margin - pricing power. Commodity leverage is negligible (a 10% adverse commodity move costs well under 1% of profit); the symmetric risk is the industrial cycle plus the multiple, about 44% from the live $935.62 to the $525 adverse value.",
    "contracting_reserve": "A record order book (about $12.5 billion of backlog) and multi-decade aerospace platforms with a high-margin aftermarket; no take-or-pay contracts.",
    "capital_discipline": "Three acquisitions in 13 months lift true leverage to about 2.8-2.9 times operating profit (the 1.62 screen figure is stale), just under management's three-times ceiling; interest covered 10.8 times.",
-   "valuation_guard": "Fair value $880 against the live $933.45 (about 6% below the price) - a deduction, not a veto: trimmed from 0.30 to 0.25 units.",
+   "valuation_guard": "Fair value $880 against the live $935.62 (about 6% below the price) - a deduction, not a veto: trimmed 0.25 to 0.20, which also brings the power and robotics chains under 30%.",
    "ebitda_margin_ttm": null,
    "fcf_torque_10pct": null,
    "commodity_beta_2y": 0.57,
@@ -256,30 +264,22 @@
     "robotics_automation": "TAILWIND",
     "power_for_ai": "TAILWIND"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "global-growth-china-demand",
     "industrial-and-hospital-capex-robotics",
     "long-duration-growth-multiple",
     "hyperscaler-ppa-appetite"
    ],
-   "size_units": 0.25,
+   "size_units": 0.2,
    "thesis_break_px": 680.0,
    "bear_fv_px": 525.0,
    "entry_posture": "wait_for_weakness",
-   "wheel": {
-    "suits": false
-   },
-   "forensic_gate": "",
    "decision": "KEEP",
-   "decision_rationale": "Pricing-power evidence intact and the live $933.45 is far above the $680 break; trimmed to 0.25 because it trades further above fair value, counts toward two chains and measures a 0.70 correlation with AMETEK.",
-   "whats_changed": "",
+   "decision_rationale": "Pricing-power evidence intact and the live $935.62 is about 38% above the $680 break; trimmed to 0.20 because it trades above fair value and counts toward two chains that both sit at their caps.",
    "headwind_chain": false,
    "headwind_unjustified": false,
    "stale_anchor": false,
-   "size_units_effective": 0.25,
+   "size_units_effective": 0.2,
    "weight_pct": 12.5,
    "weight_basis": "equal",
    "corr_flag": true,
@@ -288,6 +288,14 @@
    "exit_action": "HOLD"
   },
   {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
+   "wheel": {
+    "suits": false
+   },
    "symbol": "NVT",
    "sector": "Industrials",
    "chains": [
@@ -298,13 +306,13 @@
    "physical_anchor": "Makes liquid cooling, enclosures, power distribution units and electrical connection and protection hardware for datacenters and utilities",
    "fr_score": 58,
    "thesis": "The physical plumbing of the datacenter build-out - enclosures, power distribution and liquid cooling - held small because its order book is short and it moves with Keysight.",
-   "cost_curve": "A 22.2% trailing operating-profit margin (second-lowest quarter of a twelve-name power group). The screen's 13.5% profit swing per 10% move is measured against natural gas, which it does not buy in size, so a 10% adverse move in that read costs about 13.5% of profit; its real downside is a hyperscaler spending pause - about 46% from the live $111.13 to the $60 adverse value.",
+   "cost_curve": "A 22.2% trailing operating-profit margin (above the median of a twelve-name power group). The screen's 13.5% profit swing per 10% move is measured against natural gas, which it does not buy in size, so a 10% adverse move in that read costs about 13.5% of profit; its real downside is a hyperscaler spending pause - about 46% from the live $110.49 to the $60 adverse value.",
    "contracting_reserve": "The weakest pillar: a $2.6 billion backlog covering about five months of sales, no named offtakes or take-or-pay contracts.",
    "capital_discipline": "Lean capex (about 2.4% of sales), flat share count, investment-grade debt at 1.64 times operating profit, interest covered 9.2 times; the Maverick purchase near a probable cycle top is the sector's sin in mild form.",
-   "valuation_guard": "Fair value $132 against the live $111.13 (about +19%) - guard passes; outside the nightly scan (informational only).",
+   "valuation_guard": "sop_mos about +19% ($132 fair value against the live $110.49) - guard passes; outside the nightly scan (informational only).",
    "ebitda_margin_ttm": 0.2224,
    "fcf_torque_10pct": 0.135,
-   "commodity_beta_2y": 0.0,
+   "commodity_beta_2y": 0.01,
    "ndebt_ebitda": 1.64,
    "interest_coverage": 9.2,
    "funded_solvency": "strong",
@@ -312,9 +320,6 @@
    "chain_regime": {
     "power_for_ai": "TAILWIND"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "global-growth-china-demand",
     "hyperscaler-ppa-appetite",
@@ -324,13 +329,8 @@
    "thesis_break_px": 95.0,
    "bear_fv_px": 60.0,
    "entry_posture": "wait_for_weakness",
-   "wheel": {
-    "suits": false
-   },
-   "forensic_gate": "",
    "decision": "KEEP",
-   "decision_rationale": "The thesis holds - the live $111.13 is about 17% above the $95 break; held at 0.30 because its 0.71 measured correlation with Keysight is the one pair over the limit.",
-   "whats_changed": "",
+   "decision_rationale": "The thesis holds - the live $110.49 is about 16% above the $95 break; held at 0.30 because its 0.71 measured correlation with Keysight is the pair over the limit.",
    "headwind_chain": false,
    "headwind_unjustified": false,
    "stale_anchor": false,
@@ -343,6 +343,14 @@
    "exit_action": "HOLD"
   },
   {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
+   "wheel": {
+    "suits": false
+   },
    "symbol": "RIO",
    "sector": "Basic Materials",
    "chains": [
@@ -351,45 +359,37 @@
    "business_model": "producer",
    "value_chain_position": "Diversified major producer; copper and aluminium are roughly 40% of revenue, iron ore dominates the remainder",
    "physical_anchor": "Mines and smelts iron ore, copper, aluminium (bauxite/alumina), and lithium projects; Kennecott and Oyu Tolgoi supply copper concentrate and cathode",
-   "fr_score": 57,
-   "thesis": "A low-cost, fortress-balance-sheet major funding copper growth from iron-ore cash flow - the book's only copper seat - fair value $95 against a live $79.95.",
-   "cost_curve": "A 39.0% trailing operating-profit margin (second-lowest quarter of a nine-name copper group, diluted by iron ore and aluminium; company-reported unit costs say first quartile - the primary source wins). The screen's 10.3% profit swing per 10% copper move flatters it; the honest whole-book figure is roughly 27% per 10% move across iron ore, copper and aluminium, so a 10% adverse move in that basket costs about 27% of profit. Measured sensitivity to copper 0.50.",
+   "fr_score": 55,
+   "thesis": "A low-cost, fortress-balance-sheet major funding copper growth from iron-ore cash flow - the book's only copper seat - re-debated today at $90 fair value against a live $79.06.",
+   "cost_curve": "A 39.0% trailing operating-profit margin (above the median of a nine-name copper group, diluted by iron ore and aluminium; company-reported unit costs say first quartile - the primary source wins). The screen's 10.3% profit swing per 10% copper move flatters it; the honest whole-book figure is roughly 27% per 10% move across iron ore, copper and aluminium, so a 10% adverse move in that basket costs about 27% of profit. Measured sensitivity to copper 0.50.",
    "contracting_reserve": "Long-life owned assets rather than contracts: Oyu Tolgoi underground ramping toward about 500,000 tonnes a year from 2028, decades of Pilbara ore and the Kennecott smelter; sells into spot and the iron-ore index.",
    "capital_discipline": "Net funded debt 0.69 times operating profit with interest covered 18.6 times, and walked away from a Glencore combination rather than overpay at the top.",
-   "valuation_guard": "Fair value $95 is about 19% above the live $79.95 - guard passes; the price gap has narrowed to a 5% drift (a warning), so the stale-price exception is no longer needed. Outside the nightly scan (informational). The fair value predates copper's latest fall, so the cheapness is not banked.",
+   "valuation_guard": "sop_mos +14% ($90 fair value, cut from $95 in today's re-debate) - guard passes, but copper at $5.39 a pound is about 19% below the October cycle read, so the cheapness is not banked; outside the nightly scan (informational).",
    "ebitda_margin_ttm": 0.3896,
    "fcf_torque_10pct": 0.103,
    "commodity_beta_2y": 0.5,
    "ndebt_ebitda": 0.69,
    "interest_coverage": 18.6,
    "funded_solvency": "strong",
-   "sop_mos_pct": 12.7,
+   "sop_mos_pct": 13.8,
    "chain_regime": {
     "copper_electrification": "NEUTRAL"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "global-growth-china-demand",
     "copper-price",
     "china-steel-iron-ore"
    ],
-   "size_units": 0.6,
+   "size_units": 0.55,
    "thesis_break_px": 70.0,
-   "bear_fv_px": 63.0,
+   "bear_fv_px": 56.0,
    "entry_posture": "on_confirmation: a refreshed copper-cycle read that does not turn to a headwind",
-   "wheel": {
-    "suits": false
-   },
-   "forensic_gate": "",
    "decision": "KEEP",
-   "decision_rationale": "Nothing broke: the live $79.95 is about 14% above the $70 break with cost position and balance sheet intact; trimmed from 0.70 to 0.60 because copper is about 16% below the level in the 6 October cycle read.",
-   "whats_changed": "",
+   "decision_rationale": "Nothing broke: today's re-debate kept the cost position and balance sheet intact and the live $79.06 is about 13% above the $70 break; trimmed 0.60 to 0.55 because copper fell again and the adverse case dropped to $56.",
    "headwind_chain": false,
    "headwind_unjustified": false,
    "stale_anchor": false,
-   "size_units_effective": 0.6,
+   "size_units_effective": 0.55,
    "weight_pct": 12.5,
    "weight_basis": "equal",
    "corr_flag": false,
@@ -398,6 +398,14 @@
    "exit_action": "HOLD"
   },
   {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
+   "wheel": {
+    "suits": false
+   },
    "symbol": "SOLS",
    "sector": "Basic Materials",
    "chains": [
@@ -406,12 +414,12 @@
    "business_model": "producer",
    "value_chain_position": "Conversion and enrichment layer: UF6 conversion is a small slice of a mostly specialty-chemicals revenue base",
    "physical_anchor": "Operates the Metropolis Works UF6 uranium conversion plant, the only US converter, alongside refrigerants and electronic materials",
-   "fr_score": 55,
-   "thesis": "The only US uranium converter (Metropolis Works) inside a specialty-chemicals company now trading slightly above fair value - a contracted, low-leverage way to keep the uranium chain in the book.",
-   "cost_curve": "A 22.0% trailing operating-profit margin (low band; the company reports 25.3% before deal costs). The leverage is small and symmetric: about 2.7% of operating profit per 10% move in conversion and uranium prices, so a 10% adverse move costs about 2.7% of profit (roughly $2 a share). The real downside is refrigerant margins and forever-chemical regulation, about 35% from the live $71.27 to the $46 adverse value.",
+   "fr_score": 54,
+   "thesis": "The only US uranium converter (Metropolis Works) inside a specialty-chemicals company trading slightly above fair value - a contracted, low-leverage way to keep the uranium chain in the book.",
+   "cost_curve": "A 22.0% trailing operating-profit margin (low band; the company reports 25.3% before deal costs). The leverage is small and symmetric: about 2.7% of operating profit per 10% move in conversion and uranium prices, so a 10% adverse move costs about 2.7% of profit (roughly $2 a share). The real downside is refrigerant margins and forever-chemical regulation, about 34% from the live $69.79 to the $46 adverse value.",
    "contracting_reserve": "About 90% of conversion capacity sold under contract with a $2.6 billion backlog running to 2039; offtakers are not named and the expansion rests on conditional agreements, which are not contracts. Nuclear is only about 6% of revenue.",
    "capital_discipline": "Net leverage about 1.3 times by the company's count (2.07 times on the screen's funded-debt basis), interest covered 5.5 times; the board tried a $14.5 billion deal nine months after its spin-off, then reversed it and pivoted to a $500 million buyback.",
-   "valuation_guard": "Fair value $68 against the live $71.27 (about 5% below the price) - a deduction: trimmed from 0.50 to 0.40. The 25 November record is 12% off the live quote, that gap is the only hard reason, so the seat is held on the stale-price exception and may not grow.",
+   "valuation_guard": "Fair value $68 against the live $69.79 (about 3% below the price) - a deduction: held at 0.40. The 25 November record is 10% off the quote, the only hard reason, so the seat is held on the stale-price exception and may not grow.",
    "ebitda_margin_ttm": 0.2203,
    "fcf_torque_10pct": 0.027,
    "commodity_beta_2y": null,
@@ -422,9 +430,6 @@
    "chain_regime": {
     "uranium_fuel_cycle": "TAILWIND"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "utility-contracting-cycle",
     "refrigerant-and-pfas-regulation"
@@ -433,13 +438,8 @@
    "thesis_break_px": 50.0,
    "bear_fv_px": 46.0,
    "entry_posture": "wait_for_weakness",
-   "wheel": {
-    "suits": false
-   },
-   "forensic_gate": "",
    "decision": "KEEP",
-   "decision_rationale": "Held on the stale-price exception: the stock has risen to $71.27, well above the $50 break, and the contract book is intact; trimmed to 0.40 because the price has passed fair value.",
-   "whats_changed": "",
+   "decision_rationale": "Held on the stale-price exception: the live $69.79 is about 40% above the $50 break and the contract book is intact; held at 0.40, may not grow until a fresh debate reconciles the record.",
    "headwind_chain": false,
    "headwind_unjustified": false,
    "stale_anchor": false,
@@ -454,6 +454,16 @@
  ],
  "runner_ups": [
   {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
+   "wheel": {
+    "suits": false
+   },
+   "entry_posture": "wait_for_weakness",
+   "decision": "ADD",
    "symbol": "VRT",
    "sector": "Industrials",
    "chains": [
@@ -463,14 +473,14 @@
    "value_chain_position": "Grid-to-chip critical power and thermal equipment for AI datacenters; toll-taker on each build",
    "physical_anchor": "Builds datacenter power distribution, UPS, switchgear and liquid/air cooling systems",
    "fr_score": 60,
-   "thesis": "Grid-to-chip power and cooling for AI datacenters, fair value $210 against a live $179.38, benched because the power chain already holds three names.",
-   "cost_curve": "A 23.1% trailing operating-profit margin (second-lowest quarter of the power group); 32.5% of operating profit per 10% move in the screen's read, so a 10% adverse move costs about 32.5% of profit; the real downside is a 2027 sales slip, about 39% to the $110 adverse value.",
+   "thesis": "Grid-to-chip power and cooling for AI datacenters, fair value $210 against a live $172.29, benched because the power chain already holds three names.",
+   "cost_curve": "A 23.1% trailing operating-profit margin (above the median of the power group); 32.5% of operating profit per 10% move in the screen's read, so a 10% adverse move costs about 32.5% of profit; the real downside is a 2027 sales slip, about 36% to the $110 adverse value.",
    "contracting_reserve": "Large datacenter backlog, no take-or-pay contracts.",
    "capital_discipline": "Net funded debt 0.44 times operating profit, interest covered 33.1 times.",
-   "valuation_guard": "Fair value $210 against the live $179.38 (about +17%) - guard passes; the stock is down about 6% today.",
+   "valuation_guard": "sop_mos about +22% against the live price - guard passes.",
    "ebitda_margin_ttm": 0.231,
    "fcf_torque_10pct": 0.325,
-   "commodity_beta_2y": 0.04,
+   "commodity_beta_2y": 0.03,
    "ndebt_ebitda": 0.44,
    "interest_coverage": 33.1,
    "funded_solvency": "strong",
@@ -478,9 +488,6 @@
    "chain_regime": {
     "power_for_ai": "TAILWIND"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "global-growth-china-demand",
     "hyperscaler-ppa-appetite",
@@ -489,16 +496,19 @@
    "size_units": 0.5,
    "thesis_break_px": 130.0,
    "bear_fv_px": 110.0,
-   "entry_posture": "wait_for_weakness",
+   "decision_rationale": "Bench: the power chain is full and it re-clusters on the hyperscaler and AI-hardware axes with nVent and Keysight; first alternate if nVent breaks."
+  },
+  {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
    "wheel": {
     "suits": false
    },
-   "forensic_gate": "",
+   "entry_posture": "wait_for_weakness",
    "decision": "ADD",
-   "decision_rationale": "Bench: the power chain is full and it re-clusters on the hyperscaler and AI-hardware axes with nVent and Keysight.",
-   "whats_changed": ""
-  },
-  {
    "symbol": "HUBB",
    "sector": "Industrials",
    "chains": [
@@ -508,14 +518,14 @@
    "value_chain_position": "Grid equipment layer: utility transmission/distribution hardware and electrical products",
    "physical_anchor": "Utility T&D components (insulators, connectors, switches, grid automation) and electrical products for datacenters and the grid",
    "fr_score": 59,
-   "thesis": "Utility transmission and distribution hardware plus datacenter electrical products, fair value $480 against a live $440.64, benched on the full power chain.",
-   "cost_curve": "A 24.1% trailing operating-profit margin; 16.6% of operating profit per 10% move in the screen's read, so a 10% adverse move costs about 16.6% of profit; the adverse case is $300, about 32% below.",
+   "thesis": "Utility transmission and distribution hardware plus datacenter electrical products, fair value $480 against a live $429.44, benched on the full power chain.",
+   "cost_curve": "A 24.1% trailing operating-profit margin; 16.6% of operating profit per 10% move in the screen's read, so a 10% adverse move costs about 16.6% of profit; the adverse case is $300, about 30% below.",
    "contracting_reserve": "Utility framework agreements and grid-hardening budgets; no take-or-pay contracts.",
    "capital_discipline": "Net funded debt 1.56 times operating profit, interest covered 17.2 times.",
-   "valuation_guard": "Fair value $480 against the live $440.64 (about +9%) - guard passes.",
+   "valuation_guard": "sop_mos about +12% against the live price - guard passes.",
    "ebitda_margin_ttm": 0.2411,
    "fcf_torque_10pct": 0.166,
-   "commodity_beta_2y": -0.05,
+   "commodity_beta_2y": -0.06,
    "ndebt_ebitda": 1.56,
    "interest_coverage": 17.2,
    "funded_solvency": "strong",
@@ -523,9 +533,6 @@
    "chain_regime": {
     "power_for_ai": "TAILWIND"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "global-growth-china-demand",
     "hyperscaler-ppa-appetite"
@@ -533,16 +540,19 @@
    "size_units": 0.5,
    "thesis_break_px": 340.0,
    "bear_fv_px": 300.0,
-   "entry_posture": "wait_for_weakness",
+   "decision_rationale": "Bench: first alternate if Constellation breaks; utility exposure makes it the least hyperscaler-dependent power name."
+  },
+  {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
    "wheel": {
     "suits": false
    },
-   "forensic_gate": "",
+   "entry_posture": "wait_for_weakness",
    "decision": "ADD",
-   "decision_rationale": "Bench: first alternate if a power seat breaks; utility exposure makes it the least hyperscaler-dependent power name.",
-   "whats_changed": ""
-  },
-  {
    "symbol": "FORM",
    "sector": "Technology",
    "chains": [
@@ -552,14 +562,14 @@
    "value_chain_position": "Cryogenics and test toll-taker; sells characterization equipment to quantum labs and chip makers",
    "physical_anchor": "Cryogenic probe stations and probe cards used to test quantum devices and semiconductors at millikelvin temperatures",
    "fr_score": 57,
-   "thesis": "Probe cards and cryogenic test systems, fair value $88 against a live $76.20, benched because it would cluster with Keysight on semiconductor test and the growth multiple.",
-   "cost_curve": "Not a commodity producer: gross margin flat near 39-40% on the screen, an 18.5% free-cash-flow margin, revenue up about 29%; no commodity leverage (a 10% adverse commodity move costs about 0%), but a 10% revenue miss removes about 17% of operating income and the memory-cycle adverse case is $42, about 45% below.",
+   "thesis": "Probe cards and cryogenic test systems, fair value $88 against a live $76.67, benched because it would cluster with Keysight on semiconductor test and the growth multiple.",
+   "cost_curve": "Not a commodity producer: gross margin flat near 39-40%, an 18.5% free-cash-flow margin, revenue up about 29%; no commodity leverage (a 10% adverse commodity move costs about 0%), but the memory-cycle adverse case is $42, about 45% below.",
    "contracting_reserve": "Short-cycle probe-card orders; quantum is a few percent of revenue.",
    "capital_discipline": "Net cash, plant funded from cash; insiders sold and bought none.",
-   "valuation_guard": "Fair value $88 against the live $76.20 (about +15%) - guard passes.",
+   "valuation_guard": "sop_mos about +15% against the live price - guard passes.",
    "ebitda_margin_ttm": null,
    "fcf_torque_10pct": null,
-   "commodity_beta_2y": 1.48,
+   "commodity_beta_2y": 1.46,
    "ndebt_ebitda": -0.73,
    "interest_coverage": 252.7,
    "funded_solvency": "strong",
@@ -567,9 +577,6 @@
    "chain_regime": {
     "quantum": "TAILWIND"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "ai-hardware-capex",
     "long-duration-growth-multiple"
@@ -577,16 +584,19 @@
    "size_units": 0.5,
    "thesis_break_px": 55.0,
    "bear_fv_px": 42.0,
-   "entry_posture": "wait_for_weakness",
+   "decision_rationale": "Bench: the second quantum-chain name and the alternate if Keysight's headroom stays gone, but it re-clusters with Keysight and rides a memory cycle."
+  },
+  {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
    "wheel": {
     "suits": false
    },
-   "forensic_gate": "",
+   "entry_posture": "wait_for_weakness",
    "decision": "ADD",
-   "decision_rationale": "Bench: second quantum-chain name, but it re-clusters with Keysight and rides a memory cycle.",
-   "whats_changed": ""
-  },
-  {
    "symbol": "ON",
    "sector": "Technology",
    "chains": [
@@ -596,14 +606,14 @@
    "value_chain_position": "Power semiconductors layer feeding datacenter/industrial power; AI-power exposure still a minority of revenue",
    "physical_anchor": "SiC/power semiconductors and image sensors sold into datacenter power conversion and industrial machine vision",
    "fr_score": 52,
-   "thesis": "Silicon-carbide and power semiconductors, lowest-cost band of the power group, fair value $70 against a live $64.15, benched on the full power chain and a still-turning business.",
+   "thesis": "Silicon-carbide and power semiconductors, lowest-cost band of the power group, fair value $70 against a live $63.77, benched on the full power chain and a still-turning business.",
    "cost_curve": "A 26.0% trailing operating-profit margin (lowest-cost band); 4.6% of operating profit per 10% move, so a 10% adverse move costs about 4.6% of profit; revenue up only about 3%; the adverse case is $34, about 47% below.",
    "contracting_reserve": "Long-term supply agreements with automakers, partly renegotiated in the downturn.",
    "capital_discipline": "Net funded debt 0.82 times operating profit, interest covered 10.0 times.",
-   "valuation_guard": "Fair value $70 against the live $64.15 (about +9%) - guard passes.",
+   "valuation_guard": "sop_mos about +10% against the live price - guard passes.",
    "ebitda_margin_ttm": 0.2595,
    "fcf_torque_10pct": 0.046,
-   "commodity_beta_2y": -0.0,
+   "commodity_beta_2y": -0.01,
    "ndebt_ebitda": 0.82,
    "interest_coverage": 10.0,
    "funded_solvency": "strong",
@@ -611,9 +621,6 @@
    "chain_regime": {
     "power_for_ai": "TAILWIND"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "global-growth-china-demand",
     "hyperscaler-ppa-appetite"
@@ -621,33 +628,36 @@
    "size_units": 0.4,
    "thesis_break_px": 48.0,
    "bear_fv_px": 34.0,
-   "entry_posture": "wait_for_weakness",
+   "decision_rationale": "Bench: the power chain is full and the turnaround is not yet proven."
+  },
+  {
+   "headwind_justification": "",
+   "growth_capex_fcf_negative": false,
+   "torque_leverage_quadrant": false,
+   "forensic_gate": "",
+   "whats_changed": "",
    "wheel": {
     "suits": false
    },
-   "forensic_gate": "",
+   "entry_posture": "wait_for_weakness",
    "decision": "ADD",
-   "decision_rationale": "Bench: the power chain is full and the turnaround is not yet proven.",
-   "whats_changed": ""
-  },
-  {
    "symbol": "CENX",
    "sector": "Basic Materials",
    "chains": [
     "copper_electrification"
    ],
    "business_model": "producer",
-   "value_chain_position": "Smelting layer; aluminum is the grid and cabling substitute metal with LME price torque",
+   "value_chain_position": "Smelting layer; aluminium is the grid and cabling substitute metal with London Metal Exchange price leverage",
    "physical_anchor": "Operates primary aluminum smelters producing ingot and billet",
-   "fr_score": 50,
-   "thesis": "The largest US primary aluminium producer, re-debated today with net cash and fair value $36 against a live $30.20, benched because its profit rests on tariffs rather than proven low costs.",
-   "cost_curve": "A 33.9% trailing operating-profit margin, the highest-cost quarter of the copper group, with no published all-in unit cost; about 28% of operating profit per 10% metal-price move, so a 10% adverse move costs about 28% of profit ($10 to $11 a share); the adverse case is $16, about 47% below.",
-   "contracting_reserve": "Mostly market-linked sales; Mt. Holly power is contracted through 2031, while Sebree buys at market prices with roughly 20-30% hedged; a smelter has no ore reserve.",
-   "capital_discipline": "$233 million of net cash at 30 September (the screen's 0.66 times debt is out of step with the filing), restarts on schedule; the test is a roughly $4 billion Oklahoma smelter as forecasters expect a surplus.",
-   "valuation_guard": "Fair value $36 against the live $30.20 (about +19%) - guard passes, but the adverse case is a much larger move than the upside.",
+   "fr_score": 49,
+   "thesis": "The largest US primary aluminium producer with net cash and fair value $36 against a live $27.88, benched because its profit rests on tariffs rather than proven low costs.",
+   "cost_curve": "A 33.9% trailing operating-profit margin, the highest-cost quarter of the copper group; about 28% of operating profit per 10% metal-price move, so a 10% adverse move costs about 28% of profit; the adverse case is $16, about 43% below.",
+   "contracting_reserve": "Mostly market-linked sales; Mt. Holly power is contracted through 2031, Sebree buys at market with roughly 20-30% hedged; a smelter has no ore reserve.",
+   "capital_discipline": "About $233 million of net cash at 30 September; the test is a roughly $4 billion Oklahoma smelter as forecasters expect a surplus.",
+   "valuation_guard": "sop_mos about +29% against the live price - guard passes, but abnormal cheapness on a high-cost producer is not banked.",
    "ebitda_margin_ttm": 0.3394,
    "fcf_torque_10pct": 0.28,
-   "commodity_beta_2y": 0.95,
+   "commodity_beta_2y": 0.97,
    "ndebt_ebitda": 0.66,
    "interest_coverage": 4.4,
    "funded_solvency": "strong",
@@ -655,9 +665,6 @@
    "chain_regime": {
     "copper_electrification": "NEUTRAL"
    },
-   "headwind_justification": "",
-   "growth_capex_fcf_negative": false,
-   "torque_leverage_quadrant": false,
    "exposure_axes": [
     "global-growth-china-demand",
     "aluminium-price",
@@ -666,14 +673,7 @@
    "size_units": 0.4,
    "thesis_break_px": 22.0,
    "bear_fv_px": 16.0,
-   "entry_posture": "wait_for_weakness",
-   "wheel": {
-    "suits": false
-   },
-   "forensic_gate": "",
-   "decision": "ADD",
-   "decision_rationale": "Bench: clean price check and the least correlated business model on the bench, but high-cost price leverage is a coin flip and the debate would wait for about $23.",
-   "whats_changed": ""
+   "decision_rationale": "Bench: the least correlated business model on the bench, but high-cost price leverage is a coin flip and the debate would wait for about $23."
   }
  ],
  "combined_caps": [
@@ -685,7 +685,7 @@
     "PH",
     "AME"
    ],
-   "max_units": 2.0,
+   "max_units": 1.85,
    "axis": "global-growth-china-demand"
   },
   {
@@ -694,7 +694,7 @@
     "NVT",
     "PH"
    ],
-   "max_units": 1.1,
+   "max_units": 1.0,
    "axis": "hyperscaler-ppa-appetite"
   },
   {
@@ -702,7 +702,7 @@
     "NVT",
     "KEYS"
    ],
-   "max_units": 1.1,
+   "max_units": 0.95,
    "axis": "ai-hardware-capex"
   },
   {
@@ -711,7 +711,7 @@
     "SYK",
     "AME"
    ],
-   "max_units": 1.05,
+   "max_units": 1.0,
    "axis": "industrial-and-hospital-capex-robotics"
   },
   {
@@ -721,7 +721,7 @@
     "SYK",
     "AME"
    ],
-   "max_units": 1.85,
+   "max_units": 1.65,
    "axis": "long-duration-growth-multiple"
   },
   {
@@ -731,7 +731,7 @@
     "AME",
     "PH"
    ],
-   "max_units": 1.65,
+   "max_units": 1.45,
    "axis": "measured-correlation-cluster"
   }
  ],
@@ -742,7 +742,7 @@
   "copper_electrification": 12.5,
   "uranium_fuel_cycle": 12.5
  },
- "fr_memo": "FUTURE RESOURCES - LANE A DIRECTOR'S MEMO, 7 DECEMBER 2026\n\n(a) HOW THE BOOK WAS SCORED\nFour pillars of roughly twenty-five points each, applied only to names that cleared the gates: (1) cost-curve position and the quality of the price leverage that comes with it (for the robotics and quantum names, the direction of gross margin instead); (2) the contract book and reserve life; (3) capital discipline and the balance sheet; (4) valuation, which acted only as a guard. The guard starts every name at full marks and deducts for danger. It trimmed sizes; it never moved a name up the ranking. The catalyst overlay is removed from this lane.\n\nNo seat changes this week. All eight held names sit above their break levels at today's prices, taken during the trading session, and no eligible alternative is strictly better and orthogonal to the seat it would replace. Three sizes move, all downward: Rio Tinto 0.70 to 0.60 (copper has weakened), Solstice 0.50 to 0.40 and Parker 0.30 to 0.25 (both trade above fair value).\n\nThe chain-cycle read on file dates from 6 October and is two months old: uranium, rare earths, power, robotics and quantum supportive, copper neutral. Copper trades near $5.56 a pound today against $6.65 in that read, about 16% lower. Inventories and the futures curve were not re-checked, so the neutral verdict stands, but it needs a refresh.\n\nTotal book 3.70 units by size: power 29.7%, robotics 28.4%, quantum 21.6%, copper 16.2%, uranium 10.8% (Parker counts toward both power and robotics, so the shares sum above 100%). No chain holds more than three names (power: Constellation, nVent, Parker; robotics: Parker, Stryker, AMETEK). While the book publishes equal weights, those two chains read 37.5% each on that basis; these sizes are the audit record rather than the published weights.\n\n(b) WHAT THE GATES REMOVED OR CAPPED\n- Deep-dive credibility gate, removed: Uranium Royalty - credibility two out of five; it also fails the price check (76% gap) and its fair value sits about 58% below the record price, past the 40% veto line.\n- Deep-dive credibility gate, capped near 50: Globus Medical and Boston Scientific (credible but worsening); neither carries a chain assignment this run, so neither is seatable.\n- No physical anchor in this run's chain map: Boston Scientific, Dover, Fabrinet, Corning, Globus Medical, nLight, SPX Technologies, Standex, TE Connectivity and Zimmer Biomet.\n- Price-arithmetic check, rejected (not held, so a stale record cannot add a seat): Argan (21% price gap), AXT (8%), Eaton (30%), Fabrinet (18%), Freeport-McMoRan (10%), Corning (48%), Hudbay (13%), IPG Photonics (8%), nLight (14%), Southern Copper (9%), SPX Technologies (54%), Sterling Infrastructure (47%), Standex (26%), Teck (10%), Vale (39%), Zimmer Biomet (14%).\n- Treated as rejected: Cameco and BHP - outside the nightly scan and no upside to fair value (Cameco's $44 is about 32% below today's $64.35; BHP's $74 is about 2% below today's $75.70).\n- Stale records on held seats (allowed on the stale-price exception, judged on today's price, may not grow): Constellation (9% gap, record 10 November, live $244.34 against a $215 break) and Solstice (12% gap, record 25 November, live $71.27 against a $50 break). In each the price gap is the only hard reason; both need a fresh debate. Rio Tinto no longer needs the exception.\n- Outside the nightly scan (informational only, not a block): nVent, Rio Tinto, Ero Copper, Medtronic and TE Connectivity.\n- Floor near the 52-week low (a warning only): Keysight and Cognex. No name carries a tiny or thin downside floor.\n- Solvency gate: no name in the file reads weak on a funded-debt basis.\n- Valuation guard: Parker (fair value about 6% below the live price) trimmed to 0.25, Solstice (about 5% below) trimmed to 0.40, AMETEK (about 3% below) held at 0.30. Not seated because the record puts fair value below the price: Vicor (-13%), Intuitive Surgical (-8%), Materion (-4%) and Nordson (-2%).\n- Headwind rule: no chain is formally in a headwind, so no seat was capped by it and none needed a written insulation case. Copper is the chain to watch.\n- Eligible but not seated: Century Aluminum (re-debated today: net cash, but tariff-dependent profit and no proven low-cost position), Emerson (re-debated today: about 5% to fair value, and it would add a fourth name to both power and robotics), Medtronic (pass for now), ESCO, Powell, GE Vernova and Teradyne (no clear advantage over a held seat, and the power and robotics chains are full), Teledyne and Cognex (gross margin compressing).\n\n(c) PER-SEAT DOWNSIDE TORQUE\n- Constellation: 31.5% of operating profit per 10% power and fuel price move - a 10% adverse move costs about 31.5% of profit (the legislated floor cushions the nuclear half); adverse value $175, about 28% below the live price.\n- Keysight: no commodity leverage (a 10% adverse commodity move costs about 0%); each 10% revenue miss costs about $34 a share; adverse value $190, about 34% below.\n- Stryker: no commodity leverage (about 0%); adverse value $245, about 23% below.\n- AMETEK: a 10% adverse commodity move costs only a few percent of profit; a 10% revenue fall removes about 11-12% of operating profit; adverse value $150, about 36% below.\n- Parker: a 10% adverse commodity move costs well under 1% of profit; adverse value $525, about 44% below.\n- nVent: 13.5% of operating profit per 10% move in the screen's read - a 10% adverse move costs about 13.5%; the real downside is a hyperscaler pause, about 46% from $111.13 to $60.\n- Rio Tinto: 10.3% per 10% copper move on the screen, about 27% per 10% move across iron ore, copper and aluminium - a 10% adverse basket move costs about 27% of profit; adverse value $63, about 21% below.\n- Solstice: 2.7% of operating profit per 10% conversion and uranium price move - a 10% adverse move costs about 2.7% (about $2 a share); the real downside is refrigerant margins, about 35% to $46.\n\n(d) COMMODITY-FACTOR STRESS\nArgued against the measured two-year weekly correlations (average pair 0.37; highest Keysight-nVent 0.71, over the limit; then AMETEK-Parker 0.70, Keysight-AMETEK 0.65, AMETEK-nVent 0.63). Rio Tinto, Solstice and Constellation show no pair at or above 0.6; the clustering is in the machine and electrical names.\n- Global growth plus China demand (Constellation, Rio Tinto, nVent, Parker, AMETEK): kept with a cap of 2.00 units combined, down from 2.15. A China shock hits Rio Tinto hardest, the industrial legs next, Constellation least (contracted and floor-backed).\n- Hyperscaler power-contract appetite (Constellation, nVent, Parker): kept with a cap of 1.10 units. Vertiv, Hubbell and ON Semiconductor all re-cluster on the same axis, so a swap would not diversify. Vertiv and GE Vernova are each down more than 6% today, a reminder of how quickly this axis moves together.\n- Artificial-intelligence hardware spending (nVent, Keysight): kept with a cap of 1.10 units, sizing the 0.71 pair as one position. The alternative quantum-chain name, FormFactor, rides the same spending.\n- Industrial and hospital capital spending (Parker, Stryker, AMETEK): kept with a cap of 1.05 units. AMETEK and Parker measure 0.70 but together hold only 0.55 units; Stryker's hospital cycle is only loosely tied to the factory cycle.\n- Long-duration growth multiple (Keysight, Parker, Stryker, AMETEK): kept with a cap of 1.85 units - the rate-sensitive axis the machine chains import.\n- Measured-correlation cluster (Keysight, nVent, AMETEK, Parker): kept with a cap of 1.65 units, about 45% of the book. That share is up slightly from 43% because the trims fell mostly on the commodity names.\n- Utility contracting cycle: one name only (Solstice). Copper price: one name only (Rio Tinto).\n\n(e) RISE AND FALL VS THE 30 NOVEMBER SLATE\n- Constellation: score 75 unchanged, size held at 0.55 - price up from $238.10 to $244.34.\n- Keysight: 63 to 62, size held at 0.80 - price up to $286.28, headroom to fair value down to about 5%.\n- Stryker: 60 to 61, size held at 0.50 - price back below fair value at $316.78.\n- AMETEK: 60 unchanged, size held at 0.30 - price now about 3% above fair value.\n- Parker: 59 to 58, size 0.30 to 0.25 - price further above fair value.\n- nVent: 58 unchanged, size held at 0.30 - price up to $111.13.\n- Rio Tinto: 58 to 57, size 0.70 to 0.60 - price up to $79.95, but copper is well below the last cycle read.\n- Solstice: 56 to 55, size 0.50 to 0.40 - price up about 11% to $71.27, past fair value.\nNo exits. On the bench, Century Aluminum replaces AXT, which now fails the price check.\n\n(f) ROTATION (against the prior-decision ledger)\n- Constellation - KEEP (held since 14 July): nothing broke; stale-price exception, may not grow.\n- Keysight - KEEP (held since 14 July): nothing broke.\n- Stryker - KEEP (held since 10 November): nothing broke.\n- AMETEK - KEEP (held since 25 November): nothing broke.\n- Parker - KEEP (held since 14 July): nothing broke; trimmed on the valuation guard. Hubbell is cheaper, but cheapness alone may not decide a seat.\n- nVent - KEEP (held since 10 August): above its break.\n- Rio Tinto - KEEP (held since 10 August): above its break; trimmed on weaker copper.\n- Solstice - KEEP (held since 25 November): stale-price exception; trimmed on the valuation guard; still the only seatable uranium name.\nNo ADD and no RE-ADD this week. Dover, Ero Copper, Globus Medical, Hudbay and Cameco stay dropped: none has a documented thesis change since its exit.\n\n(g) BEAR REBUTTAL (written before final sizing)\n- Constellation: the record is four weeks old and the stock is still about 8% lower, so the market may be pricing slower datacenter contracting than our $300 assumes.\n- Keysight: earnings sit near a cycle peak, and the 2023-24 slump (revenue down 9%, earnings down 41%) shows how fast test spending can digest.\n- Stryker: only about 4% of headroom after a recent write-down and heavy insider selling leaves little room for an execution miss.\n- AMETEK: investors are paying a peak multiple on peak margins after a debt-funded deal that earns about its cost of capital.\n- Parker: leverage is near three times just as the industrial cycle could turn, and the price sits about 6% above fair value.\n- nVent: five months of backlog and no take-or-pay contracts means a hyperscaler pause flows straight into earnings.\n- Rio Tinto: copper has dropped about 16% in two months and the $95 fair value was set before the latest part of that fall.\n- Solstice: the uranium link is about 6% of revenue, so this is really a refrigerant stock, now priced above what we think it is worth.\n",
+ "fr_memo": "FUTURE RESOURCES - LANE A DIRECTOR'S MEMO, 14 DECEMBER 2026\n\n(a) HOW THE BOOK WAS SCORED\nFour pillars of roughly twenty-five points each, applied only to names that cleared the gates: (1) cost-curve position and the quality of the price leverage that comes with it (for the robotics and quantum names, the direction of gross margin instead); (2) the contract book and reserve life; (3) capital discipline and the balance sheet; (4) valuation, which acted only as a guard. The guard starts every name at full marks and deducts for danger. It trimmed sizes; it never moved a name up the ranking. The catalyst overlay is removed from this lane.\n\nNo seat changes this week. All eight held names sit above their break levels at today's prices, and no eligible alternative is strictly better and orthogonal to the seat it would replace. Four sizes move, all downward: Constellation 0.55 to 0.50 (today's re-debate cut fair value from $300 to $260 and the price is only about 5% above the $215 break), Keysight 0.80 to 0.65 (the price has risen to within about 1% of fair value), Rio Tinto 0.60 to 0.55 (copper fell again) and Parker 0.25 to 0.20 (above fair value, and the trim keeps the power and robotics chains under 30%).\n\nThe chain-cycle read on file still dates from 6 October and is now more than two months old: uranium, rare earths, power, robotics and quantum supportive, copper neutral. Copper trades near $5.39 a pound today against $6.65 in that read, about 19% lower. Inventories and the futures curve were not re-checked, so the neutral verdict stands formally, but the read is overdue and copper is the chain most likely to flip.\n\nTotal book 3.40 units by size: power 29.4%, robotics 29.4%, quantum 19.1%, copper 16.2%, uranium 11.8% (Parker counts toward both power and robotics, so the shares sum above 100%). No chain holds more than three names (power: Constellation, nVent, Parker; robotics: Parker, Stryker, AMETEK). While the book publishes equal weights, those two chains read 37.5% each on that basis; these sizes are the audit record rather than the published weights.\n\n(b) WHAT THE GATES REMOVED OR CAPPED\n- Management-credibility gate, removed: Uranium Royalty - credibility two out of five; it also fails the price check (132% gap) and its fair value sits about 58% below the price, past the 40% veto line.\n- Management-credibility gate, capped near 50: Globus Medical and Boston Scientific (credible but worsening); neither carries a chain assignment this run, so neither is seatable.\n- No physical anchor in this run's chain map: Boston Scientific, Dover, Fabrinet, Corning, Globus Medical, nLight, SPX Technologies, Standex, TE Connectivity and Zimmer Biomet.\n- Price-arithmetic check, rejected (not held, so a stale record cannot add a seat): Argan (23% price gap), AXT (8%), Eaton (35%), Hudbay (10%), Materion (8%), Sterling Infrastructure (48%) and Vale (41%), plus the unanchored Fabrinet, Corning, nLight, SPX Technologies, Standex and Zimmer Biomet. Freeport-McMoRan, Southern Copper, Teck and IPG Photonics now pass the price check.\n- Stale record on a held seat (allowed on the stale-price exception, judged on today's price, may not grow): Solstice (10% gap, record 25 November, live $69.79 against a $50 break). The gap is the only hard reason; it needs a fresh debate. Constellation and Rio Tinto were re-debated today and reconcile cleanly.\n- Outside the nightly scan (informational only, not a block): nVent, Rio Tinto, BHP, Teck, Ero Copper, Medtronic and TE Connectivity. Cameco also sits outside the scan, but its record shows no upside (below).\n- Floor near the 52-week low (a warning only): Keysight. No name carries a tiny or thin downside floor.\n- Solvency gate: no name in the file reads weak on a funded-debt basis.\n- Valuation guard: Keysight (about 1% headroom) trimmed to 0.65, Parker (fair value about 6% below the live price) trimmed to 0.20, Solstice (about 3% below) held at 0.40, AMETEK (at fair value) held at 0.30. Not seated because the record puts fair value below the price: Cameco (-26%; also dropped on 25 November with no documented thesis change), Freeport-McMoRan (-12%), Southern Copper (-12%), Vicor (-13%) and Nordson (-2%).\n- Headwind rule: no chain is formally in a headwind, so no seat was capped by it and none needed a written insulation case. Copper is the chain to watch.\n- Eligible but not seated: BHP (re-debated today: about 3% to fair value with a 30% adverse case - not better than Rio Tinto), Teck (about 2% to fair value at the live $54), GE Vernova (re-debated today: about 1% to fair value, adverse case 45% lower), Intuitive Surgical (re-debated today: about 3% to fair value and gross margin compressing), Cognex (re-debated today: gross margin compressing), Emerson (about 11% to fair value at the live $154.38, but it would add a fourth name to both power and robotics), Century Aluminium, Vertiv, Hubbell, FormFactor and ON Semiconductor (bench, below), ESCO, Powell and Teradyne (no clear advantage over a held seat), Teledyne (gross margin compressing), Medtronic (pass for now), Ero Copper (dropped in August, no documented thesis change).\n\n(c) PER-SEAT DOWNSIDE TORQUE\n- Constellation: 31.5% of operating profit per 10% power and fuel price move - a 10% adverse move costs about 31.5% of profit (the legislated floor cushions the nuclear half); adverse value $155, about 31% below the live $225.93.\n- Keysight: no commodity leverage (a 10% adverse commodity move costs about 0%); a test-spending digestion gives $190, about 36% below the live $295.76.\n- Stryker: no commodity leverage (about 0%); adverse value $245, about 18% below the live $300.61.\n- AMETEK: a 10% adverse commodity move costs only a few percent of profit; a 10% revenue fall removes about 11-12% of operating profit; adverse value $150, about 34% below.\n- Parker: a 10% adverse commodity move costs well under 1% of profit; adverse value $525, about 44% below.\n- nVent: 13.5% of operating profit per 10% move in the screen's read - a 10% adverse move costs about 13.5%; the real downside is a hyperscaler pause, about 46% from $110.49 to $60.\n- Rio Tinto: 10.3% per 10% copper move on the screen, about 27% per 10% move across iron ore, copper and aluminium - a 10% adverse basket move costs about 27% of profit; adverse value $56, about 29% below.\n- Solstice: 2.7% of operating profit per 10% conversion and uranium price move - a 10% adverse move costs about 2.7% (about $2 a share); the real downside is refrigerant margins, about 34% to $46.\n\n(d) COMMODITY-FACTOR STRESS\nArgued against the measured two-year weekly correlations (average pair 0.37; highest Keysight-nVent 0.71, over the limit; then AMETEK-Parker 0.70, also over; Keysight-AMETEK 0.65; AMETEK-nVent 0.63). Rio Tinto, Solstice and Constellation show no pair at or above 0.6; the clustering is in the machine and electrical names.\n- Global growth plus China demand (Constellation, Rio Tinto, nVent, Parker, AMETEK): kept with a cap of 1.85 units combined, down from 2.00. A China shock hits Rio Tinto hardest, the industrial legs next, Constellation least (contracted and floor-backed).\n- Hyperscaler power-contract appetite (Constellation, nVent, Parker): kept with a cap of 1.00 unit, down from 1.10. Vertiv, Hubbell and ON Semiconductor all re-cluster on the same axis, so a swap would not diversify. Constellation fell about 3% today and GE Vernova about 1%, a reminder of how quickly this axis moves together.\n- Artificial-intelligence hardware spending (nVent, Keysight): kept with a cap of 0.95 units, sizing the 0.71 pair as one position. The alternative quantum-chain name, FormFactor, rides the same spending.\n- Industrial and hospital capital spending (Parker, Stryker, AMETEK): kept with a cap of 1.00 unit. AMETEK and Parker measure 0.70 but together hold only 0.50 units; Stryker's hospital cycle is only loosely tied to the factory cycle.\n- Long-duration growth multiple (Keysight, Parker, Stryker, AMETEK): kept with a cap of 1.65 units - the rate-sensitive axis the machine chains import.\n- Measured-correlation cluster (Keysight, nVent, AMETEK, Parker): kept with a cap of 1.45 units, about 43% of the book, down from 45% because the Keysight and Parker trims fell on this cluster.\n- Utility contracting cycle: one name only (Solstice). Copper price: one name only (Rio Tinto). No seat sits in the high-leverage, high-debt quadrant (Constellation's 0.315 leverage is below the 0.5 line), so no torque-times-leverage cap is needed.\n\n(e) RISE AND FALL VS THE 7 DECEMBER SLATE\n- Constellation: score 75 to 72, size 0.55 to 0.50 - price down from $244.34 to $225.93; today's re-debate cut fair value from $300 to $260 and the adverse case from $175 to $155.\n- Keysight: 62 to 59, size 0.80 to 0.65 - price up from $286.28 to $295.76, headroom to fair value down to about 1%.\n- Stryker: 61 to 62, size held at 0.50 - price down from $316.78 to $300.61, headroom up to about 10%.\n- AMETEK: 60 unchanged, size held at 0.30 - price down from $236.10 to $228.97, now at fair value.\n- Parker: 58 to 56, size 0.25 to 0.20 - price $935.62, still about 6% above fair value.\n- nVent: 58 unchanged, size held at 0.30 - price $110.49.\n- Rio Tinto: 57 to 55, size 0.60 to 0.55 - price $79.06; fair value re-debated today from $95 to $90.\n- Solstice: 55 to 54, size held at 0.40 - price down from $71.27 to $69.79, still slightly above fair value.\nNo exits. The bench is unchanged: Vertiv, Hubbell, FormFactor, ON Semiconductor and Century Aluminium.\n\n(f) ROTATION (against the prior-decision ledger)\n- Constellation - KEEP (held since 14 July): nothing broke; the price is about 5% above the $215 break, which is the line to watch next week.\n- Keysight - KEEP (held since 14 July): nothing broke; trimmed on the valuation guard.\n- Stryker - KEEP (held since 10 November): nothing broke.\n- AMETEK - KEEP (held since 25 November): nothing broke.\n- Parker - KEEP (held since 14 July): nothing broke; trimmed on the valuation guard and the chain caps. Hubbell is cheaper, but cheapness alone may not decide a seat.\n- nVent - KEEP (held since 10 August): above its break; Vertiv is not orthogonal to it.\n- Rio Tinto - KEEP (held since 10 August): above its break after today's re-debate; trimmed on weaker copper. BHP is not strictly better.\n- Solstice - KEEP (held since 25 November): stale-price exception; still the only seatable uranium name.\nNo ADD and no RE-ADD this week. Dover, Ero Copper, Globus Medical, Hudbay and Cameco stay dropped: none has a documented thesis change since its exit.\n\n(g) BEAR REBUTTAL (written before final sizing)\n- Constellation: the market has taken the price down about 8% in a week to within 5% of our break, and our own debate just cut fair value by $40, so the slower-contracting story may already be underway.\n- Keysight: the price now sits at fair value on earnings near a cycle peak, and the 2023-24 slump (revenue down 9%, earnings down 41%) shows how fast test spending can digest.\n- Stryker: a 5% fall in a week after a recent write-down and heavy insider selling may be the first sign of the execution miss the thin headroom could not absorb.\n- AMETEK: investors are paying a peak multiple on peak margins after a debt-funded deal that earns about its cost of capital.\n- Parker: leverage is near three times just as the industrial cycle could turn, and the price sits about 6% above fair value.\n- nVent: five months of backlog and no take-or-pay contracts means a hyperscaler pause flows straight into earnings.\n- Rio Tinto: copper is down about 19% since the October cycle read and the fair value has been cut twice; the neutral copper verdict may be a headwind we have not yet measured.\n- Solstice: the uranium link is about 6% of revenue, so this is really a refrigerant stock, still priced above what we think it is worth.\n",
  "weights": {
   "CEG": 0.125,
   "KEYS": 0.125,
@@ -754,48 +754,48 @@
   "SOLS": 0.125
  },
  "stress_test": {
-  "asof": "2026-12-07",
-  "basket_to_52w_lows_pct": -18.3,
-  "recession_stress_pct": -30.5,
-  "cro_bear_weighted_pct": -33.5,
+  "asof": "2026-12-14",
+  "basket_to_52w_lows_pct": -15.9,
+  "recession_stress_pct": -28.6,
+  "cro_bear_weighted_pct": -34.1,
   "bear_case_invalid": false,
-  "published_downside_pct": -33.5,
+  "published_downside_pct": -34.1,
   "per_name": [
    {
     "symbol": "CEG",
-    "price": 244.59,
-    "yr_low": 228.63,
-    "to_52w_low_pct": -6.5,
-    "recession_pct": -20.5,
-    "cro_bear_pct": -28.5
+    "price": 225.93,
+    "yr_low": 225.43,
+    "to_52w_low_pct": -0.2,
+    "recession_pct": -15.2,
+    "cro_bear_pct": -31.4
    },
    {
     "symbol": "KEYS",
-    "price": 287.3,
+    "price": 295.76,
     "yr_low": 196.39,
-    "to_52w_low_pct": -31.6,
-    "recession_pct": -41.9,
-    "cro_bear_pct": -33.9
+    "to_52w_low_pct": -33.6,
+    "recession_pct": -43.6,
+    "cro_bear_pct": -35.8
    },
    {
     "symbol": "SYK",
-    "price": 315.81,
+    "price": 300.61,
     "yr_low": 267,
-    "to_52w_low_pct": -15.5,
-    "recession_pct": -28.1,
-    "cro_bear_pct": -22.4
+    "to_52w_low_pct": -11.2,
+    "recession_pct": -24.5,
+    "cro_bear_pct": -18.5
    },
    {
     "symbol": "AME",
-    "price": 236.44,
-    "yr_low": 195.82,
-    "to_52w_low_pct": -17.2,
-    "recession_pct": -29.6,
-    "cro_bear_pct": -36.6
+    "price": 228.97,
+    "yr_low": 199.07,
+    "to_52w_low_pct": -13.1,
+    "recession_pct": -26.1,
+    "cro_bear_pct": -34.5
    },
    {
     "symbol": "PH",
-    "price": 935.94,
+    "price": 935.62,
     "yr_low": 815.01,
     "to_52w_low_pct": -12.9,
     "recession_pct": -26.0,
@@ -803,34 +803,34 @@
    },
    {
     "symbol": "NVT",
-    "price": 111.525,
+    "price": 110.49,
     "yr_low": 93.22,
-    "to_52w_low_pct": -16.4,
-    "recession_pct": -29.0,
-    "cro_bear_pct": -46.2
+    "to_52w_low_pct": -15.6,
+    "recession_pct": -28.3,
+    "cro_bear_pct": -45.7
    },
    {
     "symbol": "RIO",
-    "price": 80.01,
+    "price": 79.06,
     "yr_low": 72.13,
-    "to_52w_low_pct": -9.8,
-    "recession_pct": -23.4,
-    "cro_bear_pct": -21.3
+    "to_52w_low_pct": -8.8,
+    "recession_pct": -22.5,
+    "cro_bear_pct": -29.2
    },
    {
     "symbol": "SOLS",
-    "price": 71.475,
-    "yr_low": 45.73,
-    "to_52w_low_pct": -36.0,
-    "recession_pct": -45.6,
-    "cro_bear_pct": -35.6
+    "price": 69.79,
+    "yr_low": 47.3,
+    "to_52w_low_pct": -32.2,
+    "recession_pct": -42.4,
+    "cro_bear_pct": -34.1
    }
   ],
   "note": "Market-based stress: weighted basket return to the 52-week lows, and to 52w-lows -15% (recession). cro_bear is the agents' own adverse SoP (bear_fv_px); when missing or implying upside it is flagged invalid and the published downside is the market-based recession stress."
  },
  "correlation": {
   "window": "2y weekly log returns",
-  "avg_pairwise": 0.37,
+  "avg_pairwise": 0.38,
   "n_pairs": 21,
   "max_pair": {
    "a": "KEYS",
@@ -841,7 +841,7 @@
    {
     "a": "KEYS",
     "b": "AME",
-    "corr": 0.65,
+    "corr": 0.63,
     "combined_weight_pct": 25.0,
     "breach": false
    },
@@ -857,7 +857,7 @@
     "b": "PH",
     "corr": 0.7,
     "combined_weight_pct": 25.0,
-    "breach": true
+    "breach": false
    },
    {
     "a": "AME",
@@ -869,32 +869,32 @@
   ],
   "chain_beta": {
    "CEG": {
-    "xme": 0.64,
-    "ura": 0.54
+    "xme": 0.65,
+    "ura": 0.56
    },
    "KEYS": {
-    "xme": 0.65,
-    "ura": 0.47
+    "xme": 0.63,
+    "ura": 0.48
    },
    "SYK": {
-    "xme": 0.09,
+    "xme": 0.1,
     "ura": 0.05
    },
    "AME": {
-    "xme": 0.3,
-    "ura": 0.2
+    "xme": 0.31,
+    "ura": 0.22
    },
    "PH": {
     "xme": 0.41,
     "ura": 0.22
    },
    "NVT": {
-    "xme": 0.63,
+    "xme": 0.62,
     "ura": 0.54
    },
    "RIO": {
     "xme": 0.51,
-    "ura": 0.3
+    "ura": 0.31
    }
   },
   "correlation_breach": true,

@@ -1900,8 +1900,8 @@
    "resolution_driver": "FDA_approval_decision",
    "super_cluster": "FDA/biotech",
    "valuation_method": "binary_prob",
-   "downside_floor": 24,
-   "fair_value_target": 38,
+   "downside_floor": 23.4,
+   "fair_value_target": 36,
    "dated_milestone": "2027-02-01",
    "staging": false,
    "expression": {
@@ -1923,24 +1923,33 @@
     "driver_confirmed": "FDA_approval_decision - CONFIRMED, resolves on a single statutory FDA action on the mitapivat sNDA. CLUSTER FLAG FOR THE DIRECTOR: this batch carries THREE names on the identical driver and super_cluster (AGIO, SVRA, RARE - all FDA_approval_decision / FDA-biotech). AGIO is the strongest of the three on edge and window and should be the one that survives the cap. Intra-cluster note: AGIO and SVRA are independent files (different sponsors, molecules, review divisions), so the correlation is regime-level (XBI at a 5-year high) rather than mechanical - unlike RARE, whose own two dates share a manufacturing organization.",
     "conditions": null
    },
-   "resolution": null,
+   "resolution": {
+    "resolution_date": "2026-12-14",
+    "resolution_type": "EDGE_GONE",
+    "exit_price": 33.88,
+    "realized_return_pct": 0.1094,
+    "realized_rr": 0.468,
+    "days_held": 132,
+    "catalyst_fired": false,
+    "notes": "Same-day held-seat review (2026-12-14): probability-weighted value 31.46 below the 33.88 price; the market implies about an 83% approval chance against our 64% for the 2027-02-01 decision. Auto-exit under the weekly runbook STEP 3D-c."
+   },
    "dossier_refresh": {
     "catalyst_status": "PENDING_HARD",
-    "thesis_summary": "FDA decision on the mitapivat sickle cell sNDA (accelerated approval pathway, Priority Review) is real, unfired and idiosyncratic, but the goal date moved from 2026-11-01 to 2027-02-01 after FDA classed Agios' REMS-related response as a major amendment (company PR 2026-10-30, reaffirmed in Q3 release 2026-11-05). Company says it is in labeling discussions including elements of a potential REMS, and reports no sickle cell liver-injury cases of the thalassemia pattern in ~9 months of extra open-label safety data. On re-derived levels ($38 approval / $24 rejection) the $31.18 price already implies ~51% approval odds; at my 60% the probability-weighted value is $32.40, only ~+4% above price.",
+    "thesis_summary": "The FDA decides on mitapivat for sickle cell disease by 1 February 2027 (49 days out), after a three-month extension from 1 November 2026 caused by a safety-programme (REMS) question, not an efficacy question. The event is real, dated, unfired and resolves on its own facts. Approval in some form is worth about $36.0 a share (about $39.6 with a light safety programme, about $31.6 with a restrictive one); rejection or a second delay is worth about $23.4. At $33.88 that is +6% against -31%, and the price implies roughly an 83% approval chance against our 64%: the event is live but more than priced in.",
     "discrepancies": [
-     "dated_milestone: board 2026-11-01 -> live 2027-02-01 - FDA extended the PDUFA goal date three months (major amendment on REMS information request), Agios PR 2026-10-30 and Q3 release 2026-11-05; the board date has already passed without a decision",
-     "fair_value_target: board 44 -> live 38 - board number dates from 2026-08-04, before the tebapivat setback and the delay; I cannot reproduce 44. Re-derived as rejection-case value 24 + sickle cell layer ~14/sh (~$840M), with no re-rating of the existing franchise or pipeline on an SCD approval",
-     "downside_floor: board 23 -> live 24 - rebuilt from Q3 numbers: cash $907M / ~59.7M shares = $15.2/sh plus existing mitapivat franchise at ~2.4x the $222M annualized Q3 run-rate = ~$8.9/sh",
-     "win_prob: board null -> live 0.60 - my estimate; market-implied is ~0.51 at $31.18 on the 38/24 levels",
-     "live_price: board 30.54 -> live 31.18 (FMP quote, 2026-11-10; previous close 31.38)",
-     "valuation_asof: board 2026-08-04 -> live 2026-11-10"
+     "fair_value_target: board 38 -> live 36.0 - board figure (dated 2026-08-04) predates the delay; rebuilt from the Q3 balance sheet and a 2027 ex-sickle-cell revenue of about $290M instead of $310M (Q3 run rate is $221.5M and thalassemia start forms slowed 242 -> 200 -> 177)",
+     "downside_floor: board 24 -> live 23.4 - same revenue correction applied to the rejection case at 2x revenue; twelve-month low of $24.16 is the cross-check",
+     "win_prob: board null -> live 0.64 - judgement, carried from the current debate record; nothing disclosed on the application since 5 November",
+     "live_price: board 30.54 -> live 33.88 - FMP quote, last close",
+     "valuation_asof: board 2026-08-04 -> 2026-12-14 - re-underwritten today",
+     "days_to_milestone: board null -> 49 - 14 December 2026 to 1 February 2027"
     ],
-    "kill_risk": "Most load-bearing claim: \"labeling discussions mean the review is on an approvable track and the extension is about REMS, not efficacy.\" Residual risk I could not refute: (1) that framing is the company's own; no FDA document is public, and RISE UP missed the pain-crisis endpoint (2.6 vs 3.1 annualized, p=0.12), so the file rests on hemoglobin response under accelerated approval with the voxelotor withdrawal as the class precedent - a CRL or a second extension is still credible. (2) Even on approval, a restrictive REMS (the existing AQVESME one requires liver tests every 4 weeks for 24 weeks plus prescriber/pharmacy certification) into a 25,000-patient community setting would cap the win leg below $38. (3) An effective automatic shelf (S-3ASR, Feb-2026, per skeptic record; not re-verified by me) lets the company sell stock into an approval pop. (4) The price is only ~51% of the way from floor to target, so the payoff is close to symmetric - the event is live but the spread is thin.",
+    "kill_risk": "The load-bearing claim is that the FDA's only open issue is how to manage risk, so approval is likely. That rests on company statements (30 October release, 5 November call); the FDA has said nothing publicly. The pivotal trial missed its pain-crisis goal (2.62 vs 3.05 a year, not significant), the last sickle cell drug approved on haemoglobin alone (voxelotor) was withdrawn in 2024, and thalassemia had 5 liver-injury cases in 301 patients. A rejection letter or second extension takes the shares to about $23.4 (twelve-month low $24.16). Even an approval with a restrictive thalassemia-style programme is worth about $31.6, below today's price. Not checked: the outcome of the company's 14 December investor event, which had produced no release or filing in the feeds at the time of this pass.",
     "dated_milestone": "2027-02-01",
     "resolution_driver": "FDA_approval_decision",
-    "fair_value_target": 38,
-    "downside_floor": 24,
-    "asof": "2026-11-10"
+    "fair_value_target": 36,
+    "downside_floor": 23.4,
+    "asof": "2026-12-14"
    },
    "weight_basis": "equal",
    "stamped": {
@@ -1953,11 +1962,19 @@
     "win_prob": null,
     "super_cluster": "FDA/biotech"
    },
-   "win_prob": 0.6,
+   "win_prob": 0.64,
    "resolution_due": {
     "date": "2026-12-14",
-    "reason": "weekly diagnosis: verdict=REFUTED"
-   }
+    "reason": "dossier edge-gone: EV 31.46 <= live 33.88 (p=0.64, fv=36, floor=23.4)"
+   },
+   "post_track": [
+    {
+     "date": "2026-12-14",
+     "price": 33.88,
+     "since_exit_pct": 0.0
+    }
+   ],
+   "post_track_status": "TRACKING"
   },
   {
    "symbol": "RARE",
@@ -2250,7 +2267,7 @@
    "entry_price": 4.13,
    "entry_price_source": "cro_structured",
    "limit_price": null,
-   "weight_pct": 16.6667,
+   "weight_pct": 25.0,
    "risk_to_floor_pct": null,
    "score": 6.0,
    "board_priority": 5.04,
@@ -2261,8 +2278,8 @@
    "resolution_driver": "FDA_clinical_readout",
    "super_cluster": "FDA/biotech",
    "valuation_method": "binary_prob",
-   "downside_floor": 1.6,
-   "fair_value_target": 9.5,
+   "downside_floor": 1.45,
+   "fair_value_target": 8.8,
    "dated_milestone": "2026-12-31",
    "staging": false,
    "expression": {
@@ -2291,22 +2308,22 @@
    "resolution": null,
    "dossier_refresh": {
     "catalyst_status": "PENDING_HARD",
-    "thesis_summary": "Annexon's independent data monitoring committee will assess the Month 15 primary endpoint of the single Phase 3 ARCHER II trial of vonaprument in geographic atrophy in Q4 2026. The company restated \"on track for Q4 2026\" in its 9 November 2026 results release, and nothing has fired: the only filings since are the 10-Q and results 8-K of 9 November, and the newswire has nothing after that date. The outcome is binary inside the window: either the committee says the endpoint is met (sub-study results follow in Q1 2027), or it recommends continuing to the Month 24 endpoint. A \"met\" verdict pays about $9.50 in the window, not the board's $11; the lose leg is a \"continue to Month 24\" message at about $1.60. At $4.26 the price implies roughly a 34% chance of a win, so the edge is thin and rests entirely on the win probability being above that.",
+    "thesis_summary": "Annexon's independent data monitoring committee will rule on the Month 15 primary endpoint (fewer patients losing 15 or more letters of vision) of the 659-patient ARCHER II Phase 3 trial of vonaprument in geographic atrophy. The company guides this to Q4 2026 and called it \"on track\" on 9 Nov 2026. As of 14 Dec it is unfired: there is no 8-K, S-3 or 424B after the 9 Nov 8-K/10-Q, and the only company release since (10 Dec, tanruprubart CHMP/FDA update) does not mention ARCHER II. There are three outcomes: goal met (about $8.80), continue to Month 24 with a Q3 2027 readout (about $1.60), or futility (about $1.00). At the last close of $3.04 the price implies roughly 22% odds of a win against a 33% estimate. The event is idiosyncratic, resolving on trial data and not on the tape.",
     "discrepancies": [
-     "fair_value_target: board 11 -> live 9.5 — $11 needs the Q1 2027 sub-study and detailed-data binary that the Q4 committee verdict does not resolve; 9.5 is the in-window 'met' print (about $1.95B on 205.5M shares including pre-funded warrants)",
-     "win_prob: board null -> live 0.40 — binary_prob needs an explicit probability; market-implied break-even is (4.26-1.6)/(9.5-1.6) = 33.7%, and 0.40 is my judgement, not a sourced figure",
-     "ev_pct: board 0.2885 -> live about 0.116 — 1.6 + 0.40 x 7.9 = 4.76 against 4.26; the board figure rested on the $11 target and the $4.13 price",
-     "live_price: board 4.13 -> live 4.26 — FMP quote 10 November 2026 (previous close 4.23)",
-     "valuation_asof: board 2026-09-30 -> live 2026-11-10 — re-underwritten on the 10-Q and results release filed 9 November 2026",
-     "share count: FMP market cap $699M implies about 164M shares -> live 190,763,984 common (5 November 2026 cover) plus 14,745,093 pre-funded warrants = 205.5M; true market cap about $813M basic, $876M including warrants",
-     "downside_floor: board 1.6 -> unchanged 1.6 — reproduced as net cash of about $0.80 per share plus a residual for the Guillain-Barre programme and the Month 24 option"
+     "live_price: board 4.13 -> live 3.04 - FMP quote is the 11 Dec close (+16.9% on 18.2M shares after the 10 Dec tanruprubart update); the stock fell to a 52-week low of 2.25 on 8 Dec after the CHMP oral-explanation agenda item",
+     "fair_value_target: board 9.5 -> live 8.80 - 9.5 is the top of the win range, not the central case; win leg rebuilt as vonaprument $1.63B ($7.92) + tanruprubart $100M ($0.49, halved after the 8 Dec CHMP hearing) + net cash $84M ($0.41) on 205.5M share equivalents",
+     "downside_floor: board 1.6 -> live 1.45 - 1.6 is only the 'continue to Month 24' branch; the probability-weighted lose leg is (0.50 x 1.60 + 0.17 x 1.00) / 0.67 = 1.45, and the hard futility floor is 1.00",
+     "win_prob: board null -> live 0.33 - today's debate estimate (cut from 0.35 after management confirmed alpha is split between Month 15 and Month 24); price-implied is about 0.22",
+     "ev_pct: board 0.2885 -> live about 0.27 - 0.33 x 8.80 + 0.67 x 1.45 = 3.87 vs 3.04; only +17.6% if the lose leg is marked at the 1.00 hard floor",
+     "valuation_asof: board 2026-09-30 -> live 2026-12-14 - balance sheet is 30 Sep 2026 (10-Q filed 9 Nov) but price and tanruprubart haircut are current",
+     "dated_milestone: board 2026-12-31 kept, with caveat - it is the end of a guided quarter, not a statutory date; 9 Nov wording is 'will assess ... in the fourth quarter of 2026' and disclosure could land in early January"
     ],
-    "kill_risk": "The load-bearing claim is that the win probability (my 40%) exceeds the roughly 34% the price implies; I could not confirm it from the live record, and several facts cut against it. The Phase 2 vision signal was a secondary endpoint in a trial that missed its lesion-growth primary. In August 2026 the company added a Month 24 dual primary endpoint, which splits the statistical alpha and reads as a hedge on Month 15. The \"lose\" outcome is a quiet \"continue to Month 24\" recommendation with the company still masked, so no data will be available to argue with. At 34% or lower the trade has zero or negative expected value. Two further risks: the Q4 date is company guidance only (the registry does not date Month 15), so a slip into Q1 2027 would strand dated option structures; and the company has been issuing shares into the run-up (about 671,000 shares added between 30 September and 5 November) with at-the-market capacity still open, so a \"met\" print is likely to be sold into or followed by a raise, capping the win leg.",
+    "kill_risk": "The most load-bearing claim is that a verdict is disclosed by 31 Dec 2026 and a win is worth about $8.80. Residual risks I could not refute: (1) Timing. The latest primary wording (9 Nov) says the committee \"will assess\" Month 15 in Q4 and no longer repeats the 12 Aug promise to \"report\" in Q4, so disclosure can drift into January without a guidance change and a silent 31 Dec is not a clean bearish signal. (2) The most likely single outcome (about 50%) is \"continue to Month 24\", a one-session loss of about 47% with no new answer until Q3 2027; futility (about 17%) is a loss of about 67%. (3) Win value. If a win is worth only $6.50 (low end, e.g. a verdict without numbers plus a dilutive raise), implied odds equal the estimate and the edge is gone. (4) The Phase 2 vision benefit was a secondary measure after the lesion-growth primary missed, and alpha is split between Month 15 and Month 24, so the 33% rests on judgement. (5) The floor is thin: net cash is only about $0.41 a share, and a negative CHMP opinion on tanruprubart in January 2027 could push a post-miss price below $1.00.",
     "dated_milestone": "2026-12-31",
     "resolution_driver": "FDA_clinical_readout",
-    "fair_value_target": 9.5,
-    "downside_floor": 1.6,
-    "asof": "2026-11-10"
+    "fair_value_target": 8.8,
+    "downside_floor": 1.45,
+    "asof": "2026-12-14"
    },
    "weight_basis": "equal",
    "stamped": {
@@ -2319,7 +2336,85 @@
     "win_prob": null,
     "super_cluster": "FDA/biotech"
    },
-   "win_prob": 0.4
+   "win_prob": 0.33
+  },
+  {
+   "symbol": "OLMA",
+   "status": "OPEN",
+   "order_date": "2026-12-14",
+   "entry_date": "2026-12-14",
+   "entry_price": 8.09,
+   "entry_price_source": "cro_structured",
+   "limit_price": null,
+   "weight_pct": 25.0,
+   "risk_to_floor_pct": null,
+   "score": 6,
+   "board_priority": 5.04,
+   "edge_grade": "H",
+   "computed_rr": null,
+   "ev_pct": 0.8881,
+   "lane_canon": "bio_convergence",
+   "resolution_driver": "FDA_clinical_readout",
+   "super_cluster": "FDA/biotech",
+   "valuation_method": "binary_prob",
+   "downside_floor": 3,
+   "fair_value_target": 22,
+   "dated_milestone": "2027-03-31",
+   "staging": false,
+   "expression": {
+    "type": "debit_spread",
+    "expiry": "2027-05-21",
+    "strikes": "Buy 7.5C / sell 17.5C (May-2027 monthly). Strikes indicative; verify OI and bid/ask width on the live chain before recording. If the chain is not acceptable, use a single long May-2027 call. Plain equity is forbidden on a binary."
+   },
+   "hedge": null,
+   "expected_rr": null,
+   "expected_ev": 0.106,
+   "entry_rationale": "Fully enrolled pivotal Phase 3 (OPERA-01) with top-line guided to Q1 2027 and restated twice (2026-11-10, 2026-12-01). At $8.09 the price implies about a 27% win probability against a fresh, skeptic-confirmed $22 win / $3 floor (+172% / -63%). Because it is a binary, a May-2027 call spread caps the loss at the premium, clears the 2027-03-31 window end by more than one monthly expiry to allow for slip, and accepts that a post-readout raise caps the upper tail anyway.",
+   "invalidation": "Guidance moves off Q1 2027 (a second slip); the underlying trades above $8.50 before entry, where the three-state EV approaches zero; a fresh skeptic REFUTED; or the readout shows benefit only in ESR1-mutant patients, which is roughly flat at about $9 and makes this the 4th oral SERD in mutant second line.",
+   "review_trigger": "OPERA-01 top-line data, guided Q1 2027 (window ends 2027-03-31; Feb-Mar most likely). Next interim check: the JPM healthcare conference in January 2027 for any change to timing guidance.",
+   "cro_verdict": "TRADE_WITH_CONDITIONS",
+   "cro_detail": {
+    "live_edge_check": "FMP batch-quote 2026-12-14: OLMA $8.09 (Olema Oncology, mkt cap $708.7M), the same price the dossier built on. Win $22 / floor $3.00: +172% vs -63%, R:R about 2.73x. Two-state EV at p=0.40 = $10.60 (+31%). Three-state EV (full win 25% at $22 / mutant-only 20% at $9 / fail 55% at $3) = $8.95 (+10.6%). Price-implied p = 26.8%. The edge holds at the live price, but the board's payoff 25.92 / EV 0.888 (from $7.15, $24 / $6.5) are stale and must not be reused. The fresh skeptic is CONFIRMED_WITH_CORRECTIONS (not refuted) and puts the asymmetry at about 2.7:1.",
+    "tradeability_note": "Equity is liquid: about 3.2M shares/day x $8 = about $25M/day ADV, so a realistic sleeve position fills with no impact. Express in common stock. I did not pull an option chain. Any option leg would need an expiry of May-2027 or later and a check of quoted width and OI before use. Expect a raise right after a positive readout (management said so), so dilution caps the win leg.",
+    "window_note": "The board's 2027-01-01 / 18 days is wrong. Guidance is the whole of Q1 2027, restated 2026-11-10 and 2026-12-01; one database lock plus cleaning points to Feb-Mar 2027, so the window end 2027-03-31 is about 107 days out. The date slipped once already (fall 2026 to Q1 2027, Aug 2026). Equity has no expiry risk. If options are used, May-2027 or later only (at least one monthly past Mar 31 plus slip margin).",
+    "driver_confirmed": "FDA_clinical_readout (OPERA-01 pivotal Phase 3 topline, PFS in the ESR1-mutant and ESR1-not-detected groups). FLAG: AVIR in this batch resolves on the same driver (FDA_clinical_readout), and AQST is in the same FDA/biotech super-cluster. This is informational only, not a cap.",
+    "conditions": [
+     "Limit <= $8.50 (above that the three-state EV approaches zero).",
+     "Common equity only. If an option is used, the expiry must be May-2027 or later, and only with verified OI and an acceptable bid/ask width.",
+     "Size for the mutant-only branch (about $9, roughly flat) and a post-readout raise. The full payoff needs a wild-type win, which no approved oral SERD has shown.",
+     "Re-check if guidance moves off Q1 2027 (a second slip)."
+    ]
+   },
+   "resolution": null,
+   "dossier_refresh": {
+    "catalyst_status": "PENDING_HARD",
+    "thesis_summary": "Olema's pivotal Phase 3 OPERA-01 trial of palazestrant (single agent, second/third-line ER+/HER2- breast cancer) is fully enrolled and has not read out. The 10 November 2026 Q3 release says the company is on track to report top-line data in the first quarter of 2027; nothing since (name change 12 Nov, SABCS posters 8 Dec, inducement grants) changes that. The stock at $8.09 (market cap $709M on 87.6M shares; about $819M on 101.2M shares including pre-funded warrants) sits against $413.8M of cash at 30 September 2026. Three outcomes, not two: a win in both the ESR1-mutant and the ESR1-not-detected groups (about $22), a mutant-only win (about $8, roughly today's price, into a market that now has four approved oral agents), or a miss (about $3, cash value). The payoff is carried almost entirely by the wild-type group, where no oral agent of this class has yet won as a single drug.",
+    "discrepancies": [
+     "win_prob: board null -> live 0.35 - two-state equivalent of a three-outcome tree (full win 0.22 at $22, mutant-only 0.48 at $8, miss 0.30 at $3 = $9.6 weighted; (9.6-3)/(22-3)=0.35). The board's own $10.3 weighted value implied about 0.38.",
+     "ev_pct: board 0.8881 -> live about 0.18 - the board figure cannot be reproduced (it would need a weighted value of $15.3; the debate's own figure was $10.3). Live weighted value about $9.6 against $8.09 = +18%.",
+     "mutant-only case value (inside the note, not a schema field): skeptic $9 -> live about $8 - giredestrant plus everolimus was approved for ESR1-mutant disease on 16 November 2026, so palazestrant would be the 5th oral agent in that setting, not the 4th.",
+     "fair_value_target: board 22 -> live 22 (kept) - not lifted on the takeout lens; no comparable deal with provenance supports a lift, and the nearest read-across (limited partner appetite for vepdegestrant) points the other way.",
+     "downside_floor: board 3 -> live 3 (kept) - reproduced from live cash: $413.8M at 30 Sep 2026, less about $115-130M of burn to a February-March readout = about $285-300M, on 101.2M shares = $2.8-3.0."
+    ],
+    "kill_risk": "The load-bearing claim is that palazestrant can win in ESR1-not-detected patients. The live record argues against it: every oral agent of this class approved so far carries an ESR1-mutant-only label, including giredestrant plus everolimus on 16 November 2026, whose trial enrolled both groups but was labelled for mutants only with a companion test. A mutant-only OPERA-01 result would make palazestrant the fifth oral agent in second-line ESR1-mutant disease (after elacestrant, imlunestrant, vepdegestrant 1 May 2026 and giredestrant+everolimus), with camizestrant (4 September 2026) shrinking that pool upstream; that outcome is worth about today's price or less, and it is the most likely single outcome. Second risk: timing. The readout is event-driven and has already moved twice (second half 2026 -> fall 2026 -> Q1 2027); ClinicalTrials.gov still shows a stale 2026-10-31 primary completion. A slip into Q2 2027 would not break the thesis but would break a Q1-dated structure. Third: cash burn is rising (Q3 net loss $73.6M, R&D $67.6M vs $40.0M a year earlier) and management has signalled a financing after the readout, so a win is likely followed by dilution and a miss leaves a floor that keeps falling about $0.60-0.70 a share per quarter.",
+    "dated_milestone": "2027-03-31",
+    "resolution_driver": "FDA_clinical_readout",
+    "fair_value_target": 22,
+    "downside_floor": 3,
+    "asof": "2026-12-14"
+   },
+   "weight_basis": "equal",
+   "stamped": {
+    "resolution_driver": "FDA_clinical_readout",
+    "valuation_method": "binary_prob",
+    "staging": false,
+    "dated_milestone": "2027-03-31",
+    "downside_floor": 3,
+    "fair_value_target": 22,
+    "win_prob": null,
+    "super_cluster": "FDA/biotech"
+   },
+   "win_prob": 0.35
   }
  ],
  "non_selections": [
@@ -3460,10 +3555,10 @@
    "price0": 38.465,
    "spy0": 739.09,
    "source": "weekly_director",
-   "last_price": 33.0,
-   "since_pass_pct": -14.21,
+   "last_price": 32.95,
+   "since_pass_pct": -14.34,
    "spy_since_pass_pct": -4.57,
-   "alpha_pp": -9.64,
+   "alpha_pp": -9.77,
    "cf_marked": "2026-12-14"
   },
   {
@@ -3968,6 +4063,97 @@
    "resolution_driver": null,
    "price0": null,
    "spy0": 749.09497
+  },
+  {
+   "symbol": "LBTYK",
+   "date": "2026-12-14",
+   "passed_because": "Fails the six-month horizon: the 2027-06-30 window end is 198 days out (more than 183), there is no record date or public registration, a shareholder vote is still required, and the December confidential filing has already slipped to 'in the coming weeks'. Separately, at the live $11.48 the corrected SoP gives only about 1.1x (+41% / -36%), and the CRO's own condition is not to enter above $9.50. It would be reconsidered only with a record date inside 183 days and a price of $9.50 or lower.",
+   "score": 5,
+   "edge_grade": "M",
+   "lane_canon": "spinoff",
+   "resolution_driver": "Spin_index_flow",
+   "price0": 9.91,
+   "spy0": 705.29,
+   "last_price": 11.48,
+   "since_pass_pct": 15.84,
+   "spy_since_pass_pct": 0.0,
+   "alpha_pp": 15.84,
+   "cf_marked": "2026-12-14"
+  },
+  {
+   "symbol": "EYPT",
+   "date": "2026-12-14",
+   "passed_because": "The catalyst has resolved negatively. LUCIA missed non-inferiority on 2026-10-19 after LUGANO missed on 2026-08-17. The wet AMD programme ended early, 53% of staff were cut, and the stock fell to about $0.35. The remaining COMO/CAPRI DME readout is in Q4 2027, outside the window.",
+   "score": null,
+   "edge_grade": null,
+   "lane_canon": null,
+   "resolution_driver": null,
+   "price0": 0.2082,
+   "spy0": 705.29,
+   "last_price": 0.2082,
+   "since_pass_pct": 0.0,
+   "spy_since_pass_pct": 0.0,
+   "alpha_pp": 0.0,
+   "cf_marked": "2026-12-14"
+  },
+  {
+   "symbol": "BBIO",
+   "date": "2026-12-14",
+   "passed_because": "The dated catalyst (the BBP-418 PDUFA on 2026-11-27) has passed, so the on-deck thesis is resolved and no fresh CRO dossier exists. Before the date it was already blocked on merit: options were untradeable (45-69% wide) and the payoff was inverted at $79.2 (ratio 0.41, breakeven win probability about 71%).",
+   "score": null,
+   "edge_grade": null,
+   "lane_canon": null,
+   "resolution_driver": null,
+   "price0": 89.86,
+   "spy0": 705.29,
+   "last_price": 89.86,
+   "since_pass_pct": 0.0,
+   "spy_since_pass_pct": 0.0,
+   "alpha_pp": 0.0,
+   "cf_marked": "2026-12-14"
+  },
+  {
+   "symbol": "CLVT",
+   "date": "2026-12-14",
+   "passed_because": "The record is FIRED: the Q3 results (2026-11-03) and the Russell and tender steps are done. The only remaining item is the Altaris sale closing guided by 2026-12-31, a low-asymmetry completion with no fresh dossier or edge estimate, and too close to deserve a seat that dilutes the book.",
+   "score": null,
+   "edge_grade": null,
+   "lane_canon": null,
+   "resolution_driver": null,
+   "price0": 2.03,
+   "spy0": 705.29,
+   "last_price": 2.03,
+   "since_pass_pct": 0.0,
+   "spy_since_pass_pct": 0.0,
+   "alpha_pp": 0.0,
+   "cf_marked": "2026-12-14"
+  },
+  {
+   "symbol": "GERN",
+   "date": "2026-12-14",
+   "passed_because": "No resolution path within six months. The IMpactMF interim OS analysis is death-event-triggered and has slipped four times, management's modal outcome is 'keep going' with no data, and the final analysis is in 2H 2028. The board's stated FDA approval driver already fired in 2024.",
+   "score": null,
+   "edge_grade": null,
+   "lane_canon": null,
+   "resolution_driver": null,
+   "price0": 0.9692,
+   "spy0": 705.29,
+   "last_price": 0.9692,
+   "since_pass_pct": 0.0,
+   "spy_since_pass_pct": 0.0,
+   "alpha_pp": 0.0,
+   "cf_marked": "2026-12-14"
+  },
+  {
+   "symbol": "PVLA_PLACEHOLDER_REMOVED",
+   "date": "2026-12-14",
+   "passed_because": "A bookkeeping placeholder, not a security, with no ticker or catalyst. Removed from the on-deck book.",
+   "score": null,
+   "edge_grade": null,
+   "lane_canon": null,
+   "resolution_driver": null,
+   "price0": null,
+   "spy0": 705.29
   }
  ],
  "runs": [
@@ -4250,6 +4436,36 @@
     "resolved_off_deck": []
    },
    "memo": "NO NEW SEATS THIS RUN (picks: []). The held book stays at 3 FDA/biotech seats (AGIO, SVRA, ANNX), each 50/3 = 16.7% of NAV, with 50% of NAV in cash.\n\nWhy none of the 3 survivors made it: all three resolve in 2027. DDL is tied to the extendable 2027-02-05 end date, KBR to the 2027-01-04 spin, and FLEX to a Q1-2027 spin. The fast-return rule makes a post-2026 milestone a pass on merit, and the validator hard-rejects it. None of the three clears the median held seat once you count the dilution it would impose. FLEX also has no edge at the live price (0.94:1). KBR is the best-quality name and the one I would revisit first if the horizon rule were relaxed. DDL's asymmetry depends on the 2026-11-18 Q3 print confirming that the $280m upstream cash move happened.\n\nCarried on-deck accountability: CLVT and EYPT exit because their catalysts fired and failed (both skeptics REFUTED). DBVT and GERN are demoted because fresh skeptics REFUTED them. The placeholder row is removed explicitly. BBIO is re-nominated and is the priority on-deck name: PDUFA is 2026-11-27, debate verdict A, skeptic CONFIRMED. It needs a fresh CRO trade surface within about 2 weeks or the event passes. PVLA and MGNI carry forward unchanged.\n\nCluster mix: 100% FDA/biotech binaries, all bounded by defined-risk structures. The lean is intentional in the sense that no non-bio survivor resolved inside 2026; it is not a preference. MGNI on deck is the only diversifier queued.\n\nDebt-cycle (DISCIPLINE, advisory only): the phase favours catalysts that pay cash soon. That fits the held approval-decision seats, and in principle it would favour DDL's cash-return and KBR's spin-flow profiles. The rejection is driven by dated horizons, not by the phase.\n\nThe regime context block (as of 2026-07) is stale as of today (2026-11-10) and was ignored."
+  },
+  {
+   "run_date": "2026-12-14",
+   "stamped_at": "2026-12-14",
+   "restamp": false,
+   "n_picks": 1,
+   "n_passed": 6,
+   "n_added": 1,
+   "n_pending": 0,
+   "n_excluded_at_stamp": 0,
+   "n_skipped_open": 0,
+   "cap_violations": 0,
+   "retags": [],
+   "watchlist_delta": {
+    "new": [
+     "DBVT",
+     "MGNI",
+     "PVLA"
+    ],
+    "carried": [
+     "CLVT",
+     "EYPT",
+     "GERN",
+     "PVLA_PLACEHOLDER_REMOVED"
+    ],
+    "cap_trimmed": [],
+    "graduated": [],
+    "resolved_off_deck": []
+   },
+   "memo": "Shape: one new seat (OLMA), which takes the book to 3 seats at 16.67% each (50/3; the remainder is cash). OLMA clears the median held seat. It is a fully enrolled pivotal readout inside the window (Q1 2027, about 107 days to the window end), with a fresh skeptic verdict of CONFIRMED_WITH_CORRECTIONS and a fresh debate grade of B/3. At $8.09 the price implies about 27% against a 40% board estimate, the three-state EV is about +10.6%, and it is about +31% two-state. Expression is a May-2027 debit call spread: the binary gate requires defined risk, and the expiry sits one monthly past the window end plus slip margin. The chain was not pulled this run, so OI and width must be verified before recording; if the chain is unacceptable, use a single long May-2027 call. Never use equity on this binary, even though the CRO preferred common. That CRO condition is overridden by the hard expression gate. Its spirit, defined loss, is kept.\n\nConcentration: the book is now 3 of 3 FDA/biotech (AGIO approval, ANNX readout, OLMA readout), with 2 seats on FDA_clinical_readout. This is a deliberate lean, not an accident: the only other survivor (LBTYK, Spin_index_flow) would have added driver diversity, but it fails the 183-day horizon and has no edge at $11.48. Driver diversity is a tiebreaker between comparable names, and these two are not comparable. The binary-heavy book is survivable only because every binary seat carries a defined-risk structure.\n\nDebt-cycle phase (advisory, stale 2026-07-28 read of FORCING): forced-seller and mandated-divestiture drivers should be getting paid more reliably. None reached the survivor set this run, and a company-optional spin (LBTYK) is not a forced event. A clinical readout is phase-agnostic in its resolution, but the win leg relies on a post-readout raise and partner/takeout appetite, which a tight-financing phase discounts. That is a reason to cap the upper tail in the structure (the spread's short leg), not to skip the name.\n\nRegime block: the biotech M&A context is dated 2026-07 and is now stale (today is 2026-12-14), so it is ignored. The OLMA win leg is NOT raised on takeout grounds; no comparable deal was verified.\n\nOn-deck accountability: DBVT, PVLA and MGNI are re-nominated and wait on fresh dossiers (DBVT only stays inside the horizon on a priority clock). EYPT (missed readout), BBIO (PDUFA date passed with no fresh dossier) and CLVT (fired) are demoted because their catalysts have resolved or fired. GERN is demoted on the six-month horizon. The placeholder row is removed. Caps re-checked: none exist (2026-08-11); the only filters applied were the quality gates, the 183-day horizon and dilution against the median held seat."
   }
  ],
  "marks": [
@@ -6746,8 +6962,8 @@
   },
   {
    "date": "2026-12-14",
-   "nav": 96.655,
-   "basket_ret_pct": -3.345,
+   "nav": 94.456,
+   "basket_ret_pct": -5.544,
    "seats": {
     "FIG": {
      "price": 18.465,
@@ -6782,8 +6998,8 @@
      "ret_pct": 53.4
     },
     "OLMA": {
-     "price": 7.22,
-     "ret_pct": -36.22
+     "price": 8.09,
+     "ret_pct": 0.0
     },
     "AVIR": {
      "price": 5.83,
@@ -6818,95 +7034,6 @@
  ],
  "watchlist": [
   {
-   "symbol": "BBIO",
-   "blocked_by": "No cap is full; caps were abolished on 2026-08-11. Two things block it. (1) Expression gate: valuation_method=binary_prob allows only defined-risk structures, and the CRO found the only usable options untradeable (Jan-15-2027 80C quoted 3.80/7.80, about 69% wide; 80P about 45% wide; Dec-18 too close to the date and thin). The CRO's only acceptable trade is equity, which the binary gate forbids. (2) Entry price: at the live $79.2 the payoff is inverted (+4.8% / -11.6%, payoff ratio 0.41, EV +2.8%, breakeven win probability about 71%), so it does not clear the median held seat.",
-   "would_enter_if": "Before 2026-11-25 (no new entry in the last 2 sessions before the 2026-11-27 PDUFA), price trades at or below $76.50, where the payoff against the 83/70 legs is about 1:1 and EV about +6.4%, AND a defined-risk structure becomes quotable at a sane width, for example a Dec-18-2026 or Jan-15-2027 call spread with a combined bid/ask under about 15% of the debit. If the FDA extends the action date by 3 months before entry, the trade is void.",
-   "intended_weight_pct": 12.5,
-   "note": "Promotion run. The thesis is intact: Priority NDA, FORTIFY met every endpoint, no AdCom, the date was reconfirmed on 10-29, and Attruby plus $1.5B cash cushion a CRL. The trade is not intact: the stock ran from 66.8 to 79.2 into the date, so most of the approval (about 85%) is priced in, and BBP-418 is about $17/share of a $79 stock. The name stays tracked to its 2026-11-27 resolution so this call can be scored.",
-   "score": null,
-   "edge_grade": null,
-   "lane_canon": null,
-   "resolution_driver": "FDA_approval_decision",
-   "super_cluster": null,
-   "valuation_method": "binary_prob",
-   "ev_pct": null,
-   "computed_rr": null,
-   "dated_milestone": "2026-11-27 FDA PDUFA target action date, BBP-418 NDA for LGMD2I/R9. Priority Review, no advisory committee planned. Reconfirmed in the Q3-2026 release dated 2026-10-29.",
-   "entry_price": 66.8,
-   "entry_date": "2026-06-13",
-   "first_seen_date": "2026-06-13",
-   "expected_pct": 46.6,
-   "cro_conditions": [
-    "Equity only, with a limit of $76.50 or lower (about a 1:1 payoff against the 83/70 legs). Do not chase above $77.50, where the payoff ratio falls below about 0.75 and EV falls below about +4%.",
-    "Entry must fill before 2026-11-25. Do not open a new position in the last 2 sessions before the 2026-11-27 PDUFA.",
-    "Exit on the FDA action: take profit on approval (target ~$83, sell-the-news shaped). On a CRL or extension, exit and do not average down. If a 3-month major-amendment extension is announced before entry, the trade is void.",
-    "Do not use options for this trade (see tradeability). Do not lift the win leg for takeout optionality; it is undated and was not comp-verified in the dossier."
-   ],
-   "expression": {
-    "type": "debit_spread"
-   },
-   "expression_intended": true,
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
-   "stance_change_rationale": "I nominated BBIO first-in-line at $66.8 in June. At $79.2 the live re-check shows the approval leg mostly priced in (risk $2.4 to make $1), and the binary gate requires defined risk while the option markets are too wide. So I am de-prioritizing it on price and expression, not on the science, rather than forcing a seat that would dilute AGIO, SVRA and ANNX for a +2.8% EV."
-  },
-  {
-   "symbol": "PVLA",
-   "blocked_by": "No cap is full. It waits only on a fresh CRO survivor dossier; there is no current catalyst record in the repo.",
-   "would_enter_if": "A fresh dossier and CRO TRADE survivor with a live-price check and a dated milestone inside 2026.",
-   "intended_weight_pct": null,
-   "note": "Carried unchanged. This promotion run supplied no fresh dossier.",
-   "score": null,
-   "edge_grade": null,
-   "lane_canon": null,
-   "resolution_driver": "FDA_approval_decision",
-   "super_cluster": null,
-   "valuation_method": null,
-   "ev_pct": null,
-   "computed_rr": null,
-   "dated_milestone": null,
-   "entry_price": 118.84,
-   "entry_date": "2026-06-23",
-   "first_seen_date": "2026-06-23",
-   "expected_pct": 59.1,
-   "cro_conditions": [],
-   "expression": {
-    "type": "equity"
-   },
-   "expression_intended": true,
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
-   "stance_change_rationale": null
-  },
-  {
-   "symbol": "MGNI",
-   "blocked_by": "No cap is full. It waits only on a fresh CRO survivor trade.",
-   "would_enter_if": "A fresh CRO survivor trade with a live-price check.",
-   "intended_weight_pct": null,
-   "note": "Carried unchanged. This promotion run supplied no fresh dossier.",
-   "score": null,
-   "edge_grade": null,
-   "lane_canon": null,
-   "resolution_driver": null,
-   "super_cluster": null,
-   "valuation_method": null,
-   "ev_pct": null,
-   "computed_rr": null,
-   "dated_milestone": null,
-   "entry_price": 17.45,
-   "entry_date": "2026-06-23",
-   "first_seen_date": "2026-06-23",
-   "expected_pct": 8.0,
-   "cro_conditions": [],
-   "expression": {
-    "type": "equity"
-   },
-   "expression_intended": true,
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
-   "stance_change_rationale": null
-  },
-  {
    "symbol": "CLVT",
    "blocked_by": "No cap is full. It waits only on a fresh CRO survivor dossier.",
    "would_enter_if": "A fresh CRO survivor dossier.",
@@ -6930,8 +7057,8 @@
     "type": "equity"
    },
    "expression_intended": true,
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
+   "de_prioritized": true,
+   "deprioritization_rationale": "The record is FIRED: the Q3 results (2026-11-03) and the Russell and tender steps are done. The only remaining item is the Altaris sale closing guided by 2026-12-31, a low-asymmetry completion with no fresh dossier or edge estimate, and too close to deserve a seat that dilutes the book.",
    "stance_change_rationale": null
   },
   {
@@ -6958,36 +7085,97 @@
     "type": "equity"
    },
    "expression_intended": true,
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
+   "de_prioritized": true,
+   "deprioritization_rationale": "The catalyst has resolved negatively. LUCIA missed non-inferiority on 2026-10-19 after LUGANO missed on 2026-08-17. The wet AMD programme ended early, 53% of staff were cut, and the stock fell to about $0.35. The remaining COMO/CAPRI DME readout is in Q4 2027, outside the window.",
+   "stance_change_rationale": null
+  },
+  {
+   "symbol": "PVLA",
+   "blocked_by": "No combined cap is full. It waits only on a fresh CRO survivor dossier; there is no current catalyst record in the repo.",
+   "would_enter_if": "A fresh CRO dossier with a dated milestone within 183 days and an edge that holds at the live price.",
+   "intended_weight_pct": null,
+   "note": "Carried forward unchanged. No new evidence this run, in either direction.",
+   "score": null,
+   "edge_grade": null,
+   "lane_canon": null,
+   "resolution_driver": "FDA_approval_decision",
+   "super_cluster": null,
+   "valuation_method": null,
+   "ev_pct": null,
+   "computed_rr": null,
+   "dated_milestone": null,
+   "entry_price": 118.84,
+   "entry_date": "2026-06-23",
+   "first_seen_date": "2026-06-23",
+   "expected_pct": 59.1,
+   "cro_conditions": [],
+   "expression": {
+    "type": "equity"
+   },
+   "expression_intended": true,
+   "de_prioritized": true,
+   "deprioritization_rationale": "auto-carried: Director did not re-nominate this run (no explicit reason given)",
    "stance_change_rationale": null
   },
   {
    "symbol": "DBVT",
-   "blocked_by": "No cap: the driver and cluster are uncapped and there is no head-count cap. It waits on a fresh CRO dossier.",
-   "would_enter_if": "A fresh CRO survivor dossier.",
+   "blocked_by": "No combined cap is full; there are no caps. It waits on a fresh CRO survivor dossier and a live-price check, so it cannot be seated this run.",
+   "would_enter_if": "A fresh CRO dossier confirms the FDA filing acceptance with a priority six-month clock (approval decision about late May 2027, inside the 183-day window) and Fareva Amboise passes the 2027-02-01 mock pre-approval inspection gate.",
    "intended_weight_pct": null,
-   "note": "Carried unchanged and still de-prioritized.",
-   "score": 5.0,
-   "edge_grade": "H",
-   "lane_canon": "bio_convergence",
+   "note": "The last record (2026-11-16) is SOFT_EXTENDED. Acceptance and priority review were due around late November, with the day-74 letter around mid-December 2026. On a standard ten-month clock the decision moves to about late September 2027, past both the six-month horizon and the cash runway, so it would become a pass on merit.",
+   "score": null,
+   "edge_grade": null,
+   "lane_canon": null,
    "resolution_driver": "FDA_approval_decision",
-   "super_cluster": "FDA/biotech",
+   "super_cluster": null,
    "valuation_method": "binary_prob",
-   "ev_pct": 1.5387,
+   "ev_pct": null,
    "computed_rr": null,
-   "dated_milestone": "2026-11-28",
+   "dated_milestone": "2027-09-29",
    "entry_price": 15.7,
    "entry_date": "2026-06-23",
    "first_seen_date": "2026-06-23",
    "expected_pct": 43.6,
-   "cro_conditions": [],
+   "cro_conditions": [
+    "Re-nominate only when the 2027-09-29 PDUFA is within 183 days (on/after about 2027-03-30)",
+    "Only after the pre-PDUFA financing has priced: recompute the per-ADS win leg on the post-raise count, and it must stay >= about $15",
+    "Only if Fareva Amboise passed the 2027-02-01 mock pre-approval inspection with no critical or repeat findings",
+    "Weekly-diagnosis skeptic (REFUTED, 27.8d old, not fresh) must be refreshed; it also flagged 1.1:1 R:R on the larger share count"
+   ],
    "expression": {
     "type": "debit_spread"
    },
    "expression_intended": true,
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
+   "de_prioritized": true,
+   "deprioritization_rationale": "auto-carried: Director did not re-nominate this run (no explicit reason given)",
+   "stance_change_rationale": null
+  },
+  {
+   "symbol": "MGNI",
+   "blocked_by": "No combined cap is full. It waits only on a fresh CRO survivor trade.",
+   "would_enter_if": "A fresh CRO survivor trade with a resolution path inside six months.",
+   "intended_weight_pct": null,
+   "note": "Carried forward unchanged. The expected payoff of 8% is thin against the median held seat, so it needs a fresh dossier with a stronger edge to beat dilution.",
+   "score": null,
+   "edge_grade": null,
+   "lane_canon": null,
+   "resolution_driver": null,
+   "super_cluster": null,
+   "valuation_method": null,
+   "ev_pct": null,
+   "computed_rr": null,
+   "dated_milestone": null,
+   "entry_price": 17.45,
+   "entry_date": "2026-06-23",
+   "first_seen_date": "2026-06-23",
+   "expected_pct": 8.0,
+   "cro_conditions": [],
+   "expression": {
+    "type": "equity"
+   },
+   "expression_intended": true,
+   "de_prioritized": true,
+   "deprioritization_rationale": "auto-carried: Director did not re-nominate this run (no explicit reason given)",
    "stance_change_rationale": null
   },
   {
@@ -7014,8 +7202,8 @@
     "type": "equity"
    },
    "expression_intended": true,
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
+   "de_prioritized": true,
+   "deprioritization_rationale": "No resolution path within six months. The IMpactMF interim OS analysis is death-event-triggered and has slipped four times, management's modal outcome is 'keep going' with no data, and the final analysis is in 2H 2028. The board's stated FDA approval driver already fired in 2024.",
    "stance_change_rationale": null
   },
   {
@@ -7042,8 +7230,8 @@
     "type": "equity"
    },
    "expression_intended": true,
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
+   "de_prioritized": true,
+   "deprioritization_rationale": "A bookkeeping placeholder, not a security, with no ticker or catalyst. Removed from the on-deck book.",
    "stance_change_rationale": null
   }
  ],
@@ -7053,8 +7241,8 @@
    "entry_date": "2026-06-13",
    "expected_pct": null,
    "first_seen_date": "2026-06-13",
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
+   "de_prioritized": true,
+   "deprioritization_rationale": "The record is FIRED: the Q3 results (2026-11-03) and the Russell and tender steps are done. The only remaining item is the Altaris sale closing guided by 2026-12-31, a low-asymmetry completion with no fresh dossier or edge estimate, and too close to deserve a seat that dilutes the book.",
    "lane_canon": null,
    "resolution_driver": "Forced_divest_flow",
    "super_cluster": null,
@@ -7071,41 +7259,13 @@
    "intended_weight_pct": null,
    "note": "Carried unchanged and still de-prioritized. This promotion run supplied no fresh dossier."
   },
-  "BBIO": {
-   "entry_price": 66.8,
-   "entry_date": "2026-06-13",
-   "expected_pct": 46.6,
-   "first_seen_date": "2026-06-13",
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
-   "lane_canon": null,
-   "resolution_driver": "FDA_approval_decision",
-   "super_cluster": null,
-   "valuation_method": "binary_prob",
-   "ev_pct": null,
-   "computed_rr": null,
-   "dated_milestone": "2026-11-27 FDA PDUFA target action date, BBP-418 NDA for LGMD2I/R9. Priority Review, no advisory committee planned. Reconfirmed in the Q3-2026 release dated 2026-10-29.",
-   "cro_conditions": [
-    "Equity only, with a limit of $76.50 or lower (about a 1:1 payoff against the 83/70 legs). Do not chase above $77.50, where the payoff ratio falls below about 0.75 and EV falls below about +4%.",
-    "Entry must fill before 2026-11-25. Do not open a new position in the last 2 sessions before the 2026-11-27 PDUFA.",
-    "Exit on the FDA action: take profit on approval (target ~$83, sell-the-news shaped). On a CRL or extension, exit and do not average down. If a 3-month major-amendment extension is announced before entry, the trade is void.",
-    "Do not use options for this trade (see tradeability). Do not lift the win leg for takeout optionality; it is undated and was not comp-verified in the dossier."
-   ],
-   "expression": {
-    "type": "debit_spread"
-   },
-   "blocked_by": "No cap is full; caps were abolished on 2026-08-11. Two things block it. (1) Expression gate: valuation_method=binary_prob allows only defined-risk structures, and the CRO found the only usable options untradeable (Jan-15-2027 80C quoted 3.80/7.80, about 69% wide; 80P about 45% wide; Dec-18 too close to the date and thin). The CRO's only acceptable trade is equity, which the binary gate forbids. (2) Entry price: at the live $79.2 the payoff is inverted (+4.8% / -11.6%, payoff ratio 0.41, EV +2.8%, breakeven win probability about 71%), so it does not clear the median held seat.",
-   "would_enter_if": "Before 2026-11-25 (no new entry in the last 2 sessions before the 2026-11-27 PDUFA), price trades at or below $76.50, where the payoff against the 83/70 legs is about 1:1 and EV about +6.4%, AND a defined-risk structure becomes quotable at a sane width, for example a Dec-18-2026 or Jan-15-2027 call spread with a combined bid/ask under about 15% of the debit. If the FDA extends the action date by 3 months before entry, the trade is void.",
-   "intended_weight_pct": 12.5,
-   "note": "Promotion run. The thesis is intact: Priority NDA, FORTIFY met every endpoint, no AdCom, the date was reconfirmed on 10-29, and Attruby plus $1.5B cash cushion a CRL. The trade is not intact: the stock ran from 66.8 to 79.2 into the date, so most of the approval (about 85%) is priced in, and BBP-418 is about $17/share of a $79 stock. The name stays tracked to its 2026-11-27 resolution so this call can be scored."
-  },
   "EYPT": {
    "entry_price": 13.03,
    "entry_date": "2026-06-13",
    "expected_pct": 89.6,
    "first_seen_date": "2026-06-13",
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
+   "de_prioritized": true,
+   "deprioritization_rationale": "The catalyst has resolved negatively. LUCIA missed non-inferiority on 2026-10-19 after LUGANO missed on 2026-08-17. The wet AMD programme ended early, 53% of staff were cut, and the stock fell to about $0.35. The remaining COMO/CAPRI DME readout is in Q4 2027, outside the window.",
    "lane_canon": null,
    "resolution_driver": "FDA_clinical_readout",
    "super_cluster": null,
@@ -7127,12 +7287,12 @@
    "entry_date": "2026-06-23",
    "expected_pct": 59.1,
    "first_seen_date": "2026-06-23",
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
-   "blocked_by": "No cap is full. It waits only on a fresh CRO survivor dossier; there is no current catalyst record in the repo.",
-   "would_enter_if": "A fresh dossier and CRO TRADE survivor with a live-price check and a dated milestone inside 2026.",
+   "de_prioritized": true,
+   "deprioritization_rationale": "auto-carried: Director did not re-nominate this run (no explicit reason given)",
+   "blocked_by": "No combined cap is full. It waits only on a fresh CRO survivor dossier; there is no current catalyst record in the repo.",
+   "would_enter_if": "A fresh CRO dossier with a dated milestone within 183 days and an edge that holds at the live price.",
    "intended_weight_pct": null,
-   "note": "Carried unchanged. This promotion run supplied no fresh dossier.",
+   "note": "Carried forward unchanged. No new evidence this run, in either direction.",
    "lane_canon": null,
    "resolution_driver": "FDA_approval_decision",
    "super_cluster": null,
@@ -7150,35 +7310,40 @@
    "entry_date": "2026-06-23",
    "expected_pct": 43.6,
    "first_seen_date": "2026-06-23",
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
-   "lane_canon": "bio_convergence",
+   "de_prioritized": true,
+   "deprioritization_rationale": "auto-carried: Director did not re-nominate this run (no explicit reason given)",
+   "lane_canon": null,
    "resolution_driver": "FDA_approval_decision",
-   "super_cluster": "FDA/biotech",
+   "super_cluster": null,
    "valuation_method": "binary_prob",
-   "ev_pct": 1.5387,
+   "ev_pct": null,
    "computed_rr": null,
-   "dated_milestone": "2026-11-28",
-   "cro_conditions": [],
+   "dated_milestone": "2027-09-29",
+   "cro_conditions": [
+    "Re-nominate only when the 2027-09-29 PDUFA is within 183 days (on/after about 2027-03-30)",
+    "Only after the pre-PDUFA financing has priced: recompute the per-ADS win leg on the post-raise count, and it must stay >= about $15",
+    "Only if Fareva Amboise passed the 2027-02-01 mock pre-approval inspection with no critical or repeat findings",
+    "Weekly-diagnosis skeptic (REFUTED, 27.8d old, not fresh) must be refreshed; it also flagged 1.1:1 R:R on the larger share count"
+   ],
    "expression": {
     "type": "debit_spread"
    },
-   "blocked_by": "No cap: the driver and cluster are uncapped and there is no head-count cap. It waits on a fresh CRO dossier.",
-   "would_enter_if": "A fresh CRO survivor dossier.",
+   "blocked_by": "No combined cap is full; there are no caps. It waits on a fresh CRO survivor dossier and a live-price check, so it cannot be seated this run.",
+   "would_enter_if": "A fresh CRO dossier confirms the FDA filing acceptance with a priority six-month clock (approval decision about late May 2027, inside the 183-day window) and Fareva Amboise passes the 2027-02-01 mock pre-approval inspection gate.",
    "intended_weight_pct": null,
-   "note": "Carried unchanged and still de-prioritized."
+   "note": "The last record (2026-11-16) is SOFT_EXTENDED. Acceptance and priority review were due around late November, with the day-74 letter around mid-December 2026. On a standard ten-month clock the decision moves to about late September 2027, past both the six-month horizon and the cash runway, so it would become a pass on merit."
   },
   "MGNI": {
    "entry_price": 17.45,
    "entry_date": "2026-06-23",
    "expected_pct": 8.0,
    "first_seen_date": "2026-06-23",
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
-   "blocked_by": "No cap is full. It waits only on a fresh CRO survivor trade.",
-   "would_enter_if": "A fresh CRO survivor trade with a live-price check.",
+   "de_prioritized": true,
+   "deprioritization_rationale": "auto-carried: Director did not re-nominate this run (no explicit reason given)",
+   "blocked_by": "No combined cap is full. It waits only on a fresh CRO survivor trade.",
+   "would_enter_if": "A fresh CRO survivor trade with a resolution path inside six months.",
    "intended_weight_pct": null,
-   "note": "Carried unchanged. This promotion run supplied no fresh dossier.",
+   "note": "Carried forward unchanged. The expected payoff of 8% is thin against the median held seat, so it needs a fresh dossier with a stronger edge to beat dilution.",
    "lane_canon": null,
    "resolution_driver": null,
    "super_cluster": null,
@@ -7196,8 +7361,8 @@
    "entry_date": "2026-07-02",
    "first_seen_date": "2026-07-02",
    "expected_pct": 45.7,
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
+   "de_prioritized": true,
+   "deprioritization_rationale": "No resolution path within six months. The IMpactMF interim OS analysis is death-event-triggered and has slipped four times, management's modal outcome is 'keep going' with no data, and the final analysis is in 2H 2028. The board's stated FDA approval driver already fired in 2024.",
    "lane_canon": null,
    "resolution_driver": "FDA_approval_decision",
    "super_cluster": null,
@@ -7219,8 +7384,8 @@
    "entry_date": "2026-08-04",
    "first_seen_date": "2026-08-04",
    "expected_pct": null,
-   "de_prioritized": false,
-   "deprioritization_rationale": null,
+   "de_prioritized": true,
+   "deprioritization_rationale": "A bookkeeping placeholder, not a security, with no ticker or catalyst. Removed from the on-deck book.",
    "blocked_by": "n/a",
    "would_enter_if": "n/a: this is a placeholder row, not a tradeable ticker.",
    "intended_weight_pct": null,
@@ -9217,17 +9382,13 @@
   },
   {
    "date": "2026-12-14",
-   "nav": 96.32,
-   "ret_pct": -3.68,
-   "n": 7,
+   "nav": 89.954,
+   "ret_pct": -10.046,
+   "n": 6,
    "seats": {
     "CLVT": {
      "price": 2.03,
      "ret_pct": -8.14
-    },
-    "BBIO": {
-     "price": 89.86,
-     "ret_pct": 34.52
     },
     "EYPT": {
      "price": 0.2082,
@@ -10204,6 +10365,94 @@
    "prior_status": "deprioritized",
    "new_status": "watchlisted",
    "rationale": null
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "BBIO",
+   "event": "WL_RESOLVED",
+   "prior_status": "watchlisted",
+   "new_status": "resolved",
+   "rationale": "FIRED_WIN: Event passed before the sleeve could act: FDA approved Welgemda (BBP-418) on 2026-11-23. On deck since 2026-06-13 at 66.80; no re-debate finished in time to seat it."
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "DBVT",
+   "event": "CARRIED",
+   "prior_status": "watchlisted",
+   "new_status": "watchlisted",
+   "rationale": null
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "PVLA",
+   "event": "CARRIED",
+   "prior_status": "watchlisted",
+   "new_status": "watchlisted",
+   "rationale": null
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "MGNI",
+   "event": "CARRIED",
+   "prior_status": "watchlisted",
+   "new_status": "watchlisted",
+   "rationale": null
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "CLVT",
+   "event": "PASSED_OFF_DECK",
+   "prior_status": "watchlisted",
+   "new_status": "deprioritized",
+   "rationale": "The record is FIRED: the Q3 results (2026-11-03) and the Russell and tender steps are done. The only remaining item is the Altaris sale closing guided by 2026-12-31, a low-asymmetry completion with no fresh dossier or edge estimate, and too close to deserve a seat that dilutes the book."
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "EYPT",
+   "event": "PASSED_OFF_DECK",
+   "prior_status": "watchlisted",
+   "new_status": "deprioritized",
+   "rationale": "The catalyst has resolved negatively. LUCIA missed non-inferiority on 2026-10-19 after LUGANO missed on 2026-08-17. The wet AMD programme ended early, 53% of staff were cut, and the stock fell to about $0.35. The remaining COMO/CAPRI DME readout is in Q4 2027, outside the window."
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "GERN",
+   "event": "PASSED_OFF_DECK",
+   "prior_status": "watchlisted",
+   "new_status": "deprioritized",
+   "rationale": "No resolution path within six months. The IMpactMF interim OS analysis is death-event-triggered and has slipped four times, management's modal outcome is 'keep going' with no data, and the final analysis is in 2H 2028. The board's stated FDA approval driver already fired in 2024."
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "PVLA_PLACEHOLDER_REMOVED",
+   "event": "PASSED_OFF_DECK",
+   "prior_status": "watchlisted",
+   "new_status": "deprioritized",
+   "rationale": "A bookkeeping placeholder, not a security, with no ticker or catalyst. Removed from the on-deck book."
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "PVLA",
+   "event": "DEPRIORITIZED_NO_RATIONALE",
+   "prior_status": "watchlisted",
+   "new_status": "deprioritized",
+   "rationale": "auto-carried: Director did not re-nominate this run (no explicit reason given)"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "DBVT",
+   "event": "DEPRIORITIZED_NO_RATIONALE",
+   "prior_status": "watchlisted",
+   "new_status": "deprioritized",
+   "rationale": "auto-carried: Director did not re-nominate this run (no explicit reason given)"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "MGNI",
+   "event": "DEPRIORITIZED_NO_RATIONALE",
+   "prior_status": "watchlisted",
+   "new_status": "deprioritized",
+   "rationale": "auto-carried: Director did not re-nominate this run (no explicit reason given)"
   }
  ],
  "promotions": [
@@ -10277,6 +10526,13 @@
    "pending": [],
    "cap_violations": 0,
    "memo": "Promotion run, no seat added; the held book is unchanged: AGIO, SVRA and ANNX, each at 16.67% of NAV, all in FDA/biotech. The only survivor was BBIO, my own first-in-line nomination. It fails two separate tests at today's price and window. First, edge: at $79.2 (up 18.6% since the June $66.8 mark) the 83/70 legs give +4.8% / -11.6%, a payoff ratio of 0.41 and an EV of only +2.8%, carried entirely by the 0.88 approval probability. That is sell-the-news shaped and not as good as the median seat already held, so adding it would shrink every held seat to 12.5% for a thinner bet. Second, expression: it is a binary_prob name, so the hard gate allows only defined-risk structures, but the CRO priced the options as untradeable (Jan-27 80C about 69% wide, 80P about 45% wide) and approved equity only. There is no compliant structure. I kept BBIO on the watchlist as de-prioritized, with a concrete re-entry (at or below $76.50 plus a quotable defined-risk spread, filled before 11-25), so the call is scored at the 11-27 PDUFA rather than silently dropped. The other carried names are re-nominated unchanged, with no stance change, because this run supplied no fresh dossiers on them. Operator flag: 'PVLA_PLACEHOLDER_REMOVED' is a placeholder artifact in the on-deck ledger and should be cleaned up by hand. Cluster mix: 100% FDA/biotech across 3 seats (2 approval decisions, 1 clinical readout). This concentration is a judgement call, not a rule breach, and I would welcome driver diversity from the next full run. Regime notes: the M&A/XBI regime block is dated 2026-07 and is stale as of today (2026-11-10), so I ignored it. I did not lift the BBIO win leg for takeout. The DISCIPLINE phase is advisory only. It would actually favour BBP-418, an approval with near-term launch revenue that pays cash soon, so the pass is driven by price and expression, not by the phase."
+  },
+  {
+   "date": "2026-12-14",
+   "added": [],
+   "pending": [],
+   "cap_violations": 0,
+   "memo": ""
   }
  ],
  "corrections": [
@@ -13143,5 +13399,12 @@
     }
    ]
   }
- ]
+ ],
+ "watchlist_resolutions": {
+  "BBIO": {
+   "resolution_date": "2026-12-14",
+   "resolution_type": "FIRED_WIN",
+   "notes": "Event passed before the sleeve could act: FDA approved Welgemda (BBP-418) on 2026-11-23. On deck since 2026-06-13 at 66.80; no re-debate finished in time to seat it."
+  }
+ }
 }

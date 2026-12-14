@@ -1,8 +1,9 @@
 {
  "symbol": "2883.HK",
  "verdict": "REFUTED",
- "kill_fact": "The moat test is not cleared, and a filing the debate missed makes it worse. On 2026-11-14 the company signed fixed-price contracts for 59 oilfield support vessels costing RMB 10.93B including VAT (about RMB 9.67B before VAT). That is about 41% of the company's value at the HK$6.585 share price. Vessels are its weakest business: the record's own bear case says operating days rose 5.6% in the first half while profit fell 54.5%, and its base case values that fleet at half of net assets. The filing gives no expected return and warns that returns may fall short because vessel service prices fluctuate. There is no sign of pricing power to offset this: on 2026-10-26 management said day rates in the first year of the new three-year CNOOC agreement were 'overall maintained steady', with only a slight increase for well-ranked equipment. Returns did recover, with return on equity rising from 0.8% in 2021 to 8.2% in 2025, but that has stalled: trailing profit of about RMB 3.87B on RMB 48.57B of equity is 8.0%, still below a required 10-11%, and third-quarter 2026 profit fell 1.7% on the year.",
+ "kill_fact": "The moat test is not cleared, and a filing the debate missed makes it worse. On 2026-11-14 the company signed fixed-price contracts for 59 oilfield support vessels costing RMB 10.93B including VAT (about RMB 9.67B before VAT). That is about 39% of the company's value at the HK$6.95 share price of 2026-12-14. Vessels are its weakest business: the record's own bear case says operating days rose 5.6% in the first half while profit fell 54.5%, and its base case values that fleet at half of net assets. The filing gives no expected return and warns that returns may fall short because vessel service prices fluctuate. There is no sign of pricing power to offset this: on 2026-10-26 management said day rates in the first year of the new three-year CNOOC agreement were 'overall maintained steady', with only a slight increase for well-ranked equipment. Returns did recover, with return on equity rising from 0.8% in 2021 to 8.2% in 2025, but that has stalled: trailing profit of about RMB 3.87B on RMB 48.57B of equity is 8.0%, still below a required 10-11%, and third-quarter 2026 profit fell 1.7% on the year.",
  "corrections": [
+  "RE-CHECK 2026-12-14: the record already carries this shard's 2026-12-07 corrections (base HK$8.35, adverse HK$4.65, originals HK$8.80 / HK$5.40 kept). No newer filing or news found in licensed data since 2026-11-15; the price is HK$6.95 (52-week range HK$6.09-11.74). Nothing new moves a level, so corrections_typed is empty to avoid applying the vessel haircut twice.",
   "MISSED FILING: neither the record nor the dossier mentions the 59-vessel order (announcement 2026-034). Terms: 20% paid when each contract takes effect, 20% at each of three building stages, 20% on delivery; deliveries 2028-2030; funded from own cash, bank loans and other outside financing. The board approved it on 2026-06-30. This turns the bear's general worry about a new spending cycle into a signed commitment.",
   "VALUE EFFECT (estimate): the cost before VAT has a present value of about RMB 8.3B at 8%. We count only half of it as new spending, because the filing says part of the aim is to own more of the fleet, so some vessels should replace chartered or ageing ones whose cost is already in operating profit. That 50% share is our assumption, not a company figure. Using the record's own vessel values (0.5 times assets in the base case, 0.25 times in the adverse case), fair value falls from HK$8.80 to HK$8.35 and the adverse case from HK$5.40 to HK$4.65. If all of it were new spending, the base would be about HK$7.90.",
   "NUMBERS THAT VERIFY in licensed data: net debt of RMB 7.58B including leases, 4,771.6M shares, book value of RMB 10.18 per share (about HK$11.95), and trailing earnings of about RMB 0.81 per share. The earlier double-count of first-quarter profit (RMB 0.99) is fixed in this record.",
@@ -12,25 +13,12 @@
  "correction_severity": "material",
  "kill_scope": "moat",
  "revised_fv_px": null,
- "corrections_typed": [
-  {
-   "field": "base_fv_px",
-   "from": 8.8,
-   "to": 8.35,
-   "basis": "COSL announcement 2026-034 (dated 2026-11-17, contracts signed 2026-11-14): 59 vessels, RMB 10.928B incl. 13% VAT = 9.67B ex-VAT, PV about 8.3B at 8%. Assume 50% is incremental, valued at the record's 0.5x vessel assets: loss 2.08B / 4,771.6M sh = RMB 0.435 x 1.174 = HK$0.51, x 0.88 (record's 12% discount) = HK$0.45."
-  },
-  {
-   "field": "bear_px",
-   "from": 5.4,
-   "to": 4.65,
-   "basis": "Same COSL announcement 2026-034 (2026-11-17): PV about RMB 8.3B, assume 50% incremental, valued at the record's adverse-case 0.25x vessel assets: loss 3.11B / 4,771.6M sh = RMB 0.652 x 1.174 = HK$0.77, off the record's unrounded HK$5.42 = HK$4.65."
-  }
- ],
+ "corrections_typed": [],
  "evidence": [
   "COSL announcement 2026-034, dated 2026-11-17, company website (https://www.cosl.com.cn/xwgg/tzgg/aggg/2026n/202611/P020261116628338716322.pdf): 59 vessels, RMB 10.928B including VAT, signed 2026-11-14, delivery 2028-2030, 20% prepayment, warning that returns may fall short",
   "COSL third-quarter 2026 earnings call, 2026-10-26 (FMP transcript): day rates 'overall maintained steady'; technical services margin 17.2% for nine months; investment intensity to rise in 2026-2030; nine-month currency loss RMB 720M",
   "FMP statements for 601808.SS to 2026-09-30: equity RMB 48.57B, net debt RMB 7.58B, 4,771.6M shares; net profit by quarter 0.632B (Q4 2025), 0.856B, 1.153B, 1.224B (Q3 2026) against 1.246B in Q3 2025",
-  "FMP annual key metrics for 601808.SS: return on equity 0.8% (2021), 6.0% (2022), 7.2% (2023), 7.2% (2024), 8.2% (2025); return on invested capital 7.3% in 2025"
- ],
- "carried_from_book": "regime"
+  "FMP annual key metrics for 601808.SS: return on equity 0.8% (2021), 6.0% (2022), 7.2% (2023), 7.2% (2024), 8.2% (2025); return on invested capital 7.3% in 2025",
+  "FMP quote 2883.HK, 2026-12-14: HK$6.95, 52-week low HK$6.09, high HK$11.74; FMP stock news search 2883.HK / 601808.SS from 2026-11-15: no items"
+ ]
 }

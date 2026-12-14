@@ -1,6 +1,6 @@
-# Gentex (GNTX) - a deep dive on management and the setup, 2026-12-07
+# Gentex (GNTX) - a deep dive on management and the setup, 2026-12-14
 
-Sources: five earnings calls (October 2025 to October 2026; the middle of each call is cut from our transcript file), the third-quarter release (2026-10-23), the third-quarter 10-Q (filed 2026-11-06) and company data from Financial Modeling Prep. Price used: $20.49, the Nasdaq close of Friday 2026-12-04.
+Sources: five earnings calls (October 2025 to October 2026; the middle of each call is cut from our transcript file), the third-quarter release (2026-10-23), the third-quarter 10-Q (filed 2026-11-06) and company data from Financial Modeling Prep. Price used: $20.06, the latest Nasdaq quote (FMP, 2026-12-14). No new earnings call since 2026-10-23; FMP news and press releases from 2026-11-01 to 2026-12-14 show only an industry award for the dimmable sun visor (2026-11-18), an unchanged $0.12 quarterly dividend (2026-11-30) and routine fund-holding filings, so the evidence below is unchanged from our 2026-12-07 review. An independent second model checked our figures against the third-quarter 10-Q (filed 2026-11-06) and confirmed them; its one dispute, third-quarter free cash flow of $65.8M against our $64M, is immaterial (under one cent a share) and FMP's data on the same filing gives $64.1M.
 
 ## 1. NARRATIVE ARC
 A year ago the story was margin repair: get gross margin (what is left after the cost of making the product) back to 35-36%. Management declared that goal met in January 2026, when the core business printed 35.5%. Nine months later the figure is 33.4% for the whole company, and the emphasis has moved to growth in new places: driver and cabin monitoring, a dimmable sun visor due late 2027, large dimmable glass, premium audio from the VOXX acquisition, and contract circuit-board assembly. The quiet retreat is in the original product. Auto-dimming mirror shipments fell 15% in the third quarter and 10% over nine months, and China has gone from a growth market to a write-off in all but name.
@@ -43,7 +43,7 @@ Positive:
 - A first circuit-board award worth about $180M a year, though production starts only in 2029.
 
 ## 7. HIDDEN SIGNALS
-Buybacks doubled to $132.6M in the third quarter at an average of $23.44, about 14% above today's price. That shows belief, and so far poor timing. The company also spent more on buybacks and dividends in the quarter than it generated, drawing cash down by $97M, so that pace cannot be assumed every quarter. The circuit-board push is a use for factory skills as mirror volumes shrink. It should bring thinner margins than mirrors, although the company has not disclosed them.
+Buybacks doubled to $132.6M in the third quarter at an average of $23.44, about 17% above today's price. That shows belief, and so far poor timing. The company also spent more on buybacks and dividends in the quarter than it generated, drawing cash down by $97M, so that pace cannot be assumed every quarter. The circuit-board push is a use for factory skills as mirror volumes shrink. It should bring thinner margins than mirrors, although the company has not disclosed them.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 Deteriorating operations inside a very sound balance sheet. The single thing to weigh is whether richer content can keep replacing lost mirror units. So far it roughly offsets them, which gives flat earnings, not growth.

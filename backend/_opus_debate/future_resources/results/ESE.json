@@ -52,7 +52,7 @@
   "numeric_gate": "PASS",
   "numeric_gate_reasons": [],
   "computed": {
-    "price_drift_pct": 0.88,
+    "price_drift_pct": 2.94,
     "bear_return_pct": -42.58,
     "floor_distance_pct": 42.58,
     "rr_ratio": 0.1,

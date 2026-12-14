@@ -1,76 +1,71 @@
-# Fair Isaac (FICO) - a deep dive on management and the setup (2026-12-07)
-
-Calls read: fiscal Q4 2025 (2025-11-05), Q1 2026 (2026-01-28), Q2 2026 (2026-04-28), Q3 2026 (2026-07-29) and Q4 2026 (2026-11-04). Financials come from the fiscal 2026 annual report (10-K, filed 2026-11-06) through the FMP data service; its segment figures were read at our 2026-11-30 review. Price used: $653.46 (NYSE, USD, close of 2026-12-04). General web search was not available for this update, so news coverage rests on FMP.
-
-The short version: fiscal 2026 (to 2026-09-30) was FICO's best year, and the filings support the numbers management gave. But the year ended with its special power, raising the mortgage score price every year, off the table. The stock has fallen about 8% since our last look on 2026-11-30. We found no company news that explains the drop.
+# FICO (Fair Isaac) - a deep dive on management and the setup
+As of 2026-12-14. Price used: $611.59 (FMP quote, NYSE listing, USD). Five earnings calls read: 2025-11-05, 2026-01-28, 2026-04-28, 2026-07-29 and 2026-11-04.
 
 ## 1. NARRATIVE ARC
+Over five calls the story moved from "we set the price" to "we will keep the volume".
 
-- **Q4 FY25 (2025-11-05): offence.** A record year, and a new program to sell scores through resellers (the firms that assemble the three-bureau report for mortgage lenders) instead of through the credit bureaus. On share loss in mortgage: "the market share we're not very worried about".
-- **Q1-Q2 FY26 (January to April 2026): harvest.** Mortgage originations revenue rose 60%, then 127%, mostly from a higher unit price. In April management still said "we do not anticipate share loss".
-- **Q3 FY26 (2026-07-29): the rival appears.** Management conceded that VantageScore, the score owned by the three bureaus, was "finally getting a little bit of traction in mortgage".
-- **Q4 FY26 (2026-11-04): defence.** Record results, but no fiscal 2027 guidance, custom pricing by customer, and a Preferred Program that holds the 2027 price at $10 for a bundle of the classic score and the newer FICO Score 10T.
+- **2025-11-05 (fiscal Q4 2025).** Management launched the mortgage direct license program, which lets resellers buy the score straight from FICO, and offered two price models: the traditional per-score price and a new "performance" model with a small per-score fee plus a larger fee paid only when a loan funds. The tone was confident and offensive: FICO was "driving competition, transparency and cost savings".
+- **2026-01-28 (fiscal Q1 2026).** Mortgage originations revenue rose 60%, B2B (business-to-business) scores revenue rose 36%, and management reiterated fiscal 2026 guidance. Software bookings were described as accelerating.
+- **2026-04-28 (fiscal Q2 2026).** The peak of the pricing story. Revenue rose 39% to $692M, mortgage originations revenue rose 127% and made up 63% of Scores revenue, and guidance was raised. Management repeated "we do not anticipate share loss competition in any vertical", while conceding in Q&A that lenders who pull both scores would be "technically share loss for FICO, but it's not volume loss". FICO Score 10T pricing under the performance model was cut from $4.95 plus a $33 funding fee to $0.99 plus a $65 funding fee.
+- **2026-07-29 (fiscal Q3 2026).** Revenue +26%, guidance raised again, free cash flow of $370M in the quarter. The direct license program was "still under review by the GSEs" (Fannie Mae and Freddie Mac, the government-sponsored mortgage buyers), now named as "the key milestone".
+- **2026-11-04 (fiscal Q4 2026).** The posture turned defensive. Scores revenue +33% to $414M in the quarter; fiscal-year free cash flow $1.034B (+40%). But the call introduced the FICO Preferred Program, under which enrolled lenders get "no 2027 wholesale mortgage price increase", buybacks were paused to repay debt (leverage 3.29 times net debt to EBITDA, operating profit before depreciation), and no fiscal 2027 guidance was given. Asked for even directional volume assumptions, the CEO said "No... we're not going to start now". Asked whether FICO optimizes for price or volume, he said "we want to retain as much volume as we possibly can in the face of competition from Vantage".
 
-The idea that quietly faded is the performance price (a small fee per score plus a larger fee per closed loan). It was the centrepiece a year ago. It still waits for approval from Fannie Mae and Freddie Mac, and management now says other models may supersede it.
+The driver that carried the last three years, raising the mortgage score price every year, was dropped as a growth driver in the final call and replaced by retention language.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
-
-| Claim | Evidence | Verdict |
+| Management claim | What the numbers show | Verdict |
 |---|---|---|
-| "Most successful financial year in FICO's history" | Revenue $2.535B (+27%), GAAP earnings per share $36.32 (+37%), company-defined free cash flow $1.034B (+40%) | Matches |
-| Scores is the profit engine | Segment revenue $1,652M and segment profit $1,490M, a 90.2% margin | Matches |
-| Software has strong momentum | Platform recurring revenue +72% to $453M, but segment profit of $249.6M is flat over three years and the margin fell from 32.3% to 28.3% | Revenue yes, profit not yet |
-| "No meaningful loss of volume to competition" in Q4 | Q4 mortgage revenue +72% on volumes down by high single digits, which management blamed on interest rates. Separately, VantageScore was 5.6% of Fannie Mae and Freddie Mac volume in August (Keefe, Bruyette & Woods via HousingWire, 2026-09-09) | Plausible, but measured before equal fees began on 2026-10-01 |
-| Buybacks are an attractive use of cash | $3.03B spent in fiscal 2026 at an average of $1,204, about 84% above today's price | Poor in hindsight |
+| Strong, rising growth (2026 calls) | Revenue $1.99B (fiscal 2025) to $2.53B (fiscal 2026), +27%; EPS $26.54 to $36.32, +37% | Corroborated |
+| Growth is broad-based | Mortgage originations revenue +60% / +127% / +72% in successive quarters while volumes were roughly flat to down high single digits in the September quarter; auto and cards grew 11-13% | Mostly one product's price, not breadth |
+| Elite cash generation | Free cash flow $1.034B in fiscal 2026 (+40%), a 42% margin; trailing free cash flow $1.06B | Corroborated |
+| "No share loss in any vertical" (2026-04-28) | Not yet testable: equal fee terms for VantageScore 4.0 began only on 2026-10-01; management itself called a second pull "technically share loss" | Unproven; the test comes with calendar-2027 billing |
+| Buybacks are an attractive use of cash | $3.028B repurchased in fiscal 2026 at an average $1,204, against a price today of $611.59 | Value-destructive in hindsight; roughly half the money's worth of stock |
+| Balance sheet is fine | Net debt $5.06B, book equity about -$3.87B, leverage 3.29 times with a covenant stepping down to 4.0 times from 2026-12-31 | Serviceable but leaves less room if mortgage revenue drops |
+| Software momentum | Platform annual recurring revenue $453M (+72%); but software segment profit has been flat at about $250M | Revenue mix is improving, profit not yet |
 
-**How big is the mortgage business at today's price?** Applying the disclosed mortgage share to each quarter's scores revenue gives about $128M, $299M, $285M and $240M, or roughly $950M for the year. The first quarter was billed before the price roughly doubled to $10. Restating it at $10 gives a full-year run rate of about $1.05-1.08B. That matters when judging forecasts: a fiscal 2027 figure of $830M looks like a 13% fall from the reported year, but it is about 22% below the run rate.
-
-The balance sheet is the weak point. Net debt was $5.06B at 2026-09-30, book equity is negative $3.87B, and the average interest rate is 5.64%. Term loans and the revolving credit line make up 36% of the debt. Interest cost $78M in Q4 alone.
+The headline numbers are real. What the numbers cannot yet show is the one claim that matters now: whether the mortgage price holds when a rival offers a score for 99 cents on equal fee terms.
 
 ## 3. TONE & CONFIDENCE TRAJECTORY
-
-**Declining.** Q4 FY25 was "another fantastic year". Q2 FY26 was confident enough to raise guidance. Q3 FY26 was combative about lenders choosing whichever score helps a borrower. By Q4 FY26 the chief executive was saying "this is not what you were expecting to hear from us today". Specificity dropped from published price lists to a refusal to say whether the average price will go up, down or sideways.
+Trajectory: declining.
+- 2025-11-05: offensive ("driving competition, transparency and cost savings").
+- 2026-01-28: confident, guidance reiterated.
+- 2026-04-28: peak confidence, guidance raised, "do not anticipate share loss".
+- 2026-07-29: confident on results, but the direct license program is stuck "under review".
+- 2026-11-04: defensive. Price freeze for enrolled lenders, buybacks paused, no guidance, refusal to give volume assumptions, and the stated aim is to "retain as much volume as we possibly can". The shift from price to retention language is the clearest signal in the series.
 
 ## 4. GUIDANCE CREDIBILITY
-
-**High on delivery, absent going forward.** Management beat fiscal 2025 guidance on every measure and raised fiscal 2026 guidance in both April and July. It openly describes trimming its internal forecast before publishing, so some sandbagging is by design. The scan's record of seven beats in seven quarters agrees. Today there is no fiscal 2027 target to hold anyone to.
+Through fiscal 2026 the record is strong: guidance was reiterated in January and raised in April and July, and the screener shows 7 of 7 quarterly beats. Reliability on past guidance: High. The problem is forward visibility. Management chose not to guide fiscal 2027 at all, so the reliability record now covers nothing about the period that matters. A long beat record built on annual price increases says little about a year when the price is frozen and private deals replace a public price list.
 
 ## 5. ANALYST PRESSURE POINTS
-
-All of these went unanswered on 2026-11-04:
-
-- whether the blended 2027 mortgage price rises or falls;
-- what mortgage volumes management assumes;
-- what share of 2027 originations is under committed agreements;
-- how the business outside mortgage should grow.
-
-Approval of 10T and of reseller-computed scores by Fannie Mae and Freddie Mac has no date. Earlier questions about share loss were waved away, and share then moved.
+- Mortgage volume and pricing assumptions for fiscal 2027: asked repeatedly on 2026-11-04 and refused.
+- Price versus volume: the answer (keep volume, "take it all into account") implies discounts are possible.
+- The direct license and performance-model programs: still waiting on Fannie Mae and Freddie Mac approval, with no date.
+- Leverage and buybacks: management promised to be "back in" after "a 1- or 2-quarter" pause, with no timeline.
+Analysts' price targets show the worry: the five newest (2026-10-27 to 2026-11-06) range from $650 to $925, against a year average of about $1,222.
 
 ## 6. RED FLAGS / GREEN FLAGS
+Red flags
+- Fiscal 2027 guidance withheld (2026-11-04), the first time in this series.
+- Mortgage price frozen for 2027 for enrolled lenders and moved to private, bespoke deals (2026-10-23 release; 2026-11-04 call).
+- A rival score at $0.99 per score through 2028 (TransUnion, 2026-09-29) with equal fee treatment at Fannie Mae and Freddie Mac from 2026-10-01.
+- $3.0B of buybacks at about $1,204 a share in fiscal 2026, funded partly with term debt, now paused.
+- Insiders: open-market sales only (the general counsel sold 8,500 shares around $700 on 2026-12-02). The CFO's 2026-12-09 filing was a scheduled vesting with shares withheld for tax at $643.17, not a market sale.
 
-- 🔴 TransUnion extended its 99-cent VantageScore 4.0 mortgage price to the end of 2028 (company release, 2026-09-29). That is about 90% below FICO's $10, and it makes the price gap a multi-year fact. Our last record left it out.
-- 🔴 Equifax's finance chief said the 2027 US mortgage market decline would be deeper than the high-single-digit fall flagged in October (MarketBeat, 2026-11-24).
-- 🔴 Guidance and price disclosure were withdrawn just as price became the swing factor (Q4 FY26).
-- 🔴 The general counsel sold 8,500 shares at about $700 on 2026-12-02, roughly 28% of his directly held stock. Open-market insider activity in our data is 37 sales against 2 token purchases of 16 shares in total.
-- 🔴 A $65M accrual to settle the scores antitrust class action (Q4 FY26).
-- 🟢 UWM, one of the two lenders that had moved most toward VantageScore, reaffirmed on 2026-10-06 that it will use FICO scores on all credit pulls in its broker operations.
-- 🟢 Preferred Program sign-ups include PennyMac, loanDepot, Guild, Rate, Fairway and Movement (2026-10-30 to 2026-11-04), then SoFi Bank (2026-12-01).
-- 🟢 The Federal Housing Administration is due to use 10T from 2027-01-01.
-- 🟢 Outside mortgage, where VantageScore has long been available free, auto scores revenue grew 11% and cards and personal loans 12% in Q4.
+Green flags
+- Scores segment margin about 90% and fiscal 2026 free cash flow of $1.034B.
+- Lenders keep enrolling in the Preferred Program: PennyMac, loanDepot, Guild, Rate, Fairway and Movement by early November, SoFi Bank on 2026-12-01, and Freedom Mortgage and CrossCountry Mortgage on 2026-12-08. Each enrolled lender commits to keep pulling FICO scores.
+- The Federal Housing Administration (FHA) will accept FICO Score 10T from 2027-01-01.
+- Non-mortgage scores (auto +11%, cards and personal loans +12% in the September quarter) are growing without mortgage-style price disputes.
+- Software platform recurring revenue up 72% to $453M.
 
 ## 7. HIDDEN SIGNALS
-
-- "Bespoke" and "tailored" replaced the published price. Private deals usually favour the largest buyers.
-- Management says the Preferred Program is not exclusive: an enrolled lender can still buy VantageScore. Sign-ups therefore protect the FICO pull better than they protect share of delivered loans.
-- FICO named a President of B2B Scores on 2026-11-17. A product that once sold itself through the bureaus now needs its own sales leader.
-- Buybacks were paused for "a 1- or 2-quarter thing" while debt comes down, so a regular buyer of the stock is absent.
+- Vocabulary moved from "price" to "program". The Preferred Program bundles Classic FICO and 10T at a frozen price; bundling is how a company defends volume when it cannot raise price.
+- "Bespoke pricing by customer" (an analyst's phrase that management did not push back on) means the public $10 list price is no longer the realized price for large lenders. The end of price disclosure makes the March 2027 quarter the first real read.
+- Management still calls the stock's margin of safety "as great as it's ever been", yet halted buybacks. Words and actions disagree.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
+Trajectory: deteriorating. The business is still superb at the company level, but the single engine of its recent growth, the annual mortgage price increase, has stopped, and management has removed the forward visibility investors relied on. The most important thing to weigh before sizing: the first quarter billed at calendar-2027 prices (January to March 2027, reported around 2027-04-28) will show whether mortgage revenue falls a little (price and volume mostly held) or a lot (discounts plus VantageScore share). Until then the valuation rests on a guess.
 
-**Trajectory: deteriorating.** Operations are excellent. Pricing power, visibility and the record on buybacks have all worsened.
-
-The most important thing to weigh is that fiscal 2026 profit rests on a $10 mortgage score that now competes with a 99-cent alternative on equal fee terms. The first quarter billed at 2027 prices is January to March 2027, expected to be reported around 2027-04-28. The January report will still show the old pricing.
-
-**Moat.** FICO's advantage is being the industry standard, reinforced by switching costs and, in mortgages, by past regulatory exclusivity. Returns are still very high (return on invested capital about 47%, scores margin 90%) and have not yet fallen. But the exclusivity behind the mortgage price increases has gone, so the moat is narrow and narrowing there. It looks intact in cards, auto and personal loans. The threat is competition opened up by regulators. It is material, not terminal, and the lower share price reflects a real loss of pricing power more than simple fear.
+Moat: the moat is a regulatory and switching-cost moat (the FICO score is embedded in lender models, investor pricing and securitization). In cards, auto and personal loans it looks wide and stable. In mortgages it is narrowing: the regulators who embedded the score have now put a rival on equal terms, and the price that drove the returns is frozen. Returns are still high (return on invested capital 47%, gross margin 86%), but the mortgage piece that lifted them is the piece under attack, so the overall read is a narrow moat that is eroding. The secular threat is material rather than terminal: this is a regulatory opening of the mortgage standard, not a technology that makes credit scores obsolete. The cheapness is partly a fear discount and partly a real reset of the mortgage profit pool; the April 2027 numbers will say which part is larger.
 
 CREDIBILITY_SCORE: 4 | TRAJECTORY: DETERIORATING | MOAT: NARROW | MOAT_TREND: ERODING | SECULAR_THREAT: material

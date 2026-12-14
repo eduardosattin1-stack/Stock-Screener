@@ -49,11 +49,13 @@
   "trajectory": "PIVOTING",
   "source": "opus_fr_mod",
   "transcript_source": "fmp",
-  "numeric_gate": "REJECT",
-  "numeric_gate_reasons": [
-    "G1A_PRICE_MISMATCH(8%)"
-  ],
+  "numeric_gate": "PASS",
+  "numeric_gate_reasons": [],
   "computed": {
-    "price_drift_pct": 8.11
+    "price_drift_pct": 2.89,
+    "bear_return_pct": -29.32,
+    "floor_distance_pct": 29.32,
+    "rr_ratio": 0.3,
+    "expected_return_pct": 8.85
   }
 }

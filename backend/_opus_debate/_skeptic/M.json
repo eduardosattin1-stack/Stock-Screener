@@ -1,0 +1,17 @@
+{
+ "symbol": "M",
+ "verdict": "REFUTED",
+ "kill_fact": "Terminal-erosion moat check fails: no primary-source evidence of durable pricing power. The FY2025 10-K (filed 2026-03-27) shows revenue of $22.62B against $25.45B in FY2022, a 3-year decline of about 11% as stores close. Gross profit fell from $9.27B (40.3% of revenue) in FY2024 to $8.27B (36.5%) in FY2025, while SG&A stayed flat at about $8.2-8.3B, so the company is losing price/mix while its cost base holds. On FMP EBIT of $0.95B and invested capital of about $8.6B (equity $4.81B plus net debt including leases $3.78B, Q3 FY2026 10-Q filed 2026-12-02), the after-tax return is roughly 8%, near or below a retailer's cost of capital. Q3 FY2026 (release 2026-12-02): comps slowed to +1.0%, the Macy's nameplate was flat, Reimagine stores were negative, and Q4 EPS guidance of $1.50-1.65 came in below the street. That is a melting nameplate priced at a terminal multiple, not mispriced cheapness. The catalyst is SOFT_EXTENDED, so there is no hard event to unlock the $24 base.",
+ "corrections": "Load-bearing balance-sheet inputs verify against the Q3 FY2026 10-Q (2026-10-31): cash $1.220B, debt excluding leases $2.433B (34M short + 2,399M long), net debt excluding leases $1.213B, lease liabilities $2.564B, total net debt $3.777B. The share count of about 270M diluted is consistent. Nothing numeric moved. Since 2026-12-03 plaintiff firms (Pomerantz, SBS Law) have announced investor 'investigations'; no lawsuit has been filed, so this is not yet a disqualifier, but it is an overhang.",
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "Macy's FY2025 Form 10-K, filed 2026-03-27 (via FMP income-statement): revenue $22.621B, gross profit $8.267B, SG&A $8.240B, diluted EPS $2.32; FY2024 revenue $23.006B, gross profit $9.266B; FY2022 revenue $25.449B",
+  "Macy's Q3 FY2026 Form 10-Q balance sheet as of 2026-10-31, filed 2026-12-02 (via FMP): cash $1.22B, long-term debt $2.399B, short-term debt $0.034B, lease obligations $2.564B, equity $4.809B",
+  "Macy's Q3 FY2026 results press release, Business Wire, 2026-12-02: comps +1.0%, Q4 adjusted EPS guided to $1.50-1.65",
+  "Pomerantz LLP investor alerts, 2026-12-03/08/10, and SBS Law, 2026-12-08: investigations only, no complaint filed"
+ ],
+ "carried_from_book": "regime"
+}

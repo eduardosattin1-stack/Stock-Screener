@@ -1,0 +1,16 @@
+{
+  "symbol": "PRI",
+  "verdict": "CONFIRMED",
+  "kill_fact": null,
+  "corrections": "No load-bearing number moved. Verified: price $262.31 and market cap $7.96B (=30.35M shares, matching the record); Q3 2026 diluted EPS $6.76 / adjusted $6.77 on net income $209.1M (10-Q filed 2026-11-05); $500M 2027 buyback announced 2026-11-23 (~6% of market cap); HBI -0.6% y/y in October (2026-11-30 release). The bear case (sales force guided down ~3%, issued policies -8-10%, lapses above reserve assumptions, rising equity-market sensitivity via ISP, decelerating EPS growth) is real and documented but is a growth/multiple risk, not a kill: at ~9.7x Q3-annualized EPS with ~$930M TTM FCF and a ~6% buyback yield, the $295 base (~11x) does not rest on a stale anchor, and no litigation, covenant, dilution or regulatory disqualifier was found. Caveat already in the record: the screen's $2.4B net cash is mostly regulated subsidiary cash; only ~$600M holdco cash is distributable - the base SoP must not count the rest. Discount to base is only ~11%, below the 20% STEP-3a entry floor, so this is a hold/watch case, not a buy-now.",
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "FMP income statement Q3 2026 (10-Q filed 2026-11-05): revenue $901.7M, net income $209.1M, diluted EPS $6.76, diluted shares 30.82M",
+    "Business Wire 2026-11-04: Primerica Q3 2026 results - investment sales +19%, client assets $140B, $969B term life face in force",
+    "Business Wire 2026-11-23: Primerica announces $500 million share repurchase program for 2027",
+    "Business Wire 2026-11-30: Primerica Household Budget Index 99.9% in October, down 0.6% y/y; FMP quote 2026-12-14 $262.31, mkt cap $7.96B"
+  ]
+}

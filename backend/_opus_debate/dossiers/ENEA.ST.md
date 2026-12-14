@@ -1,6 +1,6 @@
 # Enea AB (ENEA.ST): a deep dive on management and the setup
 
-As of 2026-12-07. Share price SEK 62 on the Stockholm listing. Sources: five earnings calls (2025-10-23 to 2026-10-22), the Q3 2026 interim report (2026-10-22), and company releases to 2026-11-30.
+As of 2026-12-14. Share price SEK 57.90 on the Stockholm listing (FMP live quote, 2026-12-14). Sources: five earnings calls (2025-10-23 to 2026-10-22), the Q3 2026 interim report (2026-10-22), and company releases to 2026-12-04. This refreshes our 2026-12-07 review; no new company results have been published since, so the analysis below is unchanged except where dated.
 
 **The short version.** Enea sells software that phone companies, security vendors and, increasingly, governments use to inspect and protect network traffic. It is profitable and lightly indebted, but it has not grown reported sales in three years. Management says 2026 is an investment year ahead of 10% annual growth. The latest quarter went the wrong way, and it went wrong in the products that are meant to grow. Cash flow looks strong on the headline, but less so after the development spending that the headline leaves out.
 
@@ -69,10 +69,10 @@ The screener's 43% earnings-beat rate fits this picture. There is no sign of del
 ## 7. HIDDEN SIGNALS
 
 - **New reporting lines.** The move to five product groups in April was a real gain in transparency. It is also what exposes the third-quarter weakness in the growth products.
-- **Buyback pace.** Treasury shares rose by about 34,400 between the end of September and 27 November. That is under SEK 2m of the SEK 20m approved.
+- **Buyback pace.** Treasury shares rose from 462,207 at the end of September to 513,880 on 4 December 2026 (company release for 30 November to 4 December, which bought 17,280 shares). That is roughly SEK 2.8m of the SEK 20m approved on 10 November, and leaves 18,734,082 shares outstanding. The pace has picked up but remains too small to move the price on its own.
 - **Debt timing.** The EUR 25m loan signed on 16 December 2024 runs three years, so it needs refinancing by December 2027. SEK 83m of the SEK 150m overdraft is also in use.
 - **Incoming finance chief.** Sophie Reinius was finance chief and acting chief executive at Formpipe during a restructuring. A new finance chief sometimes resets receivables or capitalized costs. That is a possibility to watch, not a forecast.
-- **An unexplained rally.** The shares rose from SEK 52.8 on 2 December to SEK 62 on 7 December on heavy volume. We found no company release behind it.
+- **An unexplained rally, partly reversed.** The shares rose from SEK 52.8 on 2 December to SEK 62 on 7 December on heavy volume, with no company release behind it. They have since drifted back to SEK 57.90 by 14 December on thinner volume. A web search on 2026-12-14 found only buyback notices; the FMP news feed was empty.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 

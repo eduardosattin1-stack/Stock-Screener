@@ -1,23 +1,20 @@
 {
-  "symbol": "1605.T",
-  "verdict": "REFUTED",
-  "kill_fact": "MOAT: INPEX's returns follow the oil price and an accounting gain, not pricing power. At its own opening 2026 budget ($63 Brent, 151 yen per dollar, 330bn yen profit) management told analysts on 2026-02-12 that return on equity would be about 7%, below its 8% cost of equity, and return on invested capital about 6%, level with its 6% cost of capital. That budget already included about 90bn yen of what management calls the 'profit booster': past currency translation gains moved from equity into profit, plus investment incentives. The translation part adds nothing to book value. Without the 90bn, return on equity at $63 is about 5%. The 2026 rise to a reported 9.8% return on capital and 11.3% return on equity comes with Brent assumed at $90 and about 100bn yen of booster (2026-08-07 call). No primary source shows durable pricing power or returns rising at a constant oil price, so the moat screen's default stands.",
-  "corrections": [
-    "EARNINGS ANCHOR: the bear case leans on 394bn yen earned in 2025 at $67.80 Brent as proof that the downside is mild. About 80bn yen of that was the profit booster (2026-02-12 call). Excluding it, 2025 profit was about 314bn yen, roughly 6.5% on equity. Management's own 'core' 2025 profit, restated to $63 and 151 yen and without one-offs, was 312.3bn yen. The bear case's 310bn yen is therefore close to the company's ordinary $63 budget with the booster included, not a severe case. No price level is changed here: the company does not split the booster between translation gains and incentives, or by segment, in the sources read. Management says the recycling can continue for 7 to 10 years if the exchange rate allows (2026-08-07).",
-    "AUSTRALIAN GAS RESERVATION IS NOW LAW, NOT AN UNDATED PROPOSAL: Parliament passed the Domestic Gas Reservation Bill 2026 on 2026-11-27. Exporters need licences for cargoes from 2028-01-01, with a standard obligation of 20% of covered exports, subject to adjustment. The record lists legislation of this policy as something that would confirm the bear case. Whether and how far it binds Ichthys is NOT settled: the plant is near Darwin, outside the Western Australian state scheme; relief for contracts signed by 2025-12-22 needs ministerial approval; INPEX says it is still reviewing the bill. Press sources only; the bill text was not read.",
-    "RETURN ON CAPITAL: the record's 4.9% for 2025 is the data vendor's calculation. The company's own figure is 7.3% for 2025 against a 6% cost of capital (2026-02-12 call), so 'below cost of capital' is not true on the company's measure for 2025 or 2026. It becomes break-even at $63 Brent, with the booster included.",
-    "NET DEBT is 1,214.1bn yen at 2026-09-30, not the 1,102bn yen at 2026-06-30 in the record. The company's reported 2026 forecast is operating cash flow of 1,206bn yen less investing outflow of about 1,000bn, or 206bn of free cash flow (the record has about 141bn). That still does not cover the 273bn yen of announced shareholder returns. The investing outflow includes about 365bn yen set aside for Abadi, so part of it is cash reserved rather than spent.",
-    "2026 FORECAST raised from 510bn to 550bn yen on 2026-11-12, with full-year Brent assumed at $90.0 (was $81.4). Ichthys volume and translation gains helped as well as price. About 1 to 1.5 months of Ichthys maintenance is planned for 2027 and there is no formal 2027 guidance.",
-    "PRICE: 3,447 yen on 2026-12-07 against 3,502 in the record. Book value is about 4,310 yen per share, so the 4,250 yen base value asks for about 0.99 times book from a business earning about 7% on equity at $63 Brent."
-  ],
-  "correction_severity": "material",
-  "kill_scope": "moat",
-  "revised_fv_px": null,
-  "corrections_typed": [],
-  "evidence": [
-    "INPEX FY2025 results call, 2026-02-12 (FMP transcript): 330bn yen budget at $63 / 151 yen gives ROE 7% vs 8% cost of equity and ROIC 6.0% vs 6% WACC; 2025 ROIC 7.3%; 2025 core profit 312.3bn yen; profit booster about 80bn yen in 2025 and about 90bn yen budgeted for 2026",
-    "INPEX first-half 2026 results call, 2026-08-07 (FMP transcript): about 100bn yen of translation-gain recycling and investment incentives inside the 510bn yen forecast; CEO on the 20% gas reservation proposal and 'business environment deterioration' in Australia",
-    "INPEX financial results summary, 2026-11-12 (inpex.com/english/ir/financial/summary.html): nine-month profit 407.6bn yen, Ichthys segment 300.9bn; forecast raised to 550bn yen; Brent assumption $90.0; equity attributable to owners 4,955.5bn yen. Net debt 1,214.1bn yen from the FMP balance sheet at 2026-09-30. ROIC 9.8%, ROE 11.3% and cash-flow forecast via Investing.com's summary of the Q3 slides (secondary; the slide PDF could not be read)",
-    "Secondary press on the Domestic Gas Reservation Bill 2026, passed 2026-11-27: Baird Maritime (20% obligation from 2028-01-01, contract-relief test, Ichthys outside the Western Australian scheme) and Hellenic Shipping News (INPEX statement that it is reviewing the bill)"
-  ]
+ "symbol": "1605.T",
+ "verdict": "REFUTED",
+ "kill_fact": "Moat alert not cleared: INPEX is a commodity price taker with no primary-source evidence of pricing power, and its return on invested capital has stayed below any reasonable cost of capital for five straight years (FMP annual key metrics: ROIC 4.0% FY2021, 6.5% FY2022, 5.0% FY2023, 5.5% FY2024, 5.0% FY2025; ROE 7.1-11.5%). Host governments take most of the barrel (FY2025 tax burden 0.34, i.e. ~66% of pre-tax profit goes to tax). The discount to book (P/B ~0.76 = 3,753bn market cap vs 4,956bn parent equity at 2026-09-30) is therefore largely earned, not mispricing. The only 'rising returns' are the 2026 oil spike: TTM EPS 436.7 yen (Q4-25 85.45 + Q1-26 94.08 + Q2-26 132.33 + Q3-26 124.85) is a peak-tape anchor while Brent has fallen from ~$116 to ~$86, and the 70%-of-profit Ichthys asset carries live Australian gas-reservation / tax risk the company itself could not quantify (2026-08-07 call). Cheapness is structural, not edge.",
+ "corrections": [
+  "The deterministic screen's 'gross-margin eroding' flag is NOT supported by the quarterly filings: gross margin was 55.4% (Q3-25), 52.5% (Q4-25), 53.7% (Q1-26), 59.8% (Q2-26), 58.8% (Q3-26). The kill rests on sub-cost-of-capital returns and absent pricing power, not on margin erosion.",
+  "Load-bearing numbers verify: net debt 1,214.1bn yen at 2026-09-30 (debt 1,396.5bn less cash 182.4bn); price 3,265 yen; implied ~1,150m shares (3,753bn market cap / 3,265), so sop_bear's 2,620bn / ~2,280 yen per share arithmetic is consistent. No level moved."
+ ],
+ "correction_severity": "minor",
+ "kill_scope": "moat",
+ "revised_fv_px": null,
+ "corrections_typed": [],
+ "evidence": [
+  "INPEX quarterly balance sheet 2026-09-30 (via FMP statements): total debt 1,396,477m yen, cash 182,373m yen, net debt 1,214,104m yen, parent equity 4,955,504m yen, minority interest 255,024m yen",
+  "INPEX quarterly income statements Q3-2025 to Q3-2026 (via FMP): EPS 58.72 / 85.45 / 94.08 / 132.33 / 124.85 yen; gross margin 52.5-59.8%; Q3-26 tax 153.2bn on pre-tax 309.0bn (~50%)",
+  "INPEX annual key metrics FY2021-FY2025 (via FMP): ROIC 4.0% / 6.5% / 5.0% / 5.5% / 5.0%, ROE 7.1% / 11.5% / 7.6% / 8.9% / 8.3%",
+  "INPEX H1-2026 earnings call 2026-08-07 (per forensic dossier): CEO described Australian domestic gas reservation (~20% of LNG exports) and higher foreign-producer tax discussions; impact not quantified"
+ ],
+ "carried_from_book": "regime"
 }

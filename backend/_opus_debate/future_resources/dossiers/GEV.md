@@ -1,89 +1,73 @@
 # GE Vernova (GEV) — a deep dive on management and the setup
 
-*Prepared 2026-11-10. Price used: $769.51 (NYSE, USD, FMP live quote 2026-11-10, down 7.2% on the day and about 36% below the 52-week high of $1,195.94). Transcripts read: Q3-2025 / Prolec call (2025-10-22), Q4-2025 (2026-01-28), Q1-2026 (2026-04-22), Q2-2026 (2026-07-22), Q3-2026 / Trench call (2026-10-28).*
+*Prepared 2026-12-14. Price used: $684.93 (NYSE, USD, FMP live quote 2026-12-14). Sources: five earnings-call transcripts (2025-10-22 through 2026-10-28; the middle of each call is omitted in our copy), the screener metrics block, FMP statements, and the company's third-quarter 2026 press release as reported 2026-10-28.*
 
-**Bottom line up front.** This is not a mining promoter; it is the world's largest installed base of heavy-duty gas turbines plus a fast-growing grid-equipment business, run by a management team whose numbers have repeatedly come in above its own guidance. The forensic risk is not fabrication, it is *flattering optics*: trailing earnings are inflated by two one-off accounting gains, and trailing free cash flow is inflated by customer down payments. Strip those out and the business is excellent but no longer cheap.
+**Bottom line.** GE Vernova is not a promoter story. It is a heavy-equipment franchise with the world's largest installed base of gas turbines, a backlog that has grown from $116 billion at the spin-off to about $197 billion at the end of September 2026, and a management team that has raised guidance on almost every call we read. The forensic questions are not about honesty; they are about how much of today's cash and earnings is borrowed from the future (customer down payments) and how late in the turbine cycle we are.
 
 ## 1. NARRATIVE ARC
 
-- **Q3-2025 (Oct 2025):** the story is a gas-turbine sell-out plus the $5.275B purchase of the remaining 50% of Prolec GE (North American transformers, about $3B revenue at ~25% EBITDA margin). Gas backlog and slot reservations (paid, non-refundable deposits that hold a future production slot) were 62 GW.
-- **Q4-2025 (Jan 2026):** total backlog $150B (+$31B in the year); gas under contract 83 GW; "we expect to reach approximately 100 gigawatts under contract in '26." The negative is acknowledged up front: the US halt of offshore wind on 2025-12-22 forced an extra Vineyard Wind accrual. Dividend doubled, buyback lifted from $6B to $10B.
-- **Q1-2026 (Apr 2026):** 100 GW under contract, target raised to 110 GW; the $200B backlog goal pulled forward from 2028 to 2027; 2026 orders "priced 10 to 20 points higher than our Q4 2025 orders." Nuclear enters the story (Darlington BWRX-300 basemat, a US-Japan "up to $40 billion" framework).
-- **Q2-2026 (Jul 2026):** 116 GW, target 125 GW; capacity plan raised to 30 GW per year by 2030 "all funded by customer down payments"; year-to-date free cash flow ~$10B.
-- **Q3-2026 (Oct 2026):** backlog ~$197B; $9B Trench acquisition (bushings, instrument transformers, coils; 13x 2028 EBITDA before synergies, close late 2027); buyback doubled to $20B. Power margin 21% in the seasonally weakest quarter.
+- **October 2025 (third quarter 2025):** the story was "buy the rest of Prolec" — a $5.275 billion purchase of the other half of the North American transformer joint venture, funded half with debt. Gas demand was framed through slot reservation agreements (paid deposits that hold a future production slot) growing faster than firm orders.
+- **January 2026 (full-year 2025):** the tone became one of scale: 83 gigawatts of gas turbines under contract, a $150 billion backlog, $8 billion of margin added to the equipment backlog in one year, and "approximately 100 gigawatts under contract in '26." The one bad item was offshore wind — the U.S. halt of offshore activity on 2025-12-22 forced an extra accrual on Vineyard Wind.
+- **April 2026 (first quarter):** 100 gigawatts reached a quarter early, the $200 billion backlog target pulled forward from 2028 to 2027, and pricing guided "10 to 20 points higher" per kilowatt than late-2025 orders. Nuclear small modular reactors (SMRs) entered the story with up to $40 billion of U.S.-Japan government support for the GE Vernova Hitachi program.
+- **July 2026 (second quarter):** 116 gigawatts under contract, a $176 billion backlog, capacity plans lifted to 30 gigawatts a year by 2030, and the first explicit year-to-date free cash flow of "approximately $10 billion."
+- **October 2026 (third quarter):** about $197 billion backlog, a second large acquisition (Trench Group, $9 billion, about 13 times its expected 2028 EBITDA — earnings before interest, taxes, depreciation and amortization), and the buyback doubled to $20 billion after buying 15.6 million shares at "an average price of approximately $635."
 
-The arc expands steadily from "sold-out turbines" to "a full electrification platform" (Prolec, Trench, solid-state transformers, medium-voltage UPS). Nothing material was quietly dropped except the aspiration to close long-term framework agreements (see section 5). Wind went from a drag to "turned profitable" on services.
+The arc is consistent expansion. What has quietly changed is the mix of what drives the story: from "gas is sold out" to "Electrification plus acquisitions," and from margins to cash deployment. Wind has moved from a turnaround to a contained problem.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 
-| Claim | Evidence (FMP statements) | Verdict |
+| Management claim | What the numbers show | Verdict |
 |---|---|---|
-| Strong profitable growth | Revenue Q3-26 $12.64B vs $9.97B Q3-25 (+27% reported); gross margin 24.6% vs 19.0% a year earlier | Matches |
-| Margin expansion "just the beginning" | Company-reported adjusted EBITDA margin 15.4% in Q3-26, +690bp organically; 2026 guide raised to 13.5-14.5% | Matches, but the absolute level is still mid-teens, not the 22% the screener proxy implies |
-| TTM EPS $38.00 | Q4-25 net income $3.66B included a $2.57B *tax benefit*; Q1-26 included ~$4.9B of non-operating gains (consistent with remeasuring the existing 50% Prolec stake at acquisition). Underlying Q2+Q3-26 diluted EPS was $2.47 + $4.81 | The headline EPS is roughly double the run-rate. The "-18.6% consensus forward EPS growth" is these one-offs rolling off, not a business decline |
-| "~$10B free cash flow year to date" (Q2) / 2026 FCF guide $16-17B | Operating cash flow Q1-Q3-26 = $16.7B, of which working-capital inflow = $15.7B, mostly "other working capital" (customer deposits and progress payments) of ~$17.9B | Real cash, but it is customers' money advanced against future deliveries. It is a liability to deliver turbines, not distributable profit |
-| Net cash ~$14B | Cash $16.76B vs debt $2.83B at 2026-09-30; October buyback ~$1.3B since; Trench needs ~$4.5B of cash at close | Genuine, but deposit-funded and partly spoken for |
-| Capital-light capacity growth | TTM capex ~$1.7B on ~$44B revenue (under 4%) | Matches |
-| Buyback "with excellent returns" | 15.6M shares at ~$635 average; share count 276M diluted (Q4-25) to 268M (Q3-26) | Matches. Bought below today's price |
+| "Strong growth" (every call) | Revenue grew about 9% in fiscal 2025 to $38 billion; trailing-twelve-month (TTM) revenue is $44.0 billion, +16.9% year over year; third-quarter 2026 revenue $12.6 billion, +27% reported, +18% organic | Matches |
+| Margin expansion "just the beginning" (2026-10-28) | Company adjusted EBITDA margin guidance for 2026 raised to 13.5-14.5% (third quarter 15.4%), up from about 10.5% in the first half; fiscal-2025 gross margin 19.8% and expanding | Matches — but note our screener's 23.5% EBITDA margin proxy is far above the company's adjusted figure (see below) |
+| "$17 billion in cash" and record free cash flow | TTM free cash flow $17.1 billion on $44 billion of revenue (39% of sales). The third-quarter press release attributes $5.3 billion of that quarter's $5.4 billion free cash flow to working capital, "mainly from customer down payments and power slot reservations" | Real cash, but largely prepaid by customers; it will reverse as turbines ship |
+| EPS up sharply | TTM diluted EPS $38.00 vs fiscal-2025 $17.69; consensus forward EPS growth is minus 18% | The TTM figure contains one-off items (tax benefits; disposition gains — the company reported $1.5 billion of disposition proceeds in the first half). Do not capitalise $38 |
+| "Disciplined capital allocation," at least one-third of cash to shareholders | $3.6 billion returned in 2025, about $4 billion by mid-2026, the $10 billion buyback largely used at about $635 average; two acquisitions totalling about $14.3 billion | Matches the words; whether the buyback at $635-$900 and Trench at 13x were good prices is the open question |
+| Commodity costs protected | "From when we take orders... we lock in with the suppliers the price... long-term service contracts... have material escalators" (2026-01-28) | Consistent with a measured gas-price sensitivity close to zero (two-year beta to natural gas -0.11) |
 
-The screener's "ROIC -2.5%", "DCF fair value $142.8" and "-100% margin of safety on every model" are artefacts: the ROIC and DCF inputs are distorted by the one-off gains, the deposit build and a still-low fiscal-2025 margin base. They are not evidence of a value trap; they are evidence that backward-looking valuation models cannot price a backlog-driven inflection.
+**Proxy versus reported figure.** The screener's TTM EBITDA of $10.3 billion (23.5% margin) is a GAAP-derived figure that includes non-operating gains; the company's own adjusted EBITDA guidance for 2026 implies roughly $6.3-6.9 billion. The proxy overstates the run-rate earnings base by about half. All valuation work below uses the company-reported adjusted basis.
 
-## 3. TONE & CONFIDENCE TRAJECTORY — Rising (with a deliberate humility register)
+## 3. TONE & CONFIDENCE TRAJECTORY
 
-- Q4-25: "a combination of humility and hunger."
-- Q1-26: "there is no company better positioned to serve and transform the global electricity system."
-- Q2-26: "the early stages of a multi-decade growth opportunity."
-- Q3-26: "no one inside GEV is satisfied with where we are."
+**Rising, with deliberate humility.** October 2025: "we like our chances." January 2026: "humility and hunger." April 2026: "there is no company better positioned." July 2026: "early stages of a multi-decade growth opportunity." October 2026: "no one inside GEV is satisfied with where we are... we are early in our margin expansion acceleration." Guidance became more specific over time (gigawatts under contract, dollars per kilowatt pricing bands, switchgear unit counts). There is no shift to defensive language; the only defensive passages concern wind and the timing of SMR deals ("it may take a little while before they translate to announcements," 2026-01-28).
 
-Guidance specificity *increased* over time (gigawatts under contract, $/kW pricing bands, annual output by year). No shift to defensive cost language. The one note of caution came outside the calls: the CEO flagged state pushback on data-center builds at a Bernstein conference in mid-2026 (press reports), and the stock fell.
+## 4. GUIDANCE CREDIBILITY
 
-## 4. GUIDANCE CREDIBILITY — High
-
-- Gas under contract: guided ~100 GW for end-2026 in January; reached 100 GW by Q1, 116 GW by Q2.
-- $200B backlog: pulled forward a year and essentially reached (~$197B) by Q3-26.
-- 20 GW annualized gas output: promised for mid-2026, delivered on time.
-- 2026 guidance raised at Q4-25, Q2-26 and Q3-26 (revenue now $46.5-47.5B, FCF $16-17B, from $11.5-12.5B).
-- Screener: EPS beat 5 of 7 quarters (71%).
-
-There is a mild sandbagging pattern ("we're often trying to provide floors on day 1 and then to build off of them" — Q3-25), which is the benign kind.
+- Gigawatts under contract: guided "approximately 100" for end-2026 in January; reached 100 in the first quarter, 116 in the second, and the company now guides at least 130 by year-end, with 15-20 gigawatts of fourth-quarter contracts said at the Goldman Sachs conference on 2026-12-03. Over-delivered.
+- Backlog of $200 billion: guided for 2028 (January), pulled to 2027 (April), essentially reached in the third quarter of 2026. A $250 billion-plus target for 2027 was given on 2026-12-03.
+- 2026 free cash flow: guidance raised from $11.5-12.5 billion to $16-17 billion in October.
+- Gas output: "substantial step-up in 3Q '26" promised in January; the third-quarter call reports the first quarter of 5-gigawatt shipments. Delivered.
+- Earnings beats: 5 of the last 7 quarters (71%). Reliability: **High**, with a visible habit of giving floors and raising them ("we're often trying to provide floors on day 1," 2025-10-22) — a mild sandbagging pattern.
 
 ## 5. ANALYST PRESSURE POINTS
 
-1. **Slot reservations vs firm orders** (Q3-25, Q2-26): analysts pushed on whether reservations are softer than backlog. Management's answer is consistent and verifiable in cash: deposits are "nonrefundable." The Q3-26 answer to a direct question on financing stress or exit requests was "No."
-2. **Framework agreements** (Q1-26): "roughly 30 to 35 framework agreements, but we have not closed one to date." This is the one recurring promise that has not converted — hyperscalers are buying "by the drink," which is good for price and bad for long-dated volume certainty.
-3. **Peak orders** (Q2-26, Jefferies): the "is 2026 the order peak?" question is now explicit. Management pivots to SRA-to-order conversion rather than answering on 2027 gigawatt intake.
-4. **Aeroderivative mix** (Q3-26, BMO): about 120 aeroderivatives booked in two quarters; management says Q4 will be lighter and $/kW will dip. Aeros are a bridge product; the mix tailwind to pricing reverses.
-5. **Small/modular competition** (Q3-25, Q2-26): management concedes it cannot size how much supply smaller machines, engines and fuel cells will add in 5-6 years.
+1. **Peak orders and industry capacity.** Goldman Sachs (2026-04-22) noted a competitor refusing orders beyond 2030; Jefferies (2026-07-22) asked about "peak 2026 order"; Goldman again on industry capacity. Management's answer is that heavy-duty supply and demand are "very balanced" for six years, but it concedes it is "a little harder for me to know" how much smaller-turbine supply will appear. This is exactly the point Rothschild Redburn seized on 2026-12-04 (downgrade to Neutral, target cut from $1,200 to $590, citing "substantial oversupply" in gas turbines into the 2030s).
+2. **Slot reservations versus orders.** Wells Fargo (2025-10-22) asked why backlog growth was mostly reservations. Management says reservations carry non-refundable deposits but admits the classification "is more our classification than the customers." Reassuring on cash, but it means part of the "under contract" count still depends on customers securing gas supply, permits and construction contractors.
+3. **Framework agreements.** Roughly 30-35 multi-year framework deals were "in conversation" in April 2026 and none had closed. Large customers want today's prices locked for five years — a sign they expect prices to soften later.
+4. **Customer financing stress.** Morgan Stanley (2026-10-28) asked directly; answer: "No, David, we're not." Worth re-asking every quarter given AI-capex worries.
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-Red:
-- Headline earnings and FCF quality (section 2) — the screener and some screens read a $38 EPS and $17B FCF that the business does not earn on a recurring basis.
-- Two large acquisitions in 12 months near a cyclical high: Prolec $5.3B (Q3-25) and Trench $9B at 13x 2028 EBITDA (Q3-26), the latter paid in part with deposit-funded cash and new debt.
-- Open-market insider selling only: 0 buys vs 3 sells (12,452 shares).
-- Offshore wind remains a loss-making tail (Vineyard Wind accrual Q4-25; Dogger Bank B/C through 2027).
-- Concentration in one demand narrative: ~20% of gigawatts are data-center direct, but the stock trades as an AI-power proxy (-7% today on a data-center plan revision headline; post-midterm sell-off).
-
-Green:
-- Repeated guidance raises with numbers that land.
-- Pricing power: H1-26 gas orders priced >20% above Q4-25.
-- A services annuity: power services backlog $70B at Q4-25; each HA unit "generates $0.5 billion of revenue over 20 years" (Q3-26 Q&A).
-- Commodity input costs locked with suppliers at order; service contracts carry escalators (Q4-25) — this is why the stock's two-year beta to natural gas is about -0.09.
-- Buyback executed well below today's price.
+- 🔴 Free cash flow is front-loaded by customer down payments (third quarter 2026: $5.3 billion working-capital benefit). The cash pile partly belongs to future deliveries.
+- 🔴 Capacity is being raised into the boom: 20 gigawatts a year now, 24 in 2028, 30 in 2030 (2026-07-22), while competitors (Siemens Energy, Mitsubishi, and Caterpillar on smaller units) are also expanding. Classic late-cycle behaviour in capital goods, even if "funded by customer down payments."
+- 🔴 Buyback executed at about $635 average and continued in October 2026 near $900; the stock now trades at $685. Not a disaster, but not buying at the bottom either.
+- 🔴 Open-market insider activity: 0 buys versus 3 sells (12,452 shares).
+- 🔴 Offshore wind: U.S. halt on 2025-12-22 and the Vineyard Wind accrual; Dogger Bank B and C run "through the better part of 2027."
+- 🟢 Pricing: first-half 2026 gas orders priced more than 20% above fourth-quarter 2025 orders; services transactional orders per unit rising "by double digits annually."
+- 🟢 Services annuity: power services backlog $70 billion at end-2025; each HA turbine generates about $0.5 billion of service revenue over 20 years (third-quarter 2026 call).
+- 🟢 Balance sheet: net cash $13.9 billion at 2026-09-30 against $2.8 billion of debt.
+- 🟢 Wind turned profitable in the third quarter of 2026 on services.
 
 ## 7. HIDDEN SIGNALS
 
-- "Floors on day 1" language signals conservative guidance policy.
-- The shift from "sold out through 2028" (Q4-25) to "mostly sold out through 2030 ... more than half of 2031" (Q2-26) means new orders now fill slots five years out: today's pricing will not hit revenue until 2030-31, so the margin trajectory to 2028 is already largely locked in the backlog, and the risk is whether 2031+ demand holds.
-- The deliberate choice to keep reservations out of backlog until EPC, gas supply and permits are visible is a conservative accounting signal.
-- Trench is described as a capability purchase ("technical excellence and a strong management team") — a premium multiple for a component supplier is justified with vertical-integration language.
+- The language moved from "orders" to "gigawatts under contract," a broader metric that mixes firm orders and reservations. Management has promised that orders will exceed reservations in the second half of 2026 — that crossover is the cleanest test of demand quality.
+- Electrification is increasingly the growth narrative (data-center orders over $5 billion in the first half of 2026, more than double 2025), and acquisitions (Prolec, Trench) now carry part of the growth. Acquired growth at 13x EBITDA is fine in a boom and expensive in a downturn.
+- The comment that a larger share of aeroderivative turbines (smaller, faster-to-install units) will "run closer to base load" for five years before becoming backup is an admission that part of today's demand is bridging power, which is the most cyclical slice.
 
 ## 8. CAPITAL-ALLOCATION VERDICT (for the director)
 
-**Trajectory: strengthening.** Execution, pricing and margin delivery are all improving and corroborated by the financials.
+**Trajectory: strengthening.** Operations, pricing and margins are all moving the right way and management has under-promised. The single most important thing to weigh: **you are paying a full price for earnings that are still being repriced, at a point where the turbine order cycle may be near its peak.** At $685 the enterprise value (about $167 billion) is roughly 25 times the company's own 2026 adjusted EBITDA guidance, and the cash cushion is partly customer prepayments.
 
-**The single most important thing to weigh:** the quality of the earnings base you are paying for. On recurring numbers (2026 adjusted EBITDA of roughly $6.6B at the midpoint of the 13.5-14.5% margin guide on ~$47B revenue), the stock is at roughly 29x this year's EBITDA and low-20s on next year. The cheapness the screener shows is an illusion built on one-off gains and customer deposits; the real investment case is the margin ramp to 2028 locked in a $197B backlog — strong, but already the consensus view.
-
-**Moat:** scale-cost plus switching costs. The largest global gas-turbine installed base creates a decades-long services annuity that competitors (Siemens Energy, Mitsubishi) cannot easily take, and gross margin rose from 19% to 25% year over year — a widening, not eroding, moat. **Secular threat:** manageable. Gas generation faces long-run decarbonisation pressure, but the company owns the grid and nuclear sides of the same transition; the more immediate risk is cyclical (an AI-capex pause hitting 2031+ order intake), not terminal.
+**Moat.** Scale-cost and switching-cost moat: the largest installed base of gas turbines and generators globally, which locks in decades of high-margin service work, plus a near-oligopoly in heavy-duty turbines (with Siemens Energy and Mitsubishi). Returns and margins are rising (adjusted EBITDA margin up 210 basis points in 2025, about 10.5% in the first half of 2026 and guided to 13.5-14.5% for the year, with 22% targeted in Power and Electrification by 2028), so the moat is wide and widening. **Secular threat:** manageable — the energy transition is a tailwind for grid equipment and gas firming power, not a terminal threat; wind is the exposed segment and is now under a quarter of revenue. The current share-price fall (about 42% off the $1,196 high) is a fear of cyclical oversupply and an AI-capex slowdown, not a structural shrinkage of the business.
 
 CREDIBILITY_SCORE: 4 | TRAJECTORY: STRENGTHENING | MOAT: WIDE | MOAT_TREND: WIDENING | SECULAR_THREAT: manageable

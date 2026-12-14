@@ -1,0 +1,21 @@
+{
+  "symbol": "CVI",
+  "verdict": "CONFIRMED_WITH_CORRECTIONS",
+  "kill_fact": null,
+  "corrections": [
+    "Trafigura subscription price IS verifiable: per the 424B5 prospectus supplement (filed 2026-11-05), Trafigura US Holdings agreed on 2026-11-02 to buy ~14,989,695 shares of Series A-1 non-voting CONVERTIBLE PREFERRED for the $800M commitment, i.e. ~$53.37 per as-converted share - above both the $47.55 common offering and today's $27.28. The record's ~128M post-close share count (100.5M + 10.5M common + ~15.0M as-converted preferred + possible 1.58M greenshoe) stands; the dilution is at a premium price, not a discount, but the instrument is preferred (check for a liquidation preference ranking ahead of common).",
+    "The crash is not a single structural business event: it is the 2026-11-03 same-day package (record Q3, $4.2B Marathon St. Paul Park/Mandan acquisition, $500M primary + $250M Icahn secondary equity at $47.55) followed by $1.25B 9.25% secured notes at 98.98 (priced 2026-11-19, closed 2026-11-25 per 8-K) and a sector-wide refining sell-off. The bear's 'levered at the peak' framing is the correct reading; the cause is capital-structure/cycle, not a one-quarter miss.",
+    "Falling-knife check: the only insider Form 4s since the break (filed 2026-12-11, CEO Neumann, COO Wright and others) are code M/D - RSU awards settled in cash at $30.96 on 2026-12-09, not open-market sales and not purchases. No insider buying into a 53% drawdown. Sell-side stance remains Sell/Underperform (Goldman Sell 2026-10-09, Mizuho Underperform 2026-10-08); Zacks reports upward EPS revisions, which reflect peak-margin quarters, not normalized earnings.",
+    "The record's own base fair value ($26) is below the $27.28 live price: there is no margin of safety on the record's numbers, so the thesis survives only as a monitored name, not as a buy-now seat."
+  ],
+  "correction_severity": "minor",
+  "kill_scope": "thesis",
+  "revised_fv_px": null,
+  "corrections_typed": [],
+  "evidence": [
+    "2026-11-03 CVR Energy Q3 2026 results (Business Wire / 8-K Ex.99.1): net income $570M, $5.67 diluted EPS, adj. EPS $4.00; Adjusted EBITDA $582M vs $180M Q3 2025.",
+    "2026-11-03 CVR Energy press release and 8-K: definitive agreement to buy Marathon's St. Paul Park and Mandan refineries plus marketing for ~$4.2B; 10,515,248 common shares priced at $47.55 (Business Wire 2026-11-03).",
+    "2026-11-05 424B5 prospectus supplement (SEC EDGAR 0001193125-26-448369): Trafigura Commercial Subscription Agreement dated 2026-11-02 for ~14,989,695 Series A-1 non-voting convertible preferred shares.",
+    "2026-11-19 Business Wire pricing release and 2026-11-25 8-K: $1.25B 9.250% senior secured notes due 2032 issued at 98.980%; 2026-12-11 Form 4s show RSU cash settlement at $30.96 (code D), no open-market insider buying."
+  ]
+}

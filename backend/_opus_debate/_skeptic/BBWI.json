@@ -2,20 +2,16 @@
  "symbol": "BBWI",
  "verdict": "CONFIRMED",
  "kill_fact": null,
- "corrections": [
-  "No load-bearing number moved. Debt net of cash verifies exactly: short-term debt $198M + long-term debt $3,367M - cash $318M = $3,247M (~$3.25B), leases $914M, equity -$1,109M, 201M weighted shares (10-Q for quarter ended 2026-10-31, filed 2026-11-19).",
-  "Strongest bear point is cash-flow concentration, not a broken number: year-to-date FY2026 free cash flow is $96M (Q1 $195M + Q2 $23M + Q3 -$122M), so the ~$600M full-year outlook needs ~$500M in Q4 alone, versus $814M in Q4 FY2025 which was flattered by a $553M inventory release. Q3 inventory rose $397M to $1.281B ahead of the holiday. A weak holiday hits both FCF and the deleveraging path at once; this is the key risk to the base case, not a kill.",
-  "Context, not a correction: the reported-EPS guide ($3.09-3.29) sits well above the adjusted guide ($2.60-2.80); the base multiple should be read on the adjusted figure, which the record does."
- ],
+ "corrections": "None load-bearing. The record's balance-sheet anchors verify against the 2026-10-31 10-Q: long-term debt $3,367M, cash $318M, net borrowings $3,049M; leases of $914M (plus a $198M current line) sit outside that figure, which is consistent with an EBITDA multiple because operating-lease rent is already deducted inside EBITDA. Share count ~198M matches market cap $3.14B / $15.88. Q3 FY26 reported EPS $0.19, operating income $108M on $1,577M revenue (vs $216M in Q2) verifies the bear's margin-compression story; trailing reported EBITDA is ~$1.40B (669+296+275+164) and is flattered by the Q1 tariff refund and a peak FY25 Q4 ($669M) that the holiday guide ($1.41-1.61 EPS vs $2.05 prior year, i.e. lower) will roll off, so a base case near $21 needs FY26-27 EBITDA held near ~$1.25B at ~6x. No 8-K, guidance change, litigation, dilution or covenant event since the 2026-11-19 results; the only news since is a Candle Day marketing release (2026-12-02) and a 13F trim. Thesis is not killed, but it is a melting-margin retailer with negative book equity and a soft catalyst (holiday print) - the bear case is live, not stale.",
  "correction_severity": "minor",
  "kill_scope": "thesis",
  "revised_fv_px": null,
  "corrections_typed": [],
  "evidence": [
-  "2026-11-19 BBWI 10-Q (quarter ended 2026-10-31): cash $318M, ST debt $198M, LT debt $3,367M, lease obligations $914M, inventory $1,281M, total equity -$1,109M; Q3 operating income $108M, net income $38M, SG&A $530M, operating cash flow -$65M, capex $57M, debt repaid $262M, buybacks $59M.",
-  "2026-11-19 BBWI Q3 2026 press release (GlobeNewswire): net sales $1.6B down 1.0%, adjusted EPS $0.26, FY2026 sales guide -3.4% to -2.1%, reported EPS guide $3.09-3.29, adjusted EPS guide $2.60-2.80 maintained, new $500M repurchase authorization.",
-  "2026-05-27 and 2026-08-26 BBWI 10-Qs: Q1 FCF $195M (OCF $244M - capex $49M, debt repaid $289M); Q2 FCF $23M; 2026-03-12 10-K: Q4 FY2025 OCF $877M including a $553M inventory release.",
-  "2026-11-25 FMP quote: $19.53, market cap $3.94B, 52-week range $15.74-$24.94."
+  "BBWI 10-Q balance sheet 2026-10-31 (filed 2026-11-19, via FMP): long-term debt $3,367M, cash $318M, operating lease liabilities $914M non-current, total stockholders' equity -$1,109M",
+  "BBWI Q3 FY2026 income statement (filed 2026-11-19, via FMP): revenue $1,577M, operating income $108M, diluted EPS $0.19, diluted shares 202M; Q2 FY2026 operating income $216M (filed 2026-08-26)",
+  "BBWI Q4 FY2025 income statement (filed 2026-03-12, via FMP): EBITDA $669M, diluted EPS $1.90 - the peak holiday quarter the FY26 Q4 guide laps",
+  "FMP quote 2026-12-11 close $15.88, 52-week low $15.62, market cap $3.14B; FMP stock-news 2026-12-01 to 2026-12-14: no company filing or guidance change, only a Candle Day release (GlobeNewswire 2026-12-02)"
  ],
  "carried_from_book": "regime"
 }

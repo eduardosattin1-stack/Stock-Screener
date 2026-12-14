@@ -1,5 +1,7 @@
 # Smiths Group plc (SMIN.L) - a deep dive on management and the setup
-*Prepared 2026-11-10. Prices in pence on the London listing (SMIN.L). Live quote used: 2,647p (FMP, 2026-11-10). Transcripts reviewed: FY24 results (2024-09-24), H1 FY25 (2025-03-25), FY25 results (2025-09-23), Q3 FY26 trading (2026-05-21), FY26 results (2026-09-22).*
+*Prepared 2026-12-14 (continuing coverage; first written 2026-11-10). Prices in pence on the London listing (SMIN.L). Live quote used: 2,793p (FMP, 2026-12-14). Transcripts reviewed: FY24 results (2024-09-24), H1 FY25 (2025-03-25), FY25 results (2025-09-23), Q3 FY26 trading (2026-05-21), FY26 results (2026-09-22); Q1 FY27 trading statement (2026-11-18) from press coverage (AJ Bell, Vermoegenszentrum, MarketBeat call highlights).*
+
+**Update 2026-12-14:** The Q1 FY27 trading statement (2026-11-18, quarter to 2026-10-31) showed reported revenue +6.1% but organic revenue flat: the DRC acquisition supplied 5.6 points. John Crane fell 3% organically on Middle East disruption; Flex-Tek grew 3.9%. Management held FY27 guidance of about 4% organic growth and about a 21% operating margin, with growth back-end loaded (DRC counts as organic from 1 April 2027). Order intake was described as strong outside the Middle East and Africa. This is a third quarter in a row of growth below the guided run-rate; the FY27 4% now needs roughly 5-6% over the remaining nine months. Also corrected: the GBP 1.5bn return from the Detection proceeds is an on-market buyback running through calendar 2027 (decided after shareholder consultation around the 2026-06-30 completion), not a tender offer or special dividend as the 2026-11-10 dossier stated.
 
 **Bottom line:** Smiths has done what it promised on the portfolio: it sold Smiths Interconnect and Smiths Detection for a combined GBP 3.3bn of enterprise value and is now a two-division engineering group (John Crane seals and Flex-Tek). The operating record is decent rather than outstanding - margins have crept up every year, cash conversion is strong, but organic growth guidance has been missed twice in a row, both times with a good external excuse. The screener's eye-catching numbers (a 102% net margin, EPS up 634%, a "Buffett fair value" of 12,239p) are disposal accounting and should be ignored entirely.
 
@@ -20,7 +22,7 @@ What was quietly dropped: Detection's growth story (now sold), and the old "4-6%
 | "Strong cash flow characteristics" | Operating cash conversion 96%; TTM free cash flow GBP 561m (group) | Corroborated |
 | Pricing power in John Crane | John Crane margin 23.9% (+30bp) despite a GBP 20m Middle East revenue hit; "pricing, mix and the benefits from the acceleration plan more than offset inflation" | Corroborated |
 | Return on capital "comfortably above" 20% target | ROCE 23.5% (management's definition). The screener's ROIC of 6% is distorted by disposal gains and cash on the balance sheet | Management's figure is the better guide to the operating business |
-| Value created through the sales | GBP 3.3bn of enterprise value crystallised; balance sheet now shows NET CASH GBP 1.76bn (2026-07-31) | Corroborated - but the cash is earmarked for the GBP 1.5bn structured return plus buybacks |
+| Value created through the sales | GBP 3.3bn of enterprise value crystallised; balance sheet now shows NET CASH GBP 1.76bn (2026-07-31) | Corroborated - but the cash is earmarked for the GBP 1.5bn on-market buyback through calendar 2027 |
 | Headline EPS growth | Continuing headline EPS 86.8p (+6%); total-group headline EPS 135.7p. Reported FY26 EPS of 626p in the screener is the gain on sale | The real earnings base is roughly 87p, not 626p |
 
 The core divergence: the screener's valuation signals (Graham +75% margin of safety, owner earnings +34%) are built on one-off disposal gains. On clean numbers (the screener's DCF -34% and EPV -64% are closer to reality, though too harsh because they ignore net cash) the stock is roughly fairly valued.
@@ -39,7 +41,7 @@ The core divergence: the screener's valuation signals (Graham +75% margin of saf
 - Cash conversion: slightly ahead of guidance in FY26.
 - No evidence of deliberate sandbagging; the misses were external and disclosed early (May 2026).
 
-FY27 guide: about 4% organic growth and about 21% margin. Credible on margin, at risk on growth if the Middle East disruption persists beyond H1.
+FY27 guide: about 4% organic growth and about 21% margin. Credible on margin, at risk on growth: Q1 FY27 (2026-11-18) delivered 0% organic (John Crane -3%), so the year now depends on H2 acceleration.
 
 ## 5. ANALYST PRESSURE POINTS
 
@@ -47,11 +49,12 @@ FY27 guide: about 4% organic growth and about 21% margin. Credible on margin, at
 - Pricing versus inflation (Bank of America): answered with specifics - two price increases in construction products, positive pricing in aerospace long-term contracts.
 - Tariffs (Barclays): the CFO declined to comment on tariff reclaims ("I won't comment on tariff reclaims") - a minor deflection.
 - Flex-Tek segment guidance (Q3 FY26): "We're not going to give a guide on the growth of the individual business right now" - analysts want visibility on the Thermal Solutions and construction weakness that management prefers to net out.
-- Not adequately addressed: what the asbestos divestment will cost in cash, and the exact form and timing of the GBP 1.5bn structured return.
+- Not adequately addressed: what the asbestos divestment will cost in cash. The GBP 1.5bn return is now an on-market buyback through calendar 2027.
+- Q1 FY27 (2026-11-18): analysts pressed on how flat Q1 squares with a 4% full-year guide; the answer leans on H2 acceleration and DRC turning organic from April - a back-end-loaded guide.
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-- Red: Organic growth guidance missed in FY26 (May 2026 cut, 1.2% delivered).
+- Red: Organic growth guidance missed in FY26 (May 2026 cut, 1.2% delivered), and Q1 FY27 organic flat (2026-11-18) against a 4% full-year guide.
 - Red: Inflation sensitivity - gross margin fell from 42.8% to 37.5% in the 2021-22 inflation (old perimeter), and US CPI is running about 3.7% today.
 - Red: Thermal Solutions destocking and US residential construction weakness inside Flex-Tek (FY26).
 - Red: John Crane US asbestos liability divestment will likely require a cash payment to a buyer; size undisclosed (announced 2026-09-22).
@@ -71,7 +74,7 @@ FY27 guide: about 4% organic growth and about 21% margin. Credible on margin, at
 
 **Trajectory: PIVOTING** - the portfolio pivot is complete, the operating proof of the new shape (5-7% organic growth) is not yet in hand.
 
-The single most important thing: the GBP 1.76bn of net cash (about 620p per share on roughly 282m shares) is real but is already in the share price and is being handed back; it does not create upside on its own. Upside has to come from the continuing business earning a higher multiple, which requires the growth guidance to be met.
+The single most important thing: the GBP 1.76bn of net cash (about 620p per share on roughly 282m shares) is real but is already in the share price and is being handed back; it does not create upside on its own. Upside has to come from the continuing business earning a higher multiple, which requires the growth guidance to be met - and Q1 FY27's flat organic print (2026-11-18) leaves that proof further away, not closer.
 
 **Moat:** John Crane is a switching-cost and installed-base franchise (mechanical seals specified into critical rotating equipment, with a high aftermarket share), with margin rising from about 22% to 23.9% over three years - narrow to wide, stable to widening. Flex-Tek is a mix of niche aerospace (contracted, pricing positive) and commoditised construction products. Overall: a narrow but real moat, stable. **Secular threat:** manageable - the energy transition is a long-dated question for John Crane's oil and gas exposure, but energy-security spending and diversification into water, mining and data centres offset it; nothing threatens terminal value on a 5-10 year view. The cheapness on the screener is an accounting artefact, not a fear-print.
 

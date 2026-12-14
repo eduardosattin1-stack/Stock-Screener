@@ -49,10 +49,11 @@
   "moderator_conclusion": "TE Connectivity is a good business at a fair price, not a mispriced one. The forensic read is clean: five straight quarters of beats, free cash flow above 100% of net income, falling share count, net debt under 1x EBITDA, and no promoter behavior. Cost-curve position (judged for a component maker on margin, since there is no AISC): an adjusted operating margin near 22% and EBITDA margin near 26%, verified against the July 2026 8-K, place it in the upper tier of connector makers, below Amphenol but well above commodity suppliers. Contracting: no formal offtake contracts; the protection is design-in switching costs and a record backlog (book-to-bill 1.1, orders $5.7B in the latest quarter). Capital discipline: roughly 100% of free cash flow returned and a stated refusal to chase transceivers ('we're going to stay in passives'), offset by a growing appetite for multi-billion-dollar acquisitions and an adjusted-earnings redefinition that makes them look cheaper. The regime for its chain (power for AI) is a tailwind as of 2026-10-06 - queue-bound datacenter demand, firm hyperscaler capex, cheap gas - which supports the base case but is largely priced. Torque cuts both ways: a 10% input-metal move swings about 4.6% of EBITDA, roughly $10 a share, and pass-through limits the damage; the real downside is volume. Reconciled, fair value is about $245 against $213.86, a modest ~15% upside versus a roughly $64 adverse case. Verdict: wait for a better price - we would buy near $190 (the 52-week low area, about 15x forward earnings) or on a fiscal 2027 guide on 2026-10-28 that confirms double-digit growth, which would lift fair value toward the high $250s. Value score 3: high quality, but the discount to fair value is too small to be a value pick today.",
   "numeric_gate": "EXCLUDE_ELIGIBILITY",
   "numeric_gate_reasons": [
-    "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)"
+    "GQ_NO_QUANT_COVERAGE(absent from the nightly scan — no p_fcf/ROIC/Piotroski/Altman-Z/multi-model MoS; moat, duration and floor checks cannot evaluate it)",
+    "G1A_PRICE_DRIFT(4%)"
   ],
   "computed": {
-    "price_drift_pct": 0.88,
+    "price_drift_pct": 3.71,
     "bear_return_pct": -29.86,
     "floor_distance_pct": 29.86,
     "rr_ratio": 0.49,

@@ -1,72 +1,73 @@
-# Cognex (CGNX): a deep dive on management and the setup
+# Cognex (CGNX) - a deep dive on management and the setup
+*As of 2026-12-14. Live price used: $46.76 (Nasdaq, USD; FMP quote, close 2026-12-11). Transcripts: five quarterly calls, Q3 2025 (2025-10-30) through Q3 2026 (2026-11-05).*
 
-As of 2026-11-10. Live price used: $49.71 (NASDAQ, USD, FMP quote). Transcripts covered: Q3 2025 (2025-10-30) through Q3 2026 (2026-11-05), five calls; the middle of the Q3 2026 call was truncated in our bundle, so its guidance figures were checked against the 2026-11-04 results release coverage (Q4 2026 guide: revenue $270-290M, adjusted EBITDA margin 29-32%, adjusted EPS $0.37-0.41; full-year revenue raised to $1.143-1.163B, adjusted EPS to $1.68-1.72, all excluding RealSense).
-
-Cognex is not a miner and has no commodity exposure. It sits in the physical automation chain as the machine-vision layer: cameras, barcode readers and vision software that factory and logistics lines buy as part of their capital spending. The relevant "cycle" here is the industrial capital-spending cycle, not a spot price.
+**Bottom line.** Cognex is a clean, cash-rich machine-vision franchise in the middle of a strong cyclical upswing, and its new management team has delivered on everything it promised over five quarters. The open question is not credibility but price. Record margins sit on top of a short-cycle industrial recovery that has been running for about ten months, and the company just spent roughly $500 million in cash (plus retention and stock awards) to buy RealSense, a depth-sensing camera business with $80-90 million of revenue. The stock has fallen about 30% from its early-October level of $66 to $46.76. Most of that drop came after a softer fourth-quarter outlook on 2025-11-04.
 
 ## 1. NARRATIVE ARC
 
-- **Q3 2025 (Oct 2025):** the story was a turnaround in progress: "strategic objectives to be the AI leader in the industry", a sales-force transformation aimed at new customers in under-penetrated verticals such as packaging, and the SLX logistics product line. The tone was "profitable growth and disciplined execution" after two weak years (revenue fell from $1.04B in 2021 to $838M in 2023).
-- **Q4 2025 / Q1 2026 (Feb and May 2026):** the emphasis widened to pricing ("turn pricing from a headwind into a tailwind"), cost discipline and a broad cyclical recovery; management also flagged new risks it was watching, including "memory chip availability and pricing", energy costs and geopolitics.
-- **Q2 2026 (Aug 2026):** margin expansion became the headline, with management describing more than 100% of incremental revenue flowing to adjusted EBITDA (earnings before interest, tax, depreciation and amortization, excluding one-off items).
-- **Q3 2026 (Nov 2026):** the story expanded again, this time through acquisition. The $500M all-cash purchase of RealSense (3D depth cameras for robots) was announced on 2026-09-22 and framed as "a new growth pillar" into robotic perception. Semiconductor (about 10% of 2025 revenue) and data-centre supply-chain demand were added as growth drivers. Management now calls this "a strong cyclical recovery" with "structural growth drivers that potentially make that cycle stronger and longer".
+- **Q3 2025 (Oct-2025):** The story was defensive repair under a new CEO, Matt Moschner. Management talked about "profitable growth and disciplined execution", rebuilding the sales force, and AI products (the SLX logistics line, the OneVision platform in limited release). Automotive was "nearing the bottom", and semiconductors were given a "cautious full year outlook".
+- **Q4 2025 (Feb-2026):** The company announced a portfolio clean-up. It is exiting about $22 million of "no growth or low margin revenue", including a Japan trading business that came with the Moritex acquisition, and it set $35-40 million of further cost cuts. It also raised its margin target to 25% adjusted EBITDA (earnings before interest, tax, depreciation and amortization) as a run rate by the end of 2026. The served-market claim was "$7 billion". On humanoid robots, management said plainly that they "don't see that as such a strong place for us".
+- **Q1 2026 (May-2026):** Results were "meaningfully exceeding our expectations and consensus". Two NVIDIA- and Qualcomm-powered smart cameras launched, and OneVision moved to broad availability. Macro caution appeared for the first time ("geopolitical conflicts, rising energy costs, memory chip availability").
+- **Q2 2026 (Aug-2026):** Confidence peaked: "record quarterly revenue", "no material negative impact from macroeconomic or geopolitical events". A new growth pillar appeared, the data-center supply chain ("low single-digit percentage of revenue... growing more than 30%"), and the full-year outlook went up in nearly every end market.
+- **Q3 2026 (Nov-2026):** The story moved from repair to expansion. RealSense was the lead item ("an important step in expanding Cognex's long-term growth opportunity"), framed as a "broader visual intelligence platform" in robotic perception. That is a quiet pivot from the February stance that humanoids and robots outside the factory were "a little too far from home".
 
-The arc is coherent: repair the core, then widen the addressable market. The one shift a director should notice is from "we are executing our plan" to "this cycle may be different", which is the classic language of a mid-to-late upcycle.
+The arc runs from cost-cutting and focus, to cyclical tailwind, to buying growth. The last step is the one to watch.
 
 ## 2. CLAIMS vs FINANCIALS (forensic)
 
-| Claim | Evidence | Verdict |
+| Management claim | Evidence (FMP filings / screener) | Verdict |
 |---|---|---|
-| Ninth consecutive quarter of revenue growth, record $313M Q3 2026 | FMP quarterly revenue: $277M (Q3 25), $252M (Q4 25), $268M (Q1 26), $291M (Q2 26), $313M (Q3 26) | Matches. Reported growth was about 13% year on year; management's "19%" excludes a one-time commercial partnership benefit booked in Q3 2025. Both are honest, but the headline uses the flattering base. |
-| Adjusted EBITDA margin 35.5%, up 1,240 basis points | GAAP (reported, unadjusted) operating margin Q3 2026 = 32.2% ($100.8M / $313.4M); GAAP pre-tax $103.3M | Directionally matches. The adjusted figure adds back items such as stock compensation; the GAAP figure is still a multi-year high. |
-| Gross margin recovery through pricing | GAAP gross margin: 65.7% (Q4 25), 71.1% (Q1 26), 70.6% (Q2 26), 70.8% (Q3 26) | Matches. Annual gross margin had slid from about 71.8% to 66.9% between 2022 and 2025; 2026 has recovered almost all of it. |
-| Free-cash-flow conversion above 100% for eight quarters | Trailing free cash flow $268-286M against trailing GAAP net income of about $242M; capital spending only about $8M a year | Matches. This is a genuinely asset-light business. |
-| "Very strong net cash position, close to $850 million prior to acquisition" | Balance-sheet recompute in our inputs (2026-10-04): cash $696M against $70M of lease debt, net cash about $625M; the company figure likely includes longer-dated investments | Broadly consistent; after the $500M RealSense payment net cash falls to roughly $350M on the company's own number, $125M on the narrower definition. |
-| Earnings recovery | GAAP EPS: 2021 $1.56, 2023 $0.65, 2025 $0.68, trailing twelve months $1.43 | The recovery is real but 2026 earnings are only now back near the 2021-22 level; the five-year EPS growth rate is still negative. |
+| "Ninth consecutive quarter of margin expansion"; adjusted EBITDA margin of 35.5% in Q3-26 | GAAP operating income rose from $35M (Q4-25) to $60M, $86M and $101M (Q1-Q3 2026) as revenue went from $252M to $313M. TTM (trailing twelve months) GAAP EBITDA is about $312M on $1.125B of revenue (~28%). | Matches. The adjusted figure is higher than GAAP because it excludes stock pay and restructuring costs, but the direction is unambiguous. |
+| ">25% adjusted EBITDA run rate by end-2026" (set Feb-2026) | Already 26.9% in Q1, 32.2% in Q2 and 35.5% in Q3 | Over-delivered by a wide margin. Part of that is cyclical volume rather than cost work. |
+| "TTM FCF conversion 106%" (free cash flow, the cash left after capital spending, as a share of earnings) | TTM FCF $286M versus TTM net income about $242M; capital spending only $9.5M | Matches. FCF margin is about 25%. |
+| Gross margin "no long-term structural reduction" (Q1-26) | Annual gross margin fell from 71.8% to 66.9% over 2022-2025 (the screener flags it as "contracting"). Quarterly GAAP gross margin recovered to 71.1%, 70.6% and 70.8% in Q1-Q3 2026, from 65.7% in Q4-25. | The 2026 numbers back management. The deterministic "compressing" label looks backward at annual data and misses the 2026 recovery. |
+| "Record revenue", growth "broad-based" | Q3-26 revenue $313M, +19% YoY (year over year). The YoY comparison is flattered: Q3-25 included a $30M one-time commercial-partnership payment that management excludes, so the underlying growth is higher. Q1-26 (+24%) was flattered by pull-forward out of Q4-25. | Matches, with timing noise in both directions. |
+| Long-run earnings power | EPS: 2021 $1.56, 2022 $1.23, 2023 $0.65, 2024 $0.62, 2025 $0.68; TTM $1.43 | TTM EPS is still below 2021. This is a recovery to the prior peak, not new ground. |
+| "Very strong net cash position, close to $850 million prior to acquisition" (Q3-26) | Cash and short-term investments $695.7M plus long-term investments $150.3M = $846M; no financial debt, only $70M of leases | Matches. After the roughly $500M RealSense payment, net cash is about $345M (estimate). |
 
-The narrative is not richer than the numbers in 2026. Where it was richer was 2023-2025, when earnings per share fell about 18% a year while the AI-leadership story was being told.
+## 3. TONE & CONFIDENCE TRAJECTORY - Rising
 
-## 3. TONE & CONFIDENCE TRAJECTORY
+- Q3-25: measured ("macroeconomic backdrop remains uneven").
+- Q4-25: purposeful, specific about cost numbers, and explicit that the end-market view "is not a guide".
+- Q1-26: confident but hedged ("macro uncertainty and other risks have increased"; "only slightly adjusting" the outlook).
+- Q2-26: the most expansive tone ("this cycle feels different, perhaps more durable than previous semi cycles").
+- Q3-26: still bullish ("we all should be very optimistic"), but management declined any 2027 growth framework ("No concrete growth projections for next year"). The only 2027 number given was roughly 60% incremental margins, meaning about 60 cents of each extra revenue dollar reaching EBITDA, explicitly below 2026's 100%.
 
-Rising. Q3 2025: "another strong quarter" with "outstanding financial results". Q1 2026: confidence tempered by "macro uncertainty and other risks have increased" and only "slightly adjusting our full year end market outlook". Q3 2026: "record revenue, a significant increase in profitability" and "we all should be very optimistic", while explicitly declining to give 2027 numbers ("No concrete growth projections for next year"). Language moved from defensive (costs, pricing playbook) to offensive (acquisitions, new pillar). Guidance specificity is steady: a quarterly range plus end-market colour, no multi-year targets until a promised Investor Day in 2027.
+The trajectory is rising, though the "this cycle is different" language in Q2 and Q3 is a classic late-cycle tell.
 
-## 4. GUIDANCE CREDIBILITY
+## 4. GUIDANCE CREDIBILITY - High
 
-High. Our financial data shows a beat in 7 of the last 7 quarters, Q3 2026 landed "at the high end", and full-year 2026 guidance was raised twice in the transcript window. The modest sandbagging pattern is visible: the Q4 2026 guide (revenue $270-290M, adjusted EBITDA margin 29-32%) is a steep sequential step down from Q3's 35.5% margin, which the market punished (shares fell about 6% to about $49.90 after the release) even though the revenue range sat above the analyst consensus. A conservative Q4 guide from a team that beats every quarter is more likely caution than a warning.
+The screener shows earnings beats in 7 of 7 quarters. Management raised the full-year end-market outlook at Q2 and again at Q3 (logistics went from mid/high single digits to double digits). The margin milestone was hit about a year early, and the Japan divestiture closed on 2026-04-01, ahead of schedule. Q1-26 guidance looks conservative, consistent with some sandbagging (setting guidance low enough to beat), but within normal practice. The one miss against the market came in Q3-26: the Q4 revenue guide of $270-290M implied a sequential step down from $313M. The market had priced a higher whisper number, and the stock fell about 10% on 2025-11-05. That reflects expectations, not credibility.
 
 ## 5. ANALYST PRESSURE POINTS
 
-- **2027 growth and margins:** analysts pressed twice for a 2027 framework; management declined, offering only that incremental margins (the share of each new revenue dollar that reaches profit) might run "around the 60% or so" next year versus about 100% in 2026. That is an explicit signal that margin expansion slows.
-- **Price versus cost inflation:** in Q1 2026 analysts asked why rising component costs could not be passed on; the CFO conceded costs "find their way maybe a little bit earlier into the P&L than... pricing offsets".
-- **RealSense:** asked for early customer feedback, management said "it's a little early". No revenue, margin or accretion figures were offered on the Q3 call; outside coverage cites RealSense revenue of about $80-90M in 2026.
-- **Capital allocation:** buybacks were deprioritised versus "digesting the RealSense acquisitions", with more M&A flagged as part of the long-term plan.
+- **Sustainability of 2026 growth.** Analysts asked twice for a 2027 framework (Citi, TD Cowen, Q3-26). Management deflected to the Q4 call and a 2027 Investor Day, with no date given.
+- **Pricing versus input costs.** Memory chips, tariffs and image sensors came up in Q1 and Q2. The CFO described "an inflationary environment, which we are in" and treated pricing as "timing". ISM prices paid were at 77.9 in the 2026-10 regime read, so this is a live risk to the gross-margin recovery.
+- **Capital allocation after RealSense** (Goldman, Q3-26). Answer: "not definitely a priority" to deploy more near term, with M&A still part of the framework. No buyback commitment was given.
+- **Logistics concentration.** Growth has been "led by large e-commerce customers" for 11 straight quarters. Management says 2027 investment plans only become visible "in the first quarter".
 
 ## 6. RED FLAGS / GREEN FLAGS
 
-Red flags:
-- Insider selling: 11 open-market sales (about 82,000 shares) and no purchases in the latest window.
-- The "this cycle may be different" framing (Q3 2026) arrives at record margins, which is when cyclical equipment makers are most dangerous to buy.
-- The headline 19% growth uses an adjusted prior-year base; reported growth was about 13%.
-- A $500M acquisition of a business whose profitability was not disclosed on the call, made at the moment the core business is at peak margins, partly spends the cash cushion that made the stock defensive.
-- Europe declined 15% in Q3 2026 (mid-single digits after an ordering-entity change); automotive is flat for the year.
-
-Green flags:
-- Gross margin back above 70% for three quarters (Q1 to Q3 2026) after the 2023-25 slide.
-- Free cash flow converts at or above net income with negligible capital spending; no financial debt.
-- Growth is broad: four of five end markets grew at double digits in Q3 2026; China grew 29% in the quarter.
-- No dilution: diluted share count has held at about 168-171M.
+- **Red flag:** RealSense (announced 2026-09-22, closed 2026-12-02). Price about $500M cash, plus $45-55M in restricted stock units and up to $69M of cash retention payments over three years (per the 8-K). That is roughly $615-625M all-in for $80-90M of 2026 revenue, about 7x sales. RealSense's profitability was not disclosed in the materials reviewed. The deal enters robotic perception, a market management called "too far from home" in Feb-2026.
+- **Red flag:** Insiders made 0 open-market buys against 12 sales (108,014 shares) in the screener window.
+- **Red flag:** Management's own Q2/Q3 framing of the cycle as "longer and more durable" comes at record margins after 10 months of PMI expansion (the Purchasing Managers' Index, where readings above 50 mean factory activity is growing).
+- **Red flag:** EPS is still below 2021 levels, and the five-year EPS growth rate is -18.8%. Earnings have been cyclical, not compounding.
+- **Green flag:** Margin and cost delivery are verifiable in the GAAP statements.
+- **Green flag:** No debt, about $846M of cash and investments before the deal, and capital spending of only about 1% of revenue.
+- **Green flag:** The portfolio clean-up (exiting $22M of low-margin revenue) is the opposite of empire building. Customer acquisition is strong (~9,000 new accounts in 2025, ~4,500 by mid-2026).
+- **Green flag:** China grew 29% in Q3-26 and 35% year to date, despite 2024 price pressure there.
 
 ## 7. HIDDEN SIGNALS
 
-- The word "diversification" now appears in nearly every strategic sentence, an implicit admission that the old concentration in logistics and consumer electronics made earnings too volatile.
-- Pricing has moved from a defensive topic (2024-25) to a "compounding" lever, which suggests management believes its products are differentiated enough to raise prices, a real sign of moat.
-- The CFO's shift from about 100% incremental margins to "around 60%" is the most important number spoken in the window, and the market heard it.
-- An Investor Day in 2027 is the next point where management will commit to multi-year targets; until then the long-term model is unanchored.
+- The vocabulary moved from "AI leader in industrial machine vision" (2025) to "visual intelligence platform" and "physical AI" (Q3-26). That widens the addressable-market story just as the core cycle matures.
+- "Land and expand" replaced "doubling the customer base" as the Q2-26 sales emphasis. New-account growth is moving toward share of wallet, which is often a sign that easy customer additions are slowing.
+- CFO Dennis Fehr (not in the 2021 cycle) is the consistent source of numeric discipline. He separated the 100% 2026 flow-through from a roughly 60% 2027 expectation, which was a useful early downgrade the market only partly heard.
+- Geographic revenue is distorted by "procurement changes" (customers ordering through different entities). Twice, Europe and Americas growth needed adjustment. The adjustments are disclosed, but they make regional trends hard to read.
 
-## 8. CAPITAL-ALLOCATION VERDICT (for the director)
+## 8. CAPITAL-ALLOCATION VERDICT
 
-Trajectory: strengthening. Operating results have improved for nine straight quarters, guidance has been raised, and the balance sheet is clean. The single most important thing to weigh before sizing: the stock is not cheap on earnings that are at or near a cyclical high. At $49.71 it trades at roughly 29 times 2026 adjusted EPS of about $1.70 and about 30 times trailing free cash flow, and its 2023 experience (revenue down 17%, EPS down 47%) shows how quickly earnings fall when the factory-spending cycle turns.
+**Trajectory: strengthening.** Operating execution is clearly improving under the new team. The single most important thing for the director to weigh: **today's earnings are a cyclical-high margin on a short-cycle business, and the 2022-2023 record shows what a downturn does.** Revenue fell 17% (from $1.01B to $838M) and EPS roughly halved. A 30% fall in the share price has not yet priced that scenario. Paying about 7x sales for RealSense near the top of the cycle is the first test of capital discipline, and it is not yet passed.
 
-Moat: switching costs and intangible know-how (installed base on lines, trained integrators, vision software). The returns evidence is mixed: return on invested capital fell from strong levels in 2021 to 8.7% in 2025 and annual gross margin eroded for three years, but 2026 has restored gross margin above 70% and pricing is now working, so the erosion has stopped rather than continued. That reads as a narrow but real moat that is stable now, not a wide one. The structural threat is lower-cost Asian vision suppliers and general-purpose AI vision lowering the barrier to entry; it is manageable rather than terminal, as Cognex's own China growth of 29% suggests it is still winning locally. The current price is not a fear print: it is a fair-to-full price on recovered earnings, after a roughly 30% fall from the $72.88 52-week high.
+**Moat.** Cognex has a narrow but real moat built on switching costs and know-how: an installed base of smart cameras and barcode readers with In-Sight software, deep relationships with machine builders and semiconductor equipment makers (OEMs), and a near-duopoly with Keyence in high-end factory vision. Width is limited by the evidence. ROIC (return on invested capital) is only 8.7%, though that is depressed by a large cash pile and goodwill. Gross margin eroded from 72% to 67% over 2022-2025, after China price pressure, before recovering to about 71% in 2026. That makes the trend stable rather than widening. The secular threat is manageable: lower-cost Chinese vision vendors and AI-commoditized inspection could compress pricing over time, but AI is so far helping the incumbent sell new applications. The recent cheapness is a cyclical and expectations reset, not a structurally shrinking base, but it is also not deep.
 
 CREDIBILITY_SCORE: 4 | TRAJECTORY: STRENGTHENING | MOAT: NARROW | MOAT_TREND: STABLE | SECULAR_THREAT: manageable
