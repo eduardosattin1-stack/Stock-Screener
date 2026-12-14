@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-11-20",
-  "source": "CATALYST_WATCH_REGIME.md §3/§4-D (v11 instance, 2026-11-20 bi-weekly refresh)",
-  "written_by": "catalyst-watch-regime-refresh Phase 1b — regenerate this file whenever §3's lane ranking changes; _post_board.py reads it at import and WARNs if it is missing or drifts from the canon lane set",
+  "as_of": "2026-12-14",
+  "source": "CATALYST_WATCH_REGIME.md §3/§4-D (v12 instance, 2026-12-14 bi-weekly brief, light form)",
+  "written_by": "market-brief refresh (weekly runbook STEP 0B, formerly catalyst-watch-regime-refresh Phase 1b) — regenerate this file whenever §3's lane ranking changes; _post_board.py reads it at import and WARNs if it is missing or drifts from the canon lane set",
   "lane_priority": {
     "spinoff": 1,
     "forced_seller": 1,
-    "fresh_crash": 2,
+    "fresh_crash": 3,
     "distressed": 3,
     "merger_arb": 4,
     "activist": 5,
@@ -17,13 +17,12 @@
     "unknown": 9
   },
   "notes": [
-    "NO rank change vs 2026-11-02 (fifth consecutive unchanged run). Fable refuter D: holds SUPPORTED only as a no-change default; nothing clean enough to reorder.",
-    "spinoff/forced_seller stay 1, WEAKLY supported: MSGR +14.6% since 11/2 in a -4.8% tape carries the lane; spin basket (MSGR/FDXF/VYLR/MMED) avg -2.9% vs SPY -4.8%; FDXF flush paid +7.6%.",
-    "fresh_crash stays 2 with STRIKE 1: INTC, GRAL, ETD kept drifting after their events (3 of 3 clean; IONS contaminated by its own 11/9 print). A second failed window next run -> demote.",
-    "distressed holds 3: Braskem judicial-recovery binary 11/22 (creditor support 39.6%, single-source); BAK < $1; CCC-BB 1,148bp. Breach adds supply, not rank.",
-    "merger_arb holds 4; Brief D's 'up-bias' NOT adopted (refuter: IMXI break was pre-priced, CART spread mis-measured). REGULATORY tripwire BREACHED 11/13 (FTC + 13 states sued to block Covetrus/MWI): antitrust-dependent arb is now one shared driver under 1.7 -- a cap/underwriting change, not a rank change.",
-    "index_flow stays 8; shadow test re-specified: score the Russell December preliminary ADD list (11/13; lockdown 11/30; effective 12/11), not member spins (which enter at the spin date). No new canon lane needed: busted-deal litigation -> merger_arb; Brazilian judicial-recovery deadlines/debt tenders -> distressed.",
-    "bio_convergence / briefing_doc stay 9 (thinnest a TENTH run). Promotion test 0 of 0 scoreable again (no listed-sponsor drug panel in-window). XBI 0.5% above its 200-DMA.",
-    "Tripwires 2026-11-20: REGULATORY BREACHED (first), AI-CAPEX BREACHED (b+c latch), CREDIT BREACHED (tail), OIL/HORMUZ BREACHED-held (PortWatch 2.3/day fails un-breach) -- all act through the 1.7 driver caps, not lane rank."
+    "FIRST rank change in six runs: fresh_crash 2 -> 3 (tied with distressed) on strike 2 of the pre-registered rule. INTC and IONS hit their downside bars first, both on 11/20, a market-wide crash day (SOXX -10.5%); INTC later closed 62.54. Refuter: WEAKLY SUPPORTED. Minimum move only: rank 2 left vacant, nothing promoted.",
+    "Reverse (fresh_crash back to 2) if the 2027-01-04 rehabilitation test passes: >=2 of {RH from 64.46, C3.ai from 4.98, INTC from 54.65} beat IWM by >= +5pp.",
+    "spinoff/forced_seller stay 1, now SUPPORTED: MSGR +16.7pp vs SPY, FDXF 128.96 >= 126.04, MMED first print +13.5pp vs IWM, all through the 11/20 shock.",
+    "distressed holds 3, NOT promoted (Brief D proposed 2; refuter: unearned, BAK failed at 0.598 after a dilutive out-of-court recap).",
+    "merger_arb holds 4, NOT promoted (UNF -12.1% vs its bar). Federal block risk demonstrated twice (Covetrus/MWI 11/13, Cintas/UniFirst 12/02): a 1.7 driver-cap matter, not a rank change. Court-dated litigation (Cintas, Intermex v. WU) stays inside merger_arb; a 'deal_litigation' sub-lane was suggested but needs a canon_lane() pattern (Bruno's call).",
+    "bio_convergence / briefing_doc stay 9 (thinnest an ELEVENTH run). Promotion test 0 of 0 scoreable. PDUFA tripwire DISPUTED: XBI closed below its 200-DMA once (11/20), reclaimed 11/24.",
+    "Tripwires 2026-12-14: REGULATORY BREACHED (second federal suit), AI-CAPEX BREACHED (c latched), CREDIT BREACHED (tail), OIL/HORMUZ BREACHED-held (PortWatch 2.7/day vs AIS-independent trackers >10/day), PDUFA DISPUTED -- all act through the 1.7 driver caps, not lane rank."
   ]
 }
