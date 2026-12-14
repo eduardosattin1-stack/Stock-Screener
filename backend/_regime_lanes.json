@@ -8,6 +8,7 @@
     "fresh_crash": 3,
     "distressed": 3,
     "merger_arb": 4,
+    "deal_litigation": 4,
     "activist": 5,
     "capital_return": 6,
     "supply_timing": 7,
@@ -21,8 +22,9 @@
     "Reverse (fresh_crash back to 2) if the 2027-01-04 rehabilitation test passes: >=2 of {RH from 64.46, C3.ai from 4.98, INTC from 54.65} beat IWM by >= +5pp.",
     "spinoff/forced_seller stay 1, now SUPPORTED: MSGR +16.7pp vs SPY, FDXF 128.96 >= 126.04, MMED first print +13.5pp vs IWM, all through the 11/20 shock.",
     "distressed holds 3, NOT promoted (Brief D proposed 2; refuter: unearned, BAK failed at 0.598 after a dilutive out-of-court recap).",
-    "merger_arb holds 4, NOT promoted (UNF -12.1% vs its bar). Federal block risk demonstrated twice (Covetrus/MWI 11/13, Cintas/UniFirst 12/02): a 1.7 driver-cap matter, not a rank change. Court-dated litigation (Cintas, Intermex v. WU) stays inside merger_arb; a 'deal_litigation' sub-lane was suggested but needs a canon_lane() pattern (Bruno's call).",
-    "bio_convergence / briefing_doc stay 9 (thinnest an ELEVENTH run). Promotion test 0 of 0 scoreable. PDUFA tripwire DISPUTED: XBI closed below its 200-DMA once (11/20), reclaimed 11/24.",
-    "Tripwires 2026-12-14: REGULATORY BREACHED (second federal suit), AI-CAPEX BREACHED (c latched), CREDIT BREACHED (tail), OIL/HORMUZ BREACHED-held (PortWatch 2.7/day vs AIS-independent trackers >10/day), PDUFA DISPUTED -- all act through the 1.7 driver caps, not lane rank."
+    "merger_arb holds 4, NOT promoted (UNF -12.1% vs its bar). Federal block risk demonstrated twice (Covetrus/MWI 11/13, Cintas/UniFirst 12/02): a 1.7 driver-cap matter, not a rank change.",
+    "NEW lane deal_litigation = 4 (Bruno 2026-12-14): a signed deal fought in court (FTC/DOJ/state block suit, specific-performance suit - Cintas/UniFirst, Intermex v. WU). Split out of merger_arb for tracking and court-dated-binary underwriting; ranked WITH merger_arb until it has a scored cohort. canon_lane() pattern added in _post_board.py; test backend/tests/test_deal_litigation_lane.py.",
+    "bio_convergence / briefing_doc stay 9 (thinnest an ELEVENTH run). Promotion test 0 of 0 scoreable. PDUFA tripwire NOT BREACHED (Bruno 2026-12-14: one 11/20 close below the 200-DMA on the crash day is not a regime shift; flip re-specified to 3 consecutive closes).",
+    "Tripwires 2026-12-14: REGULATORY BREACHED (second federal suit), AI-CAPEX BREACHED (c latched), CREDIT BREACHED (tail), OIL/HORMUZ UN-BREACHED (leg b re-specified by Bruno to PortWatch AND an AIS-independent tracker; UKMTO/UANI/Lloyd's all >10/day), PDUFA NOT BREACHED -- all act through the 1.7 driver caps, not lane rank."
   ]
 }

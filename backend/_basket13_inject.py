@@ -891,6 +891,7 @@ _SUPER = {
     "US_antitrust": "Deal-completion", "US_sector_regulator": "Deal-completion",
     "CFIUS_FDI": "Deal-completion", "Foreign_regulator": "Deal-completion",
     "Deal_close_generic": "Deal-completion", "Shareholder_vote": "Deal-completion",
+    "Deal_litigation": "Deal-completion",
 }
 def _super_cluster_of(driver):
     return _SUPER.get(driver, "Idiosyncratic")
@@ -900,6 +901,7 @@ def _super_cluster_of(driver):
 _DRIVER_LANE = {
     "US_antitrust": "merger_arb", "US_sector_regulator": "merger_arb", "CFIUS_FDI": "merger_arb",
     "Foreign_regulator": "merger_arb", "Deal_close_generic": "merger_arb", "Shareholder_vote": "merger_arb",
+    "Deal_litigation": "deal_litigation",
 }
 
 # descriptive fields that TRACK the latest dossier (facts about the seat); NEVER the frozen

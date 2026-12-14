@@ -65,6 +65,10 @@ LANE_PRIORITY = {
     "spinoff":         2,
     "distressed":      3,
     "merger_arb":      4,
+    "deal_litigation": 4,   # 2026-12-14 (Bruno): a signed deal fought in COURT - a federal/state block
+                            # suit (FTC v. Cintas/UniFirst) or a specific-performance suit (Intermex v.
+                            # Western Union). Split out of merger_arb so the cohort is tracked on its own
+                            # and underwritten as a court-dated binary; ranked with merger_arb until scored
     "activist":        5,
     "capital_return":  6,
     "supply_timing":   7,
@@ -112,6 +116,9 @@ def canon_lane(raw: str) -> str:
     if re.search(r"fresh.?crash|dislocat", s):                                       return "fresh_crash"
     if re.search(r"forced[- ]?sell|forced.?divest|divestit|forced[- ]?seller", s):  return "forced_seller"
     if re.search(r"spin[- ]?off|spinoff|spin_", s) and "rmt merger" not in s:        return "spinoff"
+    # a deal fought in court must win before distressed (which also matches "litigation")
+    # and before the generic merger match
+    if re.search(r"deal[- _]?litigation|specific performance|block(ing)? (suit|the (deal|merger|acquisition))|sued to block|suit to block|(antitrust|merger|deal|ftc|doj|state ag) (suit|lawsuit|challenge|litigation|trial)|preliminary injunction|\bpi hearing|\btro\b|chancery", s): return "deal_litigation"
     if re.search(r"distress|restructur|\blme\b|refi|in-court|deleverag|litigation", s): return "distressed"
     if re.search(r"index[ _-]?flow|forced rebalan", s):                              return "index_flow"
     if re.search(r"activist|cooperation|proxy|sotp|structural|simplif|strategic-review", s): return "activist"
@@ -137,6 +144,7 @@ def resolution_driver(lane_c: str, text: str) -> str:
            and not re.search(r"topline|efficacy data|readout (met|positive)|interim (look|analysis)", s):
             return "FDA_approval_decision"
         return "FDA_clinical_readout"
+    if lane_c == "deal_litigation":               return "Deal_litigation"
     if lane_c in ("merger_arb", "capital_return"):
         if re.search(r"\bferc\b|\bstb\b|\bfcc\b|\bpuc\b|nmprc|cpuc|insurance.?reg|public util", s): return "US_sector_regulator"
         if re.search(r"cfius|fdi review|foreign.?acquirer", s):                                     return "CFIUS_FDI"
@@ -161,6 +169,7 @@ SUPER = {
     "US_antitrust": "Deal-completion", "US_sector_regulator": "Deal-completion",
     "CFIUS_FDI": "Deal-completion", "Foreign_regulator": "Deal-completion",
     "Deal_close_generic": "Deal-completion", "Shareholder_vote": "Deal-completion",
+    "Deal_litigation": "Deal-completion",
 }
 
 def edge_grade(edge: str) -> str:
@@ -201,7 +210,7 @@ RATIO_METHODS = ("sop", "recovery", "capital_return")
 # lane -> default valuation method (fallback only; the dossier sets valuation_method)
 METHOD_FOR_LANE = {
     "forced_seller": "sop", "spinoff": "sop", "activist": "sop",
-    "merger_arb": "spread", "capital_return": "capital_return",
+    "merger_arb": "spread", "deal_litigation": "spread", "capital_return": "capital_return",
     "bio_convergence": "binary_prob", "briefing_doc": "binary_prob", "distressed": "recovery",
 }
 
