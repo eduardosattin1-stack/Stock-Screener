@@ -171,6 +171,12 @@ pick, not only the ~10 seats.
 - Kinds are judged by MEASURED effect, not the second model's own "material" label (Week 47: it called
   70 of 70 corrections material). `fact_disputes` fields are `record_value` (ours) / `source_value`
   (the filing); Week 47 used ambiguous ours/theirs, mapped theirs->record and flagged `orientation_assumed`.
+- **Gemini runs unattended via the agy CLI (2026-12-18).** `backend/gemini_confirm/run_agy.py` (runbook STEP 3B3,
+  launched detached after the export): one agy call per name, 3 in parallel, half-finished names then held seats
+  (value first) then the rest; stops at 2% weekly Gemini quota and writes `GEMINI_DONE.json` with `not_reached`.
+  Model `gemini-4-neon-high` (Argon is retired). Narrow allow-list, never `--dangerously-skip-permissions`; it
+  never pushes. agy's FMP key lives in `~\.gemini\config\mcp_config.json` + `antigravity-ide\mcp_config.json`
+  and was a rotated-out key (every call 401) until 2026-12-18 - the dry run warns if it drifts again.
 - Antigravity instructions: `gemini_confirm/GEMINI_MASTER_PROMPT.md` (copied into each week folder) and
   `gemini_confirm/INDEPENDENT_CHECK_HANDOVER.md`. Tests: `backend/tests/test_disagreements.py`,
   `backend/tests/test_gemini_export_blind.py`.

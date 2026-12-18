@@ -1,4 +1,4 @@
-# Speculair — independent second opinion (Gemini 4 Argon, Antigravity)
+# Speculair — independent second opinion (Gemini 4, Antigravity)
 
 You are an independent investment committee. A different AI model has already underwritten every
 stock in this folder this week. Your job is to reach your OWN answer on each one, from primary
@@ -86,7 +86,7 @@ Save:
 
 ```json
 "gemini_meta": {
-  "model": "gemini-4-argon",
+  "model": "the exact model you are running as, e.g. gemini-4-neon-high",
   "run_date": "YYYY-MM-DD",
   "listing_valued": "ticker you valued",
   "trading_currency": "e.g. HKD",
@@ -147,7 +147,7 @@ Save `gemini\skeptic_on_gemini.json`. Attack your own record as hard as the othe
   "status": "complete | partial | failed",
   "steps": {"debate": "done|failed", "skeptic_on_claude": "done|skipped|failed", "skeptic_on_gemini": "done|not_needed|failed"},
   "started_at": "ISO time", "finished_at": "ISO time",
-  "model": "gemini-4-argon",
+  "model": "the exact model you are running as, e.g. gemini-4-neon-high",
   "notes": "anything the reviewer should know: data you could not reach, assumptions, conflicts between sources"
 }
 ```
