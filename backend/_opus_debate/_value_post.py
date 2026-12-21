@@ -306,6 +306,42 @@ def main():
         _pc.fresh_view_gate(apx, gin, _already, out_dir=ROOT, memo_keys=("value_memo",))
     except Exception as _e:
         print(f"WARN value-post: fresh-view gate skipped ({_e})")
+    # NUMERIC GATE + FLIP-FLOP RULE in code (2026-12-21): both were prompt-only on this book. They only
+    # ever stop a purchase (new seat -> runner-ups); a held seat or a drop is flagged, never changed.
+    try:
+        import _value_safeguards as _vs
+        _vs.numeric_gate_check(apx, gin, _already, memo_keys=("value_memo",))
+        try:
+            _trk = json.load(open(Path(BK).parent / "frontend" / "public" / "speculair_value_tracking.json",
+                                  encoding="utf-8")) or {}
+        except Exception:
+            _trk = {}
+        _skv = {}
+        for _f in (ROOT / "_skeptic").glob("*.json"):
+            try:
+                _skv[_f.stem] = (json.load(open(_f, encoding="utf-8")) or {}).get("verdict")
+            except Exception:
+                continue
+        _fvh = {}
+        try:
+            for _ln in open(ROOT / "_cro_write_archive.jsonl", encoding="utf-8"):
+                try:
+                    _r = json.loads(_ln)
+                except Exception:
+                    continue
+                _b = (_r.get("valuation") or {}).get("base_fv_px")
+                if isinstance(_b, (int, float)) and _b > 0 and _r.get("symbol") and _r.get("date"):
+                    _fvh.setdefault(_r["symbol"], []).append((str(_r["date"])[:10], float(_b)))
+        except Exception:
+            _fvh = {}
+
+        def _fv_at(sym, date):
+            xs = sorted(x for x in _fvh.get(sym, []) if x[0] <= str(date or "")[:10])
+            return xs[-1][1] if xs else None
+        _vs.flip_flop_check(apx, gin, _trk, prior_book=_pos or None, skeptic=_skv, fv_at=_fv_at,
+                            memo_keys=("value_memo",))
+    except Exception as _e:
+        print(f"WARN value-post: numeric-gate / flip-flop checks skipped ({_e})")
     picks = [p for p in apx.get("apex_basket", []) if p.get("symbol")]
     syms = [p["symbol"] for p in picks]
     quotes, weekly_rets, asof = get_market(syms, syms + ["XLY"], offline)

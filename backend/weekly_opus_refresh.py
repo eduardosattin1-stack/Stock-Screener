@@ -1271,6 +1271,56 @@ def baskets_csv():
     return len(rows)
 
 
+RUN_ARCHIVE_FILES = ("value_grade_input.json", "apex_basket_value.json", "apex_basket_opus_regime.json",
+                     "_skeptic_results.json", "_skeptic_regime_results.json", "_director_ledger_value.txt",
+                     "macro_regime.json", "free_float.json", "inflation_resilience.json")
+
+
+def archive_run_inputs(root=None, run_date=None):
+    """Keep ONE dated, compressed copy of what the Directors read and decided this run.
+
+    Added 2026-12-21 after the value-book replay could not be built for June-September: the weekly
+    candidate table (value_grade_input.json - skeptic verdicts, leverage, gates, method agreement) was
+    overwritten every run and never kept, and the per-name debate history is capped at 12 entries, so
+    no rule could be tested against the past. Writes _opus_debate/_run_archive/<run date>/<file>.gz.
+    A re-run on the same date replaces that date's copy; older dates are never touched or pruned.
+    Report-only: any failure prints one line and never fails the publish. Returns the files written."""
+    import gzip
+    root = Path(root) if root else ROOT
+    if not run_date:
+        try:
+            run_date = str(json.load(open(root / "_last_debate_run.json", encoding="utf-8")).get("prep_at") or "")[:10]
+        except Exception:
+            run_date = ""
+        run_date = run_date or datetime.now().strftime("%Y-%m-%d")
+    dest = root / "_run_archive" / run_date
+    done = []
+    try:
+        dest.mkdir(parents=True, exist_ok=True)
+        for name in RUN_ARCHIVE_FILES:
+            src = root / name
+            if not src.exists():
+                continue
+            with open(src, "rb") as fi, gzip.open(dest / (name + ".gz"), "wb", compresslevel=9) as fo:
+                fo.write(fi.read())
+            done.append(name)
+        # every full debate record of this run, one JSON line per name (results_regime/ is overwritten
+        # weekly and the public per-name history keeps only 12 entries)
+        recs = sorted((root / "results_regime").glob("*.json"))
+        if recs:
+            with gzip.open(dest / "results_regime.jsonl.gz", "wt", encoding="utf-8", compresslevel=9) as fo:
+                for f in recs:
+                    try:
+                        fo.write(json.dumps(json.load(open(f, encoding="utf-8")), ensure_ascii=False) + "\n")
+                    except Exception:
+                        continue
+            done.append(f"results_regime x{len(recs)}")
+        print(f"run archive: {len(done)} file(s) -> {dest} ({', '.join(done)})")
+    except Exception as e:
+        print(f"WARN run archive failed ({type(e).__name__}: {str(e)[:160]}) - this run's candidate table is NOT kept")
+    return done
+
+
 def value_publish(push_gcs=False):
     """Stage the public Value Lens payload (frontend/public/speculair_value_apex.json) AND maintain a
     live-forward NAV track record for the value book - a separate chained-NAV state file
@@ -1392,6 +1442,7 @@ def value_publish(push_gcs=False):
                 print(f"  GCS push {key}: {'OK' if r.returncode == 0 else 'FAILED ' + (r.stderr or '')[-140:]}")
             except Exception as e:
                 print(f"  GCS push {key} ERR: {e}")
+    archive_run_inputs()          # dated copy of the candidate table + both books (never pruned)
     return len(picks)
 
 
@@ -8151,6 +8202,8 @@ if __name__ == "__main__":
         value_csv()
     elif mode == "baskets-csv":
         baskets_csv()
+    elif mode in ("archive-run", "archive_run"):
+        archive_run_inputs()
     elif mode in ("signal-score", "signal_score"):
         # 2026-11-12: score what the debate said against what prices did; one row per run appended to
         # _signal_scorecard.jsonl. Report-only - it never changes a record, a seat, a weight or a grade.

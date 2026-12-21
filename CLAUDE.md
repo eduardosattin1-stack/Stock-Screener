@@ -255,6 +255,23 @@ earnings / cash-flow baskets held in about 2 of 167 entries. Results: `_opus_deb
   open seats). On 2026-12-08: 22 closed, 13 made money, average -0.9%, -3.1 points against SPY. At 40 closed
   picks Bruno decides keep or retire. Test: `backend/tests/test_basket13_weekly.py`.
 
+### Run archive + two value-book checks in code (2026-12-21, do not regress)
+
+- **Run archive.** `weekly_opus_refresh.archive_run_inputs()` (called at the end of `value-publish`; verb
+  `archive-run`) keeps one dated, compressed copy per run under `_opus_debate/_run_archive/<date>/`: the value
+  candidate table (`value_grade_input.json`), both books, both skeptic result files, the Director ledger, the
+  macro read and every full debate record. Never prune it. Why: the value-book replay of 2026-12-21 could not
+  be built for June-September - the candidate table was overwritten weekly, the per-name history keeps 12
+  entries (230 names were at the cap) and the bucket has no object versioning.
+- **`_opus_debate/_value_safeguards.py`**, run by `_value_post.py` after the fresh-view gate. Both rules were
+  prompt-only on the real-money book. (1) Numeric gate: a NEW seat on a REJECT / EXCLUDE record goes to
+  runner-ups. (2) Flip-flop rule (56 days): a re-add needs the price >=10% below the exit or the fair value
+  moved >=10%, else runner-ups. **It only ever stops a purchase**: a gated HELD seat, or a seat dropped inside
+  56 days with no verifiable number, is printed FAIL-LOUD and stamped in the memo, never sold or re-seated -
+  that stays Bruno's call. Missing data never tightens. Test: `backend/tests/test_value_safeguards.py`.
+- Still NOT in code, Bruno's call: turning the unit caps into seat limits. Under equal weighting three
+  Hong Kong / China seats at 0.5 units "meet" the 1.5-unit cap and are 33% of the book.
+
 ### One prose money parser (2026-12-21, do not regress)
 
 `backend/_money_prose.py` is the ONLY parser of fair-value sentences. `_numeric_core.parse_money_prose`,
