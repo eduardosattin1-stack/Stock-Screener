@@ -171,7 +171,8 @@ def main():
     ap.add_argument("--week-dir")
     ap.add_argument("--model", default="gemini-4-neon-high")
     ap.add_argument("--workers", type=int, default=3)
-    ap.add_argument("--floor", type=int, default=2, help="stop when the weekly Gemini quota is <= this %%")
+    ap.add_argument("--floor", type=int, default=3, help="stop when the weekly Gemini quota is <= this %% "
+                    "(3 leaves room for the one blind-book call at the end)")
     ap.add_argument("--timeout", default="2h", help="agy --print-timeout per name")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
@@ -182,7 +183,17 @@ def main():
         sys.exit(f"{week_dir} already has GEMINI_DONE.json - nothing to do (delete it only if you mean to resume)")
     names = pick_order(week_dir)
     books = held_books(label)
-    rank = lambda s: 0 if "value" in books.get(s, []) else (1 if books.get(s) else 2)
+    # queue order (2026-12-21): value seats, other seats, then names WE graded A or B, then the rest - so
+    # a short quota still covers the names that could be seated. Our grade only orders the queue here;
+    # it is never written into the week folder.
+    def _our_grade(s):
+        try:
+            return str(json.load(open(os.path.join(BACKEND, "_opus_debate", "results_regime", s + ".json"),
+                                      encoding="utf-8")).get("verdict") or "")[:1].upper()
+        except Exception:
+            return ""
+    _grades = {s: _our_grade(s) for s in names}
+    rank = lambda s: 0 if "value" in books.get(s, []) else (1 if books.get(s) else (2 if _grades.get(s) in ("A", "B") else 3))
     partial = [s for s in names if state(week_dir, s) == "partial"]
     todo = sorted([s for s in names if state(week_dir, s) == "todo"], key=lambda s: (rank(s), names.index(s)))
     queue = partial + todo
@@ -193,7 +204,8 @@ def main():
     log(f"agy week {label}: {len(names)} names, {done} done, {len(partial)} partial, {len(todo)} to do; "
         f"model {a.model}; workers {a.workers}; weekly Gemini quota {q}% (floor {a.floor}%)")
     log(check_fmp_key())
-    log("held first: " + ", ".join(s for s in todo if rank(s) < 2))
+    log("held first: " + ", ".join(s for s in todo if rank(s) < 2)
+        + f" | then {sum(1 for s in todo if rank(s) == 2)} name(s) we graded A or B, then {sum(1 for s in todo if rank(s) == 3)} other(s)")
     if q is None:
         log("WARN: could not read `agy usage` - is agy installed and logged in?")
     if a.dry_run:
@@ -254,6 +266,18 @@ def main():
     log(f"END {label}: completed {len(d['completed'])}, partial {len(d['partial'])}, failed {len(d['failed'])}, "
         f"not reached {len(d['not_reached'])}; stop: {stop['why'] or 'all names done'}; quota {quota()}%")
     log("GEMINI_DONE.json written - the next weekly prep collects it (or run pickup_week.py)")
+    # BLIND-PICKER TEST (2026-12-21, paper only): one more call picks a book from Gemini's own records,
+    # then the comparison with our book is logged. Never blocks or changes anything.
+    try:
+        r = subprocess.run([sys.executable, os.path.join(HERE, "blind_book.py"), "all", "--week-dir", week_dir,
+                            "--model", a.model], capture_output=True, text=True, encoding="utf-8", errors="replace",
+                           timeout=3600)
+        for line in (r.stdout or "").strip().splitlines()[-14:]:
+            log("  " + line[:300])
+        if r.returncode != 0:
+            log("  WARN blind book failed: " + (r.stderr or "").strip()[-200:])
+    except Exception as e:
+        log(f"  WARN blind book skipped ({type(e).__name__}: {str(e)[:120]})")
 
 
 if __name__ == "__main__":

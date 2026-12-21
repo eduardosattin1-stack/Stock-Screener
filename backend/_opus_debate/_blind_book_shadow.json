@@ -1,0 +1,304 @@
+{
+ "built_at": "2026-12-21",
+ "weeks": [
+  {
+   "week": "2026-W47",
+   "gemini": [
+    "000270.KS",
+    "009540.KS",
+    "0175.HK",
+    "9618.HK",
+    "CTVA",
+    "INSP",
+    "LRN",
+    "PTEC.L",
+    "RDDT",
+    "ZEAL.CO"
+   ],
+   "ours": [
+    "0175.HK",
+    "2333.HK",
+    "5803.T",
+    "BTU",
+    "CTVA",
+    "DUE.DE",
+    "HUSQ-B.ST",
+    "INCH.L",
+    "PTEC.L",
+    "SWON.SW"
+   ],
+   "both": [
+    "0175.HK",
+    "CTVA",
+    "PTEC.L"
+   ]
+  },
+  {
+   "week": "2026-W48",
+   "gemini": [
+    "000270.KS",
+    "009540.KS",
+    "0175.HK",
+    "9618.HK",
+    "CTVA",
+    "INSP",
+    "LRN",
+    "PTEC.L",
+    "RDDT",
+    "ZEAL.CO"
+   ],
+   "ours": [
+    "0175.HK",
+    "2333.HK",
+    "5803.T",
+    "BTU",
+    "CTVA",
+    "DUE.DE",
+    "HUSQ-B.ST",
+    "INCH.L",
+    "PTEC.L",
+    "SWON.SW"
+   ],
+   "both": [
+    "0175.HK",
+    "CTVA",
+    "PTEC.L"
+   ]
+  },
+  {
+   "week": "2026-W49",
+   "gemini": [
+    "000270.KS",
+    "009540.KS",
+    "0175.HK",
+    "9618.HK",
+    "CTVA",
+    "INSP",
+    "LRN",
+    "PTEC.L",
+    "RDDT",
+    "ZEAL.CO"
+   ],
+   "ours": [
+    "0175.HK",
+    "2333.HK",
+    "2618.HK",
+    "BTU",
+    "CTVA",
+    "DUE.DE",
+    "HUSQ-B.ST",
+    "PTEC.L",
+    "STRA",
+    "SWON.SW"
+   ],
+   "both": [
+    "0175.HK",
+    "CTVA",
+    "PTEC.L"
+   ]
+  },
+  {
+   "week": "2026-W50",
+   "gemini": [
+    "000270.KS",
+    "009540.KS",
+    "0175.HK",
+    "9618.HK",
+    "CTVA",
+    "INSP",
+    "LRN",
+    "PTEC.L",
+    "RDDT",
+    "ZEAL.CO"
+   ],
+   "ours": [
+    "0175.HK",
+    "2333.HK",
+    "2618.HK",
+    "ADBE",
+    "BTU",
+    "CTVA",
+    "DUE.DE",
+    "PTEC.L",
+    "STRA",
+    "SWON.SW"
+   ],
+   "both": [
+    "0175.HK",
+    "CTVA",
+    "PTEC.L"
+   ]
+  },
+  {
+   "week": "2026-W51",
+   "gemini": [
+    "000270.KS",
+    "009540.KS",
+    "0175.HK",
+    "2618.HK",
+    "CTVA",
+    "DUE.DE",
+    "LRN",
+    "PTEC.L",
+    "RDDT",
+    "ZEAL.CO"
+   ],
+   "ours": [
+    "0175.HK",
+    "2333.HK",
+    "2618.HK",
+    "ADBE",
+    "BTU",
+    "CTVA",
+    "DUE.DE",
+    "PTEC.L",
+    "STRA",
+    "SWON.SW"
+   ],
+   "both": [
+    "0175.HK",
+    "2618.HK",
+    "CTVA",
+    "DUE.DE",
+    "PTEC.L"
+   ]
+  }
+ ],
+ "open": {
+  "gemini": {
+   "0175.HK": {
+    "week": "2026-W47",
+    "px": 13.27
+   },
+   "ZEAL.CO": {
+    "week": "2026-W47",
+    "px": 213.6
+   },
+   "CTVA": {
+    "week": "2026-W47",
+    "px": 8.12
+   },
+   "000270.KS": {
+    "week": "2026-W47",
+    "px": 88200.0
+   },
+   "LRN": {
+    "week": "2026-W47",
+    "px": 76.2
+   },
+   "009540.KS": {
+    "week": "2026-W47",
+    "px": 222500.0
+   },
+   "RDDT": {
+    "week": "2026-W47",
+    "px": 89.88
+   },
+   "PTEC.L": {
+    "week": "2026-W47",
+    "px": 340.4
+   },
+   "2618.HK": {
+    "week": "2026-W51",
+    "px": 9.525
+   },
+   "DUE.DE": {
+    "week": "2026-W51",
+    "px": 13.58
+   }
+  },
+  "ours": {
+   "2333.HK": {
+    "week": "2026-W47",
+    "px": 5.625
+   },
+   "DUE.DE": {
+    "week": "2026-W47",
+    "px": 15.6
+   },
+   "0175.HK": {
+    "week": "2026-W47",
+    "px": 13.27
+   },
+   "PTEC.L": {
+    "week": "2026-W47",
+    "px": 340.4
+   },
+   "SWON.SW": {
+    "week": "2026-W47",
+    "px": 8.3
+   },
+   "CTVA": {
+    "week": "2026-W47",
+    "px": 8.12
+   },
+   "BTU": {
+    "week": "2026-W47",
+    "px": 16.31
+   },
+   "2618.HK": {
+    "week": "2026-W49",
+    "px": 8.89
+   },
+   "STRA": {
+    "week": "2026-W49",
+    "px": 51.54
+   },
+   "ADBE": {
+    "week": "2026-W50",
+    "px": 220.77
+   }
+  }
+ },
+ "closed": {
+  "gemini": [
+   {
+    "symbol": "9618.HK",
+    "entry_week": "2026-W47",
+    "entry_px": 97.95,
+    "exit_week": "2026-W51",
+    "exit_px": 104.5,
+    "why": "trim line",
+    "return_pct": 6.7
+   },
+   {
+    "symbol": "INSP",
+    "entry_week": "2026-W47",
+    "entry_px": 56.28,
+    "exit_week": "2026-W51",
+    "exit_px": 55.96,
+    "why": "trim line",
+    "return_pct": -0.6
+   }
+  ],
+  "ours": [
+   {
+    "symbol": "INCH.L",
+    "entry_week": "2026-W47",
+    "entry_px": 640.5,
+    "exit_week": "2026-W49",
+    "exit_px": 680.0,
+    "why": "trim line",
+    "return_pct": 6.2
+   },
+   {
+    "symbol": "5803.T",
+    "entry_week": "2026-W47",
+    "entry_px": 2252.0,
+    "exit_week": "2026-W49",
+    "exit_px": 2402.0,
+    "why": "trim line",
+    "return_pct": 6.7
+   },
+   {
+    "symbol": "HUSQ-B.ST",
+    "entry_week": "2026-W47",
+    "entry_px": 31.03,
+    "exit_week": "2026-W50",
+    "exit_px": 33.16,
+    "why": "trim line",
+    "return_pct": 6.9
+   }
+  ]
+ }
+}

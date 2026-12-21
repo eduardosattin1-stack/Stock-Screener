@@ -177,6 +177,19 @@ pick, not only the ~10 seats.
   Model `gemini-4-neon-high` (Argon is retired). Narrow allow-list, never `--dangerously-skip-permissions`; it
   never pushes. agy's FMP key lives in `~\.gemini\config\mcp_config.json` + `antigravity-ide\mcp_config.json`
   and was a rotated-out key (every call 401) until 2026-12-18 - the dry run warns if it drifts again.
+- **Blind-picker test (2026-12-21, Bruno; paper only).** `backend/gemini_confirm/blind_book.py`, called by
+  `run_agy.py` when the Gemini run ends. Question: knowing nothing about our book, would the second model pick
+  the same value seats? Three tracks, all logged to `_opus_debate/_blind_book_ledger.jsonl`:
+  (1) AGENT - one agy call inside `<week>/blind_book/` (only `INPUT.json` built from Gemini's own records +
+  a neutral rubric; reads / writes nothing outside that folder; `leak_check` stops the hand-off);
+  (2) MECHANICAL - the same deterministic rule (grade A/B, value conviction 3+, discount >= 20%, deepest
+  first, <=3 per sector, <=2 Hong Kong / China) applied from cash to Gemini's records and to ours, so the
+  comparison is like for like; (3) CARRIED - two paper books under that rule carried week to week
+  (`_blind_book_shadow.json`, rebuilt from the week folders on every call). Overlap is always quoted
+  against chance twice: drawing from every valued name and from the eligible names only. `score` prints
+  forward returns for both / only ours / only Gemini. Read with care: both models read the SAME input
+  bundle, the pool is our own selection, and a week is ~10 seats. Never feed it into a seat, weight or grade
+  without Bruno's call. Test: `backend/tests/test_blind_book.py`.
 - Antigravity instructions: `gemini_confirm/GEMINI_MASTER_PROMPT.md` (copied into each week folder) and
   `gemini_confirm/INDEPENDENT_CHECK_HANDOVER.md`. Tests: `backend/tests/test_disagreements.py`,
   `backend/tests/test_gemini_export_blind.py`.
