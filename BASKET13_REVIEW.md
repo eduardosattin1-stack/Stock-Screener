@@ -1,6 +1,6 @@
 # Basket 13 — Catalyst Sleeve · Agent Comments for Review
 
-*Generated 2026-12-14 · 2 held seats (50.0% invested) + 15 resolved · last run 2026-12-14 · paper basket, nothing executed*
+*Generated 2026-12-21 · 2 held seats (50.0% invested) + 15 resolved · last run 2026-12-14 · paper basket, nothing executed*
 
 Pipeline: enriched board → entry/staging filter → **Catalyst-CRO** (attacks ONLY the trade — live edge / tradeability / window↔expression / driver tag; catalyst reality settled upstream by the scan→deep→skeptic tier; value/quality attacks forbidden) → **Director** (selection + sizing under HARD caps: ≤2/driver, ≤40 NAV weight-points/super-cluster, 8–12 names, risk-to-floor ≤1.5% NAV, binaries defined-risk ≤2%, staging equity-only half-weight; held seats run to resolution and consume combined-cap headroom) → deterministic cap validator → tracker stamps at CRO-verified live prices.
 
@@ -8,7 +8,7 @@ Pipeline: enriched board → entry/staging filter → **Catalyst-CRO** (attacks 
 ## 1 · The basket (2 held)
 
 ### ANNX — Annexon, Inc.
-`25.0% · defined risk option exp 2027-04-16 · bio_convergence · FDA_clinical_readout (FDA/biotech) · score 6.0 · edge H · entry 2026-09-30 @ 4.13 (cro_structured)`
+`25.0% · defined risk option exp 2027-04-16 · bio_convergence · FDA_clinical_readout (FDA/biotech) · score 6.0 · edge H · STAGING · entry 2026-09-30 @ 4.13 (cro_structured)`
 - **Expected:** EV 31.0% · milestone 2026-12-31 · review: Mid-November 2026 Q3 10-Q (ATM usage), then the ARCHER II Month 15 topline by 2026-12-31.
 - **Director — why this seat:** The fresh debate is verdict-A/conviction-5, which the pipeline has almost never produced. ARCHER II Month 15 is guided to Q4 2026 and has been restated twice; the CRO legs ($11.00 / $1.70, p=0.40) give EV about +31% against a tape-implied ~26%. It is a binary, so the hard gate forbids the CRO's preferred plain equity; Apr-2027 is the first expiry that clears the Q4 guide by a monthly-plus margin, and the fill gate is there because today's chain (47% wide, open interest 36) is not tradeable.
 - **Director — what kills it:** A Month 15 miss on the vision-protection primary; a readout slipping to 2027; heavy ATM use in the mid-November 10-Q that pushes the per-share win leg below ~$9.50; or the Apr-2027 chain never becoming fillable within the liquidity gate before the readout (seat not opened).

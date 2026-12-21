@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-21",
  "source": "catalyst_candidates_231.json",
  "source_generated": "2026-11-20",
- "source_age_days": 24,
- "count": 7,
+ "source_age_days": 31,
+ "count": 6,
  "entry_count": 0,
- "staging_count": 7,
+ "staging_count": 6,
  "milestone_window_months": 6,
  "tightened": false,
  "staging_redated": [
@@ -13,7 +13,7 @@
    "symbol": "AQST",
    "from": "2026-09-30",
    "to": "2027-03-16",
-   "days": 92
+   "days": 85
   }
  ],
  "staging_dropped_past": [],
@@ -39,40 +39,12 @@
    "score": 6,
    "live_price": 3.705,
    "dated_milestone": "2027-03-16",
-   "days_to_milestone": 92,
+   "days_to_milestone": 85,
    "valuation_asof": "2026-06-08",
    "super_cluster": "FDA/biotech",
    "staging": true,
    "redated_from": "2026-09-30",
    "milestone_source": "prose"
-  },
-  {
-   "symbol": "OLMA",
-   "company_name": "Olema Pharmaceuticals, Inc.",
-   "board_priority": 5.04,
-   "tier": "WATCH",
-   "lane_canon": "bio_convergence",
-   "lane_priority": 9,
-   "resolution_driver": "FDA_clinical_readout",
-   "edge_grade": "H",
-   "computed_rr": null,
-   "ev_pct": 0.8881,
-   "payoff": 25.92,
-   "win_prob": 0.4,
-   "valuation_method": "binary_prob",
-   "fair_value_target": 24.0,
-   "downside_floor": 6.5,
-   "instrument": "OLMA common (NASDAQ)",
-   "edge_flags": [
-    "RE_DOSSIER"
-   ],
-   "score": 6,
-   "live_price": 7.15,
-   "dated_milestone": "2027-01-01",
-   "days_to_milestone": 18,
-   "valuation_asof": "2026-06-08",
-   "super_cluster": "FDA/biotech",
-   "staging": true
   },
   {
    "symbol": "AVIR",
@@ -149,7 +121,7 @@
    "score": 5,
    "live_price": 9.91,
    "dated_milestone": "2027-06-30",
-   "days_to_milestone": 198,
+   "days_to_milestone": 191,
    "valuation_asof": "2026-06-08",
    "super_cluster": "Idiosyncratic",
    "staging": true
