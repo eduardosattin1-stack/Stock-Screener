@@ -342,6 +342,36 @@ def main():
                             memo_keys=("value_memo",))
     except Exception as _e:
         print(f"WARN value-post: numeric-gate / flip-flop checks skipped ({_e})")
+    # HONG KONG / CHINA SEAT LIMIT (Bruno, 2026-12-21): at most 2 seats, counted by company, NEW seats
+    # only. The unit cap moves no weight under equal weighting. Runs last so it counts what survived.
+    try:
+        import _value_safeguards as _vs
+        _ccf = ROOT / "_company_country.json"
+        try:
+            _cc = json.load(open(_ccf, encoding="utf-8"))
+        except Exception:
+            _cc = {}
+        _need = [p["symbol"] for p in apx.get("apex_basket", []) if p.get("symbol") and p["symbol"] not in _cc
+                 and not _vs.is_china_hk(p["symbol"])]
+        if _need and not offline:
+            for _s in _need:
+                try:
+                    _pr = fmp("profile", {"symbol": _s})
+                    _pr = _pr[0] if isinstance(_pr, list) and _pr else {}
+                    if _pr.get("country"):
+                        _cc[_s] = str(_pr["country"]).upper()
+                except Exception:
+                    continue
+            try:
+                _ccf.write_text(json.dumps(_cc, indent=0, sort_keys=True), encoding="utf-8")
+            except Exception:
+                pass
+        _unk = [s for s in _need if s not in _cc]
+        if _unk:
+            print(f"NOTE China/HK limit: company country unknown for {_unk} - counted as not Hong Kong / China")
+        _vs.china_hk_limit_check(apx, _pos or _already, country_of=_cc.get, memo_keys=("value_memo",))
+    except Exception as _e:
+        print(f"WARN value-post: Hong Kong / China seat limit skipped ({_e})")
     picks = [p for p in apx.get("apex_basket", []) if p.get("symbol")]
     syms = [p["symbol"] for p in picks]
     quotes, weekly_rets, asof = get_market(syms, syms + ["XLY"], offline)

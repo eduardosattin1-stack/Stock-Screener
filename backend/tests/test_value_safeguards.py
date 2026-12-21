@@ -137,10 +137,50 @@ quiet(vs.numeric_gate_check, apx, rows_bad, held={"KEPT", "YOUNG"}, today=TODAY)
 quiet(vs.flip_flop_check, apx, rows_bad, tracker, today=TODAY)
 check("held seats survive both checks whatever their flags", [p["symbol"] for p in apx["apex_basket"]] == ["KEPT", "YOUNG"])
 
+# ---------------- Hong Kong / China seat limit (2 seats, new seats only) ----------------
+cc = {"DDL": "CN", "DECK": "US", "KIA": "KR", "PDDX": "IE"}.get
+check("company test: .HK listing, CN profile (US-listed DDL), override name; not a US or Korean company",
+      vs.is_china_hk("0175.HK") and vs.is_china_hk("DDL", "CN") and vs.is_china_hk("PDD", "IE")
+      and not vs.is_china_hk("DECK", "US") and not vs.is_china_hk("000270.KS", "KR") and not vs.is_china_hk("XYZ", None))
+
+# three held seats (today's book): all stay, a fourth is refused
+apx = book({"symbol": "0175.HK", "decision": "KEEP"}, {"symbol": "2601.HK", "decision": "KEEP"},
+           {"symbol": "2618.HK", "decision": "KEEP"}, {"symbol": "DECK", "decision": "KEEP"},
+           {"symbol": "9618.HK", "decision": "ADD"})
+(dem, names), out = quiet(vs.china_hk_limit_check, apx, {"0175.HK", "2601.HK", "2618.HK", "DECK"}, cc, today=TODAY)
+seated = [p["symbol"] for p in apx["apex_basket"]]
+check("three held Hong Kong / China seats are grandfathered", {"0175.HK", "2601.HK", "2618.HK"} <= set(seated))
+check("a fourth is moved to runner-ups with a memo line", dem == ["9618.HK"] and "9618.HK" not in seated
+      and apx["runner_ups"][0]["symbol"] == "9618.HK" and "Hong Kong / China seat limit" in apx["value_memo"])
+before = copy.deepcopy(apx)
+quiet(vs.china_hk_limit_check, apx, {"0175.HK", "2601.HK", "2618.HK", "DECK"}, cc, today=TODAY)
+check("the limit check is idempotent", apx == before)
+
+# one of three held seats trimmed this run -> 2 left -> still no slot for a newcomer
+apx = book({"symbol": "0175.HK", "decision": "KEEP"}, {"symbol": "2601.HK", "decision": "KEEP"},
+           {"symbol": "DDL", "decision": "ADD"})
+(dem, names), out = quiet(vs.china_hk_limit_check, apx, {"0175.HK", "2601.HK", "2618.HK"}, cc, today=TODAY)
+check("trimming 3 held seats to 2 opens no slot (a US-listed Chinese company is refused too)", dem == ["DDL"])
+
+# one held -> one newcomer allowed, the second refused, in the Director's order
+apx = book({"symbol": "0175.HK", "decision": "KEEP"}, {"symbol": "DECK", "decision": "ADD"},
+           {"symbol": "1111.HK", "decision": "ADD"}, {"symbol": "2222.HK", "decision": "ADD"})
+(dem, names), out = quiet(vs.china_hk_limit_check, apx, {"0175.HK"}, cc, today=TODAY)
+check("with one held seat, the first newcomer is seated and the second refused",
+      dem == ["2222.HK"] and names == ["0175.HK", "1111.HK"])
+check("a new seat outside Hong Kong / China is never touched", "DECK" in [p["symbol"] for p in apx["apex_basket"]])
+
+# unknown country on a US ticker: counted as not China (missing data never tightens)
+apx = book({"symbol": "0175.HK", "decision": "KEEP"}, {"symbol": "2601.HK", "decision": "KEEP"},
+           {"symbol": "MYST", "decision": "ADD"})
+(dem, names), out = quiet(vs.china_hk_limit_check, apx, {"0175.HK", "2601.HK"}, cc, today=TODAY)
+check("an unknown company country never blocks a seat", dem == [])
+
 # wired into the value post layer, after the fresh-view gate, and never imported by the regime layer
 src = open(os.path.join(HERE, "..", "_opus_debate", "_value_post.py"), encoding="utf-8").read()
 check("value-post calls both checks after the fresh-view gate",
-      src.index("fresh_view_gate(") < src.index("numeric_gate_check(") < src.index("flip_flop_check("))
+      src.index("fresh_view_gate(") < src.index("numeric_gate_check(") < src.index("flip_flop_check(")
+      < src.index("china_hk_limit_check("))
 
 print("\nALL PASS" if not fails else f"\n{len(fails)} FAILED: {fails}")
 sys.exit(1 if fails else 0)

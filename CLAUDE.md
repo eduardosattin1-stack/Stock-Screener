@@ -269,8 +269,19 @@ earnings / cash-flow baskets held in about 2 of 167 entries. Results: `_opus_deb
   moved >=10%, else runner-ups. **It only ever stops a purchase**: a gated HELD seat, or a seat dropped inside
   56 days with no verifiable number, is printed FAIL-LOUD and stamped in the memo, never sold or re-seated -
   that stays Bruno's call. Missing data never tightens. Test: `backend/tests/test_value_safeguards.py`.
-- Still NOT in code, Bruno's call: turning the unit caps into seat limits. Under equal weighting three
-  Hong Kong / China seats at 0.5 units "meet" the 1.5-unit cap and are 33% of the book.
+- **Hong Kong / China seat limit: 2 seats, NEW seats only (Bruno, 2026-12-21).** `china_hk_limit_check` in
+  the same module, run last by `_value_post.py`. Counted by COMPANY: a .HK / .SS / .SZ listing, an FMP profile
+  country of CN / HK / MO (catches US-listed names - DDL lost 26% in every replay arm), or the short override
+  list (PDD's profile says Ireland). Held seats are grandfathered even above 2; a newcomer is seated only while
+  fewer than 2 remain after the run's exits, else runner-ups + memo. Countries are cached in
+  `_opus_debate/_company_country.json`; unknown = not China (never tightens). Why a seat count: under equal
+  weighting three seats at 0.5 units "met" the 1.5-unit cap and were 33% of the real-money book. The number 2
+  is Bruno's; change it only on his call.
+- **Ranking left alone on purpose.** `backend/research/value_replay.py` (six rule sets, Oct-Dec 2026) could
+  not tell today's deepest-discount-first ranking from any alternative; a plain discount band did worse and a
+  US-ranked / non-US-capped rule turned into a US-only book. Do not change the ranking without a new replay on
+  the run archive. NOT decided, still Bruno's call: seat limits for sectors, industries, other countries and
+  correlated pairs (prompt-only today).
 
 ### One prose money parser (2026-12-21, do not regress)
 

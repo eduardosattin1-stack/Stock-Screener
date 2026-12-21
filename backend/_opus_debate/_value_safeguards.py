@@ -113,6 +113,72 @@ def numeric_gate_check(apx, rows_by_sym, held, today=None, memo_keys=("value_mem
     return [d["symbol"] for d in demoted], flagged
 
 
+CHINA_HK_MAX_SEATS = 2      # Bruno, 2026-12-21: at most 2 Hong Kong / China seats; applies to NEW seats only
+CHINA_SUFFIXES = (".HK", ".SS", ".SZ")
+CHINA_COUNTRIES = ("CN", "HK", "MO")
+# economic China exposure the profile country misses (PDD's profile says Ireland)
+CHINA_BY_NAME = ("PDD",)
+
+
+def is_china_hk(symbol, country=None):
+    """True when the COMPANY is a Hong Kong / mainland China exposure: a .HK / .SS / .SZ listing, a
+    profile country of CN / HK / MO (this is what catches US-listed names such as DDL), or a name on
+    the short override list. An unknown country on another listing is False (never tightens)."""
+    s = str(symbol or "").upper()
+    if s.endswith(CHINA_SUFFIXES) or s in CHINA_BY_NAME:
+        return True
+    return str(country or "").strip().upper() in CHINA_COUNTRIES
+
+
+def china_hk_limit_check(apx, held, country_of=None, limit=CHINA_HK_MAX_SEATS, today=None,
+                         memo_keys=("value_memo",)):
+    """Hard seat limit on Hong Kong / China exposure, counted by company, for NEW seats only.
+
+    Why a seat count: the book is equal-weighted, so the Director's unit cap (1.5 units) moves no
+    weight - three seats sized 0.5 units "met" it and were 33% of the real-money book (2026-12-21).
+    Held seats are never touched, even above the limit (grandfathered). A new Hong Kong / China seat
+    is allowed only while the Hong Kong / China seats still in the book AFTER this run's exits number
+    fewer than `limit`; so trimming one of three held seats does not open a slot. Overflow goes to
+    the runner-ups with a dated memo correction. country_of: callable(symbol) -> ISO country or None.
+    Returns (demoted symbols, Hong Kong / China seats left in the book)."""
+    held = set(held or ())
+    country_of = country_of or (lambda sym: None)
+    china = lambda p: is_china_hk(p.get("symbol"), country_of(p.get("symbol")))   # noqa: E731
+    seats = list(apx.get("apex_basket", []) or [])
+    count = sum(1 for p in seats if p.get("symbol") in held and china(p))
+    kept_new, demoted = [], []
+    for p in seats:
+        if p.get("symbol") in held or not china(p):
+            continue
+        if count < limit:
+            count += 1
+            kept_new.append(p["symbol"])
+        else:
+            p["china_hk_limit_demoted"] = True
+            p["seat_status"] = f"NOT SEATED - the book already holds {count} Hong Kong / China seat(s) (limit {limit})"
+            demoted.append(p)
+    day = _today(today)
+    if demoted:
+        _demote(apx, demoted)
+        _prepend_memo(apx, (
+            f"[POST-LAYER CORRECTION - {day}] New seat(s) moved to runner-ups under the Hong Kong / China seat "
+            f"limit (at most {limit} seats, counted by company; held seats are not affected): "
+            + ", ".join(d["symbol"] for d in demoted)
+            + f". The book holds {count} such seat(s). Any sentence below that describes one of them as added "
+            "or seated is superseded - the apex_basket field above is the book.\n\n"),
+            memo_keys, "under the Hong Kong / China seat limit")
+        apx["china_hk_limit_demoted"] = sorted(d["symbol"] for d in demoted)
+        print(f"WARN China/HK limit (value): {apx['china_hk_limit_demoted']} moved to runner-ups - the book "
+              f"already holds {count} Hong Kong / China seat(s), limit {limit} for new seats")
+    names = [p["symbol"] for p in apx.get("apex_basket", []) or [] if china(p)]
+    apx["china_hk_seats"] = names
+    if not demoted:
+        over = f" (above the limit of {limit}: held seats are grandfathered, no new one may be added)" \
+            if len(names) > limit else ""
+        print(f"China/HK limit (value): {len(names)} seat(s) {names}{over}")
+    return [d["symbol"] for d in demoted], names
+
+
 def _drop_number(sym, row, skeptic_verdict, fv_then):
     """The number that allows dropping a seat bought less than 56 days ago, or None."""
     row = row or {}
