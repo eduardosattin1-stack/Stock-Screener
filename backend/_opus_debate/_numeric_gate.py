@@ -302,9 +302,9 @@ def synthesize_legacy_valuation(rec):
     none at all (rec.get("price_currency") wins if present)."""
     sym = rec.get("symbol") or ""
     live = rec.get("live_price")
-    base_fv = _nc.parse_money_prose(rec.get("sop_fair_value"))
-    bear = _nc.parse_money_prose(rec.get("sop_bear")) if rec.get("sop_bear") else None
-    bull = _nc.parse_money_prose(rec.get("sop_bull")) if rec.get("sop_bull") else None
+    base_fv = _nc.parse_money_prose(rec.get("sop_fair_value"), expected_currency=rec.get("price_currency"), symbol=sym)
+    bear = _nc.parse_money_prose(rec.get("sop_bear"), expected_currency=rec.get("price_currency"), symbol=sym) if rec.get("sop_bear") else None
+    bull = _nc.parse_money_prose(rec.get("sop_bull"), expected_currency=rec.get("price_currency"), symbol=sym) if rec.get("sop_bull") else None
     confidence = {"base_fv_px": "prose_parsed" if base_fv is not None else "missing",
                   "bear_px": "prose_parsed_low_confidence" if bear is not None else "missing",
                   "bull_px": "prose_parsed_low_confidence" if bull is not None else "missing"}

@@ -279,22 +279,12 @@ def target_px(sop_fv, rec=None, live=None):
             return None
         return float(v)
 
-    m = re.search(r'base[^$0-9]{0,14}\$?\s*([0-9]+(?:\.[0-9]+)?)\s*(?!%)', txt, re.I)
-    if m and "%" not in txt[m.end(1):m.end(1) + 1]:  # '(base case), about 21% above' must NOT match the 21
-        v = _sane(float(m.group(1)))
-        if v:
-            return v
-    m = re.search(r'([0-9]+(?:\.[0-9]+)?)\s*(?:/sh\w*)?\s*\((?:range|vs)', txt, re.I)
-    if m:                                          # '~$120 (range $105-135)' -> the leading base, not the range midpoint
-        v = _sane(float(m.group(1)))
-        if v:
-            return v
-    vals = [float(x) for x in re.findall(r'([0-9]+(?:\.[0-9]+)?)', txt)]
-    if not vals:
-        return None
-    if len(vals) >= 2 and vals[1] <= vals[0] * 3:
-        return _sane(round((vals[0] + vals[1]) / 2, 2))
-    return _sane(vals[0])
+    # ONE parser (2026-12-21): the prose fallback is the canonical _numeric_core.parse_money_prose,
+    # given the symbol so the listing's own currency wins; still sanity-checked against the live price.
+    import _numeric_core as _nc
+    _rec = rec if isinstance(rec, dict) else {}
+    return _sane(_nc.parse_money_prose(txt, symbol=_rec.get("symbol"),
+                                       expected_currency=(_rec.get("valuation") or {}).get("price_currency")))
 
 
 # Authoritative entry prices live in the apex tracking file's positions (mirrors value_publish).

@@ -255,6 +255,18 @@ earnings / cash-flow baskets held in about 2 of 167 entries. Results: `_opus_deb
   open seats). On 2026-12-08: 22 closed, 13 made money, average -0.9%, -3.1 points against SPY. At 40 closed
   picks Bruno decides keep or retire. Test: `backend/tests/test_basket13_weekly.py`.
 
+### One prose money parser (2026-12-21, do not regress)
+
+`backend/_money_prose.py` is the ONLY parser of fair-value sentences. `_numeric_core.parse_money_prose`,
+`weekly_opus_refresh._val_money` and `publish_to_frontend.target_px` all delegate to it (three drifting copies
+before). The old copies read "4,000p" as 2, "KRW 140,000" as 70, averaged a fair value with the live price
+quoted in the same sentence and ignored the currency: within 5% of the typed number on 90% of US rows but
+only 63% of non-US rows; now 96% / 95% on every row. Pass `symbol=` (and the record's `price_currency`) so
+the listing's own currency wins; a sentence with only a foreign currency returns None. HKEX yuan counters
+(8xxxx.HK) map to CNY in `implied_currency`. Typed `valuation.base_fv_px` always beats prose - every book
+input tries it first (the mining / FDT input was still prose-first until this date). Fix parsing there only,
+and score any change against typed `base_fv_px`. Test: `backend/tests/test_money_prose.py`.
+
 ## Other standing notes
 
 - `apply_macro_tilt` / `regime_composite_floor` in `macro_regime.py` are imported but

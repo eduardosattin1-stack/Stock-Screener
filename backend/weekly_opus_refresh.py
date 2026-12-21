@@ -544,29 +544,12 @@ def peer_overrides_restamp(push_frontend=False):
     return n
 
 
-def _val_money(s):
-    """Parse a CRO fair-value string ('~$12-13', '$78-88 (base case ~$82)', '$12.5') to a float."""
-    import re
-    if s is None:
-        return None
-    txt = str(s)
-    m = re.search(r'base[^$0-9]{0,14}\$?\s*([0-9]+(?:\.[0-9]+)?)', txt, re.I)
-    if m:
-        try:
-            return float(m.group(1))
-        except Exception:
-            pass
-    vals = []
-    for n in re.findall(r'([0-9]+(?:\.[0-9]+)?)', txt):
-        try:
-            vals.append(float(n))
-        except Exception:
-            pass
-    if not vals:
-        return None
-    if len(vals) >= 2 and vals[1] <= vals[0] * 3:   # 'lo-hi' range -> midpoint
-        return round((vals[0] + vals[1]) / 2, 2)
-    return vals[0]
+def _val_money(s, symbol=None, currency=None):
+    """Parse a CRO fair-value string ('~$12-13', '$78-88 (base case ~$82)', '4,888p') to a float.
+    Delegates to the one canonical parser (2026-12-21); pass the symbol so a dual-currency sentence
+    resolves to the listing's own currency. Typed valuation.base_fv_px must be tried first."""
+    import _numeric_core as _nc
+    return _nc.parse_money_prose(s, expected_currency=currency, symbol=symbol)
 
 
 def _funded_leverage(symbols):
@@ -797,7 +780,7 @@ def value_input():
         # the right number, so it wins; prose remains the fallback for pre-typed records.
         _typed_fv = (r.get("valuation") or {}).get("base_fv_px")
         sop_num = _typed_fv if isinstance(_typed_fv, (int, float)) and _typed_fv > 0 \
-            else _val_money(r.get("sop_fair_value"))
+            else _val_money(r.get("sop_fair_value"), symbol=sym, currency=(r.get("valuation") or {}).get("price_currency"))
         sop_mos = round((sop_num - price) / price * 100, 1) if (sop_num and isinstance(price, (int, float)) and price > 0) else None
         freshness_stale = False
         fresh_note = ""
@@ -2873,7 +2856,7 @@ def fr_input():
         # TYPED FIRST (2026-07-28) - same inversion as value_input carried: the prose parse was tried
         # BEFORE the arithmetic-gated typed number, so a mis-parsed sentence beat a correct field.
         sop_num = (val.get("base_fv_px") if isinstance(val.get("base_fv_px"), (int, float)) and val.get("base_fv_px") > 0
-                   else _val_money(r.get("sop_fair_value")))
+                   else _val_money(r.get("sop_fair_value"), symbol=sym, currency=val.get("price_currency")))
         sop_mos = round((sop_num - price) / price * 100, 1) if (sop_num and isinstance(price, (int, float)) and price > 0) else None
         iscore = r.get("interrogator_score")
         traj = (r.get("trajectory") or "").upper()
@@ -4594,7 +4577,10 @@ def book_input(bk):
         mt = rm.get(sym) or {}
         val = r.get("valuation") or {}
         price = r.get("live_price") or val.get("live_price") or u.get("price")
-        sop_num = _val_money(r.get("sop_fair_value")) or (val.get("base_fv_px") if isinstance(val.get("base_fv_px"), (int, float)) else None)
+        # TYPED FIRST (2026-12-21): this book input still tried the prose parse before the typed number
+        # (value_input and the FR input were fixed on 2026-07-28; this one was missed).
+        sop_num = (val.get("base_fv_px") if isinstance(val.get("base_fv_px"), (int, float)) and val.get("base_fv_px") > 0
+                   else _val_money(r.get("sop_fair_value"), symbol=sym, currency=val.get("price_currency")))
         sop_mos = round((sop_num - price) / price * 100, 1) if (sop_num and isinstance(price, (int, float)) and price > 0) else None
         iscore = r.get("interrogator_score")
         traj = (r.get("trajectory") or "").upper()

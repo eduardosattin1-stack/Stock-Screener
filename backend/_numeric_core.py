@@ -268,36 +268,16 @@ EXCHANGE_CURRENCY = {
 }
 
 
-def parse_money_prose(s):
-    """Best-effort single-number extraction from a CRO fair-value/target prose string
-    ('~$12-13', '$78-88 (base case ~$82)', '$12.5'). Prefers an explicit 'base case' figure, else the
-    midpoint of a lo-hi range, else the first number found. None on unparseable/empty input.
+def parse_money_prose(s, expected_currency=None, symbol=None):
+    """One per-share price from a fair-value / target sentence, or None.
 
-    Canonical version (new 2026-07-10, for the numeric gate's --legacy prose synthesis) of a pattern
-    that already exists twice, independently, in the codebase — weekly_opus_refresh._val_money and
-    publish_to_frontend.target_px are near-duplicates of this logic. NOT yet consolidated onto this
-    copy (those two call sites are live pipeline code; changing them is a separate, deliberately
-    deferred follow-up, not bundled into this additive extraction)."""
-    if s is None:
-        return None
-    txt = str(s)
-    m = re.search(r'base[^$0-9]{0,14}\$?\s*([0-9]+(?:\.[0-9]+)?)', txt, re.I)
-    if m:
-        try:
-            return float(m.group(1))
-        except Exception:
-            pass
-    vals = []
-    for n in re.findall(r'([0-9]+(?:\.[0-9]+)?)', txt):
-        try:
-            vals.append(float(n))
-        except Exception:
-            pass
-    if not vals:
-        return None
-    if len(vals) >= 2 and vals[1] <= vals[0] * 3:   # 'lo-hi' range -> midpoint
-        return round((vals[0] + vals[1]) / 2, 2)
-    return vals[0]
+    Since 2026-12-21 this is a thin wrapper: the ONE implementation is _money_prose.parse_money_prose
+    (thousands separators, explicit ranges only, comparison clauses ignored, and - when the listing's
+    currency or ticker is passed - the number written in that currency wins). The three old copies
+    (this one, weekly_opus_refresh._val_money, publish_to_frontend.target_px) all route here now.
+    Typed valuation.base_fv_px always beats prose: try it first. Test: tests/test_money_prose.py."""
+    import _money_prose
+    return _money_prose.parse_money_prose(s, expected_currency=expected_currency, symbol=symbol)
 
 
 def normalize_currency(code):
@@ -317,6 +297,9 @@ def implied_currency(symbol: str) -> str:
     if not symbol:
         return "USD"
     s = str(symbol).upper()
+    # HKEX renminbi counters: five-digit codes 80000-89999 (81810.HK, 82020.HK) trade in yuan, not HKD
+    if len(s) == 8 and s.endswith(".HK") and s[0] == "8" and s[:5].isdigit():
+        return "CNY"
     for suffix, ccy in EXCHANGE_CURRENCY.items():
         if s.endswith(suffix):
             return ccy
