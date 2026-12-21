@@ -3,77 +3,55 @@
  "scanned": 150,
  "scan_distribution": {
   "active": 0,
-  "watch": 9,
-  "none": 141
+  "watch": 4,
+  "none": 146
  },
  "survivors_flagged": [
   {
-   "symbol": "MFIC",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "merger_arb",
-   "one_line": "Ares Capital (ARCC) agreed 2026-10-27 to buy MFIC in stock plus cash at $10.88/sh ($9.67 ARCC stock + $1.21 cash). The close is the forward event, but it is a mostly-stock BDC deal, the spread is likely thin and NAV just fell 3.8%. Check the spread vs the ARCC ratio before any interest."
-  },
-  {
-   "symbol": "MLYS",
+   "symbol": "MLTX",
    "score": 5,
    "tier": "WATCH",
    "lane": "pdufa_binary",
-   "one_line": "Lorundrostat PDUFA is 2026-12-22. Stock has fallen from 45 to 14 on worries about competing with AZ's Baxfendy, so approval is largely de-risked and the setup is washed-out rather than run-up. Payoff skew depends on launch, not the decision."
+   "one_line": "BLA for sonelokimab in HS accepted, PDUFA 2027-09-30 (announced 12-15), standard review, no AdCom planned. Stock still about 90% below its pre-VELA level, so this is early-arc but 9 months out, with Citi flagging competition risk."
   },
   {
-   "symbol": "MTN",
+   "symbol": "MNPR",
    "score": 5,
    "tier": "WATCH",
-   "lane": "activist",
-   "one_line": "Oasis (9.6%) proxy fight cut to 2 nominees (Chapek, Hudson) with an NDA for settlement talks, vote likely Dec-2026. Baron (18%) backs management, Oasis disavows a breakup, so structural upside is limited."
+   "lane": "pdufa_binary",
+   "one_line": "ALXN1840 Wilson-disease NDA completed 2026-12-10. The FDA filing decision is due within 60 days (about Feb 2027), which sets the PDUFA date; pivotal Ph3 met its endpoint, pediatric PRV is a monetizable kicker. Early-arc, thin coverage."
   }
  ],
  "verified": [
   {
-   "symbol": "MFIC",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "merger_arb",
-   "catalyst": "Ares Capital (ARCC) signed a definitive merger agreement on 2026-10-27 to acquire MFIC for about $10.88/sh: $9.67 in ARCC stock (implied about 0.52 ARCC per MFIC) plus $1.21 cash. The forward event is the close.",
-   "dated_milestone": "Signed 2026-10-27. Next: proxy/S-4 filing and the shareholder votes, date not yet set (not verified; BDC mergers usually close in 1H-mid 2027). Near term: MFIC $0.31 dividend, record 2026-12-08, paid 2026-12-22.",
-   "instrument": "Long MFIC common, hedged by shorting about 0.52 ARCC per MFIC share. Unhedged, the trade is a bet on the ARCC price.",
-   "bloom_gates": "G1 (named counterparty: Ares Capital) + G2 (definitive merger agreement signed 2026-10-27) + G3 (a specific gap of about 9.7% between the $9.91 price and the ~$10.88 deal value at today's ARCC $18.60)",
-   "edge": "M. Run-up from the pre-deal base: $8.36 (2026-10-26 close) to $9.91 today = +18.5%, about 61% of the move to deal value is already taken. Remaining: $9.91 to $10.875 (0.5196 x ARCC $18.60 + $1.21) = +9.7% gross. Carry is positive: MFIC pays $0.31/qtr against about $0.25 of ARCC dividend per hedge ratio. A 9.7% spread on a signed deal with an A-rated-scale acquirer is too wide for a routine stock-for-stock BDC merger. The market is pricing something: a likely NAV-based adjustment to the exchange ratio after MFIC's NAV fell 3.8% to $12.86, a long timeline, or break risk. Unresolved, that keeps the edge at M, not H.",
-   "primary_source": "Business Wire, 'Ares Capital Corporation Agrees to Acquire MidCap Financial Investment Corporation', 2026-10-27; MFIC Q3-2026 results (GlobeNewswire, 2026-11-05: NAV $12.86, -3.8%, $10.88 = $9.67 ARCC stock + $1.21 cash); FMP EOD prices MFIC/ARCC to 2026-11-19",
-   "verdict": null,
-   "kill_fact": null,
-   "analysis": "The deal is real, dated and unfired. Today's spread is about 9.7% gross against the ARCC ratio, not thin as triage assumed. MFIC $9.91 vs implied $10.875 at ARCC $18.60, ratio inferred as $9.67 / $18.61 (the 2026-10-26 ARCC close) = about 0.5196. KEY GAP: the exact exchange-ratio mechanics could not be verified. The ARCC release returned 403 and the web-search budget was used up. If the ratio is NAV-for-NAV, fixed at closing (common in BDC deals), then the 3.8% NAV markdown in Q3 and any further credit losses before close come straight out of the consideration. That would explain the wide spread, and the true remaining capture could be well under 9.7%. Downside on a break is about $8.0-8.4 (pre-deal $8.36, with NAV lower since), roughly -16%, against about +9.7% upside. Reward/risk is under 1 before probability weighting. Plaintiff-firm 'investigations' are routine and do not change this. Keep WATCH. Upgrade only after the S-4 confirms a fixed exchange ratio and gives a closing timeline."
-  },
-  {
-   "symbol": "MLYS",
+   "symbol": "MLTX",
    "score": 5,
    "tier": "WATCH",
    "lane": "pdufa_binary",
-   "catalyst": "The FDA decision on lorundrostat for uncontrolled or resistant hypertension is due by the PDUFA target date of 2026-12-22. The company reaffirmed the date and said launch preparations were on track in its Q3 release on 2026-11-04.",
-   "dated_milestone": "PDUFA 2026-12-22. Next: launch and first scripts, then Q4/FY26 results (~early March 2027), where the first ramp read lands against Baxfendy (approved 2026-05-18).",
-   "instrument": "MLYS common (NASDAQ), $14.16 on 2026-11-20",
-   "bloom_gates": "G1 (named counterparty: the FDA, with a positive Phase 3 Launch-HTN and a class precedent in Baxfendy) and G2 (dated commitment: PDUFA 2026-12-22, primary-sourced and not slipped). G3 fails: no specific figure is still unpriced. The uncertain number is the launch ramp, and the SA 2026-11-05 piece models a peak of about $800M on a slow ramp in step with Baxfendy.",
-   "edge": "M-L. (a) Run-up from the pre-catalyst base: none, about -45%. The PDUFA date became public on 2026-03-09 with the stock in the mid-$20s. It traded at $25.52 at end-July and peaked at $45. It now sits at $14.16, 2% above its 52-week low of $13.72, below its 50-day ($21.7) and 200-day ($25.9) averages. The setup is washed out, not run up. (b) Remaining to a favorable resolution: about +40-60%. My rough re-derived approval-branch value is about $20-22 a share: net cash of about $5.9/sh plus the launch franchise at about 2.5-3x an $800M peak, haircut for Pharmakon debt costs and dilution. The stale street $43 and our earlier $38 approval-branch figure both predate Baxfendy's slow launch and are not used. The CRL branch is about $6-7, net cash after burn, roughly -55%. Approval is probably about 85-90% likely, so the PDUFA itself is mostly priced as approval. The asymmetry sits in the launch ramp, not the decision. Probability-weighted value is about $19-20, roughly 1.1:1 reward to risk. The washed-out tape is real but does not create a dated edge on its own.",
-   "primary_source": "Mineralys Q3 2026 results release, GlobeNewsWire 2026-11-04 (PDUFA 2026-12-22 reaffirmed). FMP Q3 balance sheet, period 2026-09-30, filed 2026-11-04. FMP quote 2026-11-20 ($14.16, 52-week range $13.72-$45.00). Transform-HTN AHA release 2026-11-08. Seeking Alpha 2026-11-05 Hold upgrade (~$17 fair value, ~$800M peak). Local skeptic shard _catalyst_skeptic/MLYS.json (consensus $43 as of 2026-07-31, now stale).",
+   "catalyst": "The FDA decides on the sonelokimab BLA for moderate-to-severe hidradenitis suppurativa (age 12 and up) by its PDUFA goal date of 2027-09-30. The review is standard and no AdCom is planned.",
+   "dated_milestone": "PDUFA 2027-09-30, which is 283 days away and outside the 183-day new-seat window (_basket13_inject.MAX_MILESTONE_DAYS). Interim dates: the 74-day/mid-cycle FDA communication around Q1-Q2 2027, Q4-26 results (cash and Hercules draw), and the NOVA PPP Phase 3 enrolment. The seat window opens around 2027-03-31.",
+   "instrument": "MLTX common (NASDAQ)",
+   "bloom_gates": "G1 + G2. G1: the named counterparty is the FDA. G2: a concrete regulatory commitment, the PDUFA goal date 2027-09-30 set 2026-12-15 under standard review. G3 is weak because there is no contractual figure; the upside comes from a probability-weighted approval value.",
+   "edge": "M-L. Remaining capture: today $14.53 against a provenance-checked approval value of about $20-22 gives roughly +40-50% if approved. The fail case is about $6-7 (cash floor), roughly -55%. Weighted at about 85% approval odds, expected value is about $19.5, or +30%. Run-up: +54% from the 52-week low of $9.46 (around the Jan-2026 Type B meeting, when the filing path became knowable); about +17% from the 50-day average of $12.43, which was the base before the 12-01 acceptance and 12-15 PDUFA date. The pre-VELA level of about $60 is NOT a valid target: VELA-2 missed and bimekizumab is already marketed in HS, so the gap to it is not an unpriced figure. The event is about one-third harvested. The approval is largely expected. The remaining value depends on launch and share against Bimzelx/Cosentyx, which a PDUFA binary does not settle.",
+   "primary_source": "Dermatology Times / HCPLive, 2026-12-15 (FDA sets PDUFA 2027-09-30, standard review, no AdCom); BioPharm International, 2026-12-01 (BLA acceptance); MoonLake Q3-2026 results PR via Finviz/Panabee, Nov-2026 ($498.5M cash, runway to mid-2028, Hercules facility); FMP quote 2026-12-21 ($14.525, market cap $1.236B, 52-week range $9.46-$23.29).",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The catalyst is real, dated and forward. The PDUFA of 2026-12-22 was reaffirmed in the Q3 release on 2026-11-04, and new AHA data on 2026-11-08 showed blood pressure lowering holding through 48 weeks. The binary is largely de-risked: positive Phase 3 and the same drug class already approved in Baxfendy (2026-05-18). The price collapse from $45 to $14 reflects worry about second-to-market economics: AstraZeneca's cardiorenal reach, step-therapy barriers and a slow class ramp. Approval alone therefore probably re-rates the stock only modestly. Capital-structure check from the Q3 10-Q balance sheet (2026-09-30): $624.7M of cash and investments against $98.3M of senior secured Pharmakon debt gives about $526M net, about $5.9/sh on about 88.6M shares. No preferred stock. Up to $265M of Tanabe commercial milestones is contingent on sales. Net cash supports a CRL floor near $6-7 and an approval value around $20-22, so the equity can carry the flagged upside but only at about 1:1 odds, and the edge depends on launch execution. Gaps: the web-search budget was exhausted, so no current consensus target, short interest or options-implied move was checked. Approval probability is my estimate, not sourced."
+   "analysis": "The flag checks out. The BLA was accepted (disclosed 11-30) and on 2026-12-15 the FDA set a PDUFA goal date of 2027-09-30, standard review, no AdCom. The filing rests on MIRA, VELA-1 and VELA-TEEN, after the FDA's Type B meeting in Jan-2026 cleared filing despite the VELA-2 miss. The balance sheet supports the equity case. Q3-26 cash was $498.5M with runway to mid-2028, and up to $400M of non-dilutive capacity remains, mainly Hercules (debt, ahead of the common; no Q3 draws; Q3 interest expense $2.7M implies roughly $100M drawn). There is no preferred stock. Market cap is $1.24B, so EV is about $0.8B for an approvable asset entering a market where bimekizumab is already on the market. That competition is the real risk the Citi note points to, and the approval event does not resolve it. This stays WATCH at score 5 because the catalyst is 283 days out and outside the 183-day milestone limit, and the binary is mostly an expected approval. Gaps: the Citi note was not verified directly, the exact Hercules balance was not read from the 10-Q, and Q4 includes an accrued regulatory milestone payment that will cut cash."
   },
   {
-   "symbol": "MTN",
-   "score": 3,
+   "symbol": "MNPR",
+   "score": 4,
    "tier": "WATCH",
-   "lane": "activist",
-   "catalyst": "Oasis Management (about 9.6%) is running a short-slate proxy contest for 2 board seats (Chapek, Hudson) at Vail's Annual Meeting on Dec 14, 2026. Both sides have filed definitive proxies (DEFC14A, Oct 30 and Nov 2), and the largest holder (Baron, about 18%) backs management.",
-   "dated_milestone": "FQ1-27 earnings 2026-12-09 (after close). Annual Meeting and vote 2026-12-14. Last day to buy an Epic Pass 2026-12-06 (season pass-unit print).",
-   "instrument": "MTN common (NYSE), $152.06 close 2026-11-19",
-   "bloom_gates": "G1 yes: named counterparties (Oasis Management, with nominees Robert Chapek and M. Ashton Hudson; Baron backs the company). G2 partial: a dated vote on Dec 14, but no concrete value commitment such as a sale, breakup, buyback size or dividend action. G3 no: Oasis disavows a breakup, and its plan (\"Lifting the Vail\") is operational, so there is no specific unpriced figure. At most 2 minority seats.",
-   "edge": "L. Run-up: about +14% from the pre-catalyst base (about $133 on 2026-09-10, before the Oasis campaign became public; PREC14A filed 2026-10-13) to $152.06 today, though part of that is the Q4 print and ski-season seasonality, not the activist. Remaining: not quantifiable. A win gives 2 minority seats and no contractual value event, Baron (18%) is opposed, and the stock already sits near the top of its 52-week range ($118.51-$163.99). An operational-reform thesis gives no re-derivable numerator, so this scores the EQUITY (a weather- and pass-unit-driven, FCF-strained 6% dividend payer), not the event.",
-   "primary_source": "SEC EDGAR MTN filings: DEFC14A (company) 2026-10-30; DEFC14A (Oasis) 2026-11-02; SC 13D/A 2026-11-03; DEFA14A investor presentation 2026-11-18. PRNewswire: Oasis presentation 2026-11-16; Vail meeting date of Dec 14 per release of 2026-11-18. Reuters 2026-10-30, 'Vail Resorts' biggest investor backs company'. FMP quote and EOD prices as of 2026-11-19.",
+   "lane": "pdufa_binary",
+   "catalyst": "Monopar finished its rolling NDA for ALXN1840 (tiomolibdate choline, Wilson disease) on 2026-12-10. The FDA's 60-day filing decision, and with it the review clock and PDUFA date, is due around 2027-02-08; approval and a pediatric priority review voucher come only at the action date, which is probably H2-2027.",
+   "dated_milestone": "NDA completed 2026-12-10 (8-K PR). Next: FDA filing/acceptance decision ~2027-02-08 (statutory day 60, which also tells us priority vs standard review). PDUFA ~Aug-2027 if priority, ~Dec-2027 if standard NME review. The PDUFA is likely more than 183 days out.",
+   "instrument": "MNPR common (NASDAQ), $78.27 on 2026-12-21",
+   "bloom_gates": "G2 (statutory 60-day FDA filing clock on a submitted NDA; the counterparty is the FDA, not a commercial party). G3 is only partial: a pediatric PRV is worth roughly $100-150M, about $12-17 per fully diluted share, but it is contingent on approval, it lands outside the near-term window, and I could not verify the Alexion license terms (whether PRV proceeds are shared, plus royalties and milestones). No G1.",
+   "edge": "L. Run-up: the stock is +3,775% over 3 years, from about $2 before the October 2024 ALXN1840 license, and +13% in the last month into NDA completion. Filing and Phase 3 success have been public since 2025, so the asset story is largely priced. Remaining: the filing acceptance itself is high-probability and low-information, worth about +0-10% (more only if priority review is granted). Full approval plus the PRV might add about +30-60% to the ~$673M fully diluted cap, but that is a 2027-H2 binary with regulatory risk (Alexion dropped the program after Phase 2 mechanistic data), not a near-term residual. Most of the value is harvested before the dated event.",
+   "primary_source": "Monopar 8-K ex.99.1 PR 2026-12-10 (NDA submission completed, subject to FDA acceptance): sec.gov/Archives/edgar/data/0001645469/000143774926039299/ex_1056184.htm; Monopar 10-Q for Q3-2026 (cash $129.4M, 6.76M shares, 1.84M pre-funded warrants, runway to 2028-03-31): sec.gov/.../000143774926036384/mnpr20260930_10q.htm; FMP quote and price change 2026-12-21.",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The proxy fight is real, dated (vote Dec 14, 2026) and unfired. But it is a 2-seat minority contest with the 18% holder siding with management and the activist ruling out a breakup, so even an Oasis win leaves no specific, unpriced value event to capture. The near-term drivers are FQ1 earnings on Dec 9 and the pass-unit trend (pass sales -12% in FY26), which are operating and weather risks, not a catalyst. Gaps: web search budget was exhausted, so the NDA and settlement talks in the triage note could not be checked beyond FMP news and EDGAR. EDGAR also lists a separate DEFC14A and PREC14A from a different filer agent (Nov 10 and Oct 30, 'meyer_*' file names), which may be a second solicitation and was not checked. The 10-Q capital-structure lookup was skipped because there is no derived numerator to provenance-check."
+   "analysis": "The event is real, dated and forward. The rolling NDA completed on 2026-12-10, so the FDA filing decision is due around 2027-02-08. But that near-term milestone is a near-certain administrative acceptance, and the value-moving approval and PRV sit roughly 8-12 months out. The capital structure is clean: about $129.4M cash and investments at 9/30/26, no debt, no preferred, 6.78M common shares plus 1.84M pre-funded warrants, giving roughly $673M fully diluted cap and roughly $545M EV. So there is no waterfall problem, but after a ~38x three-year run there is little unpriced residual into the February date; score capped at 4 for mostly-harvested. Gaps: the Alexion royalty, milestone and PRV-sharing terms (10-Q Note 8 was truncated) and the price on the pre-filing date were not verified. Re-check at the acceptance PR for priority review and the PDUFA date."
   }
  ]
 }

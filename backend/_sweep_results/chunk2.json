@@ -1,79 +1,57 @@
 {
  "chunk": "2 (AMP-AZN)",
- "scanned": 150,
+ "scanned": 149,
  "scan_distribution": {
   "active": 0,
   "watch": 6,
-  "none": 144
+  "none": 143
  },
  "survivors_flagged": [
-  {
-   "symbol": "ANNX",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "binary_readout",
-   "one_line": "Phase 3 ARCHER II geographic-atrophy month-15 readout guided for Q4-2026. Stock is about $3.6-3.9, down rather than run up, with cash into 2028. A real near-term binary, but late in the arc for a bi-weekly pipeline. The US GBS filing (BLA) still has no PDUFA date."
-  },
   {
    "symbol": "AQST",
    "score": 5,
    "tier": "WATCH",
-   "lane": "binary_pdufa",
-   "one_line": "Anaphylm NDA resubmission accepted as a Class 2 response, PDUFA 2027-03-16. The Jan-2026 CRL was about human factors and packaging, not efficacy. The event is months out and still live, but its asymmetry and the run-up are unverified."
+   "lane": "pdufa_binary",
+   "one_line": "Anaphylm NDA resubmission (after the Jan-2026 CRL) accepted as Class 2, PDUFA date Mar 16 2027. The CRL cited packaging and administration only. A real dated binary about 3 months out; price setup not checked."
   },
   {
    "symbol": "AVIR",
    "score": 5,
    "tier": "WATCH",
    "lane": "dated_binary",
-   "one_line": "C-FORWARD Ph3 HCV topline guided early 2027 (slipped from YE26), NDA mid-2027; same regimen as the positive C-BEYOND (Jul-26). De-risked replicate binary, stock flat near cash; asymmetry real but months out."
+   "one_line": "C-BEYOND Phase 3 already won (non-inferior to Epclusa); C-FORWARD topline slipped to early 2027, NDA mid-2027. Cash-rich small cap with a second binary ahead. Half de-risked, the date moved."
   }
  ],
  "verified": [
   {
-   "symbol": "ANNX",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "binary_readout",
-   "catalyst": "Topline from the Phase 3 ARCHER II trial of vonaprument in geographic atrophy (month-15 primary endpoint, vision protection measured as BCVA loss of 15 letters or more), which the company says is on track for Q4 2026.",
-   "dated_milestone": "ARCHER II month-15 topline guided for Q4 2026, so by about 2026-12-31 (reconfirmed in the Q3 release of 2026-11-09). Next: tanruprubart GBS BLA submission guided for Q4 2026, with the PDUFA date roughly 10-12 months after it is filed; the EU MAA is under review.",
-   "instrument": "ANNX common (Nasdaq). Size it as a binary: small position or defined-risk options. Do not hold it as a value seat.",
-   "bloom_gates": "G2 is met: the company publicly committed to a Q4 2026 date for the month-15 primary readout and reconfirmed it 2026-11-09. G1 does not apply (no counterparty). G3 is only partly met: the upside depends on approval odds and the size of the GA market, not on a contractual figure.",
-   "edge": "M. Run-up from the pre-catalyst base is about -33% to -50%, not positive: the price is $3.41 against a 200-day average of $5.06 and a 52-week high of $7.18. The stock sits at its 52-week low ($3.355) going into the readout, so none of the result has been harvested. Remaining capture: a success case of roughly $10-13/share (a GA franchise competing with Syfovre/Izervay plus the GBS asset) is about +190% to +280% from $3.41. A failure floor of about $1.3/share net cash plus about $0.5-1.0 for GBS/ANX1502 gives $1.8-2.3, about -35% to -45%. At an assumed 35-40% chance of success, the probability-weighted value is about $5.5-6.0, roughly +65% expected. The edge is only M because the Phase 2 ARCHER result came from a secondary/exploratory vision endpoint (it missed lesion growth), so the replication risk is real.",
-   "primary_source": "Annexon Q3 2026 results and milestones press release, GlobeNewswire, 2026-11-09 (globenewswire.com/news-release/2026/11/09/3398918). Retina Society ARCHER II baseline release, 2026-09-24. FMP quote for ANNX, 2026-11-20 ($3.41, market cap $558.7M, 52-week range $3.355-$7.18).",
-   "verdict": null,
-   "kill_fact": null,
-   "analysis": "I verified the core facts. The Q3 release (2026-11-09) says the ARCHER II month-15 primary assessment is \"on track for Q4 2026\", cash and investments were $213M at 2026-09-30 with runway into 2028, the GBS BLA submission is expected in Q4 2026 (so no PDUFA date yet), and the EU MAA is under review. Per FMP on 2026-11-20 the price is $3.41 and market cap $559M, so EV is about $346M with no debt or preferred stock ahead of the common. Because the stock is at its 52-week low, this is a forward binary with positive expected value and nothing priced in, not a harvested event. The trial risk is real, though. Phase 2 was positive only on the vision-loss endpoint and missed lesion growth. A positive result would probably also bring an equity raise. The readout is under about 6 weeks away, which is late for a bi-weekly pipeline. GAP: my web search budget was used up, so I could not check the 10-Q share count, independent probability-of-success estimates, or analyst positioning. The share count (~164M) is inferred from market cap divided by price."
-  },
-  {
    "symbol": "AQST",
    "score": 6,
    "tier": "WATCH",
-   "lane": "binary_pdufa",
-   "catalyst": "The FDA has accepted the Anaphylm (dibutepinephrine sublingual film) NDA resubmission as a Class 2 response, with a PDUFA goal date of 2027-03-16. If approved, it would be the first oral rescue drug for anaphylaxis.",
-   "dated_milestone": "PDUFA 2027-03-16. Before then: Piper Sandler conference Dec 1-3, 2026, Health Canada filing in Q4 2026, EU filing in Q1 2027.",
-   "instrument": "AQST common stock (NASDAQ). Long equity into the PDUFA; staging the position is better than one buy, because of dilution risk around approval.",
-   "bloom_gates": "G1 (FDA is the named counterparty) and G2 (a set PDUFA goal date of 2027-03-16 under a Class 2 resubmission) both pass. G3 passes only partly: the unpriced figure is the gap back to the pre-CRL price of about $6.2 (about $780M market cap) against $3.71 today ($466M). That gap is derived from price history, not contractual.",
-   "edge": "M. The run-up from the pre-catalyst base is NEGATIVE. The resubmission became knowable with the August 2026 human-factors/PK topline; the price was $3.94 on 2026-08-07 and is $3.71 now, about -6%. Measured from the post-CRL low of $2.95 (2026-01-30) it is +26%. The stock fell from $4.61 to $3.78 when the FDA accepted the resubmission (2026-10-14 to 10-16), so the date is not being bid up. Remaining capture to a favorable-resolution value of about $6.0 (pre-CRL level, less some dilution) is about +62%. Probability-weighted with an assumed 80% approval chance and a $2.0 floor on a second CRL, it is about $5.2, or +40%. Most of the event is unharvested. Edge is held at M rather than H because the market's discount probably reflects a real commercial ceiling (neffy is already on the market), cash runway, and an expected raise.",
-   "primary_source": "Aquestive press release 'FDA Acceptance of Anaphylm NDA Resubmission and PDUFA Goal Date of March 16, 2027' (GlobeNewswire, 2026-10-15); Q3 2026 results PR (2026-11-03); FMP Q3-2026 balance sheet (filed 2026-11-03); FMP EOD prices through 2026-11-19 and quote of 2026-11-20 ($3.705).",
+   "lane": "pdufa_binary",
+   "catalyst": "FDA action on the Anaphylm (dibutepinephrine sublingual film) NDA resubmission, a Class 2 response with a PDUFA goal date of March 16, 2027.",
+   "dated_milestone": "PDUFA 2027-03-16 (acceptance announced 2026-10-15). Next: Health Canada filing Q4-2026, EU filing Q1-2027, Q4/FY26 results ~early Mar 2027.",
+   "instrument": "AQST common stock (NASDAQ), $4.26 on 2026-12-21; mkt cap ~$535M",
+   "bloom_gates": "G1 yes (named counterparty: FDA, the action on the NDA). G2 yes (concrete commitment: an accepted Class 2 resubmission with a fixed goal date of 2027-03-16). G3 partial (approval is clearly not priced: the stock is below its 52-week high of $6.59 and sold off on the acceptance news, but the approval value comes from my own estimate, not a contractual figure).",
+   "edge": "M. Run-up from the pre-catalyst base is about +13%: $3.76 on 2026-08-05, before the human-factors data in August. Measured from the day before the PDUFA date was announced ($4.61 on 2026-10-14) the stock is DOWN about 8%, because it fell to $3.78 after the acceptance. Remaining capture: approval case about $6.0-6.5 (about +40-50%, back near the pre-CRL range and the 52-week high of $6.59); CRL case about $2.0-2.5 (about -45%). At a ~75-80% approval probability for a resubmission that fixes packaging and administration only, the probability-weighted value is about $5.4-5.7, or +27-34% remaining. Not harvested. The edge is cut by dilution expected after approval to fund the launch (the cash runway is short of a full launch) and by the weak commercial benchmark of neffy, the competing needle-free epinephrine, which caps how far the stock rises on approval.",
+   "primary_source": "Aquestive press release 'FDA Acceptance of Anaphylm NDA Resubmission and PDUFA Goal Date of March 16, 2027' (GlobeNewswire, 2026-10-15); Q3-2026 10-Q balance sheet (filed 2026-11-03, via FMP); FMP EOD prices 2026-08-03 to 2026-10-20; FMP quote 2026-12-21",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The event is real, dated and forward. The FDA classed the resubmission as Class 2 with a PDUFA date of 2026-03-16 2027 per the 2026-10-15 press release, and the resubmission rests on positive August-2026 human-factors and PK data. That fits the triage claim that the January 2026 CRL was about human factors and packaging, but I could not re-verify the CRL text: the web-search budget was exhausted. The price has not run up. AQST trades at $3.71, below its pre-resubmission level and about 40% under the pre-CRL $6.2. The equity waterfall: no preferred stock, $90.3M cash, $8.1M lease and debt, about $147M of other non-current liabilities that are most likely royalty-monetization obligations (unverified) and sit ahead of the common's share of Anaphylm economics, and a $70.8M equity deficit. That leaves room for a re-rate on approval, but a post-approval raise is likely, and the royalty stack caps how much of the upside reaches the common. It stays WATCH, not ACTIVE, because the binary is 4 months out, there is a pending securities-suit investigation, and the commercial competition from neffy was not quantified."
+   "analysis": "Verified via FMP press releases: the FDA accepted the Anaphylm resubmission as complete, classed it as a Class 2 response, and set a PDUFA goal date of March 16, 2027 (GlobeNewswire, 2026-10-15). The Q3 release of 2026-11-03 confirms the date and says launch preparations are on track. The event is real, dated about 85 days out, unfired, and not a macro bet. The price has not run up: the stock fell 18% in the two days after acceptance and sits near $4.26, against $4.61 before the news. Capital structure (10-Q at 2026-09-30): $90.3M cash, $50.8M long-term debt (secured notes), about $96M of other non-current liabilities (likely the royalty-financing liability, which takes a slice of Anaphylm sales ahead of the equity), and stockholders' equity of -$70.8M. The upside therefore depends on approval plus a launch that will likely need fresh equity; there is no preferred stock. Gaps: the scope of the CRL (\"packaging and administration only\") is taken from triage and a Seeking Alpha summary of 2026-10-16, not read from the CRL letter itself. The web search budget was used up, so the reason for the sell-off after acceptance (possibly the Class 2 timeline, or a financing) is not confirmed. Held at WATCH, not ACTIVE, until the CRL scope and a financing overhang are checked."
   },
   {
    "symbol": "AVIR",
    "score": 5,
    "tier": "WATCH",
    "lane": "dated_binary",
-   "catalyst": "C-FORWARD Phase 3 topline for bemnifosbuvir/ruzasvir (BEM/RZR) in HCV, guided for early 2027. It is a replicate of the positive C-BEYOND trial, and an NDA would follow in mid-2027 if C-FORWARD is positive.",
-   "dated_milestone": "C-FORWARD topline, guided early 2027 (Q1 2027 per the board dossier). Then NDA submission around Q2/mid-2027. Next hard date: the Q4/FY26 report, roughly Mar 2027.",
-   "instrument": "AVIR common (NASDAQ), $3.93 on 2026-11-20",
-   "bloom_gates": "G2 (company-guided topline window and NDA plan). Partial G3: the cash floor is quantifiable from the 10-Q. G1 not met: no named counterparty or partner. The Hercules facility is financing and does not validate the thesis.",
-   "edge": "M. Run-up from the pre-catalyst base is NEGATIVE. The stock is $3.93, against $5.10 at the board's last pass, a 50-day average of $4.68 and a 52-week high of $6.45, so nothing has been harvested and the C-BEYOND win from July 2026 has been given back. Remaining capture is about +75-80% to roughly $7 on a C-FORWARD win; that $7 is inherited from the board's +37% from $5.10 and NOT re-derived from a commercial model. Downside to a burn-adjusted cash floor is about -45 to -55% (roughly $1.8-2.4 per share). Edge comes from a de-risked replicate trading at only about $125M EV. It is capped by the months-long wait and a crowded HCV market dominated by generics and incumbents.",
-   "primary_source": "Atea Q3 2026 results and business update press release (GlobeNewswire, 2026-11-09); Hercules credit facility press release (GlobeNewswire, 2026-11-09); FMP balance sheet for the 2026-09-30 quarter (filed 2026-11-09); FMP quote (2026-11-20)",
+   "catalyst": "Topline from C-FORWARD, the second Phase 3 of bemnifosbuvir/ruzasvir (BEM/RZR) in HCV, is guided for early 2027 and would allow a US NDA in mid-2027. The first Phase 3, C-BEYOND, already met its primary and secondary endpoints (94% cure vs 95% for Epclusa, on an 8-week course).",
+   "dated_milestone": "C-FORWARD topline 'early 2027' (no exact date; roughly Q1 to Q2 2027). Next: US NDA submission mid-2027, then a PDUFA date around mid-2028 if accepted. Near-term marker: Q4/FY2026 results, around March 2027.",
+   "instrument": "AVIR common (NASDAQ), $3.98 on 2026-12-21",
+   "bloom_gates": "G2 partial: management has publicly guided to a mid-2027 NDA that depends on C-FORWARD, and the Hercules facility of up to $200M (2026-11-09) is tied to launch preparation. G3 partial: cash and short-term investments were $191.2M against a $320M market cap, so EV is about $130M for a regimen with a Phase 3 win. No G1: there is no named partner or acquirer. The C-FORWARD date is a soft window ('early 2027'), not a fixed day.",
+   "edge": "M. Provenance: the Q3 2026 10-Q (2026-09-30) shows cash plus short-term investments of $191.2M, total liabilities of $25M, no preferred stock and no funded debt. Any Hercules draws would rank ahead of the common, but none showed at quarter end. Allowing for Q4 burn, cash per share is about $2.0 to $2.1, so the market values the HCV asset at roughly $1.9 to $2.0 per share (about $150M). (a) Run-up from the pre-catalyst base: about -14% to -19%. BlackRock built its stake in Q2 2026 at about $4.65, the 200-day average is $4.90, and the stock now trades at $3.98. C-BEYOND did not re-rate the stock, likely because the market reads 94% vs 95% as 'me-too in a declining, genericised HCV market'. Nothing has been harvested. (b) Remaining upside: with a C-FORWARD win plus a filed NDA, a reasonable value is about $6 to $7 (asset valued near $350 to $400M on top of cash), or +50% to +75%. On failure the floor is about cash, $2.0 to $2.4, or -40% to -50%. Since the C-BEYOND regimen already worked, the chance of success is fairly high (about 75 to 80%). Still, the long-term value depends on commercial share against cheap generic sofosbuvir/velpatasvir, which the readout itself will not settle.",
+   "primary_source": "Atea Q3 2026 results press release and the 10-Q balance sheet via FMP (2026-11-09; cash plus short-term investments $191.2M, no debt or preferred). Hercules credit facility release (2026-11-09). MarketBeat summary of the Q3 call (2026-11-09: NDA targeted mid-2027, pending the second late-stage trial). Seeking Alpha (2026-11-13: C-FORWARD data in early 2027, 94% vs 95% cure). FMP quote $3.98 (2026-12-21).",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "FMP 10-Q data (filed 2026-11-09) shows Q3 cash plus investments of $191.2M, no debt (lease $0.2M) and no preferred stock. Against a $316M market cap that is about $2.39 per share of cash and about $125M EV, so the triage line \"flat near cash\" overstates the cushion: the price is about 1.6x cash. The Hercules facility of up to $200M (2026-11-09) will sit ahead of the common once drawn. The event is real, dated and unfired, and a replicate of a trial that already met its endpoints carries high probability. A rough expected value is about +30% (0.65 x $7 + 0.35 x $1.9, against $3.93), but the payoff is 2-4+ months out and the commercial value of the win is unverified. That justifies WATCH at 5 rather than ACTIVE. GAP: the web search budget was exhausted and the Q3 press release returned HTTP 403, so the exact C-FORWARD timing (\"early 2027\" vs Q1 2027), Q3 burn and HEV milestones were not confirmed first-hand. They come from the triage note and the board dossier (_catalyst_results/AVIR.json)."
+   "analysis": "The event is real and still ahead: the second Phase 3 of the same regimen that already beat its endpoints is the gate to a mid-2027 NDA. The equity is cushioned by cash covering about 60% of the market cap, with no preferred stock or funded debt ahead of the common at 2026-09-30. Nothing is priced in: the stock is below where it traded before C-BEYOND, so the residual is the full +50 to 75% on success. The edge is held back by three things. The readout date is a soft 'early 2027' window, the first Phase 3 win did not re-rate the stock (the market doubts commercial value against cheap Epclusa generics), and once drawn the Hercules facility will rank ahead of the common. Gap: web search was unavailable, so this rests on company releases and FMP filings, not the C-FORWARD design or an exact readout guidance date."
   }
  ]
 }

@@ -1,11 +1,57 @@
 {
  "chunk": "20 (WF-ZYME)",
- "scanned": 111,
+ "scanned": 110,
  "scan_distribution": {
   "active": 0,
-  "watch": 2,
-  "none": 109
+  "watch": 3,
+  "none": 107
  },
- "survivors_flagged": [],
- "verified": []
+ "survivors_flagged": [
+  {
+   "symbol": "XRN",
+   "score": 5,
+   "tier": "WATCH",
+   "lane": "m&a",
+   "one_line": "Dec-11 definitive deal to sell its outpatient medical portfolio to TPG for up to $1.2B (LOI Nov-30). First tranche closes Q1-2027 and the rest by Sep-30-2027, leaving a pure-play senior-housing REIT with a dividend review. Fresh structural setup, though the LOI may be partly priced."
+  },
+  {
+   "symbol": "ZIM",
+   "score": 6,
+   "tier": "WATCH",
+   "lane": "merger_arb",
+   "one_line": "Hapag-Lloyd $35 cash deal (97% shareholder approval Apr-2026); px $32.84 = ~6.6% gross spread. Israel golden-share consent still pending on the revised proposal (Dec-2026), target close Q1-27, outside date 17-Feb-2027 (extendable to 30-Jun). A >10% holder group wants a re-vote. Complicated arb, real downside if Israel blocks."
+  }
+ ],
+ "verified": [
+  {
+   "symbol": "XRN",
+   "score": 4,
+   "tier": "WATCH",
+   "lane": "m&a",
+   "catalyst": "Chiron Real Estate (ex-Global Medical REIT) has a definitive deal to sell 179 outpatient medical properties to a TPG-backed entity for up to $1.2B ($1.128B cash plus a $72M equity stake). About 90% is due to close in Q1-2027 and the rest by 2027-09-30. At the first close the company resets its dividend as a pure-play senior-housing REIT.",
+   "dated_milestone": "LOI 2026-11-30 and definitive agreement 2026-12-11 have both happened. Next: first close (~90% of value) in Q1-2027 with the revised monthly dividend rate; second close by 2027-09-30. Both closings depend on financing and on regulatory and third-party approvals.",
+   "instrument": "XRN common (NYSE). Alternative: XRN-PA 7.50% cumulative preferred, a par-recovery/credit play that benefits once the revolver is repaid.",
+   "bloom_gates": "G1 yes: named buyer, a TPG Real Estate-backed entity. G2 yes: signed definitive agreement, $1.128B cash, two dated closes, proceeds go first to repaying the revolver. G3 weak: the only figure is management's 'at least $45' pro-forma NAV per share, and the run since the LOI has largely priced it in.",
+   "edge": "L. Run-up from the pre-catalyst base ($27.39 on 2026-11-27, the last close before the Nov-30 LOI) to $38.54 today (2026-12-18 close): +40.7%. Remaining to management's $45 pro-forma NAV floor: +16.8%. That NAV is a management figure that I could not re-derive. About two-thirds of the move to NAV is already harvested. REIT NAVs often trade at a discount, and the remaining gap needs the senior-housing book valued above cost.",
+   "primary_source": "Chiron press release 2026-12-11, via Commercial Observer / Becker's ASC / ConnectCRE (2026-12-11): $1.2B sale to TPG, $1.128B cash + $72M equity stake, revolver repaid in full, NAV >= $45. XRN Q3-2026 10-Q (sec.gov xrn-20260930, filed Nov-2026): preferred liquidation preference $228.875M, 13,246,683 common shares at 2026-11-02. Series C $43.00 conversion: Q2-2026 earnings release / 2026-05-06 Maewyn press release. FMP prices 2026-11-27 to 2026-12-18.",
+   "verdict": null,
+   "kill_fact": null,
+   "analysis": "The event is real and well specified: signed deal, named PE buyer, $1.128B cash, Q1-2027 first close. It is still forward, since neither close has happened and the dividend reset is still to come. The equity, though, has already re-rated about +41% from $27.39 to $38.54. NUMERATOR PROVENANCE: the Q3-2026 10-Q shows $228.9M of preferred ranking ahead of the common: Series A $77.6M (7.50%), Series B $51.25M, and Series C $100M at a $100 liquidation preference, convertible at $43.00. With about 13.25M common shares (market cap $510M), the Series C is in the money at the $45 NAV and converts into roughly 2.33M shares, about 17.6% dilution. It is not clear whether the '$45 pro-forma NAV' is per fully diluted share. I could not re-derive gross asset value from the filings in budget, so the upside is management's number, not mine. Scored the equity, not the event: mostly harvested, the conversion dilution is unresolved, and the reward to risk from here is close to symmetric. That caps the score at 4 (WATCH). Gap: the senior-housing asset value and the basis of the $45 figure (diluted or not) are unverified."
+  },
+  {
+   "symbol": "ZIM",
+   "score": 4,
+   "tier": "WATCH",
+   "lane": "merger_arb",
+   "catalyst": "Israel's Government Companies Authority (GCA) is due to rule on the golden-share consent for the revised Hapag-Lloyd/FIMI structure, filed on 2026-12-14. The $35/sh cash price is unchanged and was approved by 97.36% of shareholders. Clearance is the last gate before closing.",
+   "dated_milestone": "Revised application filed with the GCA on 2026-12-14. Outside date 2027-02-17, which extends to about 2027-06-30 if GCA approval is the only open condition. Target close Q1-2027. Next date to watch: the GCA decision or the board/shareholder ruling on the >10% holder group's demand for a re-vote (Jan-Feb 2027).",
+   "instrument": "ZIM common (NYSE), long against the $35 cash consideration",
+   "bloom_gates": "G1: named counterparties, Hapag-Lloyd plus FIMI for the Israeli carve-out. G2: signed merger agreement at $35 cash, shareholder-approved. G3: 6.6% gross spread ($2.16/sh) left unpriced, depending on whether the GCA consents. All three pass, but this is a binary regulatory event.",
+   "edge": "L. Pre-catalyst base was about $20 (52-week low $19.30, before the buyout talk). Run-up to $32.84 is about +64%, so roughly 85% of the move to $35 has already been harvested. About +6.6% remains to $35. If the deal breaks, downside is to roughly $22-24 (-27% to -33%), giving about $2.2 upside against about $10 downside. Break-even probability is about 82%, and the market is already pricing roughly that. Two ministers are on record opposing the deal, the GCA has already halted one review (2026-09-29), and the re-vote demand adds delay risk. On the evidence, the true probability is not clearly above the implied one.",
+   "primary_source": "Waybill Wire / Container News: GCA closed the original review on 2026-09-29, with a February-2027 deadline. CTOL Digital: revised proposal filed 2026-12-14. Container News, 2026-12-18: >10% holder group seeks a vote on the revised deal. Calcalist: automatic extension to June 2027. FMP quote 2026-12-21: px $32.84, 52-week range $19.30-$32.93.",
+   "verdict": null,
+   "kill_fact": null,
+   "analysis": "The deal is real, contractual and dated: $35 cash from Hapag-Lloyd, shareholder-approved, with the revised golden-share structure (10% foreign-ownership trigger, an Israeli New ZIM holding 16 ships) filed with the GCA on 2026-12-14. But about 85% of the move from the roughly $20 undisturbed price is already captured. What remains is a 6.6% gross spread (about 15-25% annualized, depending on whether it closes in Feb or Jun 2027), set against a -30% break with a political veto in play: the Economy and Agriculture ministers are opposed and the original review was halted in September. Mostly harvested, with an asymmetric binary downside, so score capped at 4 and kept at WATCH. Gaps: the outside date (17-Feb-2027) comes from a single outlet; I did not verify the undisturbed price from the price history (estimated from the 52-week low); and I did not check whether any ZIM dividend before closing would add to the spread."
+  }
+ ]
 }

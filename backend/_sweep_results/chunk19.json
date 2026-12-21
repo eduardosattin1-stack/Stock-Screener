@@ -3,99 +3,33 @@
  "scanned": 150,
  "scan_distribution": {
   "active": 1,
-  "watch": 6,
-  "none": 143
+  "watch": 8,
+  "none": 141
  },
  "survivors_flagged": [
   {
    "symbol": "UNF",
    "score": 7,
    "tier": "ACTIVE",
-   "lane": "merger_arb",
-   "one_line": "Cintas $155 cash + 0.772 CTAS (~$324 implied at CTAS $218.92) vs UNF $230.40, a ~40% spread. Shares fell 10% on Oct 27 after a report that the FTC will sue, and fell another $10.8 today. The FTC has not voted. The no-close date is Dec 11, 2026, so expect an FTC vote or suit, or a remedy, around then. A $350M reverse termination fee (~$19/sh) protects the downside if antitrust blocks the deal. A contested arb with a dated decision. The spread looks mispriced, but litigation risk is real."
-  },
-  {
-   "symbol": "VECO",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "merger_arb",
-   "one_line": "All-stock target of Axcelis (0.3575 ACLS/sh); Nov 2 delay to end-Q1 2027 on pending China SAMR plus a new HSR filing - arb spread on regulatory risk, stock-for-stock so no clean cash anchor."
-  },
-  {
-   "symbol": "VREX",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "merger_arb",
-   "one_line": "Teledyne all-cash deal at $18.90 (announced Aug-2026), close expected early 2027; price $18.14 leaves a ~4.2% gross spread with low antitrust risk. A plain arb with moderate return."
-  },
-  {
-   "symbol": "VNDA",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "dated_binary",
-   "one_line": "Imsidolimab (GPP) PDUFA Dec 12, 2026. The stock at ~$3.67 has not run into it, but GPP is a niche indication, launch is 2027, and Hetlioz jet-lag is still in dispute. A real dated binary with modest asymmetry."
+   "lane": "deal_litigation",
+   "one_line": "FTC and 7 states sued on 2026-12-02 (D. Mass. 1:26-cv-15330, permanent injunction) to block Cintas buying UniFirst for $155 cash + 0.772 CTAS shares. At CTAS $224.49 the deal is worth about $328 vs UNF $194.10, a ~69% gross spread. The $350M reverse break fee (~$19/sh) cushions the downside. Hold-separate TRO is in place; outside date 2027-01-10 with two 4-month extensions. Suit is fresh and the market prices a low win probability. Ruling date still to be set."
   }
  ],
  "verified": [
   {
    "symbol": "UNF",
    "score": 5,
-   "tier": "ACTIVE",
-   "lane": "merger_arb",
-   "catalyst": "The FTC decides whether to sue to block, settle with divestitures, or let the Cintas deal ($155 cash + 0.772 CTAS per share) close; the parties' agreed no-close date is Dec 11, 2026, and Cintas still guides to close before year-end.",
-   "dated_milestone": "Dec 11, 2026: timing agreement expires, so expect an FTC vote and complaint, or a consent decree, around then. Next: if the FTC sues, a PI/Part 3 schedule in early 2026-27, with the outside date running about 10 months plus extensions from Mar 2026.",
-   "instrument": "UNF common, ideally hedged by shorting 0.772 CTAS per UNF share to lock the stock leg. Unhedged, it carries CTAS beta on about 52% of the consideration.",
-   "bloom_gates": "G1 named counterparty (Cintas, signed merger agreement, shareholder-approved Jun 2026). G2 concrete commitment ($155.00 cash + 0.7720 CTAS per share; $350M antitrust reverse termination fee). G3 specific unpriced figure: a 40.6% gross spread ($324.01 implied vs $230.40), which prices only about 25-30% odds of closing.",
-   "edge": "M. The spread pays about 3:1 (+$94 if it closes vs about -$30 if blocked), but whether the FTC sues or accepts a remedy can't be known in advance, and it is a contested litigation binary. Residual capture: (a) run-up from the pre-catalyst base (about $168, the 90-day average before Cintas went public with its Dec 2025 offer, implied by the 64% premium on $275) to $230.40 is about +37%, and most of that gain was given back after the Oct 27 FTC leak; (b) remaining to the favorable resolution value of $324.01 (at CTAS $218.92) is +40.6%. The event is not harvested: the market is pricing a block, not the close. Downside floor about $195-200, which is standalone value near the pre-deal base plus about $19/sh of fee. That floor is soft because an FTC suit alone does not trigger the fee; it pays only on termination on antitrust grounds.",
-   "primary_source": "FMP batch-quote 2026-11-20 (UNF $230.40, CTAS $218.92); Semafor/Reuters via Investing.com and TIKR, 2026-10-27 (FTC intends to sue, not yet voted); MLex 2026 (parties agree not to close before Dec 11 unless the FTC closes its probe); Cintas/UniFirst merger announcement, Barchart, Mar 2026 ($155 + 0.7720 CTAS, $5.5B EV); UniFirst Form 425 on SEC EDGAR.",
-   "verdict": "CONFIRMED_WITH_CORRECTIONS",
-   "kill_fact": "Prices check out: FMP live quote on 2026-11-20 has UNF at $230.40 (-$10.82, -4.5%) and CTAS at $218.92. The deal is worth $155 + 0.772 x $218.92 = $324.01, a gross spread of 40.6%. Semafor reported on Oct 27 that the FTC would sue; the FTC spokesperson said it has not voted; I found no complaint or remedy filed as of today. The no-close-before-Dec-11 date and the $350M reverse fee are confirmed, and the fee does not fire on a suit alone. Correction: today's drop is not clearly a new leak. UNF rose about 6.6% on Nov 18 (Zacks), so today mostly gives that back, and CTAS also fell 1.4%. That makes the drop in the deal-implied value larger than UNF's own move. Score cut: the event has not fired, but it is a binary FTC vote with staff already leaning to sue. A suit at or after Dec 11 does not trigger the fee and would tie up capital in litigation for 6-12 months. The floor rests on the pre-deal standalone price; the 52-week low is $159.82, so the real downside could be well below $198. Run it hedged only, and size it as a lottery-like binary, not as a 40% spread.",
-   "analysis": "The deal terms are verified: $155 cash + 0.772 CTAS, $310 at signing in Mar 2026, a $350M reverse fee on antitrust grounds, and no closing before Dec 11, 2026. FMP quote 2026-11-20: UNF $230.40 (-4.5%, -$10.82), CTAS $218.92, for a gross spread of about 40.6%. Semafor reported on Oct 27 that the FTC told Cintas it would sue; the FTC says it has not voted, and I found no complaint or remedy filing through today. I could not find the cause of today's -$10.82 drop (gap), so a fresh negative leak is possible. A cash/stock deal price is contractual, so the numerator provenance check is exempt. At a blended floor of about $198, the price implies roughly 25-30% odds of closing. That is cheap if a divestiture settlement is plausible (UNF+CTAS is a horizontal overlap, and the fix is likely regional route divestitures), and fair if the FTC litigates to a PI win. Score 6, not 7: the outcome depends on an agency vote with negative leaks and an unexplained drop today, the fee does not fire on a suit alone, and the downside path, a suit plus litigation, could tie up capital for 6-12 months."
-  },
-  {
-   "symbol": "VECO",
-   "score": 3,
    "tier": "WATCH",
-   "lane": "merger_arb",
-   "catalyst": "Axcelis/Veeco all-stock merger (fixed 0.3575 ACLS per VECO, shareholder-approved) needs China SAMR clearance and a new HSR waiting period (the Nov-2025 clearance has lapsed); the companies now guide to closing by end-Q1 2027.",
-   "dated_milestone": "2026-11-02: closing pushed to end-Q1 2027 (SAMR pending, HSR refile). Next: the new HSR waiting period ends about 30 days after refiling (~Dec 2026); SAMR decision by 2027-03-31.",
-   "instrument": "VECO common (a hedged arb would be long VECO / short 0.3575 ACLS), but the spread is currently inverted",
-   "bloom_gates": "G1 (named counterparty Axcelis, fixed 0.3575 ratio) + G2 (signed, shareholder-approved merger agreement). G3 fails: no unpriced figure, because VECO trades above deal value.",
-   "edge": "L. FMP 2026-11-20: VECO $37.49, ACLS $99.94, so the deal is worth 0.3575 x 99.94 = $35.73. VECO is 4.9% ABOVE deal value, i.e. a negative spread. Run-up from the pre-announcement base (~$22-23 at end-Sep 2025, before the 2025-10-01 announcement) is roughly +65%. Remaining capture to favorable resolution is about -4.7%: closing turns each VECO share into $35.73 of ACLS at today's prices. Fully harvested and then some.",
-   "primary_source": "Axcelis/Veeco joint press release 'Update on Expected Timing of Merger Closing', 2026-11-02 (finviz/webull, MLex 2026-11); Joint Proxy Statement/Prospectus, Jan 2026 (fixed 0.3575 ratio); FMP batch-quote, 2026-11-20",
+   "lane": "deal_litigation",
+   "catalyst": "Court ruling on the FTC and 7-state permanent-injunction suit (D. Mass. 1:26-cv-15330) and the parallel Canadian Competition Tribunal challenge against Cintas buying UniFirst for $155 cash plus 0.772 CTAS shares (about $328 at CTAS $224.49).",
+   "dated_milestone": "Suit filed 2026-12-02/03, and a stipulated TRO blocks closing until the ruling. No trial date or scheduling order was found. Next date: the outside date of 2027-01-10, which carries two 4-month extensions (to about 2027-09). Extending it is near-certain and tells us little. The real catalyst is the merits ruling, likely mid to late 2027 and not yet scheduled.",
+   "instrument": "UNF common, long, as a merger-arb binary. It could be hedged short 0.772 CTAS per UNF share to isolate the deal spread, but the cash leg is 47% of the deal value, so an unhedged long is mostly a bet on the cash leg.",
+   "bloom_gates": "G1 yes: named counterparty Cintas (CTAS) under a signed merger agreement dated 2026-03-10. G2 yes: $155 cash + 0.772 CTAS shares, a $350M reverse termination fee (about $20/sh, paid to the company), and a hold-separate TRO in place. G3 yes: a deal value of about $328 against a $194.10 price. The market implies only about 6-10% odds of closing.",
+   "edge": "M. Run-up from the pre-catalyst base is negative: UNF traded around $200 when the suit was filed (Boston Globe, 2026-12-04) and has a 50-day average of $234.88, so the price is down 3-17%. That is a de-rating, not a harvest. Remaining capture is +69% gross ($194.10 to $328.31) if the deal is cleared. The bear case is about $180-185 (standalone value plus the fee; the year low is $184.33), roughly 5-7% down. The market prices roughly 6-10% odds of closing. A fair estimate is about 15-25%, given more than 50% combined share, two jurisdictions suing, and Cintas not obliged to divest (merger agreement). That gives an EV of about $205-215, +6-11%. The edge is real but thin, and it is entirely the court's verdict.",
+   "primary_source": "FTC/state complaint for permanent injunction, D. Mass. 1:26-cv-15330, filed 2026-12-02 (oag.ca.gov / naag.org PDF). Deal terms ($155 + 0.772, $310 at signing) from the Cintas S-4/424B3 and the BusinessWire release of 2026-03-10. Boston Globe and Bloomberg Law, 2026-12-03/04 (Canadian Competition Bureau challenge, $350M fee). FMP quote 2026-12-21: UNF $194.10, CTAS $224.49.",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The deal and the regulatory timeline are real. The 2026-11-02 joint release confirms SAMR is still pending, HSR has to be refiled, and closing is now expected by end-Q1 2027. But at today's quotes VECO trades about 4.9% above the 0.3575 x ACLS implied value, so a long VECO earns nothing if the deal closes. The inversion suggests the market is pricing VECO's standalone/break value, a short-ACLS borrow cost, or a quote anomaly, not a regulatory-risk discount. The stock-for-stock structure means no cash anchor. Treat this as WATCH only: re-check whether the spread turns positive (VECO below 0.3575 x ACLS) on SAMR headlines. Gaps: no outside date or termination fees verified from the primary merger agreement (a secondary summary cites $108.7M payable by ACLS and $77.5M payable by VECO), and one quote snapshot was not cross-checked intraday."
-  },
-  {
-   "symbol": "VREX",
-   "score": 4,
-   "tier": "WATCH",
-   "lane": "merger_arb",
-   "catalyst": "Teledyne Technologies has agreed to buy Varex Imaging for $18.90 per share in cash (about $1.1B including net debt and equity awards; signed 2026-08-10), with closing expected in early 2027 once Varex stockholders vote and regulators clear it.",
-   "dated_milestone": "Deal signed 2026-08-10, definitive proxy around 2026-09-08. Next: the Varex special meeting (date not confirmed in these lookups; majority of outstanding shares needed), then regulatory clearances and closing in early 2027 (guided, no fixed date).",
-   "instrument": "VREX common, long merger-arb spread to the $18.90 cash price",
-   "bloom_gates": "G1 (named buyer: Teledyne) + G2 (signed merger agreement at $18.90 cash, approved unanimously by both boards). G3 only weak: the remaining spread of about 4.2% is the only unpriced figure.",
-   "edge": "L. Run-up from the pre-deal base of $12.41 (close 2026-08-07) to $18.14 today is +46.2%, so about 89% of the move to the deal price is already captured. Remaining: +4.19% gross to $18.90, roughly 13-16% annualized if it closes Feb-Mar 2027. This is a plain spread with no edge from information: the market already prices it as a near-certain deal, and the drift from $18.58 (2026-08-11) to $18.14 suggests the market is pricing timing or regulatory risk (China/foreign reviews, not verified here).",
-   "primary_source": "Varex 8-K press release Ex-99.1 'Teledyne to Acquire Varex Imaging Corporation' (SEC EDGAR 0001104659-26-093349, 2026-08-10); Varex 10-Q for quarter ended 2026-07-03 (merger consideration $18.90 cash); FMP EOD prices (VREX $12.41 on 2026-08-07, $18.46 on 2026-08-10) and FMP quote $18.14 (2026-11-20)",
-   "verdict": null,
-   "kill_fact": null,
-   "analysis": "The deal is real, contractual and forward. All-cash $18.90 from Teledyne, signed 2026-08-10, with stockholder vote and regulatory approvals still pending (I found no report of either being completed), so the payout needs no capital-structure re-derivation. But about 89% of the move has already been captured (+46% from $12.41), so only the roughly 4.2% gross spread is left, a standard arb return that is mostly harvested. The rule for mostly-harvested events caps the score at 4. Gaps: I did not confirm the special-meeting date or the HSR/foreign-review status, and the spread has widened since mid-August without a cause I could verify."
-  },
-  {
-   "symbol": "VNDA",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "dated_binary",
-   "catalyst": "FDA action on the imsidolimab (Quimilza) BLA for generalized pustular psoriasis, PDUFA target date December 12, 2026.",
-   "dated_milestone": "PDUFA 2026-12-12 (about 22 days out). Next after that: DC Circuit ruling on the Hetlioz/FDA dispute (briefing done mid-Nov 2026), Bysanti commercial launch Q4 2026, and Bysanti MDD Phase III readout in 1H 2027.",
-   "instrument": "VNDA common (NASDAQ), $3.67. Market cap $222M, about 60.5M shares.",
-   "bloom_gates": "G1 yes: the counterparty is named (FDA, BLA accepted Feb 2026). G2 yes: a concrete dated commitment (PDUFA 12/12/2026, still stated in the Q3 release of 10/28/2026). G3 weak: approval brings only a $5M milestone to AnaptysBio plus a 10% royalty. GPP is niche and Spevigo is already the incumbent. There is no large, specific, unpriced figure, just a modest re-rating on a $222M cap.",
-   "edge": "M-L. Run-up: about -35 to -40% from the pre-catalyst base (BLA acceptance Feb 2026, stock roughly $5.5-6; the 200-day average is $5.94 and the 52-week high is $9.94). The event is plainly not harvested, and the stock has fallen into it on cash burn and a guidance cut. Remaining: about +25% to an approval value of roughly $4.60, and about +17% probability-weighted (0.82 x 4.60 + 0.18 x 3.00 = $4.31). On a CRL the floor is net cash of $140.5M, about $2.32/share, which is shrinking by about $30M a quarter. The asymmetry is modest: the binary is clean, but the value it unlocks is small and launch revenue arrives in 2027.",
-   "primary_source": "Vanda Q3 2026 financial results release, 2026-10-28 (ariva.de / company IR): PDUFA 12/12/2026, cash $140.5M. FDA BLA acceptance, HCPLive 2026-02-25. AnaptysBio 8-K, 2025-01-31, and 10-Q Q3 2025 for license terms. FMP quote 2026-11-20: $3.67, market cap $221.9M.",
-   "verdict": null,
-   "kill_fact": null,
-   "analysis": "The PDUFA date is real, dated and forward. The Q3 release of 10/28/2026 still gives Dec 12, the pivotal GEMINI data were robust (53% vs 13% clear or almost clear at week 4, published in NEJM Evidence), and the stock has de-rated rather than run up. That leaves the residual capture fully intact. The upside is capped by the size of the indication: GPP is an orphan flare market with Spevigo already approved, Vanda owes a 10% royalty to AnaptysBio plus milestones, and the company is burning about $30M a quarter. Cash is $140.5M against a $222M cap, and the \"funded through end-2027\" language was dropped, so a post-approval raise is a real overhang. GAPS: I did not confirm whether priority review was granted or whether there is an AdCom, I did not size Spevigo or GPP sales, and the jet-lag outcome of the Hetlioz Jan-2026 re-review was not found. No 10-Q waterfall check was done; this is not a derived-upside lane, and there is no preferred stock ahead of the common to my knowledge."
+   "analysis": "The event is real, specific and forward, and the price has fallen rather than run up. At $194.10 UNF sits near its standalone floor, while the deal is worth about $328 at CTAS $224.49, so the payoff is lopsided (about 9:1 gross). That reflects low odds, not mispricing. The FTC alleges more than half the market and is joined by 7 states, D.C. and a separate Canadian Tribunal challenge. Cintas has no duty to divest, so a settlement fix is unlikely, and the ruling has no date yet: no scheduling order was found, so the only dated milestone is an uninformative extension of the outside date. Downgraded from ACTIVE 7 to WATCH 5. Promote it once a trial or ruling date is set, or if any remedy or settlement talk emerges. Gaps: the docket and judge were not confirmed, standalone value was estimated rather than modelled, and the pre-announcement price is unverified (FMP quote 2026-12-21)."
   }
  ]
 }

@@ -3,99 +3,55 @@
  "scanned": 150,
  "scan_distribution": {
   "active": 0,
-  "watch": 8,
-  "none": 142
+  "watch": 9,
+  "none": 141
  },
  "survivors_flagged": [
   {
-   "symbol": "RWT",
+   "symbol": "SID",
    "score": 5,
    "tier": "WATCH",
-   "lane": "activist_structural",
-   "one_line": "Converting from REIT to C-corp for tax year 2027, with a 1-for-5 reverse split dated 31-Dec-2026, a $50m Series B preferred exchange offer and an activist (Radoff, Sep-2026) urging a sale; dividend-cut selling may be suppressing the price. Verify the activist and price reaction."
-  },
-  {
-   "symbol": "RYAM",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "m_and_a",
-   "one_line": "Strategic review (Morgan Stanley; unsolicited approaches incl. reported AIP interest) now guided to conclude Q1-2027, slipped from Q4; Temiscaming idled by tariffs at $2-3m/month. A sale or part-sale outcome is dated but uncertain."
-  },
-  {
-   "symbol": "SGRY",
-   "score": 6,
-   "tier": "WATCH",
-   "lane": "merger_arb",
-   "one_line": "Contested take-private: amended HealthSpan/Bon Secours deal at $25 cash (ticking fee up to $26.61 after Mar-1-2027) vs an unnamed rival's $28; Bain's 39% backs HealthSpan; close expected Q1-2027. Late arc: the stock already re-rated about 46%."
+   "lane": "deleveraging_asset_sale",
+   "one_line": "CSN signed the CSN Cimentos sale to Huaxin (~USD 2.35B EV) in Nov 2026; CADE approval and closing still pending, part of an R$15-18B deleveraging plan. Leverage ~3.5x; signing likely partly priced."
   },
   {
    "symbol": "SLAB",
    "score": 5,
    "tier": "WATCH",
    "lane": "merger_arb",
-   "one_line": "TI cash deal at $231 vs $221.55 (about 4.3% gross spread); holders approved and HSR plus Singapore cleared, but China's SAMR review (wireless-chip focus) is the open gate, with close guided for 1H27. A mid-arc arb, not early."
+   "one_line": "TI $231 cash deal (Feb 2026), close guided H1 2027 pending regulators (China SAMR is the risk); mid-arc arb, so spread size decides it."
   }
  ],
  "verified": [
   {
-   "symbol": "RWT",
-   "score": 4,
+   "symbol": "SID",
+   "score": 3,
    "tier": "WATCH",
-   "lane": "activist_structural",
-   "catalyst": "Redwood Trust is restructuring itself, and an activist is pressing for a sale. On 2026-11-17 it launched an exchange offer that swaps up to 17.36M common shares (about $50m) into a 12% junior Series B preferred. It cut the dividend to $0.02, plans a 1-for-5 reverse split and will convert to a C-corp for tax year 2027. Separately, Bradley Radoff's open letter of 2026-09-14 asks for a sale and threatens a board fight at the 2027 annual meeting.",
-   "dated_milestone": "The Series B exchange offer launched 2026-11-17 and should expire around mid-Dec-2026; the expiry date is unverified. The 1-for-5 reverse split takes effect 2027-01-04 at market open; most sources say this, one says 2026-12-31. The C-corp conversion is effective for FY2027. Next: the nomination window for the 2027 annual meeting (about Q1-2027), where Radoff could launch a proxy fight if the board does not run a sale.",
-   "instrument": "RWT common (NYSE); Series B preferred available via exchange offer",
-   "bloom_gates": "G1 partial: Radoff is a named activist, but no named buyer exists and there is no sale process. G2 holds for the company's own steps (exchange offer launched, reverse split dated, C-corp conversion, dividend reset). None of those steps commits to delivering value. G3 fails: there is no contractual or specific unpriced per-share figure. The only number is the book value of $6.56, and a mortgage REIT trading at 0.41x book with a GAAP loss is not unpriced on that basis alone.",
-   "edge": "L-M. No run-up: pre-catalyst base about $3.94 at the 2026-09-14 Radoff letter, now $2.68 (-32%; it closed at $3.24 the day before the 2026-11-03 Q3 print). Remaining upside: +34% to my provenance-checked value of about $3.60 (0.55x book of $6.56), which assumes a sale or re-rating. The case is mostly forced selling after the dividend cut from $0.18 to $0.02, plus possible tax-loss selling into year-end. Re-deriving the equity cuts the upside: the new 12% preferred (up to $50m at $25 liquidation preference) and the $185m of 7% converts issued in Sep-2026 sit ahead of the common. Recourse leverage is 5.2x, and the Q3 GAAP loss of -$0.39 is still eroding book value. The exchange offer implies roughly $2.88 per common share ($50m / 17.36M shares), a soft reference about 7% above the current price.",
-   "primary_source": "Redwood Trust 8-K ex99-1 Q3-2026 release, 2026-11-03 (sec.gov 0001104659-26-122170). Finviz coverage of the 2026-11-03 Q3 report and the C-corp/dividend reset. Redwood exchange-offer launch press release, 2026-11-13, with the commencement headline of 2026-11-17. Radoff open letter, 2026-09-14 (goldesel.de / FMP market-news). FMP quote 2026-11-20: $2.68, 52-week low $2.63, high $6.97.",
+   "lane": "deleveraging_asset_sale",
+   "catalyst": "Closing of the R$12.7B EV (~US$2.3B) sale of CSN Cimentos to Huaxin Building Materials. CADE cleared it without conditions around 2026-12-08; ANEEL and Chinese regulatory approvals are still outstanding, and the price is adjusted for debt and working capital at closing.",
+   "dated_milestone": "Signed 2026-11 (about Nov 7-9). CADE unconditional clearance notice dated 2026-12-08. Next: ANEEL and Chinese (NDRC/MOFCOM/SAFE) approvals, then closing and receipt of cash. No date is published; Q1-2027 is my estimate, not confirmed.",
+   "instrument": "SID (NYSE ADR, US$0.494) / CSNA3.SA (R$2.77)",
+   "bloom_gates": "G1 yes: named counterparty, Huaxin. G2 yes: signed SPA plus unconditional CADE clearance. G3 FAILS: no specific figure for the equity is still unpriced. The R$12.7B is an enterprise value that gets adjusted at closing, and it flows to creditors, not the common.",
+   "edge": "L. Run-up from the pre-signing base is NEGATIVE: CSNA3 traded around R$4-5 before signing and is R$2.77 now; the SID ADR fell 77% from its January peak, including -11% on 2026-12-10, after CADE cleared the sale. Remaining % to a favorable resolution cannot be derived. Closing takes net debt from about R$44.9B to about R$29-32B, but cement EBITDA leaves with the asset. Leverage stays around 3.5-4x on a CCC+ credit, so the sale relieves liquidity, not the solvency of the equity. The market has looked past the event: the residual is a distressed equity option, not a capture of the deal value.",
+   "primary_source": "CADE unconditional approval reported 2026-12-08 (moneytimes.com.br; diariodocomercio.com.br; cemnet.com story 182589); signing at R$12.7B, chinaglobalsouth.com 2026-11-09; 3Q26 net debt R$44.9B and 4.23x leverage, timesbrasil.com.br / euqueroinvestir 2026-11-13; FMP quotes 2026-12-21 (SID $0.494, CSNA3 R$2.77, CMIN3 R$4.90)",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The flagged facts check out. The C-corp conversion, the 1-for-5 reverse split, the $50m Series B preferred-for-common exchange (launched 2026-11-17) and the Radoff letter of 2026-09-14 are all confirmed. There is one discrepancy: most sources give the split date as 2027-01-04, not 2026-12-31. The price reaction looks like dividend-cut and year-end selling: $3.94 in mid-September, $3.24 before Q3, and $2.68 today, a fresh 52-week low at 0.41x book. The 2026-09-15 CFO purchase at $3.85 is underwater. There is no forward contractual figure. Radoff named no buyer, and the board is choosing self-help (retained cash, deleveraging, NOL use) over a sale. The fresh 12% preferred and the $185m converts sit ahead of the common, so this scores the equity, not the event (cap 4). Gaps: I did not open the 10-Q to confirm total recourse debt, the exact tender-offer expiry, or the current size of Radoff's stake."
-  },
-  {
-   "symbol": "RYAM",
-   "score": 4,
-   "tier": "WATCH",
-   "lane": "m_and_a",
-   "catalyst": "The Morgan Stanley-run strategic review (sale of all or part, strategic investment or merger) is now targeted to conclude in Q1-2027, after slipping from Q4-2026 because of tariff uncertainty at Temiscaming; AIP's earlier $11-12 cash approach was rejected in Dec-2025 and has not been renewed in public.",
-   "dated_milestone": "Review conclusion targeted Q1-2027 (soft, already slipped once). Next check: Q4/FY26 results, about late Feb/early Mar 2027.",
-   "instrument": "RYAM common (NYSE), $4.89 on 2026-11-20, at its 52-week low; market cap about $331m.",
-   "bloom_gates": "G1 partial: there is a named historical counterparty (AIP's 13D, an $11-12 proposal dated 2025-11-18, rejected 2025-12-11, about a 5.1% stake) and a named advisor (Morgan Stanley), but no current bidder is named; management acknowledged unnamed MBO interest in Temiscaming. G2 not met: no commitment, LOI or definitive agreement. G3 not met: the $11-12 figure is stale and cannot be supported by the current capital structure.",
-   "edge": "L-M. RUN-UP: about -12% from the pre-catalyst base (about $5.5 close before the Nov-2025 AIP letter; peak $10.45 on the 2026-02-25 disclosure), so the event premium has fully round-tripped and nothing has been harvested. REMAINING: about +20-50% to a provenance-checked sale value of $5.85-7.25/share, not the +125-145% the AIP $11-12 number implies. That AIP price is pre-tariff and pre-$221m impairment and cannot be re-derived from today's balance sheet. The equity is a thin stub under an 11.2% term loan with an equity deficit, and continuing independently is an explicit possible outcome.",
-   "primary_source": "RYAM Form 10-Q for quarter ended 2026-09-26 (SEC EDGAR, filed Nov-2026); RYAM Q3-2026 8-K/press release (Nov-2026, review targeted Q1-2027); AIP Schedule 13D exhibits (filed 2026-02-25: $11-12 proposal 2025-11-18, rejection 2025-12-11); Business Wire 2026-04-20 strategic review announcement; FMP quote 2026-11-20 $4.89.",
-   "verdict": null,
-   "kill_fact": null,
-   "analysis": "The review is real and dated, with a named advisor and a known historical suitor (AIP). But no current bidder or commitment exists, the date has already slipped once, and Temiscaming (idled 2026-10-03 at $2-3m/month) is the stated obstacle, so a whole-company sale or a 'remain independent' outcome is genuinely uncertain. NUMERATOR PROVENANCE: the 10-Q (Sep 26, 2026) shows $805.9m debt principal ($689.5m 2029 term loan at 11.2% plus $33.4m ABL) less $61.1m cash, so about $745m net debt. There is no parent preferred, only the roughly 14% BioNova subsidiary redeemable NCI, and 67.64m shares. At 6.0-6.5x a roughly $190m run-rate EBITDA, a sale implies EV of $1.14-1.24B and equity of about $395-490m, or $5.85-7.25/share. AIP's $11-12 would need EV of about $1.5B, which the impaired asset base no longer supports. So I score the equity, not the event (cap 4). Not fully verified: current run-rate EBITDA guidance after the idling, and whether AIP is still engaged."
-  },
-  {
-   "symbol": "SGRY",
-   "score": 2,
-   "tier": "WATCH",
-   "lane": "merger_arb",
-   "catalyst": "Amended HealthSpan/Bon Secours cash merger at $25.00/sh (ticking fee up to +$1.61, so $26.61 max if closing slips past Mar-1-2027), backed by Bain's 39% voting agreement, versus an unnamed third party's non-binding $28 proposal that the special committee rejected as not Superior.",
-   "dated_milestone": "Amended agreement 2026-11-09; rival proposal 2026-11-03, updated 2026-11-08. Next: the special-meeting stockholder vote (date not yet found, needs the DEFM14A), then the Q1-2027 close, with the ticking fee accruing from 2027-03-01.",
-   "instrument": "SGRY common (NASDAQ), $26.69 on FMP quote 2026-11-20",
-   "bloom_gates": "G1 yes (HealthSpan / Bon Secours named, Bain 39% rollover plus voting agreement). G2 yes (signed amended merger agreement at $25 cash plus ticking fee). G3 FAILS: the stock trades above every contractual figure, so no currently unpriced figure is left. The only upside is the non-binding $28 from an unnamed rival, which the board rejected.",
-   "edge": "L. Run-up: about +46% from the pre-rival tape (50-day average about $18.3, year low $11.41) to $26.69 today, and more than 100% from the year low. Remaining capture to the provenance-checked contractual value: -6.3% to $25.00 on a pre-Mar-1 close, and -0.3% even at the $26.61 ticking-fee maximum. Only if the unnamed rival goes binding at $28 is there about +4.9%. Negative spread on the signed deal means this is fully harvested, with the market pricing a bump or topping bid.",
-   "primary_source": "SEC 8-K / DEFA14A ex99-1 (sec.gov/Archives/edgar/data/0001638833/000110465926124236), amended merger agreement announced 2026-11-09; Becker's ASC coverage November 2026; FMP quote 2026-11-20 ($26.69)",
-   "verdict": null,
-   "kill_fact": null,
-   "analysis": "The deal is real, signed and forward (vote pending, close expected Q1-2027). But SGRY at $26.69 trades above both the $25 amended price and the $26.61 ticking-fee ceiling, so buying now is a negative-spread bet that HealthSpan raises again or the rival's non-binding $28 becomes binding and wins. The board has already rejected that bid on timing and regulatory grounds, and Bain's 39% is locked behind HealthSpan. If the signed deal closes as written the downside is about -6%, and the upside is capped at about +5%, contingent on an unnamed party. Gap: special-meeting date and any majority-of-minority condition not verified. Re-score only if a binding superior proposal of $28 or more, or a further HealthSpan bump, is filed."
+   "analysis": "The event is real and advancing. Huaxin is named, CADE cleared the deal unconditionally around 2026-12-08, and only the ANEEL and Chinese approvals remain, so closing risk looks modest. Numerator provenance fails, so this is scored on the EQUITY, not the event (cap 4). Net debt is R$44.9B and leverage 4.23x (3Q26, published 2026-11-13), Fitch has the credit at CCC+, and the August exchange pushed out 2028 notes at an 11% coupon. Against that sits a R$3.7B market cap. The R$12.7B proceeds go to debt reduction and the cement EBITDA leaves with the asset, so the common's waterfall cannot support a defined upside. The stock kept falling after signing and after the CADE clearance, which is the market saying the same thing. Gaps: I did not read the 3Q26 ITR filing directly, so the parent-level debt versus the CMIN stake (about 70% of a R$26.3B market cap) SoP is unverified, and I found no date for the ANEEL or Chinese approvals. Watch for the closing announcement and the post-closing leverage guidance. The name is not actionable as an event trade."
   },
   {
    "symbol": "SLAB",
-   "score": 4,
+   "score": 3,
    "tier": "WATCH",
    "lane": "merger_arb",
-   "catalyst": "China SAMR clearance of Texas Instruments' $231/share all-cash takeover of Silicon Labs, the last open gate before a guided 1H27 close.",
-   "dated_milestone": "Announced 2026-02-04; SAMR filing went in April 2026 and was formally accepted early August 2026; the review clock is running. Next date: a SAMR Phase decision or remedy, then the close, guided 1H27 (outside date per the merger agreement).",
-   "instrument": "SLAB common (cash arb; long only, since the consideration is cash and there is no TXN hedge leg)",
-   "bloom_gates": "G1 (named acquirer TI) + G2 (signed definitive agreement at $231 cash, holders approved, HSR and Singapore cleared). G3 is weak: the only unpriced figure is the 4.3% gross spread.",
-   "edge": "L - Run-up from the unaffected base: about +62% (unaffected close about $137 = $231/1.69, to $221.55 today). Remaining capture: +4.3% gross to $231 ($9.45), about 8-15% annualized depending on a Jan-Jun 2027 close. The break downside is roughly -30 to -38% (to about $137-155), so the market-implied close probability is about 88%. The spread is fair compensation for SAMR wireless-overlap risk, not mispricing. This is mostly harvested, so the score is capped at 4.",
-   "primary_source": "TI/Silicon Labs press release 2026-02-04 (news.silabs.com, investor.ti.com): $231 cash, ~$7.5B EV, 1H27 close. ION Analytics/Mergermarket PaRR 'SAMR formally accepts SLAB/TI for review' (early Aug 2026). MLex 2026-06-11 (filing not yet accepted then). Reuters via AOL 2026-02-04 (~69% premium to unaffected close). FMP quote 2026-11-20: $221.55.",
+   "catalyst": "China SAMR clearance of Texas Instruments' $231/share all-cash takeover of Silicon Labs, the last major approval before the H1 2027 close.",
+   "dated_milestone": "Signed 2026-02-04. US HSR expired 2026-05-22. Singapore CCS cleared 2026-08-07. SAMR formally accepted the filing in early Aug 2026 under the normal procedure, with no decision reported as of 2026-12-21. Next: a SAMR Phase-3 deadline or decision, then a close guided for H1 2027 (watch for any timing-agreement refile in Q1 2027).",
+   "instrument": "SLAB common, long-only merger arb (cash deal, no stock leg to hedge)",
+   "bloom_gates": "G1 (named acquirer: Texas Instruments) + G2 (signed definitive agreement, $231.00 cash). G3 fails: the remaining figure is a 2.3% gross spread, which the market has almost fully priced.",
+   "edge": "L. Run-up from the pre-announcement base (~$150 in late Jan 2026, approximate; 52-week low $129.98) to $225.84 today is about +50%. Remaining capture from $225.84 to the $231.00 contractual price is +2.3% gross, roughly 5-9% annualized over 3-6 months. The downside on a SAMR block is back toward ~$150-170 (-25% to -33%). The market implies about 90-94% completion odds. With wireless-connectivity SoCs the reported focus of SAMR's questions and strong domestic complainants, that is thin pay for the China tail. Mostly harvested, so capped at 4.",
+   "primary_source": "TI/Silicon Labs press release 2026-02-04 (investor.ti.com, news.silabs.com): $231 cash, close expected H1 2027. MLex: HSR waiting period expired 2026-05-22. CCS Singapore clearance 2026-08-07. Mergermarket PaRR: SAMR formally accepted the filing, early Aug 2026. FMP quote 2026-12-21: $225.84.",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The deal is real, contractual and forward. The single open gate is SAMR, which formally accepted the filing in early August 2026 and whose information requests focus on wireless connectivity overlap, with domestic complainants. China is about 15% of SLAB sales and about 20% of TI's, amid US-China semiconductor tension. That leaves a non-trivial tail risk of delay or remedy that a 4.3% spread only roughly prices. Numerator provenance does not apply because the price is contractual cash. On residual capture, about 94% of the move from the unaffected price to the deal price is already in the stock, so this is a low-edge carry trade, not a re-rating. Gap: I did not verify the outside date / termination-fee terms or any SAMR timeline signal after August."
+   "analysis": "The deal is real, contractual and still forward: TI signed at $231 cash, HSR and Singapore are cleared, and SAMR is the only gating approval left. But SLAB at $225.84 (FMP quote, 2026-12-21) leaves only a 2.3% gross spread against roughly 25-33% downside if China blocks or stalls the deal amid US-China chip tensions, so the event is real but almost fully harvested. Keep it on watch: it becomes interesting only if a SAMR delay or extension headline widens the spread to the high single digits. Gaps: no post-August SAMR status found, and the pre-announcement base price is approximate, not verified against a daily close. The deal price is contractual, so the numerator-provenance check does not apply."
   }
  ]
 }

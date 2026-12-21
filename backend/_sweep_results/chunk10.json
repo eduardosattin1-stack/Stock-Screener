@@ -1,79 +1,101 @@
 {
  "chunk": "10 (IMVT-KRUS)",
- "scanned": 149,
+ "scanned": 138,
  "scan_distribution": {
-  "active": 0,
-  "watch": 5,
-  "none": 144
+  "active": 1,
+  "watch": 4,
+  "none": 133
  },
  "survivors_flagged": [
   {
-   "symbol": "INBX",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "binary_pdufa",
-   "one_line": "Ozekibart BLA (chondrosarcoma) accepted with PDUFA 2027-04-14 and positive registrational PFS. Stock has halved from its $155 high to $74, so it is unmoved/early-arc, about 5 months out."
+   "symbol": "IMXI",
+   "score": 7,
+   "tier": "ACTIVE",
+   "lane": "deal_litigation",
+   "one_line": "Western Union terminated the $16 cash deal on 2026-11-10 (California DFPI conditions); Intermex sued in Delaware Chancery and won a TRO in Dec-2026 keeping the deal alive; expedited trial set for the week of 2027-03-29. Stock $4.85 vs $16 deal price, so the market prices low odds; a specific-performance win or a reduced-price settlement gives large asymmetry."
   },
   {
-   "symbol": "IP",
-   "score": 5,
+   "symbol": "IRDM",
+   "score": 6,
    "tier": "WATCH",
-   "lane": "spin_off",
-   "one_line": "EMEA Packaging (ex-DS Smith) spin announced 2026-01-29, reaffirmed for Q1 2027 or sooner with dual LSE/NYSE listing and IP keeping a stake. It's real and dated but widely known, so it's mid-arc. Record and distribution dates not verified."
+   "lane": "merger_arb",
+   "one_line": "Rocket Lab deal ($27 cash + RKLB stock in a collar, $54 notional) approved by holders 2026-09-24, HSR lapsed, FCC transfer pending, close by mid-2027; at $48.46 the gap is ~11%, but collar and RKLB price risk mean the spread must be checked against the exchange ratio"
   },
   {
    "symbol": "KBR",
    "score": 5,
    "tier": "WATCH",
    "lane": "spin_off",
-   "one_line": "Spin of Mission Technology Solutions as Trinzic targeted for 2027-01-04 (10-Q), pushed back from mid-to-late 2026; Investor Day already held on Nov-11, so this is mid-to-late arc, but the spin has a hard date and the parent/spinco split could be mispriced."
+   "one_line": "Board approved Dec 16 the spin-off of Mission Technology Solutions as Trinzic. Distribution is 1 Trinzic share per 2 KBR shares before the open on 2027-01-04. The setup is late-arc (two weeks out, known since Sep 2025); the tradeable angle is spinco forced selling after the distribution."
+  },
+  {
+   "symbol": "KDP",
+   "score": 5,
+   "tier": "WATCH",
+   "lane": "spin_off",
+   "one_line": "Coffee spin-off (Global Coffee Co) targeted early 2027 after the JDE Peet's buy and deleveraging; real and dated, but known since Aug-2025 and widely covered, so mid-arc."
   }
  ],
  "verified": [
   {
-   "symbol": "INBX",
-   "score": 4,
-   "tier": "WATCH",
-   "lane": "binary_pdufa",
-   "catalyst": "FDA action on the ozekibart (INBRX-109) BLA for unresectable or metastatic conventional chondrosarcoma, PDUFA target date 2027-04-14, backed by the randomized registrational ChonDRAgon Phase 2 (about 52% reduction in risk of progression).",
-   "dated_milestone": "PDUFA 2027-04-14. The next dated item is today, 2026-11-20: the updated PFS and subgroup oral at CTOS in Seoul. Also watch the INBRX-106 HPV+ expansion and Phase 3 start, and any draw on the Oxford Term D loan or an equity raise.",
-   "instrument": "INBX common (NASDAQ), $74.33 on 2026-11-20 per FMP quote; market cap about $1.10B; 52-week range $57.30-$155.29",
-   "bloom_gates": "G1 (named counterparty: FDA, accepted BLA) + G2 (concrete dated commitment: PDUFA 2027-04-14). G3 is weak: chondrosarcoma is a small orphan market, so the approval value is not a clearly unpriced number on a $1.1B market cap that already carries INBRX-106 value.",
-   "edge": "M-L. The event is real, dated and forward, but most of the gain is already in the price. (a) Run-up: from the pre-ChonDRAgon base (52-week low about $28, MarketBeat 2026-10-02) to $74 is about +165%, so the registrational PFS win is already priced. The fall from the $155 high reflects other things, mainly the sell-off after the 2026-09-08 HNSCC data, not a doubt about the BLA. (b) Remaining: probability-weighted value about $88 (85% approval at about $97, 15% CRL at about $40), so about +19% expected. Approval alone gives about +30%; a CRL gives about -45%. Balance sheet: cash $199M against Oxford debt $277M (equity -$86M at Q3), with an up-to-$225M Term D at lender discretion. Debt sits ahead of the common, and burn makes dilution likely before or around launch.",
-   "primary_source": "FMP quote INBX 2026-11-20. FMP Q3-2026 balance sheet (10-Q filed 2026-11-13). Seeking Alpha 2026-09-14 and 2026-07-17 (BLA accepted, PDUFA 2027-04-14). Inhibrx PR 2026-07-16 (Oxford $500M facility). Inhibrx PR 2026-10-13 (CTOS ChonDRAgon updated-PFS oral on 2026-11-20). Gap: the BLA-acceptance PR itself was not retrieved because the web search budget was used up.",
-   "verdict": null,
-   "kill_fact": null,
-   "analysis": "The flag holds up: BLA accepted, PDUFA 2027-04-14 (Seeking Alpha 2026-07-17 and 2026-09-14), and the registrational PFS was positive. I could not confirm this in the company's own press release because the web search budget was used up, so the PDUFA date rests on secondary sources. But the stock is not 'unmoved'. It is still about 165% above the pre-readout base. The halving from $155 came with the HNSCC sell-off, an Oct-Nov slide whose cause I have not verified, and a levered balance sheet: $281M of debt against $199M of cash, with stockholders' equity of -$86M. The approval itself is a small orphan revenue event against a $1.1B market cap. The expected remaining gain is about +19%, with an asymmetric drop on a CRL and dilution risk, so the score is capped at 4 and the name stays on WATCH. Re-check after the CTOS PFS update (2026-11-20) and any financing news."
+   "symbol": "IMXI",
+   "score": 4.5,
+   "tier": "ACTIVE",
+   "lane": "deal_litigation",
+   "catalyst": "Delaware Chancery expedited trial (week of 2027-03-29) on whether Western Union's 2026-11-10 termination of the $16 cash merger was valid; a specific-performance win or a reduced-price settlement re-rates IMXI from $4.85 toward $16.",
+   "dated_milestone": "TRO granted ~2026-12-11 (status quo; WU barred from terminating or withdrawing regulatory applications). Next date: trial in the week of 2027-03-29; a settlement could come any time before that.",
+   "instrument": "IMXI common (NASDAQ), $4.85 on 2026-12-21, market cap ~$147M. Size it as a binary; options are probably illiquid.",
+   "bloom_gates": "G1 yes (named counterparty: Western Union). G2 yes (signed merger agreement at $16/sh cash; Intermex suing for specific performance plus damages plus an outside-date extension). G3 yes (the $16 vs $4.85 gap is specific, and the market prices it at only ~10-20% odds).",
+   "edge": "M-H. The payoff is contractual: $16 cash, which is exempt from the numerator-provenance check. Run-up from the pre-catalyst base: NEGATIVE, about -68% (traded ~$15-16 before the 2026-11-10 termination; 52w high $15.95). Remaining capture: about +230% to $16 on a favorable outcome, so nothing has been harvested. Downside: no break fee is payable either way (WU 8-K, 2026-11-10). The floor is the standalone value of a shrinking business (Q3-26 revenue $126.4M vs $154.9M, -18% y/y; transactions -14%), roughly $3-4/sh, so about -25% to -35% if WU wins. Market-implied odds are ~10-20%. The edge depends on Intermex's claim that every closing condition was met (NYDFS approved 2026-08-13; DFPI had approved earlier, then withdrew) and on WU's alleged run-out-the-clock conduct.",
+   "primary_source": "Western Union 8-K Ex.99.1 termination notice (SEC, 2026-11-10); Payments Dive 'Western Union can't halt Intermex deal, court says' (Dec 2026, TRO + 2027-03-29 trial); Bloomberg Law Delaware Brief (2026-12-11); PYMNTS / FinTech Futures on the Intermex suit (2026-11-24/27); FMP quote IMXI $4.85 (2026-12-21).",
+   "verdict": "CONFIRMED_WITH_CORRECTIONS",
+   "kill_fact": "Confirmed from primary sources. WU's termination notice went out on 2026-11-10, the same day it received DFPI's conditional approval. Intermex sued on 2026-11-24 and announced the TRO on 2026-12-10; trial is set for the week of 2027-03-29. FMP shows IMXI at $4.85 (market cap $146.6M, 52-week range $4.40-$15.95), so the price is near its low, not run up. Two corrections. (1) WU terminated under its OUTSIDE-DATE termination right and called the DFPI conditions 'unacceptable', so the case is about whether WU's regulatory-efforts covenant obliged it to accept those conditions. Intermex therefore needs a specific-performance win PLUS an equitable extension of the outside date. (2) Even a win does not deliver $16 on the trial date. WU withdrew its DFPI application on 2026-11-11. DFPI already suspended its approval once (2026-08-13), and its November approval carries conditions WU refuses, so a forced closing still needs a working California approval that WU would have to accept. Several things are unverified: the merger agreement's efforts and burdensome-condition text, the claim that there is no reverse break fee, and the alleged damages value. The 25% / $16 probability weighting is a guess, and the $3.75 downside for a deteriorating standalone business is not anchored. It is a single binary in a ~$147M name. The asymmetry is real but the 6 score is too high.",
+   "analysis": "Verified: WU terminated on 2026-11-10, citing California DFPI final conditions (no cut to CA agent locations, among others). Intermex sued in Del. Chancery in late November for specific performance and won a TRO preserving the status quo, with trial set for the week of 2027-03-29. No reverse break fee exists. The key unverified risk is the merger agreement's regulatory-efforts / burdensome-condition language: if DFPI's agent-count condition counts as a \"burdensome condition\" WU need not accept, Intermex probably loses, and the TRO is explicitly not a ruling on the merits. Specific performance against a reluctant strategic buyer is rare but has precedent in Delaware (Twitter, Tyson). A settlement at a reduced price (e.g. $10-12) is the likeliest favorable path. Probability-weighted value ≈ 25% × $16 + 75% × ~$3.75 ≈ $6.8, so asymmetry is attractive, but this is a single binary and the standalone business is deteriorating."
   },
   {
-   "symbol": "IP",
-   "score": 4,
-   "tier": "WATCH",
-   "lane": "spin_off",
-   "catalyst": "International Paper plans to spin off its EMEA Packaging business (ex-DS Smith) as a standalone listed company, keeping about a 20% stake. The standalone company held its Capital Markets Day on 2026-11-03 and is targeting EUR 480M of savings. On 2026-10-15 IP also issued a statement about press reports of a possible outright sale.",
-   "dated_milestone": "Capital Markets Day held 2026-11-03 (done). Next: Form 10 / UK prospectus, then record and distribution dates, targeted for Q1 2027 or earlier. No record or distribution date found in any press release up to 2026-11-20. The possible-sale statement (2026-10-15) has no follow-up yet.",
-   "instrument": "IP common (NYSE), $31.11 on 2026-11-20. There is no preferred stock. Net debt is $9.3B against a $16.5B market cap.",
-   "bloom_gates": "G2 only: a concrete, repeated separation commitment with a retained stake and a Capital Markets Day already held. G1 fails: no named buyer, and the sale is press speculation only. G3 fails: there is no specific unpriced figure. EMEA took a $1.38B goodwill impairment in Q3 2026 and IP has stopped giving EMEA guidance, so the separation looks like a value-neutral clean-up, not a hidden-value release.",
-   "edge": "L. (a) Run-up from the pre-catalyst base: negative. The stock is about 38% below its 52-week high of $50.25 (from FMP quote; the exact price before the 2026-01-29 announcement was not checked) and trades near its low of $29.26. The event has not re-rated the stock; the tape has punished it. (b) Remaining capture: cannot be re-derived. IP no longer gives EMEA numbers, EMEA was just written down by $1.38B, and on the Q3 numbers below a mechanical sum-of-parts shows no clear premium. Treat it as about 0% contractual upside, with any gain depending on North America re-rating. The equity, not the event, sets the score.",
-   "primary_source": "IP press releases on PRNewswire: Q3 2026 results (2026-10-28, $1.38B EMEA goodwill impairment, EMEA guidance withdrawn); statement on a possible EMEA sale (2026-10-15); Capital Markets Day notice (2026-10-14). FMP Q3 2026 balance sheet (10-Q filed 2026-11-04). MarketBeat and Fool coverage of the Baird conference (2026-11-11, 20% retained stake). FMP quote for 2026-11-20.",
+   "symbol": "IRDM",
+   "score": 0,
+   "tier": "NONE",
+   "lane": "merger_arb",
+   "catalyst": "Rocket Lab's acquisition of Iridium ($27.00 cash plus 0.4000 RKLB per share) closed on 2026-12-17, about six months before the mid-2027 target. The event has fired and IRDM is no longer listed.",
+   "dated_milestone": "Closed 2026-12-17 (the FCC approved on 2026-12-15, the last regulatory approval). No next date: there is no listed instrument left to trade.",
+   "instrument": "None. IRDM shares were converted into cash plus RKLB stock at close. The FMP quote of $48.46 is a stale last print from 2026-12-16 (timestamp 1797454801, change 0).",
+   "bloom_gates": "G1 (named buyer: Rocket Lab) and G2 (signed merger agreement) were met, but the event has completed. G3 fails: no figure remains unpriced.",
+   "edge": "L. There is nothing left to capture. Run-up: roughly +185% from the 52-week low of $16.96 to the last print of $48.46. The pre-announcement base before 2026-06-29 was not verified, so this is an upper bound. Remaining: 0%, because the deal has closed. At the last print the implied value was $27 + 0.4 x $59.93 RKLB = $50.97, about 5.2% above $48.46, not the ~11% in the triage. RKLB was below the $67.50 collar floor, so the ratio was fixed at 0.4000 and the stock leg carried full RKLB price risk. That spread was paid out to holders at close.",
+   "primary_source": "Rocket Lab completion press release / 8-K, 2026-12-17 (sec.gov/Archives/edgar/data/0001819994/000175392626002444); Rocket Lab 8-K announcing FCC approval, 2026-12-15 (sec.gov/Archives/edgar/data/0001819994/000175392626002424); Rocket Lab S-4, 2026-08-13 (collar: 0.4000 at or below $67.50); FMP batch-quote IRDM/RKLB, pulled 2026-12-21",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The spin is real and dated (announced 2026-01-29, Capital Markets Day 2026-11-03, about 20% retained stake), but no record or distribution date has been set. A possible-sale statement from 2026-10-15 adds a second, unconfirmed way the separation could happen. The capital-structure check (Q3 2026 balance sheet, filed 2026-11-04) shows no preferred stock ahead of the common, $10.1B of debt, negative quarterly free cash flow (-$267M), and a $1.38B EMEA goodwill impairment. The separation does not unlock a specific figure that is still unpriced, and the CEO called 2027 a \"slog\" (2026-11-11), so the score is capped at 4 (equity-driven, no G3). Gaps: only 4 of the ~6 lookups were made because the web-search budget ran out, so the record and distribution dates and the status of the sale talks could not be checked against SEC filings or LSE RNS."
+   "analysis": "The triage premise is out of date. Holder approval and HSR were in place; the FCC approved on 2026-12-15 and Rocket Lab completed the merger on 2026-12-17, with each IRDM share converted into $27.00 cash plus 0.4000 RKLB. The triage's ~11% gap also used the $54 headline value. With RKLB at $59.93, below the $67.50 collar floor, the deal was worth about $50.97, so the true spread was about 5% and unhedged against RKLB. The event has fired and there is nothing left to own, so the tier is NONE and the score is 0."
   },
   {
    "symbol": "KBR",
    "score": 5,
    "tier": "WATCH",
    "lane": "spin_off",
-   "catalyst": "KBR spins Mission Technology Solutions off as Trinzic, Inc. on 2027-01-04. Spinco financing is under way: Solar MTS Holdings priced $500M of 7.25% notes due 2035 on 2026-11-19, closing around 2026-12-04.",
-   "dated_milestone": "2026-12-04 Trinzic notes close; 2026-12-15 dividend record date; 2027-01-04 Trinzic launch (spin effective); when-issued trading should start late Dec 2026. Record and distribution ratio are not yet confirmed in what I read.",
-   "instrument": "KBR common (NYSE). After the spin, consider the parent and Trinzic separately. Forced index and mandate selling of either side in Jan 2027 is the classic entry window.",
-   "bloom_gates": "G2 met: hard spin date of 2027-01-04 per KBR PR of 2026-11-09, Form 10 filed 2026-09-30, $500M spinco notes priced 2026-11-19, Trinzic board named. G1 not applicable (no outside counterparty). G3 weak: the SoP gap is my own derivation, not a disclosed unpriced figure.",
-   "edge": "M. The event is real and dated, and the setup is the opposite of harvested. (a) Run-up from the pre-catalyst base is about -30%: the stock is $31.99 against a 52-week high of $45.37, about 7% above the 52-week low of $29.94, and below its 50-day and 200-day averages of about $36.5. (b) Remaining is about +31% to my provenance-checked SoP of about $42. Edge is capped at M for three reasons. The spin is fully known. The derating may reflect fundamentals (Q3 book-to-bill was 0.9x and the stock fell 3.3% on 11-20) rather than mispricing. And a spin does not by itself close a conglomerate discount.",
-   "primary_source": "KBR press release \"KBR Announces Future Board of Directors for Trinzic\" (GlobeNewswire, 2026-11-09; launch expected 2027-01-04); KBR press release \"Pricing of Trinzic's Senior Notes Offering\" (2026-11-19; $500M 7.25% due 2035, close ~2026-12-04); Form 10 public filing PR (2026-09-30); KBR Q3 FY26 10-Q balance sheet via FMP (filed 2026-10-29); FMP quote 2026-11-20 at $31.99",
+   "catalyst": "KBR's board has declared the distribution of 80.1% of Trinzic (TZIC, the Mission Technology Solutions business), 1 TZIC per 2 KBR, record date 2026-12-28, distribution before the open on 2027-01-04. KBR keeps 19.9% and intends to dispose of it.",
+   "dated_milestone": "2026-12-28 record date; 2026-12-29 to 12-31 TZIC WI / KBR WI when-issued trading; 2027-01-04 distribution, TZIC regular-way, and KBR's 2028 notes redeemed. Next: KBR exchanges or sells the 19.9% retained stake (no date set) and the first standalone results (about Feb 2027).",
+   "instrument": "KBR common now, or TZIC after the distribution when index and mandate selling hits (the flagged angle). KBR WI also trades Dec 29-31.",
+   "bloom_gates": "G2 met: the board declared the distribution with record and distribution dates (8-K ex99-1, 2026-12-16). G1 is not applicable; no counterparty is needed for a spin. G3 is partial: the sum-of-parts gap is derived, not contractual. Trinzic pays KBR $1,672M in cash to retire KBR debt.",
+   "edge": "M. (a) Run-up from the pre-catalyst base is about -25%: KBR traded around $47-49 in mid/late Sep 2025, when the spin was first known, and is $35.78 now, so nothing has been harvested and the name has derated. (b) Remaining to the provenance-checked value is about +28%: my rough sum-of-parts is about $46 per KBR share, range $40-53. It comes from Trinzic at 0.5 shares x about $35 (pro forma EPS about $2.6 annualized x 13-14x, with $1.72B of new debt against about $500M of run-rate EBITDA, roughly 3.5-3.9x leverage), plus RemainCo STS at 9-11x about $420M of EBITDA after an assumed corporate cost, less about $0.6-0.9B of post-spin net debt, plus the 19.9% stake. There is no preferred stock and no external manager in the capital structure. The edge is only M because the gap depends on the multiple applied to government services (the whole company trades at about 7x EV/EBITDA). The spin is the unlock mechanism, not a contractual value. The stake disposal is also a known source of extra share supply.",
+   "primary_source": "KBR 8-K Ex.99.1, 'KBR Board of Directors Approves Spin-Off of Trinzic', 2026-12-16 (sec.gov/Archives/edgar/data/0001357615/000114036126048343). Capital structure: Trinzic information statement via crowdfundedwealth.com summary (Dec 2026). Prices: FMP quote of 2026-12-21 ($35.78) and EOD history for Sep 2025.",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The spin is confirmed with a hard date of 2027-01-04, and the spinco has already raised its own debt. That makes the date high-certainty, but the date is not itself the value driver. Capital structure from the Q3 FY26 balance sheet (2026-10-02): no preferred stock, total debt $2.78B, cash $0.44B, net debt $2.34B, market cap $4.03B, so EV is about $6.4B. Q3 adjusted EBITDA of $268M annualizes to about $1.05B, which is roughly 6.1x EV/EBITDA. A conservative 7.5x blended SoP gives about $5.5B of equity, or about $42 a share. Nothing in the waterfall blocks the common, and the new spinco notes only move existing leverage to Trinzic. Gaps: web search was unavailable this turn (budget exhausted), and the FMP segment split was garbled, so I could not check MTS against STS EBITDA or the distribution ratio. The SoP is a blended-multiple estimate, not a segment-by-segment build. Score stays at 5 (WATCH) until the Form 10 segment EBITDA and peer multiples confirm the parts are worth more than the whole."
+   "analysis": "The event is real, dated and forward: the 8-K of 2026-12-16 confirms the 1-for-2 ratio, the Dec 28 record date and the Jan 4 distribution. It is not a macro bet and not harvested, since KBR is about 25% below its Sep-2025 level. The upside is derived, not contractual. I rebuilt it from the capital structure (Trinzic $1.72B of new debt, $1,672M cash to KBR, KBR total debt $2.54B at 2026-10-02, $250M of 2028 notes called), and it supports a roughly 20-40% sum-of-parts gap. That only holds if the government-services multiple holds. Gaps: the debt figures come from a secondary summary of the Form 10, not the 10-Q itself. KBR's post-spin cash and STS EBITDA after corporate cost are my estimates. The better entry is TZIC after the distribution, once forced selling has run; that should be watched rather than KBR chased before the record date."
+  },
+  {
+   "symbol": "KDP",
+   "score": 4,
+   "tier": "WATCH",
+   "lane": "spin_off",
+   "catalyst": "Keurig Dr Pepper plans a tax-free spin-off of Global Coffee Co (JDE Peet's plus Keurig, CEO Rafael Oliveira), leaving Beverage Co (CEO Tim Cofer). The target date has slipped from year-end-2026 readiness to early 2027, and it depends on leverage milestones and market conditions.",
+   "dated_milestone": "May-2026 424B5 says the separation is expected in early 2027. A Sep-30-2026 424B5 shows pro forma leverage of about 4.1x, falling to about 3.8x after an offering, which it says puts both companies inside their target ranges. Next checks: the FY26 Q4 print and the 2027 guide (about late Feb 2027), and whether a Global Coffee Co Form 10 is filed (none found yet).",
+   "instrument": "KDP common (NASDAQ), $33.32 on 2026-12-21 per FMP. The market cap is $47.3B. The 52-week range is $24.88-$38.29 and the 50-day average is $34.78.",
+   "bloom_gates": "G2 only, partly: a board-approved separation with named CEOs and a stated early-2027 window, but no record date, no Form 10 and a conditional timeline. G1 does not apply because a spin has no outside counterparty. G3 fails: no contractual figure, and any upside is a derived SoP re-rating.",
+   "edge": "L-M. Run-up from the pre-event base: about -5%. KDP was about $35 before the 2025-08-25 JDEP/split announcement, fell about 11% on it, and is $33.32 now, so the event is not harvested in price. Remaining to my rough provenance-checked SoP: about +10-17% (about $37-39). That uses Beverage Co at about 14x and Coffee at about 10x EBITDA, less about $45B net debt and the Apollo/KKR financing claims; all of these are my estimates, not taken from filings. Sell-side targets are $34-38, so most of any gap is a slow multiple re-rate, not a dated cash event. The edge is thin, and the slip and the leverage condition add timing risk.",
+   "primary_source": "SEC EDGAR, KDP Form 424B5 prospectus supplements: the May 2026 one (early-2027 separation, subject to conditions) and the Sep 30, 2026 one (pro forma leverage about 4.1x, falling to about 3.8x after the offering), both on sec.gov/Archives/edgar/data/1418135. Also KDP 8-K ex99.1 (2026) on milestones and leverage-based timing, and the KDP leadership-update press release on Barchart (separation targeted for early 2027). Price: FMP quote, 2026-12-21.",
+   "verdict": null,
+   "kill_fact": null,
+   "analysis": "The spin is real and still ahead: the board approved it, both CEOs are named, and early 2027 is the window per the May and Sep 2026 424B5s. But it is conditional (it waits on leverage targets and market conditions), it has already slipped from year-end 2026, and it has been public since Aug 2025, so the market knows it well. The stock trades about 5% below the pre-announcement base, so it is not harvested in price. The upside is a derived SoP re-rate, not a contractual figure. The financing adds claims that rank ahead of the common: the Sep-2026 offering and the Apollo/KKR money, which I recall from late 2025 but did not check against a filing this pass. So the event is scored on the equity: cap 4, WATCH. Gap: I did not read the 10-Q to re-derive the equity waterfall, including the redemption value and conversion terms of any preferred, or how much of the coffee JV belongs to minorities. Do that read before any upgrade."
   }
  ]
 }

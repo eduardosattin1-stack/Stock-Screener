@@ -3,33 +3,33 @@
  "scanned": 150,
  "scan_distribution": {
   "active": 0,
-  "watch": 6,
-  "none": 144
+  "watch": 3,
+  "none": 147
  },
  "survivors_flagged": [
   {
-   "symbol": "HPK",
+   "symbol": "HUN",
    "score": 5,
    "tier": "WATCH",
-   "lane": "deleveraging",
-   "one_line": "$450M Danantara/EMP preferred plus an $800M RBL to repay the $1.17B term loan, closing Q4 2026 with a sale review still open; stock down ~28% in a month, so not re-rated (check preferred dilution)."
+   "lane": "merger_arb",
+   "one_line": "All-stock merger with Olin (announced Jun-2026) is approved by both sets of shareholders (25-Aug); it now waits only on regulators, targeting a close in H1-2027. The ratio spread is the trade, but there is little asymmetry and the deal is well known."
   }
  ],
  "verified": [
   {
-   "symbol": "HPK",
-   "score": 3,
+   "symbol": "HUN",
+   "score": 2,
    "tier": "NONE",
-   "lane": "deleveraging",
-   "catalyst": "The $450M Series A 6% perpetual convertible preferred (Danantara $250M, EMP/Tunas Harapan $200M, conversion price $9.50) and the $800M Citi/Fifth Third credit line ($750M RBL plus $50M TLA) are set to close and retire the ~$1.17B term loan. Management guided closing to the end of November 2026.",
-   "dated_milestone": "Announced 2026-10-06. Closing guided by late November 2026 on the Q3 call (2026-11-09). Next date to watch is the 8-K confirming the close and the term-loan payoff, around 2026-11-30.",
-   "instrument": "HPK common (NASDAQ), $7.10 on 2026-11-19",
-   "bloom_gates": "G1 yes: named counterparties (PT Danantara Energy International, PT Tunas Harapan Perkasa/EMP, Citibank, Fifth Third). G2 yes: committed preferred subscription and committed bank arrangers. G3 fails: there is no specific unpriced figure. The interest saving from replacing the term loan with RBL debt plus 6% preferred (roughly $40-50M a year by my estimate, about $0.30-0.40 per share, not verified against the 10-Q) has been public since 2026-10-06. It is offset by about 27% dilution if the preferred converts (47.4M new shares on ~126.5M outstanding).",
-   "edge": "L. (a) Run-up from the pre-catalyst base: -12%. The stock was $8.09 on 2026-10-05, ran to $11.57 on 2026-10-23, and has since given it all back, to $7.10, as crude fell (-15% on 11-02 with no company news). (b) Remaining capture from the closing itself: about 0-5%. The close is high-probability and was public 45 days ago, and it lowers leverage from ~2.1x to ~1.2x, but it does not re-rate the common. Any upside from here is mostly a crude-oil bet, which is macro. The sale review the triage cited could not be found in any source.",
-   "primary_source": "HighPeak Energy press release 'HighPeak Energy Announces Comprehensive Refinancing' (GlobeNewswire via financialcontent.com, 2026-10-06). HPK Q3 2026 results release and call (finviz/earningswhispers, 2026-11-09), with closing guided to late November 2026. Price history from the FMP historical-price endpoint (2026-09-21 to 2026-11-19).",
+   "lane": "merger_arb",
+   "catalyst": "The all-stock merger of equals with Olin (0.5476 OLN shares for each HUN share) closes once the remaining non-US regulatory approvals arrive, targeted for H1-2027.",
+   "dated_milestone": "Done: deal announced Jun-2026; both shareholder votes passed 2026-08-25; US HSR waiting period expired 2026-09-11. Next: non-US approvals (jurisdictions not named in the sources found), then closing in H1-2027 (no fixed date).",
+   "instrument": "HUN common (long HUN / short 0.5476 OLN as a ratio spread)",
+   "bloom_gates": "G1 passes (named counterparty: Olin). G2 passes (signed merger agreement, fixed 0.5476 ratio, shareholder-approved). G3 fails (no unpriced figure: the ratio spread is about zero to slightly negative).",
+   "edge": "L. Remaining capture: about -0.1%. HUN at 7.68 vs implied 0.5476 x OLN 14.01 = 7.67, so the spread is gone and slightly inverted, before any dividend difference. Run-up: not applicable to a stock-for-stock deal. Both legs have roughly halved since the June announcement (HUN year high 16.09 to 7.68; OLN 30.46 to 14.01), so a HUN holder is simply long OLN/chemicals beta. That beta exposure is a sector bet, not a dated catalyst. Breaking the deal would be the only source of divergence, and that is a downside risk, not an upside.",
+   "primary_source": "FMP batch-quote, 2026-12-21 (HUN 7.68, OLN 14.01). Olin/Huntsman merger announcement, Jun-2026 (0.5476 ratio, nasdaq.com/huntsman.com press release). HSR expiration release, 2026-09-11 (finviz / hydrocarbonprocessing.com). Huntsman DEFM14A, 2026 (sec.gov).",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The refinancing is real, specific and dated, with named counterparties and committed financing, and it has not closed yet. But it is a balance-sheet repair, not a value-unlock event. The $450M convertible preferred sits ahead of the common at its full $450M liquidation value, paying 6% in cash (about $27M a year). At $7.10, well below the $9.50 conversion price, it acts as senior paper, and it caps the common's upside with about 27% dilution above $9.50. The price round-trip shows the market already priced the deal and then sold off with oil. NUMERATOR GAP: I did not pull the 10-Q, so the preferred's redemption and liquidation terms, any PIK option, change-of-control protection and the net debt after closing are unverified. The 'sale review still open' claim in the triage could not be confirmed, so the event is scored on the closing alone and on the equity's remaining upside, which is small."
+   "analysis": "The deal is real, dated and forward: shareholders approved it on 25-Aug-2026, HSR expired on 11-Sep-2026, and only non-US approvals remain before an H1-2027 close. But at today's prices HUN trades at or slightly above its 0.5476 x OLN exchange value (7.68 vs 7.67), so there is no arbitrage spread left to capture. Owning HUN now is just owning Olin's chemicals cycle exposure, which has fallen about 50% since the announcement. Gaps: I did not check the dividend difference between HUN and OLN, which would set the true spread sign, or name the specific non-US jurisdictions still pending. Neither would create a meaningful positive spread. The numerator-provenance check does not apply: the deal consideration is a contractual exchange ratio."
   }
  ]
 }

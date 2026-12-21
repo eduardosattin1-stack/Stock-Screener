@@ -1,10 +1,10 @@
 {
  "chunk": "5 (CLS-DAC)",
- "scanned": 150,
+ "scanned": 149,
  "scan_distribution": {
   "active": 0,
-  "watch": 12,
-  "none": 138
+  "watch": 6,
+  "none": 143
  },
  "survivors_flagged": [
   {
@@ -12,68 +12,112 @@
    "score": 5,
    "tier": "WATCH",
    "lane": "spin_off",
-   "one_line": "Tax-free spin of NBCUniversal+Sky announced June 2026, targeted ~mid-2027; announced 5 months ago so partly known, but the Form 10/when-issued phase is still ahead."
+   "one_line": "Tax-free spin of NBCUniversal+Sky (announced 2026-06-29), targeted ~mid-2027. Real forward structural event, but shares jumped ~21% on the announcement, so it is mid-arc and partly priced."
+  },
+  {
+   "symbol": "CODI",
+   "score": 6,
+   "tier": "WATCH",
+   "lane": "activist_structural",
+   "one_line": "ADW (~7.65%, up to ~20% with options) said 23-Nov-2026 it will nominate a majority slate for the 2027 AGM and wants a liquidation; the company has several asset sales running with Jefferies plus the Lugano liquidation settlement. NAV-discount setup, early in the arc; sale dates not disclosed."
+  },
+  {
+   "symbol": "CORT",
+   "score": 5,
+   "tier": "WATCH",
+   "lane": "pdufa_binary",
+   "one_line": "Relacorilant (hypercortisolism) PDUFA was pushed to 2027-03-17 after a resubmission that followed the Dec-2025 CRL. The company says it is negotiating the label with the FDA, which points to approval, but the stock already had its best session in 4 months on the Dec-11 extension, so it is partly priced and mid-arc. Ovarian approval (Lifyorli, Mar-2026) has already happened."
   },
   {
    "symbol": "CRTO",
-   "score": 6,
+   "score": 5,
    "tier": "WATCH",
-   "lane": "structural_redomicile",
-   "one_line": "Dec 29 2026 EGM (2/3 vote) on the cross-border merger into a US sub. If approved, Criteo is a US company from Jan 1 2027 and moves from Nasdaq to NYSE, which opens S&P/Russell index eligibility. Known since July, so partly priced. The index-inclusion step is the real asymmetry."
+   "lane": "capital_return_structural",
+   "one_line": "Luxembourg leg done Jul-2026; US redomicile + Nasdaq->NYSE move guided Jan-2027 (index-eligibility unlock). Real and dated, but known since July, so partly priced."
   },
   {
    "symbol": "CZR",
    "score": 5,
    "tier": "WATCH",
    "lane": "merger_arb",
-   "one_line": "Fertitta $31 cash take-private, approved by shareholders 9/22; FTC second request and state gaming approvals pending, outside date 6/26/2027 with a ticking fee after it. At $29.27 the gross spread is ~5.9% (~9-10% annualized). Icahn's $34 bid was rejected. Real but plain-vanilla regulatory-duration arb."
+   "one_line": "Signed $31 cash Fertitta take-private (May-2026), holders approved; FTC second request + multi-state gaming approvals pending (~mid-2027); at 29.59 the spread is ~4.8%, so this is a known, mostly priced late-arc arb"
   }
  ],
  "verified": [
   {
    "symbol": "CMCSA",
-   "score": 5,
+   "score": 3,
    "tier": "WATCH",
    "lane": "spin_off",
-   "catalyst": "Comcast plans a tax-free spin-off of NBCUniversal and Sky into a separately listed media company. It was announced 2026-06-29 and is expected to close about one year later. Comcast keeps up to a 19.9% stake for up to a year, and each company gets an investment-grade balance sheet.",
-   "dated_milestone": "Announced 2026-06-29; close targeted ~mid-2027 (\"approximately one year\"). NEXT: Form 10 filing with the debt-allocation terms and NBCU carve-out financials. No filing or date found as of 2026-11-20; expect H1-2027 (undated). Final board approval and regulatory clearances are still pending.",
-   "instrument": "CMCSA common (NASDAQ). Later, possibly NBCU when-issued shares once the Form 10 is effective.",
-   "bloom_gates": "G1 yes (named spinco NBCUniversal+Sky; named CEOs Cavanagh and Angelakis). G2 partial: a public plan with a ~1-year target, but final board approval, regulatory clearance and financing are still conditions. G3 NO: no specific unpriced figure has been disclosed. The split of the >$90B debt pile, NBCU carve-out EBITDA and the retained-stake mechanics are all still unknown, so any upside depends on a multiple re-rating, not a contracted number.",
-   "edge": "M-L. Run-up from the pre-catalyst base: $23.17 close on 2026-06-26, now $24.86 = +7.3%. The stock spiked to $24.55 on the announcement, then faded to ~$22.9 (50-day average). Remaining capture (my own rough SoP, not an analyst target): about +17% bear ($29), +40% mid ($35), +65% bull ($41) to a provenance-checked value. Most of the event is NOT harvested. But the gain is a sum-of-the-parts re-rating that depends on unknown debt allocation and on cable multiples, which keep compressing as broadband and video losses continue. There is no contractual numerator.",
-   "primary_source": "Comcast press release 'Comcast Announces Plans to Separate Media and Technology Businesses Into Two Leading Public Companies' (Business Wire, 2026-06-28/29). Comcast Q3-2026 results release (Oct 2026; Zacks/TelecomLead coverage: total debt $87.37B, net debt $76.6B, adj. EBITDA $9.106B, buyback paused through separation). FMP quote $24.86 (2026-11-20) and EOD $23.17 (2026-06-26).",
+   "catalyst": "Tax-free spin-off of NBCUniversal and Sky (studios, parks, NBC/Telemundo, Peacock, Sky) from Comcast's broadband and wireless business, announced 2026-06-29 and targeted for completion in about a year (mid-2027). Comcast keeps up to 19.9% of the new company.",
+   "dated_milestone": "Announced 2026-06-29. Next: Form 10 filing with the debt split and board/regulatory approvals (no date found as of 2026-12-21). Distribution about mid-2027.",
+   "instrument": "CMCSA common (NASDAQ), $26.62 on 2026-12-21",
+   "bloom_gates": "G2 only: a concrete board-announced commitment to a tax-free separation. G1 is not applicable (a spin, no named counterparty; merger talk from Wolfe is speculation). G3 fails: there is no specific unpriced figure because the debt split and Form 10 are not public.",
+   "edge": "L. The run-up from the pre-event base is about +14.9%: $23.17 close on 2026-06-26 to $26.62 on 2026-12-21. The triage's +21% is wrong: FMP shows +4.5% on 2026-06-29 (one report says +17% intraday, then faded), and the stock fell back to about $23.2 by mid-July. Most of the gain came recently (50-day average $24.22; +4.2% today). The remaining move to a provenance-checked value cannot be derived because the debt split is undisclosed. One sum-of-the-parts estimate is about $25 (-6% from here). The inherited analyst targets of $31-32 (Rosenblatt, Deutsche Bank) imply +16-20%, but they are not re-derived from the capital structure.",
+   "primary_source": "Comcast spin-off announcement 2026-06-29 (Marketplace, TV Technology, Hollywood Reporter coverage); FMP EOD prices 2026-04-01 to 2026-07-15 and quote 2026-12-21; analyst targets via Barchart/TradingView (Rosenblatt $31, Deutsche Bank $32), undated.",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The spin is real, named and forward: 2026-06-29 announcement (Business Wire), not fired, Form 10 not yet filed. The stock is only +7% above the pre-announcement close, so the residual is mostly unharvested. Numerator provenance: the capital structure has no preferred stock and no external manager. Debt is $87.4B total / ~$76.6B net (Q3-2026 release; net-debt figure from secondary coverage, 10-Q not opened), net leverage 2.3x. EV is about $165B against ~$36B annualized adjusted EBITDA (Q3 $9.1B x4), roughly 4.5x. I re-derived the SoP using assumed segment-EBITDA splits, not reported ones: Connectivity ~$26-27B at 4.5-5.5x plus NBCU/Sky ~$10B at 6-7.5x, less net debt, over ~3.54B shares, gives $29-41. That supports positive equity upside. Score is held at 5 / WATCH because G3 fails: no specific unpriced figure, no dated next milestone, and the value rests on market multiples while Connectivity keeps shrinking (Q3: -144k broadband, -274k video). Gaps: the 10-Q was not opened directly, so the debt and segment-EBITDA splits are unverified. Upgrade when the Form 10 discloses debt allocation and NBCU standalone EBITDA, or when when-issued trading prices the parts."
+   "analysis": "The spin is real, board-committed and still ahead, but its date is soft (\"about one year\", mid-2027) and nothing I found shows progress on the Form 10 or the debt split as of 2026-12-21. Without the debt split, the value can't be checked against the roughly $95B+ of consolidated debt, so the sum-of-the-parts upside can't be rebuilt. That caps this as an equity read at 4. The only independent sum-of-the-parts estimate (about $25) sits below today's $26.62, and the stock is already +15% off the pre-announcement base. The ~$31-32 targets are inherited from analysts, not checked against the balance sheet. Gaps: no 10-Q/Form 10 lookup on how the debt is allocated, and I could not find what drove today's +4.2% move."
+  },
+  {
+   "symbol": "CODI",
+   "score": 5,
+   "tier": "WATCH",
+   "lane": "activist_structural",
+   "catalyst": "On 23-Nov-2026 ADW Capital (5% in shares, about 20% with options) said it will nominate a six-person majority slate at CODI's 2027 AGM. ADW wants the external manager internalised or removed, plus a strategic review or orderly liquidation, which it values at more than $26 in liquidation and $50 via internalisation.",
+   "dated_milestone": "Slate announced 23-Nov-2026 (DFAN14A), and CODI responded the same day (DEFA14A). Next: formal nomination notice and preliminary proxy filings in Q1 2027; the 2027 AGM (date not set, likely Q2 2027) is the vote. No asset sale has a date, and management gave no divestiture timeline on the 4-Nov-2026 Q3 call.",
+   "instrument": "CODI common (NYSE), $13.99 on 18-Dec-2026",
+   "bloom_gates": "G1 yes: named counterparty, ADW Capital, with six named nominees. G2 partial: ADW has committed to a majority-slate proxy fight; the company has made no sale or liquidation commitment. G3 weak: ADW's $26 and $50 are the activist's own numbers and do not survive re-derivation from the capital structure (see edge).",
+   "edge": "M-L. Run-up from the pre-catalyst base (23-Feb-2026, $7.79, the day before ADW's first liquidation letter): +80% to $13.99. Since the slate news (20-Nov, $11.99): +17%. Remaining capture, re-derived from the capital structure: 2026 subsidiary EBITDA guidance is $330-355M (midpoint ~$342M). Total debt is $1.57B against $127M cash, so net debt is ~$1.44B. Preferreds are Series A/B/C at roughly $315M face, but Q3 preferred distributions were $9.7M, which implies more than that, possibly arrears or added series: liquidation value NOT verified, so I used $315-500M. Equity value is about $15-17.5/share at 9x and $19.5-22 at 10x, on 75.2M shares. That is before the allocation-interest payout to the manager on any sale (20% carry over hurdle, also NOT quantified), and before transaction costs. Remaining is therefore about +10-55%, base case about +25%, not ADW's +86% to $26. The upside comes from shrinking the external-manager fee drag (~$55M/yr), which is real but needs the proxy fight won.",
+   "primary_source": "ADW DFAN14A 23-Nov-2026 (sec.gov/Archives/edgar/data/0001345126/000092189526003246); CODI DEFA14A 23-Nov-2026; CODI Q3 2026 earnings release 4-Nov-2026 (debt $1,571.7M, cash $127.2M, preferred distributions $9.7M, subsidiary EBITDA guidance $330-355M); FMP price history 17-Feb to 18-Dec-2026",
+   "verdict": null,
+   "kill_fact": null,
+   "analysis": "The activist event is real and dated: ADW named its nominees on 23-Nov-2026, and the 2027 AGM vote is ahead. The only cash in hand so far is the ~$30M Lugano liquidation distribution, and it went to term-loan paydown. Asset sales have no dates, and the Q3 bond consent request (to loosen limits on management-agreement payments and allow sale proceeds to fund buybacks) cuts both ways. Re-derived from the capital structure, the equity supports roughly $15-22 after net debt of about $1.44B and a preferred stack whose redemption value is unverified, so ADW's $26 and $50 figures are not provable. With about 80% of the move from the February low already taken, I scored the equity, not the event: WATCH at 5. Gaps: the 10-Q preferred liquidation preference and any arrears, the terms of the allocation interests and any fee on ending the management agreement, and the AGM date."
+  },
+  {
+   "symbol": "CORT",
+   "score": 5,
+   "tier": "WATCH",
+   "lane": "pdufa_binary",
+   "catalyst": "The FDA decides by 2027-03-17 on the resubmitted relacorilant NDA for hypercortisolism (Cushing's). The resubmission followed the 2025-12-30 CRL, and the company says it is in active label negotiation with the FDA.",
+   "dated_milestone": "PDUFA 2027-03-17, moved 90 days from 2026-12-17 and announced 2026-12-11. Next date to watch: the Q4/FY2026 results and 2027 guidance (around late Feb 2027), then the PDUFA itself.",
+   "instrument": "CORT common stock (Nasdaq)",
+   "bloom_gates": "G1 (named counterparty: the FDA, with active label negotiation) + G2 (concrete dated commitment: PDUFA 2027-03-17). G3 is only partial: I found no specific unpriced figure. Peak-sales estimates for hypercortisolism were not verified.",
+   "edge": "M-L. Run-up from the pre-extension base: +15.7% (69.05 close 2026-12-10 to 79.88 close 2026-12-18; Dec-11 close 74.55, +8%, not the +30% premarket print). Remaining to the favourable-resolution value: about +20-25%, if approval re-rates the stock to roughly 95-100. That is my judgement, not a derived figure; the stock traded 110-122 in early October while the Dec-17 PDUFA was pending. Downside on a second CRL: about 55-60 (-25-30%). Korlym/Lifyorli revenue (2026 guide $900M-1B) cushions the floor. Payoff is near-symmetric to modestly positive. The approval probability looks above 50% because the label is under negotiation, but the 4 probable DILI liver cases and a repeat extension keep it uncertain.",
+   "primary_source": "Corcept press release via Business Wire/finviz, 2026-12-11 ('Corcept Receives Extension of FDA Review Period...'); HCPLive 2026-12-11; Fierce Pharma (Dec 2026); FMP EOD prices 2026-10-01 to 2026-12-18; Trefis 2026-10-26 (Oct 5-23 -29.6% decline)",
+   "verdict": null,
+   "kill_fact": null,
+   "analysis": "The catalyst is real, dated and forward. A March-17-2027 PDUFA with label talks under way points toward approval, and only part of that is priced: the stock is +16% off the pre-extension base but still about 35% below its early-October level. Two gaps lower the score. First, the 20% one-day drop on 2026-10-23 (107.5 to 85.86) has no explanation in any source I found (only an undated Wolfe Underperform downgrade and a Q3 'static guide'), so a hidden negative cannot be ruled out. Second, the liver-safety signal could still lead to a restrictive label or a second CRL. Keep WATCH. Revisit after the FY guide in February and on any label or advisory news; do not escalate to ACTIVE without explaining the October drop."
   },
   {
    "symbol": "CRTO",
-   "score": 5,
+   "score": 3,
    "tier": "WATCH",
-   "lane": "structural_redomicile",
-   "catalyst": "The Dec 29 2026 EGM (2/3 vote) on merging Lux Criteo into Criteo Holdings, Inc. (Delaware). On approval Criteo becomes a US-domiciled company around January 2027 and moves from Nasdaq to NYSE, which makes it eligible for Russell and S&P US indices.",
-   "dated_milestone": "2026-12-29 EGM vote (11:00 Luxembourg time). Merger close expected January 2027. Earliest realistic index event: the FTSE Russell 2027 reconstitution (rank day about 2027-04-30, effective late June 2027). The S&P SmallCap 600 is not reachable at today's $0.88B market cap.",
-   "instrument": "CRTO common (Nasdaq; NYSE after the merger)",
-   "bloom_gates": "G2 only (concrete commitment): the board approved the merger on 2026-07-29, the DEFM14A sets the vote date, and closing is guided for January 2027. G1 fails because the counterparty is Criteo's own subsidiary and no third party is involved. G3 fails because no specific unpriced figure exists: index buying is an estimated flow, not a contractual number, and no provider has announced an addition or a date.",
-   "edge": "L-M. Run-up from the pre-catalyst base: about -15% (the US step was board-approved on 2026-07-29 at $22.63 and the 07-28 close was $21.15; today $17.95; the 2026-08-05 drop to $17.05 came with results). So nothing has been harvested on price. Remaining capture is only the flow effect from joining an index, roughly +5-10% at best. That gain is unproven: Russell 2000 entry is plausible at about $0.9B, but the S&P 600 needs about $1.1B+ plus GAAP profitability, the next Russell window is about 7 months away, and the MSCI addition (effective 2026-11-30) has already used up part of the flow story. No figure from the capital structure supports a larger event-driven gain.",
-   "primary_source": "Criteo S.A. DEFM14A, SEC EDGAR (filed November 2026; vote set for 2026-12-29); 8-K12B dated 2026-07-29 (Luxembourg redomicile done, board approves the US merger, January 2027 close guidance); Form 425 Q&A dated 2026-07-29 (index eligibility not guaranteed); FMP quote dated 2026-11-20 ($17.95, market cap $883M) and FMP end-of-day prices 2026-07-20 to 2026-08-10",
+   "lane": "merger_arb (reclassified from capital_return_structural)",
+   "catalyst": "The US redomicile is no longer the thesis. It is now a precondition for Criteo to exercise a put option on AppLovin's binding $27.50/share cash offer, signed 2026-12-16 (about $1.5B, funded from cash on hand).",
+   "dated_milestone": "2026-12-29: Luxembourg shareholder meeting votes on the US merger. Jan-2027: US redomicile and Nasdaq-to-NYSE move expected to complete, which lets the put be exercised once the French works council process is also done. Merger agreement must be signed within 24h of exercise. Close guided for mid-2027, subject to regulatory approval and a Criteo shareholder vote. Q4 results around 2027-02-10.",
+   "instrument": "CRTO common (Nasdaq, moving to NYSE), $26.45 on FMP quote 2026-12-21",
+   "bloom_gates": "G1 yes: named counterparty AppLovin. G2 yes: binding put option agreement, $27.50 cash, $90M reverse termination fee if an order blocks the deal. G3 no: the specific figure ($27.50) is about 96% priced in.",
+   "edge": "L. Run-up: about +49% from the pre-event base (~$17.74, the 30-day VWAP to 2026-07-02 implied by the stated 55% premium) to $26.45. Remaining: +4.0% to the $27.50 contractual cash price, over roughly 6 months to a mid-2027 close, which is about 8% annualized. Downside if the deal breaks is about -30% or more back toward $18. Implied upside/downside is roughly 1:8 against antitrust and regulatory risk (ad-tech, EU) and the works council and execution steps still to come. Mostly harvested.",
+   "primary_source": "AppLovin 8-K Ex.99.1, 2026-12-16 (sec.gov/Archives/edgar/data/0001751008/000119312526498548) on the $27.50 binding offer and put option. Criteo DEFM14A, 2026 (sec.gov/Archives/edgar/data/0001576427/000162828026070665) on the 2026-12-29 meeting. Criteo July 2026 release on the Luxembourg step completing 2026-07-29 and the US move expected Jan-2027. FMP quote 2026-12-21: $26.45.",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The event checks out and is forward and dated. A DEFM14A sets the vote for Dec 29 2026, the merger needs 2/3, closing is guided for January 2027, and the NYSE move takes effect at completion. The upside the flag calls the real asymmetry is not contractual. Criteo's own Form 425 Q&A says index eligibility is not guaranteed and depends on each provider's methodology. At the current $883M market cap, the S&P SmallCap 600 looks out of reach, which leaves Russell as the realistic route, and its first possible window is the 2027 reconstitution (about June 2027). The stock trades about 15% below its level when the US step was announced, so the event is not priced as a gain. But what is left is a modest, uncertain index-buying effect on top of an equity whose direction depends on its ad-tech fundamentals (which caused the August drop). This makes it a WATCH structural kicker, not an ACTIVE event trade. Gap: I did not confirm the exact FTSE Russell 2027 schedule or the S&P eligibility thresholds against primary sources, and I did not read the 10-Q for the capital structure (Criteo has no preferred stock and is understood to hold net cash, but this was not re-verified)."
+   "analysis": "The triage flag misreads the setup. The redomicile and NYSE move matter now only as conditions in AppLovin's $27.50 cash put-option offer (8-K, 2026-12-16), so the trade is a merger-arb spread, not an index-eligibility re-rating. Because the cash deal price is contractual, the numerator provenance rule does not apply. At $26.45 (year high $26.73, 50-day average $18.43) about 96% of the move from the pre-event base is already harvested, leaving +4% gross against roughly -30% break downside. The event is real, dated and forward, but under the residual-capture rule the score is capped at 4 and I score it 3. Gaps: I did not check regulatory filings or timing (HSR/EU), and did not read the full put option conditions, including which side can walk away."
   },
   {
    "symbol": "CZR",
-   "score": 4,
+   "score": 3,
    "tier": "WATCH",
    "lane": "merger_arb",
-   "catalyst": "Fertitta Entertainment's $31.00 cash take-private of Caesars closes after the FTC second-request review and the state gaming approvals clear.",
-   "dated_milestone": "Shareholders approved the deal 2026-09-22 and both sides got an FTC second request 2026-09-14 (still pending). Next date: initial outside date 2027-05-27, which auto-extends to 2027-08-27 and 2027-11-27. A ticking fee of $0.00715/share/day starts 2027-07-01 if the deal has not closed by 2027-06-26. Closing guidance is H1 to mid/late 2027.",
-   "instrument": "CZR common (NASDAQ)",
-   "bloom_gates": "G1 yes (named buyer Fertitta Entertainment, Tilman Fertitta). G2 yes (signed merger agreement, $31.00 cash, no financing condition, 10-bank committed debt, $450M reverse termination fee, shareholder-approved). G3 weak: the remaining figure is only a ~5.9% spread, and it is priced as a duration and regulatory spread, not an unpriced number.",
-   "edge": "L. Run-up from the unaffected base: the price on 2026-02-25 was ~$20.8 ($31 is a 49% premium to it), so ~+41% has already been captured to $29.27. Remaining: +5.9% to $31.00 (~7-9% annualized for a close between mid and late 2027), plus a small ticking-fee kicker after 2027-06-26. The event is mostly harvested and the spread is plain-vanilla FTC/gaming duration risk. The Icahn $34 bid was rejected, so the market is not pricing a topping bid. Downside if the deal breaks is back toward the low $20s.",
-   "primary_source": "FMP quote CZR $29.27 (2026-11-20). Caesars/Fertitta merger release 2026-05-28 ($31 cash, 49% premium to the 2026-02-25 unaffected price, $17.6B EV). CDC Gaming / casino.org on the FTC second request (2026-09-14) and the shareholder approval (2026-09-22). iGaming Business on the ticking fee (2026-06-26 trigger) and the $450M reverse termination fee. All trade press; the SEC 8-K was not read directly.",
+   "catalyst": "Fertitta Entertainment's signed all-cash $31/sh take-private of Caesars closes once the FTC (second request issued 2026-09-14) and the multi-state gaming regulators clear it.",
+   "dated_milestone": "Shareholders approved the deal in Sep-2026. The FTC second request is pending and no closing date has been announced. Fertitta's side guided that gaming approvals would take ~9-10 months from Jul-2026, so ~Apr-May 2027. Next hard date: the outside date of 2027-05-27, which extends automatically to ~Nov-2027 if approvals are still outstanding. A ticking fee of $0.00715/day reportedly starts after 2026-06-26 (one source; this conflicts with the later timeline and is not verified against the merger agreement).",
+   "instrument": "CZR common (NASDAQ), long spread to the $31 cash consideration",
+   "bloom_gates": "G1 (named buyer: Fertitta Entertainment) + G2 (signed definitive agreement, no financing condition, $450M reverse termination fee, shareholder vote done). G3 fails: the $31 is public and almost fully priced in.",
+   "edge": "L. Run-up from the pre-catalyst base: the last unaffected close (2026-02-25, before the rumors) is about $20.8 ($31 / 1.49 premium), so the stock is up about 42% to $29.59. Remaining: +4.8% gross to $31 ($1.41/sh), roughly 6-9% annualized over a 6-11 month close window, plus any ticking fee. The downside if the deal breaks is back toward ~$20-21 (-30%), against +4.8% if it closes. This is a standard, efficiently priced late-stage arb with no information edge; the risks are the FTC / Golden Nugget overlap divestitures and timing slippage. Mostly harvested, so score capped at 4.",
+   "primary_source": "FMP quote CZR $29.59 (2026-12-21); gambling.com / casino.org, Caesars 8-K confirming the FTC second request (2026-09-14); cdcgaming.com / igamingbusiness, shareholder approval per 8-K (Sep-2026); Nevada Independent / Yahoo Finance, 49% premium to the 2026-02-25 unaffected close (deal announced 2026-05-27); barchart deal press release, outside date 2027-05-27 and $450M reverse termination fee",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The deal is real, contractual and dated: a $31 cash Fertitta take-private, shareholder-approved 2026-09-22, with FTC second requests issued 2026-09-14 and multi-state gaming approvals (NV, NJ and others) still outstanding. The numerator is a cash deal price, so no waterfall re-derivation is needed. Residual capture is ~5.9% gross against ~41% already harvested from the unaffected $20.8, and the break risk (FTC remedy or asset sales, gaming-review delays) is asymmetric to the downside. Score is capped at 4 as mostly harvested; it stays a WATCH, and a wider spread or an FTC clearance would be the trigger to re-look. Gap: I did not read the 8-K or the merger agreement directly, and the ticking fee and outside dates come from trade press (iGaming Business, CDC Gaming); I found no news after September 2026."
+   "analysis": "Verified that the deal is real, signed and approved by shareholders: $31 cash for an equity value of about $6.0B, with about $11.9B of debt assumed. Regulatory approval is the only open step. The FTC issued a second request on 2026-09-14, divestitures are likely where Caesars and Golden Nugget overlap, and gaming approvals are guided for about spring 2027. At $29.59 (FMP quote, 2026-12-21) roughly 90% of the move from the undisturbed $20.8 has already happened. The remaining 4.8% spread against a ~30% loss if the deal breaks is fair arb pricing, not an edge, so this is WATCH only. The exempt contractual cash price means no capital-structure re-derivation was needed. Gaps: I found no December 2026 news on the FTC's status, and the ticking-fee terms are unconfirmed against the merger agreement."
   }
  ]
 }

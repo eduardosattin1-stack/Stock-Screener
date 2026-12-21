@@ -3,99 +3,121 @@
  "scanned": 150,
  "scan_distribution": {
   "active": 0,
-  "watch": 8,
-  "none": 142
+  "watch": 11,
+  "none": 139
  },
  "survivors_flagged": [
   {
    "symbol": "TECK",
    "score": 5,
    "tier": "WATCH",
-   "lane": "merger_arb",
-   "one_line": "Anglo-Teck merger of equals: shareholder and Canada approvals done, only China SAMR outstanding (asking for a copper-supply commitment); close targeted by Mar-2027. Well-known deal, spread likely tight."
+   "lane": "m&a",
+   "one_line": "Anglo-Teck merger of equals: all approvals except China's SAMR (which is seeking a copper-concentrate supply commitment); close targeted by Mar 2027. Late-arc, widely covered share-swap arb."
   },
   {
    "symbol": "TMC",
    "score": 5,
    "tier": "WATCH",
-   "lane": "regulatory_permit",
-   "one_line": "NOAA found the consolidated application in full compliance; certification, Federal Register notice and draft EIS come next, with a permit guided by end Q1-2027. Real and dated, but the stock already re-rated hard on the milestones (mid/late arc)."
+   "lane": "dated_binary",
+   "one_line": "NOAA certified the consolidated exploration and commercial-recovery application on 2026-12-15 and the stock soared. The draft EIS, public comment and permit decision remain, with company-guided timing of end-Q1 2027, which is the company's expectation rather than a NOAA date. Part of the move has already happened, so it is late-arc."
+  },
+  {
+   "symbol": "TU",
+   "score": 5,
+   "tier": "WATCH",
+   "lane": "m&a",
+   "one_line": "Unsolicited Quebecor cash+stock bid (~C$19.45/sh vs C$12.14 pre-bid), special committee still reviewing. The R&B unit sale to Birch Hill (C$725M, deleveraging) closes by end of Q1-27. Stock jumped 29% on the news, the bid has regulatory doubts and nothing is signed, so it is partly priced."
   },
   {
    "symbol": "TSAT",
    "score": 5,
    "tier": "WATCH",
-   "lane": "distressed",
-   "one_line": "GEO lenders standstill to Jan 18 2027 on ~$1.7B Dec maturities (creditor litigation, lender rescue offers); dated restructuring milestone but equity outcome two-sided and stock already ran; Lightspeed service slipped to mid-2028."
+   "lane": "distressed_restructuring",
+   "one_line": "GEO lenders agreed a standstill moving the Dec 6, 2026 maturity to Jan 18, 2027, within a ~US$2.1B refinancing of debt due Dec-26 to Oct-27. The restructuring date is hard, but equity may be diluted and Lightspeed has slipped to mid-2028."
   },
   {
    "symbol": "TXNM",
    "score": 5,
    "tier": "WATCH",
    "lane": "merger_arb",
-   "one_line": "Complicated merger arb: Blackstone pays $61.25 cash, but the NMPRC voided the $400M stock sale and fined the parties. The schedule is being reset after the Oct-16 examiner orders, the outside date is now May 2027 and close is guided H1-27; the regulatory-risk spread needs a check."
+   "one_line": "Blackstone $61.25 cash deal. Texas, FERC, FCC, HSR and shareholders have approved it; New Mexico PRC and NRC have not. The NMPRC ordered the $400M stock sale unwound (July 2026) and paused the merger schedule. Outside date extended to 2027-05-31, close guided 1H27. Complicated arb with no re-set hearing date yet."
   }
  ],
  "verified": [
   {
    "symbol": "TECK",
-   "score": 2,
+   "score": 3,
    "tier": "NONE",
-   "lane": "merger_arb",
-   "catalyst": "China SAMR clearance, probably with a behavioural remedy on copper-concentrate supply, is the last approval needed for the Anglo American-Teck all-share merger at 1.3301 Anglo shares per Teck share.",
-   "dated_milestone": "Both companies target closing by end of March 2027 (window Sep-2026 to Mar-2027). As of the Oct-2026 reports, the SAMR review clock was suspended in Phase III remedy negotiations. Next date: SAMR decision, not yet dated, at the latest before the Mar-2027 long-stop target.",
-   "instrument": "TECK common (NYSE). A spread trade would mean long TECK and short 1.3301 Anglo shares (2.66 NGLOY ADRs), adjusted for the roughly $4.19/sh special dividend that goes only to Anglo holders before completion.",
-   "bloom_gates": "G1 yes: named counterparty (Anglo American) and a named regulator (SAMR). G2 yes: signed plan of arrangement at a fixed 1.3301 ratio, with shareholder and Canada approvals done. G3 fails: no currently-unpriced figure. Ex-special-dividend, the implied value is about $51.4 against TECK at $51.58, so the spread is about 0%.",
-   "edge": "L. Implied deal value: NGLOY $21.42 x 2 = about $42.84 per Anglo ordinary share, minus the $4.19 special dividend = $38.65, x 1.3301 = about $51.41. TECK closes at $51.58 (FMP 2026-11-20), so the spread is about -0.3%, flat to slightly negative. Run-up from the pre-announcement base (TECK about $34-35 on 2025-09-08, approximate): about +48%, mostly copper beta. Remaining capture to the favorable-resolution value: about 0%. The event is fully harvested.",
-   "primary_source": "Anglo American press release 2025-09-09 (angloamerican.com/media/press-releases/2025/09-09-2025): 1.3301 ratio and a $4.5B (~$4.19/sh) special dividend. Reuters via Kitco/BNN 2026-10-02: SAMR demands copper-concentrate supply commitments, China is the only remaining approval, close by Mar-2027. FMP batch-quote 2026-11-20: TECK $51.58, NGLOY $21.42, AAL.L 3234p.",
+   "lane": "m&a",
+   "catalyst": "China's SAMR clears the Anglo American-Teck merger of equals (1.3301 Anglo shares per Teck share), the last approval outstanding; SAMR is negotiating remedies, reportedly a copper-concentrate supply commitment.",
+   "dated_milestone": "SAMR remedy decision, then completion. Anglo guides to close by March 2027 (MLex). Anglo's roughly $4.19/sh special dividend (about $4.5B) is paid within 45 days of the Effective Date to pre-merger Anglo holders only. Next date: SAMR decision in Q1 2027, no fixed day.",
+   "instrument": "TECK common (NYSE), share-for-share against AAL.L / NGLOY (each ADR is 0.5 of an Anglo share)",
+   "bloom_gates": "G1 yes: named counterparties are Anglo American and SAMR. G2 yes: a signed arrangement at a fixed 1.3301 ratio, with every other approval in hand. G3 fails: no specific unpriced figure, because the implied spread is about zero or negative once Anglo's special dividend comes off.",
+   "edge": "L. Little or nothing is left to capture. TECK 52.74 vs NGLOY 21.78 gives Anglo about $43.56/sh, minus the $4.19 special dividend Teck holders never receive, leaving about $39.37. Times 1.3301 that implies about $52.37 per TECK share. Remaining capture is about -0.7% today, worse (about -4%) if AAL.L's -3.2% move today is carried into the ADR. Run-up from the pre-announcement base (about $33-35 before 9 Sep 2025) to $52.74 is about +50-60%, mostly from copper rather than the deal. Owning TECK is now just owning Anglo Teck shares at roughly parity. The SAMR risk (remedy or delay) is a downside tail that the price does not pay for.",
+   "primary_source": "Kitco/Reuters, 2026-10-02: China demands copper supply commitments for Anglo-Teck merger approval. ION DealReporter: SAMR remedy negotiations (behavioural proposal submitted). MLex: Anglo still sees the Teck deal completing by March. Teck Form 6-K (SEC, FY2026): special dividend payable within 45 days of the Effective Date. Anglo/Teck release, 2025-09-09: 1.3301 ratio and about $4.5B special dividend. FMP batch-quote, 2026-12-21: TECK 52.74, NGLOY 21.78, AAL.L 3281p.",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The deal is real and contractual. SAMR is the only open approval and is negotiating a behavioural copper-supply remedy (Reuters/Bloomberg 2026-10-02; ION says a divestment is possible, which conflicts with Reuters), with close targeted by Mar-2027. Because the exchange ratio is fixed and Anglo pays a pre-close special dividend of about $4.19/sh to its own holders only, TECK trades at or slightly above the ex-dividend implied value. There is no arb spread to capture, and an outright long TECK is just a copper/Anglo equity beta bet (both down about 18% vs their 50-day averages). SAMR-delay or remedy risk sits on top of a 0% spread, so the payoff is asymmetric to the downside. This fails G3 and the residual-capture rule. Data gaps: no reporting from November 2026 was found, the pre-announcement TECK price is approximate, and the GBP/ADR conversion was taken from the NGLOY ADR (2 ADRs = 1 ordinary share) rather than a live FX rate."
+   "analysis": "The catalyst is real, dated and not yet fired: SAMR is the only approval left, the parties are negotiating remedies (a behavioural proposal for copper-concentrate supply, with a divestment possible), and Anglo guides to close by March 2027. But this is a fixed-ratio share swap, and once the roughly $4.19/sh Anglo special dividend that Teck holders do not receive is deducted, TECK trades at or slightly above its implied deal value, so the arb is fully harvested and the residual is roughly zero or negative. The payoff is a copper / Anglo-equity bet with SAMR delay risk on top, not an event edge. Gap: the exact GBPUSD cross on today's AAL.L print was not pulled, and the ADR close is from the prior session."
   },
   {
    "symbol": "TMC",
    "score": 4,
    "tier": "WATCH",
-   "lane": "regulatory_permit",
-   "catalyst": "NOAA's decision on certifying TMC USA's consolidated exploration-license and commercial-recovery application (USA-A), now expected by mid-December 2026. A draft EIS and the final permit decision follow, and management now guides to having the permit about a year from now rather than by end of Q1 2027.",
-   "dated_milestone": "Done: NOAA found the application fully compliant (company PR 2026-05-01), and the public comment period closed 2026-10-19. Next: certification decision by mid-Dec 2026 (moved from October after more than 1,600 comments), then the draft EIS, then the permit around Q4-2027, ahead of Q4-2027 offshore commissioning.",
-   "instrument": "TMC common (NASDAQ), $1.66 at the 2026-11-19 close, market cap about $733M. The stock is near its 52-week low of $1.60; the 52-week high is $10.05.",
-   "bloom_gates": "G1 passes (NOAA is the named counterparty) and so does dated sequencing (certification due mid-Dec 2026). G2 is partial: this is a regulatory process step, not a commitment to grant the permit. G3 fails: there is no specific contractual or unpriced dollar figure, and the upside depends on a pre-revenue nodule project that cannot be valued from today's capital structure.",
-   "edge": "L. The triage premise (\"already re-rated hard\") is stale and backwards. Run-up from the pre-catalyst base is negative. The stock closed $5.06 on 2026-04-28 (full-compliance determination) and is $1.66 now, -67%. From the 2026-01-02 base of $6.78 it is -76%. So nothing is harvested, and the market is fading the milestones. Remaining % to a favorable-resolution value cannot be derived. There is no contractual number, and value depends on a permit now about 12 months out plus production at scale. Cash use is about $19.4M a quarter against roughly $123M of liquidity (cash plus credit lines; one outlet reports $79M cash, unconfirmed), so dilution before any permit is likely. A certification bounce of perhaps +30-60% from depressed levels is plausible but speculative and unquantified.",
-   "primary_source": "TMC Q3-2026 corporate update and earnings call (2026-11-12, via investingnews.com and the nasdaq.com transcript): certification decision by mid-Dec 2026, permit about a year out, about $123M liquidity. NOAA news release \"NOAA advances review of first-ever deep seabed mining commercial recovery application\" (noaa.gov; comment period closed 2026-10-19). TMC PR \"NOAA Determines TMC USA's Consolidated Deep-Seabed Mining Application is in Full Compliance\" (2026-05-01). FMP quote and EOD history, 2026-11-19 ($1.66; $5.06 on 2026-04-28).",
+   "lane": "dated_binary",
+   "catalyst": "NOAA decides whether to issue TMC USA's consolidated exploration license and commercial recovery permit (USA-A, about 65,000 km2) after a draft EIS and public comment. Certification on 2026-12-15 was the step before this.",
+   "dated_milestone": "Done: NOAA certified the application on 2026-12-15. Next: NOAA publishes the draft EIS for interagency and public review (no NOAA date yet). Then the permit decision, which the company expects before the end of Q1 2027 and, in its Q3 update, ahead of commissioning targeted for Q4 2027. NOAA has published no date.",
+   "instrument": "TMC common stock (NASDAQ)",
+   "bloom_gates": "G1 passes: the counterparty is NOAA, a named regulator, and the application is certified under DSHMRA. G2 is partial: certification is a formal NOAA finding, but the EIS and permit timing come from the company, not the agency. G3 fails: I could not find a currently-unpriced figure for a permit win that is checked against the capital structure. The company's NPV assumes large capex to be financed later.",
+   "edge": "L to M. (a) Run-up since the event became public: the 2026-12-14 close was $1.85 and the 2026-12-18 close was $2.18, so +18%. The stock is still 78% below its 2026 high of $10.05 and below its 200-day average of $4.10, so the move after certification is small. (b) Remaining upside: a permit win might take the stock back toward the 200-day average of about $4.1, roughly +85%. That figure is inferred from price history, not derived from the equity. The market cap is about $0.96B against liquidity of about $123M and a cash burn of about $19M a quarter, and commercial build-out needs outside funding (the company is waiting on US-government funding processes). Dilution after a permit is therefore likely, and I cannot confirm per-share value for a permit win. Not harvested, but the upside is not verified.",
+   "primary_source": "TMC press release 'Industry First: NOAA Certifies TMC USA's Consolidated Application...' (2026-12-15, via finviz/nasdaq); TMC Q3 2026 Corporate Update (2026-11-12, stockanalysis.com/GlobeNewswire); FMP EOD prices 2026-11-20 to 2026-12-18 and quote (2026-12-18 close $2.18)",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The regulatory path is real and dated: NOAA found the application fully compliant, and the certification decision is now due mid-Dec 2026. But the timeline has slipped twice (certification from October to mid-December; permit from Q1-2027 to about this time next year). The shares have fallen about 67% since the compliance milestone, so the market is pricing permitting delay, litigation and international-law risk, and financing risk, not harvesting a re-rating. Under the numerator-provenance rule the upside is derived, not contractual. I could not re-derive equity value: the 10-Q waterfall, the dilution runway and any preferred or warrant overhang were not checked within the lookup budget. That leaves the event scorable as real but the equity unscorable, so score is capped at 4. Watch the mid-Dec certification as a sentiment trigger only, not an ACTIVE position."
+   "analysis": "The NOAA certification is real and dated 2026-12-15, and the stock has moved only about +18% from its pre-event base, so this is not a case of the gain already being taken. The remaining step is a binary permit decision, and its end-Q1 2027 timing is the company's own estimate. The draft EIS, public comment and probable litigation from environmental groups or ISA-aligned states could push it back. The upside from a permit cannot be derived from the capital structure: about $123M of liquidity against a roughly $1B market cap, a pre-revenue project that needs external capex funding, and probable dilution. Under the numerator-provenance rule I scored the equity, not the event, and capped the score at 4. Gap: I did not read the 10-Q itself for warrants, convertibles or royalty and stream claims ahead of the common."
+  },
+  {
+   "symbol": "TU",
+   "score": 4,
+   "tier": "WATCH",
+   "lane": "m&a",
+   "catalyst": "Quebecor has made an unsolicited, non-binding cash-plus-stock proposal for TELUS: C$6.35 cash plus 0.17 QBR.B per share (enhanced 2026-11-09, disclosed 2026-11-16). A special committee is reviewing it and has already criticised its value, its regulatory plan and its governance.",
+   "dated_milestone": "No dated milestone. Nothing is signed, there is no bid deadline and no response date. The next knowable item is the special committee's decision (no date). The Birch Hill sale of the Retirement & Benefits unit (C$725M, announced 2026-12-02) is expected to close by end of March 2027.",
+   "instrument": "T.TO common (TU NYSE ADR equivalent)",
+   "bloom_gates": "G1 yes (named counterparty Quebecor, terms are public). G2 NO: the proposal is non-binding and conditional, with no definitive agreement, no financing commitment and no regulatory remedy package. G3 partial: the implied bid is a specific figure, but it floats with QBR.B and is about half priced in.",
+   "edge": "L-M. The headline C$19.45 is stale. At QBR.B C$64.89 (2026-12-21) the bid is worth C$6.35 + 0.17 x 64.89 = C$17.38. Run-up from the pre-bid C$12.14 to C$14.11 today is +16.2% (the stock spiked about +29% to roughly C$15.66 and has since faded). Remaining to the implied bid is +23.2%. If the bid fails, the downside is a return to roughly C$11-12 (-15 to -22%). The market is pricing about 50% odds. That is fair rather than mispriced, because the bid is non-binding, the board is hostile and approval is a 4-to-3 national-carrier problem with a minister promising a rigorous review. The C$725M Birch Hill sale only pays down debt and is immaterial to the equity next to TELUS's very large net debt.",
+   "primary_source": "TELUS 6-K ex99-1 'TELUS confirms receipt of unsolicited proposal from Quebecor' (2026-11-16, sec.gov/Archives/edgar/data/0000868675/000110465926128445). TELUS / Bennett Jones release on the sale of TELUS Health Retirement & Benefits to Birch Hill, C$725M, close by end of Q1 2027 (2026-12-02). FMP quotes T.TO C$14.11 and QBR-B.TO C$64.89 (2026-12-21).",
+   "verdict": null,
+   "kill_fact": null,
+   "analysis": "The event is real and named: Quebecor, C$6.35 cash plus 0.17 QBR.B, confirmed in the TELUS release of 2026-11-16. It fails G2, though: the proposal is non-binding, the special committee says it undervalues TELUS and lacks a regulatory strategy and remedies, and Minister Joly has promised a rigorous review. There is also no dated forward milestone, and I found no December development beyond the Birch Hill asset sale. The stock-heavy consideration has already shrunk the implied value from C$19.45 to about C$17.38 as QBR.B fell. Today's C$14.11 sits about halfway between the failure value (~C$11-12) and the bid, so remaining capture is +23% against roughly -18% downside at coin-flip odds: an option on an unsigned bid, not a mispriced event. I did not re-derive TELUS's capital structure (a cash/stock bid is exempt), and I did not check the December share-price reaction or whether Quebecor has said anything since mid-November."
   },
   {
    "symbol": "TSAT",
-   "score": 3,
+   "score": 4,
    "tier": "WATCH",
-   "lane": "distressed",
-   "catalyst": "Telesat GEO's ad hoc lender committee (term loan, secured and unsecured holders) agreed on 2026-11-16 to a standstill through 2027-01-18 on the GEO term loan and secured notes due 2026-12-06 (~US$1.7-2.4B, figures differ by source). The lenders' rescue proposal (~$3.2B: $1.7B new equity plus $1.5B new debt) prices a shareholder rights offer at C$31.50, roughly half the stock price when it was offered.",
-   "dated_milestone": "2027-01-18 standstill expiry (deadline for a GEO refinancing or restructuring deal). Further GEO maturities follow in Jun-2027 and Oct-2027. The Lightspeed fraudulent-conveyance suit (filed Jan-2026) is unresolved.",
-   "instrument": "TSAT common (NASDAQ), US$41.31 on 2026-11-20",
-   "bloom_gates": "G1 yes (named counterparty: the GEO ad hoc lender committee). G2 partial (the standstill is signed and interest keeps being paid; no definitive refinancing deal). G3 fails for the equity: the only concrete figure, the C$31.50 rights price, sits below the current price, so it is a dilution marker, not upside.",
-   "edge": "L. Run-up: about +80% from the 52-week low of $23.01 to $41.31, though the stock is down 9% today and below its 50-day average of $45.27. Remaining: not derivable and plausibly negative. The lender plan raises $1.7B of equity at C$31.50 (about US$22.5) against a market cap of roughly $0.6B (FMP), which means heavy dilution of current holders. A default or contested restructuring, with litigation over Lightspeed priority, ranks the common behind about $2.4B+ of GEO debt. The event is dated and real, but the equity waterfall does not support upside at today's price.",
-   "primary_source": "Telesat press release 2026-11-16, 'Telesat enters into standstill arrangement with GEO lenders' (finviz). SatNews 2026-11-18 (standstill through 2027-01-18). SpaceQ / FT-sourced reports, late Oct to early Nov 2026, on the $3.2B lender rescue with the C$31.50 rights offer. FMP quote 2026-11-20 ($41.31).",
+   "lane": "distressed_restructuring",
+   "catalyst": "The Telesat GEO creditor standstill ends on Jan 18, 2027. The ad hoc committee (Silver Point, GoldenTree, Sound Point) is about US$2.1B apart from Telesat on takeback debt, and the two sides differ by 22.5% vs 2.5% in parent-equity warrants. The outcome is either a consensual recapitalization or enforcement/Chapter 11, and the warrant figure sets how much the common is diluted.",
+   "dated_milestone": "Jan 12, 2027: Ontario hearing on Telesat Canada's ability to file Chapter 11. Jan 18, 2027: the GEO standstill and the NY stay of the Lightspeed fraudulent-conveyance suit both expire. The Dec 6, 2026 maturity of about US$2.4B was deferred into this window.",
+   "instrument": "TSAT common (Nasdaq/TSX), $56.21 on 2026-12-21. Market cap about US$0.85B (FMP).",
+   "bloom_gates": "G1 yes: the named ad hoc committee of GEO term loan and secured/unsecured note holders (Silver Point, GoldenTree, Sound Point). G2 partial: the standstill to Jan 18, 2027 is a hard dated commitment, but no RSA or agreed terms exist. G3 partial: the exchanged proposals give specific figures. Lenders (Nov 10) asked for US$1,061M + US$1,061M takeback at 15%, a 5% PIK fee and 22.5% penny warrants. Telesat (Nov 18) countered with US$1,073M + US$1,073M at 7.5% mostly PIK and 2.5% warrants struck at a US$5B equity value. These are dilution figures, not a figure that adds value to the equity.",
+   "edge": "L. Run-up: +137% from the 52-week low of $23.76, and about +27% from $44.23 on Dec 4 to $56.21 now. The stock rallied after the Nov 16 standstill and is up 6.7% today on the proposal disclosure. Remaining: no favorable-resolution value can be derived from the capital structure. Any consensual deal dilutes the common by somewhere between 2.5% and 22.5% and adds 7.5-15% PIK/cash takeback debt on a GEO business whose Q3 revenue fell 21% y/y (C$79M). The upside rests on the value of the 62% Lightspeed stake moved outside the collateral, and that transfer is being challenged in the litigation. Resolution removes an overhang but does not create value, so the remaining capture is roughly -20% to +10%. The mid-October lender plan priced its new equity at $31.50, about 44% below today's price.",
+   "primary_source": "Telesat/GlobeNewswire, standstill press release, 2026-11-17. Telesat disclosure of the GEO lender proposals (Nov 10 / Nov 18 terms), via wiseek.ai, 2026-12-21. SpaceQ on the US$3.2B lender rescue at $31.50 per share, 2026-10-20. FMP quote for TSAT, 2026-12-21.",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The standstill and the 2027-01-18 deadline are verified: the 2026-11-16 announcement and SatNews 2026-11-18. The milestone is forward and not yet fired. Every disclosed resolution path dilutes the equity or subordinates it: the lender rescue issues new equity at about half the market price and demands first claim on Telesat's Lightspeed stake. So the event is real, but the common does not capture its upside, and the score is capped by the equity, not the event (cap 4, scored 3). Gaps: I did not pull the latest 10-Q for the exact GEO debt stack or the share count, and the 'Lightspeed slipped to mid-2028' claim was not confirmed in the sources checked."
+   "analysis": "The event is real, dated and forward, and the restructuring has not fired. The FMP quote and the Dec 21 disclosure of the Nov 10 and Nov 18 proposals confirm the terms above, with no agreement reached on material terms. On numerator provenance: GEO debt of about US$2.1-2.4B sits against a shrinking GEO business, so the GEO equity is likely worth little or nothing. The common's value therefore depends on Lightspeed, whose launch has slipped to late 2028, and on winning the fraudulent-conveyance suit. Every proposal on the table dilutes the common, including Telesat's own, so the equity waterfall does not support a mechanical upside; the event is scored on the equity and capped at 4. Gap: I did not read the latest 10-Q/6-K for the full parent share count or the Lightspeed-level claims (government loans, warrant for 10% of Telesat LEO at a US$3B valuation), so the mechanical SoP is not computed."
   },
   {
    "symbol": "TXNM",
    "score": 4,
    "tier": "WATCH",
    "lane": "merger_arb",
-   "catalyst": "NMPRC approval of Blackstone's (Troy ParentCo) $61.25/sh cash takeover of TXNM/PNM. The case resumed after the Oct-16-2026 examiner orders allowed a refiled application with richer concessions (about $220M in rate credits plus other commitments).",
-   "dated_milestone": "NMPRC evidentiary hearing set for 2027-01-19 through 2027-02-01 (second revised procedural order). Then a recommended decision, a commission vote and close, guided H1-2027. The merger agreement's outside date is extended to May 2027.",
-   "instrument": "TXNM common (NYSE), long spread vs $61.25 cash",
-   "bloom_gates": "G1 (Blackstone named as buyer) + G2 (signed $61.25 cash merger agreement, extended outside date, refiled commitments). G3 fails: the remaining spread is a fully visible, market-priced figure, not an unpriced one.",
-   "edge": "L. Run-up: from a pre-announcement base of about $54-55 (May 2025, estimated, not looked up) to $58.96 today is about +7-9%, so most of the deal premium is already harvested. Remaining: $61.25/$58.96 = +3.9% gross, about +5.2% with roughly 2 more quarterly dividends (about $0.41 each, assumed to continue), over 5-7 months if close is H1-27. The downside if the deal breaks is to about $50 standalone utility value (estimated), about -15%. Implied market approval probability is about 75%. This NMPRC rejected the Avangrid-PNM deal in 2021 and found the Blackstone stock sale illegal in a 2-1 ruling, so 75% is not obviously too low. No informational edge.",
-   "primary_source": "NM PRC PNM Acquisition Case Information page (second revised procedural order, hearing 2027-01-19 to 02-01), prc.nm.gov, accessed 2026-11-20; Source NM 2026-10-19 (Oct-16 examiner orders, refiled terms); ABQ Journal (outside date extended to May 2027, H1-27 close guidance); FMP quote 2026-11-20 TXNM $58.96",
+   "catalyst": "Blackstone Infrastructure's $61.25/share cash acquisition of TXNM still needs New Mexico PRC and NRC approval. The NMPRC evidentiary hearing has been reset for Jan 19 to Feb 1, 2027, and the outside date is now 2027-05-31.",
+   "dated_milestone": "NMPRC evidentiary hearing 2027-01-19 to 2027-02-01 (second revised procedural order). After that come the hearing examiners' recommended decision, the commission vote and NRC approval. The merger outside date is 2027-05-31 and close is guided for 1H27.",
+   "instrument": "TXNM common (NYSE). Long the spread to the $61.25 cash price, collecting the quarterly dividend (~$0.41) while waiting.",
+   "bloom_gates": "G1 named counterparty (Blackstone Infrastructure). G2 concrete commitment (signed merger agreement at $61.25 cash, outside date extended to 2027-05-31, 10-year hold and other commitments to New Mexico). G3 is weak: the only unpriced figure is a 3.9% gross spread.",
+   "edge": "L. Run-up: from the pre-announcement base of about $51 (May 2025; my approximation, not looked up this run) to $58.96 today is about +15.6%, which captures roughly 78% of the move to the deal price. Remaining: 3.9% gross to $61.25, about 4.6% with roughly one dividend, which is about 9-10% annualized if the deal closes by May 2027. If the deal breaks, the stock likely falls back toward $48-51, about -14% to -19%. The market prices roughly 80% odds of approval. The arb is mostly harvested, and the reward is asymmetric to the downside, given that the NMPRC rejected Avangrid/PNM in 2021 and voided the stock sale in 2026.",
+   "primary_source": "FMP quote TXNM $58.96 (2026-12-21). NMPRC PNM Acquisition Case Information page (prc.nm.gov), second revised procedural order: hearing Jan 19 to Feb 1, 2027 (order date not confirmed). Albuquerque Journal, 'TXNM, Blackstone extend $11.5 billion sale deadline after regulatory setback' (outside date May 2027, close 1H27, stock sale unwound, $300k fine; 2026, exact date not confirmed).",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The deal is real and contractual: $61.25 cash, Blackstone, and the outside date extended to May 2027. The Oct-16-2026 examiner orders put it back on track: they declined to probe the Zimmer stock sale and allowed a refiled application with about $300M of concessions. The PRC page now schedules the evidentiary hearing for Jan 19 to Feb 1, 2027. Even so, the remaining capture is only about 4-5% against about 15% break downside, in front of a commission that has rejected a PNM takeover before and has already fined these parties. This is a fairly priced regulatory binary, not a mispriced one, so the score is capped at 4 as mostly harvested. Gaps: the pre-deal base price and break value are estimates, not looked up; the exact date of the second revised order is unconfirmed; dividend continuation is assumed."
+   "analysis": "The deal is real, contractual and dated. The cash price is exempt from numerator provenance, and the NMPRC evidentiary hearing is now set for Jan 19 to Feb 1, 2027. The NMPRC has already found against the parties once: it voided the 2025 sale of a 7.59% stake to Blackstone (unwound with a $400M loan), fined the companies $300k, and the earlier Avangrid deal died at this same commission. Slippage past the May 2027 outside date, or tougher conditions, are live risks. At $58.96 the remaining spread is 3.9% against a 14-19% break downside, so it is mostly harvested and capped at score 4. Gap: I did not confirm whether the January 2027 hearing dates are still in effect or exactly when the revised order was issued, and the pre-deal base price is approximate."
   }
  ]
 }

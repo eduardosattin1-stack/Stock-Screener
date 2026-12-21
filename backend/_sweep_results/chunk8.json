@@ -1,79 +1,57 @@
 {
  "chunk": "8 (FRHC-GTY)",
- "scanned": 151,
+ "scanned": 150,
  "scan_distribution": {
-  "active": 0,
-  "watch": 6,
-  "none": 145
+  "active": 1,
+  "watch": 5,
+  "none": 144
  },
  "survivors_flagged": [
   {
-   "symbol": "GDOT",
+   "symbol": "GPRK",
    "score": 5,
-   "tier": "WATCH",
-   "lane": "merger_arb",
-   "one_line": "Two-way break-up (bank to CommerceOne for $8.11 cash plus 0.2215 new-holdco shares; fintech to Smith Ventures). Shareholder votes and HSR are done; Fed/AL/UT bank approvals are pending and the close slipped to Q1-2027. Complex arb with a stub, but it is late-arc and widely known."
+   "tier": "ACTIVE",
+   "lane": "capital_return",
+   "one_line": "Grupo Gilinski must launch a partial tender at $12.22 (up to $100M) within 90 days of the 2026-11-02 Venezuela close, so by about 2027-01-31; the stock is $7.55, 38% below the tender price, and the offer has not launched. Proration and Venezuela risk cap the edge."
   },
   {
-   "symbol": "GFR",
+   "symbol": "GPC",
    "score": 5,
    "tier": "WATCH",
-   "lane": "merger_arb",
-   "one_line": "Strathcona deal (Nov 8): holders elect C$11 cash or 0.25 SCR shares, no proration. WEF (72%) takes stock and supports the deal. Majority-of-minority votes in Jan 2027, close early 2027. The premium already jumped 38%, so check the spread against C$11 and the SCR ratio before entering."
-  },
-  {
-   "symbol": "GSAT",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "merger_arb",
-   "one_line": "Amazon deal at $90 cash or 0.321 AMZN (capped at $90). Written consent already done and FCC approved 2026-10-27. Close guided to 2027 and tied to deployment milestones, with up to $110M downward adjustment. Px 86.13 = ~4.5% gross spread; the stock leg is worth ~$82.6 at AMZN 257. Plain arb, late-arc, no mispricing edge."
+   "lane": "spin_off",
+   "one_line": "Motion Industries spin is on track for early Feb 2027 (pro-rata distribution of at least 80.1%; 19.9% stake to be sold within 12 months). The split has been known since Feb 2026 and investor days ran Dec 8-9, so this is late-arc. The better setup may be post-spin forced selling."
   }
  ],
  "verified": [
   {
-   "symbol": "GDOT",
-   "score": 4,
+   "symbol": "GPRK",
+   "score": 5,
+   "tier": "ACTIVE",
+   "lane": "capital_return",
+   "catalyst": "Panamerican Energy Holdings (Grupo Gilinski) is contractually required to launch a partial cash tender at $12.22 for up to $100M of GeoPark shares within 90 days of the 2026-11-02 Venezuela (Bare Block CPP) closing. As of 2026-12-21 only the SC TO-C and SC 14D-9C pre-commencement filings exist, so the offer has not launched.",
+   "dated_milestone": "Schedule TO filing / tender launch due by ~2027-01-31 (90 days after the 2026-11-02 close; my inference, the filings give no launch date). Next: the offer stays open at least 20 business days, so proration and payment come ~late Feb to early Mar 2027.",
+   "instrument": "GPRK common (NYSE), long and tender in full; you keep the prorated stub",
+   "bloom_gates": "G1 (named counterparty: Panamerican Energy Holdings / Colden / Jaime Gilinski) + G2 (concrete contractual commitment in the 2026-09-02 SPA: $12.22, up to $100M, within 90 days of closing) + G3 (a $4.67 gap, 62% above today's $7.55, on the prorated slice)",
+   "edge": "M. Run-up from the pre-catalyst base: about -22% (the 30-day VWAP before the 2026-09-03 announcement was $9.67; today $7.55), so none of it is harvested and the stock trades well below its pre-deal level. Remaining capture, tendered and blended: about 17% of shares get taken (filing's ~$2.1 cash per share, i.e. 8.18M shares over ~47.6M eligible). If the stub holds $7.55, the blended value is about $8.35, or +10.6%. If the stub falls 10% after the offer, the gain is about +1.6%. The headline '38% below the tender' overstates the edge about 3.5x because of proration. The rest is an unhedged oil and Venezuela stub.",
+   "primary_source": "GeoPark 6-K 2026-11-02 'GeoPark Completes Strategic Venezuela Entry Transaction' (sec.gov/Archives/edgar/data/0001464591/000110465926121098), SC TO-C by Panamerican Energy Holdings (sec.gov .../000134100426000080/scto-c.htm), SC 14D-9C (…/000095010326016653), FMP quote 2026-12-21 ($7.55)",
+   "verdict": "CONFIRMED_WITH_CORRECTIONS",
+   "kill_fact": "The event checks out against primary sources. GeoPark's 6-K of 2026-11-02 and the SC TO-C / SC 14D9-C filed the same day confirm that Gilinski (PEH) must launch a partial tender within 90 days of the 2026-11-02 close, at $12.22 per share for up to $100M. That puts the launch deadline around 2027-01-31. EDGAR for CIK 1464591 shows no Schedule TO filed through 2026-12-21, so the offer is still forward and has not fired. The price is $7.55, near the 52-week low of $6.84 and well below the 50-day average of $9.70, so the premium has not been harvested. Correction to the proration figure: PEH received 42.14M new shares, which equal 56.3% of the company, so there are about 74.8M shares outstanding and about 32.7M not held by Gilinski. The tender buys about 8.18M shares, so proration is about 25% if every holder tenders, not 17%. That makes the tender leg worth about $1.17 per share (about +15%), not $0.80. The core weakness still stands. About 75% of the position stays in a stub controlled by a roughly 67% holder, exposed to Venezuela and oil, and that sits below the 70% trigger for a full offer. A stub drop of about $1.50 wipes out the gain. This is a real but thin edge, not a 62% premium.",
+   "analysis": "The event is real, specific, dated and forward. The SPA obliges the Gilinski vehicle (PEH) to launch a $12.22 partial tender for up to $100M within 90 days of the 2026-11-02 close, and only pre-commencement filings (SC TO-C / 14D-9C) exist. The price is contractual, so the numerator-provenance check does not apply. The economics are much thinner than the triage line suggests. With ~17% proration the tender is worth about $0.80/share (+10.6%) on a $7.55 entry, and ~83% of the position stays exposed to the stub. The stub has drifted from ~$9.7 to $7.55 on oil weakness (Tickeron 2026-12-11) and Venezuela risk, and post-offer stubs controlled by a ~65% holder often trade lower. Gaps: I could not confirm the exact eligible share count (the $2.1/share figure comes from a filing) or any Schedule TO filed after mid-December. The tender only takes Gilinski to about 65%, below the 70% mandatory full-offer trigger, and that full offer would be at the 30-day VWAP with no premium."
+  },
+  {
+   "symbol": "GPC",
+   "score": 5,
    "tier": "WATCH",
-   "lane": "merger_arb",
-   "catalyst": "Green Dot is being split two ways. The bank goes to CommerceOne, and each GDOT share gets $8.11 cash plus 0.2215 shares of the new listed bank holding company. The non-bank fintech business goes to Smith Ventures for $690M cash. The deal closes once the Fed, the Alabama State Banking Department and the Utah Department of Financial Institutions approve it.",
-   "dated_milestone": "Both companies' shareholders approved on 2026-06-23. Applications were filed 2026-02-20. The Q3-2026 release guides to a close by Q1-2027. Next marker: if approvals arrive before 2026-12-21, the 2026 annual meeting is cancelled, so watch for a regulatory-approval 8-K by about mid-Dec 2026. The backstop is the Q1-2027 close.",
-   "instrument": "GDOT common (NYSE), $11.20 on 2026-11-20. Long GDOT alone means owning $8.11 cash plus an implied stub of $3.09 (implied $13.95 per new-holdco share). A hedge is not possible because the new holdco does not trade yet.",
-   "bloom_gates": "G1 yes: named counterparties CommerceOne Financial and Smith Ventures. G2 yes: signed merger agreement, shareholder votes done, $8.11 cash per share is contractual. G3 partial: the cash leg is specific, but the stub value (0.2215 new-holdco shares) is derived, not contractual. Management's $14.23-$19.18 range rests on an assumed 1.0x-1.8x tangible-book multiple from Nov 2025. I did not re-derive it.",
-   "edge": "M-L. Run-up from the pre-catalyst base ($10.95 close on 2025-11-20, before the 2025-11-23 announcement) to $11.20 today is only +2.3%. So this is not harvested in the VISN sense, and the downside if the deal breaks looks like roughly the old $10.6-11.0 range. Remaining upside depends entirely on the unverified stub. At management's 1.0x TBV floor ($14.23) it is +27%. If the new holdco trades at 0.6x TBV (about $11.78) it is about +5%. At today's implied stub (about 0.5x of management's TBV figure) it is 0%. The market is discounting either a weak bank franchise or an approval delay, and three slips (Q2, then Q3-2026, then Q1-2027) suggest regulators have real friction. The setup is widely known.",
-   "primary_source": "GDOT Q3-2026 earnings release (finviz/BusinessWire, Nov 2026): close expected by Q1-2027, Fed/AL/UT approvals pending. Joint shareholder-approval press release, 2026-06-23. 2025-11-23 deal announcement and Form 425 (sec.gov, Nov 2025): $8.11 cash + 0.2215 shares, implied $14.23-$19.18 at 1.0x-1.8x TBV. FMP quote 2026-11-20: $11.20. FMP EOD prices: $10.95 on 2025-11-20, the pre-announcement base.",
+   "lane": "spin_off",
+   "catalyst": "Genuine Parts plans to spin off Motion Industries (to trade as MOTN on the NYSE) in early February 2027 by distributing at least 80.1% of the shares pro rata. GPC keeps up to 19.9% and has committed to sell that stake within 12 months, which creates a dated supply overhang on MOTN after the spin.",
+   "dated_milestone": "Record and distribution dates expected around early February 2027 (not yet declared as of 2026-12-21). Next: Form 10 effectiveness and the board declaring the distribution, likely January 2027. After that: the sale of the 19.9% retained stake within 12 months of the spin, so by about February 2028.",
+   "instrument": "GPC common (pre-spin), or post-spin MOTN / RemainCo (NAPA) if index or holder forced selling opens a discount after the distribution.",
+   "bloom_gates": "G2 (concrete commitment: at least 80.1% distributed pro rata, 19.9% stake sold within 12 months, Motion starts with about $3.3B net debt and a leverage target below 2.5x within 12-18 months). G3 partial: Motion standalone LTM 9/30/26 adjusted EBITDA of $1.1B and an FY29 target of about $1.4B, set out at the Dec 9 investor day. No G1, because there is no named counterparty or buyer for the 19.9% stake.",
+   "edge": "M-L. Run-up from the pre-catalyst base: -21.7%. GPC was $147.16 on 2026-02-13, the last close before the 2026-02-17 announcement (which came with a quarterly loss) and is $115.20 today, so the event is NOT harvested; the market sold the split. Remaining to the provenance-checked SoP: about +16% at the midpoint ($134), range $123-146. Motion: $1.1B EBITDA x 12-14x = $13.2-15.4B EV, less $3.3B net debt, gives $72-88/share. NAPA: about $1.0B EBITDA x 8-9x, less about $1.05B of residual financial net debt, gives $51-58/share. Inputs are 137.9M shares, Q3-26 financial net debt of $4.35B before $1.71B of leases, and no preferred stock. The midpoint is below the 20% entry-discount floor. The edge depends heavily on the multiples, and the better setup is likely post-spin dislocation (19.9% overhang plus index reshuffle), not the event itself.",
+   "primary_source": "GPC press release 2026-02-17 (genpt.com, separation plan); Motion investor day 2026-12-09 and GPC investor day 2026-12-08 (Quartr summaries, inddist.com); GPC 10-Q balance sheet as of 2026-09-30, filed 2026-10-20 (FMP); FMP quote 2026-12-21 ($115.20) and EOD closes 2026-02-13 ($147.16) and 2026-02-17 ($125.74).",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The deal is real and late-stage (votes done, HSR done). Only the bank approvals remain, and the close has already slipped three times, to Q1-2027. The $8.11 cash is locked in. The rest of the upside sits in a stub whose value is management's Nov-2025 tangible-book multiple, never re-derived from the current 10-Q (bank tangible book after the $155M capital injection and the ~$65M debt payoff, and how much the bank's deposits depend on the departing fintech business). Under the numerator-provenance rule I scored the equity, not the event, and capped at 4. Next step: before upgrading, pull the Q3-2026 10-Q / S-4/A pro-forma tangible book per new-holdco share and the reason for the regulatory delay. A 2024-era Fed enforcement action on the bank is a plausible cause, unverified."
-  },
-  {
-   "symbol": "GFR",
-   "score": 2,
-   "tier": "NONE",
-   "lane": "merger_arb",
-   "catalyst": "Strathcona (SCR.TO) is buying Greenfire for C$11.00 cash or 0.25 SCR shares per GFR share, with no proration; WEF (72% of GFR, 57% of SCR) supports the deal and elects shares; majority-of-minority votes are expected in January 2027 and closing early 2027.",
-   "dated_milestone": "Announced 2026-11-08. Joint circular mailing late Nov-2026. Next date: special meetings at both companies, January 2027 (MI 61-101 majority of minority plus two-thirds). Close shortly after, early 2027, subject to court and regulatory approval.",
-   "instrument": "GFR.TO common (TSX) / GFR (NYSE). There is no spread to capture: the stock trades at the C$11.00 cash option.",
-   "bloom_gates": "G1 (named counterparty: Strathcona, with WEF's support agreement) and G2 (signed definitive agreement, fixed C$11 cash with no proration). G3 fails: no currently unpriced figure remains, because the cash price is fully reflected at C$11.00.",
-   "edge": "L. Run-up from the pre-catalyst base (Nov 6 close about C$7.91) to today's C$11.00 is +39%. Remaining capture to the C$11.00 cash option is about 0.0% (GFR.TO last C$11.00, day high 11.025). The share option is worth 0.25 x C$37.60 = C$9.40, about 15% BELOW market. Upside comes only from a free call on SCR above about C$44.00 (+17%) before elections close. Downside is a deal break back toward the C$8 area (about -28%).",
-   "primary_source": "Strathcona Resources press release 'Strathcona Resources Ltd. Announces Agreement to Acquire Greenfire Resources Ltd.', 2026-11-08 (via BOE Report); FMP batch-quote GFR.TO C$11.00 / SCR.TO C$37.60 / GFR US$7.67, as of 2026-11-20",
-   "verdict": null,
-   "kill_fact": null,
-   "analysis": "The deal is real, signed and dated, and the controlling holder (WEF, 72%) supports it, so the event passes on quality. But GFR.TO trades exactly at the C$11 cash consideration, with no time value for a close roughly 2-3 months away, so the event is about 100% harvested. Entering now earns about 0% gross (negative after carry) against about -28% break risk. The only optionality is the 0.25 SCR election, which is out of the money (C$9.40 vs C$11) and would need SCR above about C$44. Gaps: the termination fee amount is undisclosed, and the cash leg depends on Strathcona's reserves-based credit facility, which the filing names as a risk factor (no formal financing condition). One older article describes an earlier hostile WEF approach; the current release supersedes it with a signed support agreement."
-  },
-  {
-   "symbol": "GSAT",
-   "score": 3,
-   "tier": "NONE",
-   "lane": "merger_arb",
-   "catalyst": "Amazon is buying Globalstar for $90 cash or 0.3210 AMZN per share (stock leg capped at $90). Cash elections are prorated to a 40% cap. Closing is guided to 2027 and depends on HIBLEO-4 replacement-satellite milestones and the remaining approvals, with up to $110M of downward adjustment.",
-   "dated_milestone": "Announced 2026-04-14. Written consent from about 58% of the vote has already been given. FCC approval was reported 2026-10-27/28. Next: Amazon's S-4 becoming effective, the information statement, the satellite milestones and the remaining foreign-investment approvals. Close is guided only to \"2027\", with no specific date.",
-   "instrument": "GSAT common (86.13, 2026-11-20). There is no clean hedge, because the $90 cap removes AMZN upside above about $280.4.",
-   "bloom_gates": "G1 yes (Amazon is the named counterparty). G2 yes (signed merger agreement at $90 cash / 0.3210 AMZN). G3 no: no unpriced figure remains, and the prorated consideration is already at or below the current price.",
-   "edge": "L. (a) Run-up: the pre-catalyst base is about $68.7 (the 2026-04-01 close implied by Reuters' 31% premium; the 2026-04-13 close was $72.89). To 86.13 that is +25% (+18% from the 04-13 close). (b) Remaining: with the 40% cash cap and AMZN at 257.37, blended value is 0.4x90 + 0.6x82.62 = $85.57, which is -0.6% vs today. The best case is $90 (+4.5% gross over roughly 12 months or more) and needs AMZN at or above about $280. The event is real and contractual, but already fully harvested.",
-   "primary_source": "Amazon press release \"Amazon to acquire Globalstar and expand Amazon Leo satellite network\" (press.aboutamazon.com, 2026-04-14). TIKR/Stocktwits on FCC approval (updated 2026-10-28). FMP batch-quote GSAT 86.13 / AMZN 257.37 (2026-11-20).",
-   "verdict": null,
-   "kill_fact": null,
-   "analysis": "The deal itself checks out: Amazon is the counterparty, written consent is done, and FCC approval was reported in late October 2026. The triage flag's \"4.5% gross spread\" is wrong. Because cash elections are prorated to 40%, an arb holder receives a blend worth about $85.57 at AMZN 257, which is below the 86.13 price. The position is really a long-AMZN option capped at $90, with timing and milestone risk (up to $110M downward adjustment, 2027 close with no date). The 40% cash cap comes from deal summaries (Barchart, Amazon press, 2026-04) and should be checked against the merger agreement or S-4. There is no derived numerator to check, since the consideration is contractual. The event has been nearly fully harvested since the April announcement, so the score is capped at 4 and set lower because the expected residual is near zero or negative."
+   "analysis": "The spin is real, dated (early February 2027), and still ahead, with concrete structural commitments confirmed by the Dec 8/9 2026 investor days. The capital structure is clean: no preferred stock, and Q3-26 financial net debt of about $4.35B, of which Motion takes about $3.3B. A re-derived SoP of about $123-146 against $115.20 means roughly 16% upside at the midpoint, short of the 20% floor. The stock is 22% below its pre-announcement price, so nothing has been harvested, but nothing is obviously mispriced either. Gap: the NAPA standalone EBITDA after dis-synergies ($75-100M of 2027-28 cost actions), the lease allocation, and Motion's peer multiple are my estimates, not management or filing figures. Keep on WATCH for post-distribution forced selling in MOTN (GPC's 19.9% stake plus the index decision) rather than entering GPC before the spin."
   }
  ]
 }

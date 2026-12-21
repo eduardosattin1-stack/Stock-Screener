@@ -3,33 +3,33 @@
  "scanned": 150,
  "scan_distribution": {
   "active": 0,
-  "watch": 3,
-  "none": 147
+  "watch": 5,
+  "none": 145
  },
  "survivors_flagged": [
   {
-   "symbol": "SLS",
+   "symbol": "SLDB",
    "score": 5,
    "tier": "WATCH",
    "lane": "dated_binary",
-   "one_line": "REGAL Ph3 (GPS in AML CR2, OS endpoint) hit its 80th event on 2026-10-28; topline guided for Q4-2026. Real dated binary, stock fell 18% on the trigger so not run up, but it is a late-arc coin-flip with heavy retail history."
+   "one_line": "FDA Type C meeting on the SGT-003 accelerated-approval package was set for late Q4 2026. The readout of the outcome (likely Jan-2027) is the binary. It is early-arc but regulatory-path risk is high."
   }
  ],
  "verified": [
   {
-   "symbol": "SLS",
-   "score": 2,
-   "tier": "NONE",
+   "symbol": "SLDB",
+   "score": 5,
+   "tier": "WATCH",
    "lane": "dated_binary",
-   "catalyst": "REGAL Ph3 final analysis (GPS maintenance in AML CR2, OS endpoint) read out POSITIVE on 2026-11-17: mOS 24.0 vs 14.7 months, HR 0.59, two-sided p=.035. The binary has resolved.",
-   "dated_milestone": "FIRED 2026-11-17 (topline). Next: an FDA meeting (undated), then a BLA submission guided for 1H-2027, with a PDUFA likely in 2028. The $150M offering (JPM/TD Cowen) was launched after the close on 11-17; its pricing has not been confirmed.",
-   "instrument": "SLS common (NASDAQ)",
-   "bloom_gates": "G2 met historically (protocol-specified 80-event final analysis, met). G3 has failed: the readout is now public and priced. There is no forward G1, G2 or G3 with a near date. The BLA in 1H-27 is a company guidance window, not a dated binary.",
-   "edge": "L. Run-up: pre-readout close ~$7.47 (implied by the +156% day to $19.15) to $14.86 today = about +99%, with a $3.03B market cap on a 52-week low of $1.39. Remaining: no provenance-checked favorable-resolution value is left to capture. The binary is harvested, and the 17% slide today reflects $150M+ of offering supply and a sell-the-news fade, not unpriced upside. Further upside would rest on BLA approval and the commercial ramp, which is an undated, 2027-28 equity call and is no longer an event. Mostly harvested, so the cap applies.",
-   "primary_source": "SELLAS press release / Form 8-K, 2026-11-17 (positive REGAL topline). OncLive, 2026-11-18 (mOS 24.0 vs 14.7, HR 0.59, p=.035, BLA 1H-27). SELLAS proposed $150M underwritten offering release, 2026-11-17 (finviz). FMP quote, 2026-11-20: $14.86, mcap $3.03B, 52-week range $1.39-$24.89.",
+   "catalyst": "Solid will publish the FDA's guidance on whether preliminary INSPIRE DUCHENNE data for SGT-003 can support accelerated approval. The Type C meeting was set for late Q4 2026, and the company will update once it has the formal minutes.",
+   "dated_milestone": "Type C meeting late Q4 2026; FDA minutes usually arrive about 30 days after the meeting, so a company update is likely in Jan 2027. Next scheduled date: Q4/FY26 results around early March 2027. FALCON (SGT-212, Friedreich's ataxia) data expected Q1 2027.",
+   "instrument": "SLDB common (NASDAQ). Price $7.25 on 2026-12-21. Market cap about $809M.",
+   "bloom_gates": "G2 partial: a concrete scheduled FDA Type C meeting, with an update committed after the minutes. G1 is weak: the FDA is a regulator, not a commercial counterparty. G3 is absent: no specific unpriced contractual figure, and the upside depends on the FDA's answer.",
+   "edge": "L-M. Run-up from the pre-catalyst base: about +10% (vs the 50-day average of $6.56; the Type C plan was public by the 2026-11-04 Q3 release, and the stock is still below its 200-day average of $7.75 and well off the $11.45 high). So the event is not harvested. Remaining capture if the FDA agrees an accelerated-approval path: about +50-80% (re-rate toward the $11-13 area; the 52-week high plus a pull-forward of the approval timeline). This is a judgement estimate, not contractual. Downside if the FDA requires the IMPACT Phase 3 (18-month Time to Rise endpoint): about -30 to -40%, toward $4.5-5. Hard floor is net cash of about $349M, roughly $3.1/share. No preferred stock or derived-numerator issue: binary_prob lane, and the common is the only claim ahead of the cash. The odds lean against the FDA accepting open-label Phase 1/2 functional data for a DMD gene therapy after the class's safety history, so expected value is only modestly positive.",
+   "primary_source": "Solid Biosciences Q3 2026 results press release, 2026-11-04 (biospace.com / finviz). Feb 2026 Type C Phase 3 alignment PR (barchart). FMP quote 2026-12-21.",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The triage premise is stale. REGAL was not pending: the 80th event on 2026-10-28 triggered the final analysis, and topline came out positive on 2026-11-17 (HR 0.59, p=.035). The stock went +156% on the day, and SLS then launched a $150M underwritten offering. The -17% move the triage read as \"fell on the trigger\" is the post-readout offering and fade, not a decline before the event. With the dated binary fired and about 99% captured from the pre-readout base, nothing forward and dated is left inside the lane. The next step (BLA in 1H-27, PDUFA about 2028) is an undated regulatory and commercial thesis on a $3B single-asset name with a marginal p-value (.035) that FDA review could scrutinize. Gaps: I did not open the 11-17 press release or the 8-K directly, the offering price and size are unconfirmed, and the pre-event base is derived from the reported +156% close."
+   "analysis": "Verified: the Type C meeting on an accelerated-approval package for SGT-003 is real and scheduled for late Q4 2026. As of the Q3 report (2026-11-04), minutes had not been received. I found no December announcement, so the event has not fired and the readout most likely lands in Jan 2027. Cash of $348.9M (runway into H1 2028) puts a floor near $3.1/share, and the stock is not run up (+10% vs the 50-day average). The regulatory binary skews unfavorable, because FDA scrutiny of DMD gene-therapy accelerated approvals has been heavy. A placebo-controlled Phase 3 already running gives the FDA an easy \"wait for Phase 3\" answer. Kept at WATCH, score 5. Gap: the exact meeting date and the minutes timing are unconfirmed, and I did not check for a December 8-K."
   }
  ]
 }

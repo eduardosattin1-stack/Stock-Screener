@@ -1,57 +1,101 @@
 {
  "chunk": "15 (PLUG-RLJ)",
- "scanned": 149,
+ "scanned": 150,
  "scan_distribution": {
   "active": 0,
-  "watch": 6,
-  "none": 143
+  "watch": 9,
+  "none": 141
  },
  "survivors_flagged": [
   {
    "symbol": "PVLA",
    "score": 5,
    "tier": "WATCH",
-   "lane": "dated_binary",
-   "one_line": "QTORIN rapamycin NDA accepted Oct 28 with priority review and a Feb 28 2027 PDUFA; SELVA hit all 6 endpoints at p<0.001, so approval odds are high and asymmetry is modest; months out, early-arc watch."
+   "lane": "pdufa",
+   "one_line": "QTORIN rapamycin NDA accepted with priority review; PDUFA date 2027-02-28 (single-asset binary). Not checked whether the stock has already re-rated on the Phase 3 data."
+  },
+  {
+   "symbol": "QGEN",
+   "score": 5,
+   "tier": "WATCH",
+   "lane": "merger_arb",
+   "one_line": "EQT agreed an all-cash EUR 46.50 take-private (announced 2026-10-21; 50%+1 acceptance threshold; EGM; close expected mid-2027). The acceptance period opens once BaFin approves the offer document. Price $48.43 vs about $54 deal value is a wide spread, and the 2020 Thermo offer failed on acceptance. Arb, not a re-rate."
   },
   {
    "symbol": "QURE",
    "score": 5,
    "tier": "WATCH",
    "lane": "briefing_doc",
-   "one_line": "The AMT-130 HD BLA has priority review with a PDUFA date of 2027-05-01. FDA plans a CTGTAC adcom but no date is set yet; the tradeable event is the briefing-doc release about 2 business days before the panel. The stock (~$20) is unmoved and the 48-month cUHDRS debate is unresolved. Early arc: re-check once the panel date posts."
+   "one_line": "AMT-130 (Huntington's) BLA accepted with priority review (Nov 2026), PDUFA 2027-05-01. FDA has signalled an advisory committee: the briefing-doc release is the event, but the panel is not yet dated. Price ~$20 is unmoved, an early-arc binary on contested external-control data."
+  },
+  {
+   "symbol": "RCI",
+   "score": 5,
+   "tier": "WATCH",
+   "lane": "spin_off",
+   "one_line": "Bought out the last 25% of MLSE; CFO targets announcing a minority-stake sale of Rogers Sports (>$25B claimed value, league approval needed) by H1 2027. A real sum-of-the-parts unlock with a soft date; IPO or spin-out is still only an option."
   }
  ],
  "verified": [
   {
    "symbol": "PVLA",
-   "score": 4,
+   "score": 3,
    "tier": "WATCH",
-   "lane": "dated_binary",
-   "catalyst": "FDA PDUFA decision on the QTORIN rapamycin NDA for microcystic lymphatic malformations. The NDA was accepted Oct 28 2026 with Priority Review and Breakthrough, Fast Track and Orphan designations.",
-   "dated_milestone": "PDUFA target action date 2027-02-28. The next interim marker is the Q4/FY2026 results and any FDA late-cycle or advisory-committee news in Jan-Feb 2027. A standalone US launch is planned for 1H27.",
-   "instrument": "PVLA common (NASDAQ), $145.77 on 2026-11-20, market cap about $2.13B",
-   "bloom_gates": "G1 yes: named counterparty, the FDA. G2 yes: a concrete dated regulatory action, PDUFA 2027-02-28. G3 weak: the approval figure is largely priced. Sell-side targets of $181-240 are inherited, not contractual, and the derived approval value is only modestly above spot.",
-   "edge": "L. Run-up from the pre-catalyst base is +66%: $87.84 close before the SELVA topline (Feb 2026) to $145.77 now. The SELVA data made approval the expected outcome, so most of the de-risking has already happened. My own rough derivation of the approval value: Visible Alpha consensus peak mLM sales are $676M by 2035; at about 3-3.5x peak sales, discounted, plus roughly $0.25B of cash, the equity is worth about $2.4-2.8B, or about $165-190/share. That leaves about +13-30% from spot if it is approved, with a CRL downside of about -45-50% (back toward the pre-SELVA $75-90). With roughly 85-90% approval odds the expected value is only slightly positive. Mostly harvested, so capped at 4.",
-   "primary_source": "Palvella PR 2026-10-28, 'FDA Acceptance and Priority Review of QTORIN Rapamycin NDA; February 28, 2027 PDUFA' (finviz/investingnews). RTTNews (Feb 2026) on the SELVA-day move from the $87.84 close. Palvella Q1-2026 results ($261.9M cash). Visible Alpha via S&P Global (Jan 2026): $676M peak mLM sales. FMP quote 2026-11-20: $145.77.",
+   "lane": "pdufa",
+   "catalyst": "FDA decision on the QTORIN 3.9% rapamycin gel NDA for microcystic lymphatic malformations. The NDA was accepted with Priority Review on 2026-10-28 and has a PDUFA target date of 2027-02-28.",
+   "dated_milestone": "PDUFA 2027-02-28. Next date: possible standalone US launch in 1H-2027 if approved. The TOIVA cutaneous venous malformation programme comes after that.",
+   "instrument": "PVLA common (NASDAQ), $182.49 on 2026-12-18, market cap about $2.67B",
+   "bloom_gates": "G2 (a concrete regulatory commitment: FDA action date 2027-02-28 under Priority Review). G1 is only partial: FDA is the counterparty, but there is no commercial partner. G3 fails: no specific figure remains unpriced, because the stock trades above the consensus target.",
+   "edge": "L. The event is real, dated and unfired, but mostly harvested. Run-up: +108% from the price before the Phase 3 data ($87.84 on 2026-02-23, the day before the SELVA topline), and +37% from the price before NDA acceptance ($132.91 on 2026-10-27). Remaining to the favourable outcome: about +10-20%. Today's $182.49 is above the roughly $161 consensus target and within 4% of the $190 52-week high. Only the top target ($220, Stephens) leaves about +20%. A probability-weighted value (about 90% approval at ~$205-220, CRL at ~$90-100) comes to about $195, or roughly +5-7%. The downside on a rejection or delay is about -45 to -50%.",
+   "primary_source": "Palvella press release, 2026-10-28: 'FDA acceptance and Priority Review of QTORIN rapamycin NDA; February 28, 2027 PDUFA target action date' (via finviz/investingnews). Palvella SELVA Phase 3 topline press release, 2026-02-24. FMP EOD prices through 2026-12-18 (pre-data close $87.84 on 2026-02-23; pre-acceptance close $132.91 on 2026-10-27; last close $182.49).",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The catalyst is real, dated and unfired: the NDA was accepted on 2026-10-28 with Priority Review and a PDUFA of 2027-02-28, and Phase 3 SELVA met all six prespecified endpoints. But the stock has already re-rated +66% from the pre-SELVA base. The remaining capture on approval is about +13-30% against about -45-50% on a CRL, so this is a high-probability event that is mostly harvested, not an asymmetric one. Numerator gap: I did not re-pull the latest 10-Q. Q1 cash was $261.9M after a $230M raise, with no preferred stack known for this clinical-stage common equity, and pre-funded warrants could dilute the per-share math. The approval value above is my own peak-sales multiple, not an analyst target. Keep on early-arc watch; it is only interesting on a pullback toward about $110-120 before the PDUFA."
+   "analysis": "The catalyst checks out. FDA accepted the QTORIN rapamycin NDA with Priority Review on 2026-10-28 and set a PDUFA date of 2027-02-28. The drug holds Breakthrough Therapy, Orphan Drug and Fast Track designations, and the SELVA Phase 3 trial hit every prespecified endpoint at p<0.001, so approval odds are high. However, the stock has already re-rated: it is up 108% from the pre-data base and 37% since NDA acceptance, and it trades above the consensus target. Most of the approval value is in the price, so the residual-capture rule caps the score at 4; I score it 3, with a CRL tail of about -50% against roughly +5-20% upside. Numerator check: this is a binary, non-derived lane. There is no preferred stock in the reported cash picture (about $251M cash as of 2026-06-30 after a $230M raise, burning about $100M a year), but I did not read the latest 10-Q directly. That is a gap, and so is the conflict between analyst-target sources."
+  },
+  {
+   "symbol": "QGEN",
+   "score": 3,
+   "tier": "NONE",
+   "lane": "merger_arb",
+   "catalyst": "EQT XI (Crown NL Bidco) has agreed a EUR 46.50 all-cash take-private of Qiagen, announced 2026-10-21. The offer needs 50%+1 acceptance plus an EGM vote, merger-control and foreign-investment clearances. The acceptance period opens when BaFin approves the offer document, which has not happened yet, and closing is expected mid-2027.",
+   "dated_milestone": "Next: BaFin approves and publishes the offer document, which opens the acceptance period and requires the board's reasoned statement. No date has been published as of 2026-12-21. Then the EGM during the acceptance period, and closing expected mid-2027.",
+   "instrument": "QIA.DE (Xetra, EUR 45.40). The offer is in EUR, so trade the EUR line or hedge EUR/USD. The NYSE line (QGEN, $48.43) carries the currency risk.",
+   "bloom_gates": "G1 yes: EQT XI / Crown NL Bidco is a named counterparty. G2 yes: signed business-combination agreement, EUR 46.50 cash. G3 fails: the figure is almost fully priced, with Xetra at EUR 45.40 against the EUR 46.50 offer.",
+   "edge": "L. The triage's 'about $54 deal value' used a stale EUR/USD rate of about 1.16. At the live rate of 1.071, EUR 46.50 is $49.80, so the true gross spread is about 2.4% (EUR 45.40 to 46.50, or $48.43 to $49.80). Run-up: about +37% from the pre-catalyst base, the 2026-07-08 Xetra close of about EUR 33.1 (implied by the stated 40.3% premium). Remaining: about +2.4% gross over roughly 6-7 months to the expected mid-2027 close, about 4-5% annualized, which is close to carry. The failure path goes back toward the low-to-mid EUR 30s, about -25%. The 2020 Thermo offer failed on acceptance, which makes the 50%+1 threshold a real risk. Mostly harvested, so the score is capped at 4.",
+   "primary_source": "Qiagen ad hoc release via EQS / Deutsche Boerse, 2026-10-21 (EUR 46.50 cash, 50%+1 threshold, EGM, closing mid-2027, 40.3% premium to the 2026-07-08 Xetra close). Live quotes from FMP batch-quote, 2026-12-21: QIA.DE EUR 45.40, QGEN $48.43, EURUSD 1.0710.",
+   "verdict": null,
+   "kill_fact": null,
+   "analysis": "The deal is real, specific and still ahead: named buyer, signed agreement and contractual cash price. The triage's premise of a wide spread does not hold, because it came from a currency error. On the EUR line, Xetra EUR 45.40 against the EUR 46.50 offer leaves about 2.4% gross over 6+ months. The downside is about 25% if acceptance fails, and the 2020 Thermo offer failed on the same kind of threshold. The arb pays carry, not an edge. Revisit only if Xetra falls below about EUR 42 (a spread of 10% or more) without new deal-break news, or if a competing bidder emerges (earlier reports named KKR as a rival). Gap: no BaFin offer-document date could be found."
   },
   {
    "symbol": "QURE",
    "score": 5,
    "tier": "WATCH",
    "lane": "briefing_doc",
-   "catalyst": "FDA's CTGTAC advisory panel on the AMT-130 (ifezuntirgene inilparvovec) Huntington's accelerated-approval BLA. The tradeable event is the FDA briefing document released about 2 business days before the panel, ahead of the May 1, 2027 PDUFA date.",
-   "dated_milestone": "PDUFA 2027-05-01 is set (priority review, BLA acceptance announced 2026-11-02). The adcom date is not set. The FDA called the panel 'tentative' and the date 'not finalized'. Next check: the FDA advisory-committee calendar or a uniQure release posting the CTGTAC date, which is likely Q1 to April 2027.",
-   "instrument": "QURE common (NASDAQ). Option overlay is possible around the briefing-doc date once it is set.",
-   "bloom_gates": "G1 (named counterparty: FDA/CTGTAC). G2 (concrete commitment: PDUFA 2027-05-01 under priority review, plus a stated tentative adcom). G3 is only partial: the unpriced figure is the gap between the ~$20 price and the ~$39 pre-48-month base. There is no contractual figure.",
-   "edge": "M. Run-up from the pre-catalyst base: -48% (closed $39.11 before the 2026-09-29 48-month readout, $20.23 today), so nothing has been harvested. Remaining to the favorable-resolution value: about +95-100% ($20.23 to ~$40, the pre-48m level, still roughly 2.7x net cash). Downside on a negative briefing doc or CRL: about -40-45%, toward net cash of ~$10.6/share. The edge depends on a binary regulatory judgement (36-month external-control data vs a non-significant 48-month cUHDRS), not on information the market lacks. Hence M, not H.",
-   "primary_source": "uniQure BLA acceptance press release, 2026-11-02 (via BioPharm International / Fierce Biotech, 2026-11-02): priority review, PDUFA 2027-05-01, tentative adcom with no date. Pharmaceutical Technology, CMO says adcom expected (Nov 2026). Fierce Biotech / BiopharmaDive 48-month data selloff, 2026-09-29 ($39.11 to $24.51). FMP Q3-26 balance sheet (10-Q filed 2026-11-04). FMP quote $20.23 (2026-11-20).",
+   "catalyst": "FDA review of the AMT-130 (ifezuntirgene inilparvovec) accelerated-approval BLA for Huntington's disease. The tradable event is the CTGTAC advisory-committee briefing document, which is released about 2 business days before the panel. The panel is tentatively planned but not yet dated. Action date: PDUFA 2027-05-01.",
+   "dated_milestone": "PDUFA target action date 2027-05-01 (priority review, BLA accepted early November 2026). Advisory committee: the FDA has \"tentatively planned\" one but has set no date. Next date to watch: the FDA's notice of the advisory-committee meeting, likely in Q1 2027 given the May PDUFA.",
+   "instrument": "QURE common (NASDAQ), $20.19 on 2026-12-21, market cap about $1.42B",
+   "bloom_gates": "G1: the FDA/CBER is the named counterparty. G2: a concrete regulatory commitment (BLA accepted, priority review, PDUFA 2027-05-01, advisory committee tentatively planned). G3: partial. About $768M of cash, roughly $11/share, puts a hard floor under the price, and approval odds were repriced down 64% after the 48-month data. No figure is contractual.",
+   "edge": "M. Run-up from the pre-catalyst base: the stock was about $18-20 after the 2026-09-29 crash on the 48-month data (-64%), and is $20.19 now, so roughly 0-10%. Remaining to a favorable resolution: the provenance check puts a positive panel or approval at about $40-45, roughly where the stock traded before the 48-month data, so about +100-120% remains. On a negative outcome, cash of about $11/share gives about -45%. The event is NOT harvested. The edge is only medium because the binary is contested: the pre-specified 48-month cUHDRS endpoint was not significant (p=0.144, n=12) against an external Enroll-HD control. The FDA reversed itself twice (rejected the data in Nov 2025 / Mar 2026, then accepted them in mid-2026 after a CBER leadership change). And the company itself warns that the FDA may find the Phase 1/2 data insufficient.",
+   "primary_source": "uniQure press release, \"FDA accepts BLA with Priority Review, PDUFA May 1, 2027\", early Nov 2026 (via BioPharm International / NeurologyLive, 2026-11-02; Fierce Biotech). uniQure Q3 2026 results, 2026-11-04 (cash $768.4M, 48-month cUHDRS p=0.144). Finviz, 2026-09-29: shares -64% on the 48-month update. FMP quote 2026-12-21: $20.19, 52-week range $8.73-51.72.",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The catalyst is real, forward and unfired. The BLA has priority review with PDUFA 2027-05-01, and the FDA tentatively plans a CTGTAC panel. But the panel date, and so the briefing-doc lane date, is still unset, so the lane cannot go ACTIVE yet. Numerator provenance comes from the Q3-26 10-Q (filed 2026-11-04). There is no preferred stock. Cash plus investments are ~$800M against $50M debt. The $519M other non-current liability is the Hemgenix royalty financing, serviced from Hemgenix royalties. Net cash is ~$750M, or ~$10.6/share, versus a $1.42B market cap. So the common carries the full binary: about +2x upside against about -45% downside, roughly 2.2:1 reward/risk. The odds are uncertain given the FDA's back-and-forth on the external control (rejected in Nov 2025, reversed in spring 2026) and the weaker 48-month cUHDRS (44% slowing, not significant), which the panel will likely press on. WATCH until the CTGTAC date posts, then re-score on the briefing-doc timing."
+   "analysis": "The catalyst is real, dated (PDUFA 2027-05-01) and forward. The briefing-document event the triage flagged cannot be dated yet, because the panel is only tentatively planned, so WATCH rather than ACTIVE is right until the FDA notices the meeting. Residual capture is high and mostly unharvested: at $20 the stock sits near cash ($768M on 2026-09-30, runway into 2030, about $11/share), so the market is pricing roughly 25-35% approval odds. The asymmetry is about +100% if the panel is favorable against about -45% to the cash floor. This is a pure regulatory binary on weak external-control data, not a macro bet. Gaps: I did not check the 10-Q for the debt stack (a Hercules term loan of about $50M is thought to exist, which is immaterial to the cash floor), and I did not establish the exact share count or the price before the 48-month data."
+  },
+  {
+   "symbol": "RCI",
+   "score": 4,
+   "tier": "WATCH",
+   "lane": "spin_off",
+   "catalyst": "Rogers bought the last 25% of MLSE on 2026-10-01 for C$4.35B, funded with new debt. It now plans to combine its sports and media assets and sell a minority stake to outside investors, with the deal announced or closed in H1 2027. Proceeds go to paying down debt.",
+   "dated_milestone": "Soft target: minority-stake sale announced or closed by H1 2027 (by 2027-06-30), subject to NHL/NBA/MLB/MLS approval. Next check: Q4 2026 results in late January 2027, for news on the process or bidders.",
+   "instrument": "RCI common (NYSE; also RCI.B on the TSX)",
+   "bloom_gates": "G2 only, partial: management has publicly targeted H1 2027 and said proceeds go to debt. G1 fails: no named buyer or bidder found as of 2026-12-21. G3 fails: the >C$25B value is Rogers' own estimate, untested by any outside price, and there is no stake size or price.",
+   "edge": "L-M. Run-up: from the 52-week low US$29.26 to US$37.27 is +27%. From about US$35 (proxy: 200-day average US$35.19) when the plan became public in April 2026, it is about +6%. Remaining: an estimated +10-20% to about US$41-45, only if a third-party price confirms around C$25B and the market re-rates the stub. This is not derived from contractual figures. The cash goes to lenders, not shareholders: no special dividend and no spin. Ahead of the common sit about C$45B+ of net debt (leverage 3.7x reported, about 4.2x pro forma for the MLSE borrowing) and Blackstone's roughly C$7B structured equity in the wireless-backhaul subsidiary. The upside to the equity comes only from validating a mark and cutting leverage, so this scores the equity, not the event.",
+   "primary_source": "Rogers Q3 2026 results and call, 2026-10-23 (SEC 6-K Exhibit 99.3: sec.gov/Archives/edgar/data/0000733099/000073309926000019/rci-09302026xexhibit993.htm). BNN Bloomberg/CP, 2026-07-22 (H1-2027 target, proceeds to debt). Global News (MLSE purchase closed 2026-10-01, C$4.35B). FMP quote 2026-12-21: US$37.27.",
+   "verdict": null,
+   "kill_fact": null,
+   "analysis": "The event is real and forward. The MLSE buyout closed on 2026-10-01, and management repeated the H1-2027 minority-sale target on the Q3 call (2026-10-23). But there is no buyer, no stake size and no price, and the >C$25B value is Rogers' own estimate. The sale sends cash to debt paydown, not to shareholders. Value reaches the common only through a re-rating of a business levered about 4x (with Blackstone's structured backhaul equity also ahead of the common), so numerator provenance caps the score at 4. Gap: I did not pull the 10-K/6-K waterfall lookup or the Blackstone redemption terms, and the stake size and implied value at today's price are not verified. Worth upgrading to ACTIVE if a named buyer and price at or above about C$25B emerge before H1 2027."
   }
  ]
 }

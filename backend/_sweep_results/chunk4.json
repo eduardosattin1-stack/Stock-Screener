@@ -6,6 +6,30 @@
   "watch": 3,
   "none": 147
  },
- "survivors_flagged": [],
- "verified": []
+ "survivors_flagged": [
+  {
+   "symbol": "BUR",
+   "score": 5,
+   "tier": "WATCH",
+   "lane": "dated_binary",
+   "one_line": "YPF $16.1B judgment was reversed by the 2nd Circuit on 2026-03-27 (stock -47%). Cert petition No. 26-442 is filed and Argentina's opposition went in 2026-12-02, so a Supreme Court conference is likely in Jan-2027. Cert odds are low but the payoff is lopsided after the crash; conference date not confirmed."
+  }
+ ],
+ "verified": [
+  {
+   "symbol": "BUR",
+   "score": 4,
+   "tier": "WATCH",
+   "lane": "dated_binary",
+   "catalyst": "The Supreme Court decides whether to take Burford's petition (cert No. 26-442) to restore the $16.1B YPF judgment that the 2nd Circuit reversed on 2026-03-27.",
+   "dated_milestone": "Cert conference likely Jan-2027, given Argentina's brief in opposition went in 2026-12-02 (from the triage claim, not confirmed). Next date to watch: the conference date posted on the Supreme Court docket for 26-442. The petition is either granted or denied at or soon after that conference.",
+   "instrument": "BUR common (NYSE). $3.04, market cap $668M, 52-week range $2.86-$10.10.",
+   "bloom_gates": "G1 yes: the counterparties are named (Argentina/YPF, and the Supreme Court as decider). G2 no: nothing is committed, since a cert grant is discretionary and grants are rare. G3 partial: the $16.1B judgment is a specific number, but Burford's net share after third-party interests, interest and collection risk was not re-derived this pass.",
+   "edge": "L-M. Run-up from the pre-catalyst base: NEGATIVE. The stock fell about 47% on the 2026-03-27 reversal and has kept falling to $3.04, near its 52-week low of $2.86, so none of the cert option has been harvested. Remaining capture: a grant could plausibly re-rate the equity by something like +50-100%. That is a judgement figure, not provenance-checked. Full reinstatement would be worth multiples of today's $668M market cap, but it is years away and depends on collecting from a sovereign. A denial is mostly priced already (est. -10-20%). Cert odds are low, roughly 5-10%. The capital structure was NOT verified: about $2B+ of senior debt, including $300M of 8% senior secured notes priced 2026-09-14, sits ahead of the common. So the size of the payoff on a grant is unproven, and the score is capped at 4 under the numerator-provenance rule.",
+   "primary_source": "FMP quote BUR 2026-12-21 ($3.04, market cap $667.6M, 52-week high/low $10.10/$2.86). Burford press releases: senior secured notes pricing 2026-09-14; 3Q26 results 2026-11-04 (debt reduced $100M); MarketBeat consensus target $4.12 (2026-11-23). Cert petition 26-442 and the 2026-12-02 opposition brief come from the triage claim and were not verified against supremecourt.gov.",
+   "verdict": null,
+   "kill_fact": null,
+   "analysis": "The event is forward and unfired, and it is deeply unpriced: the stock is at $3.04, near its 52-week low, after a 47% fall on the March reversal, and analysts' average target is $4.12. But it is a low-probability discretionary cert grant whose conference date is not confirmed. Even a grant only reopens the merits; it pays nothing directly. Verification gap: the web search budget was exhausted, so the cert docket (26-442, the 2026-12-02 opposition brief, the conference date) and the latest 10-Q/10-K waterfall were NOT independently checked. FMP news from 2026-10 to 2026-12 shows only routine items: 3Q26 results with $100M of debt paid down, an IR hire, a board appointment. Keep on WATCH and re-score once the docket shows a distribution date and the YPF net entitlement has been re-derived against senior debt."
+  }
+ ]
 }

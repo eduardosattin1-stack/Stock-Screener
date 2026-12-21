@@ -1,57 +1,79 @@
 {
  "chunk": "1 (A-AMN)",
- "scanned": 150,
+ "scanned": 149,
  "scan_distribution": {
   "active": 0,
-  "watch": 4,
-  "none": 146
+  "watch": 6,
+  "none": 143
  },
  "survivors_flagged": [
+  {
+   "symbol": "ABUS",
+   "score": 5,
+   "tier": "WATCH",
+   "lane": "deal_litigation",
+   "one_line": "Federal Circuit ruling on Moderna's Section 1498 appeal (argued 2026-11-05) is pending; it decides a contingent payment of up to $1.3B, owed within 90 days of an affirmance and pro-rated if the ruling is split. Ruling window is likely Q1-Q2 2027; the $950M upfront payment has already been paid."
+  },
   {
    "symbol": "AGIO",
    "score": 5,
    "tier": "WATCH",
-   "lane": "dated_binary",
-   "one_line": "Mitapivat sickle-cell sNDA: PDUFA moved to 2027-02-01 after a REMS-related major amendment. Stock fell 18% ($37->$31) and the company says it is in labeling talks, so the binary is de-rated and still about 10 weeks out. Drug already approved in two indications."
+   "lane": "pdufa_binary",
+   "one_line": "Mitapivat sickle-cell sNDA PDUFA moved to 2027-02-01 after a major amendment over REMS; stock fell ~18% on the delay, so the binary is partly de-rated. Agios says it is in labeling talks."
   },
   {
-   "symbol": "ALVO",
+   "symbol": "AIV",
    "score": 5,
    "tier": "WATCH",
-   "lane": "binary_regulatory",
-   "one_line": "FDA decisions on AVT05 (golimumab), AVT06 (aflibercept) and AVT16 expected Q4 2026, about early Dec if six months from the Jun-4 resubmission. Reykjavik inspection closed VAI in Jul and the DSM2 suite was approved in Oct, so CRL risk is lower. Stock already jumped 19% on the resubmission, so this is mid-arc and partly priced."
+   "lane": "capital_return",
+   "one_line": "Plan of sale and liquidation approved 2026-02-06; $1.45, $1.30 and $0.40 distributions already paid against a $5.75-7.10 estimate. The rest depends on land and development sales, with no firm date; status after June 2026 not checked (search budget ran out)."
   }
  ],
  "verified": [
   {
+   "symbol": "ABUS",
+   "score": 6,
+   "tier": "WATCH",
+   "lane": "deal_litigation",
+   "catalyst": "A Federal Circuit ruling on Moderna's Section 1498 appeal (argued 2026-11-05) decides a contractual contingent payment of up to $1.3B to Arbutus/Genevant. Arbutus's share appears to be about 19%, or roughly $245M gross, about $1.5-1.6 per share against a $4.13 price.",
+   "dated_milestone": "Oral argument held 2026-11-05. The Federal Circuit decision has no fixed date; typical timing puts it in Q1-Q2 2027. Payment is due within 90 days of an affirmance and is pro-rated if the ruling is split. Next hard date: Q4/FY2026 results, about early March 2027.",
+   "instrument": "ABUS common (NASDAQ)",
+   "bloom_gates": "G1 (Moderna is the named counterparty; Federal Circuit), G2 (signed settlement: contingent payment up to $1.3B within 90 days of an affirmance), G3 (about $245M gross to Arbutus, about 39% of a $633M market cap). G3 is only partly verified: the ~19% share is inferred from the $179.1M Arbutus net out of the $950M upfront.",
+   "edge": "M. Run-up from the pre-catalyst base is about -12.5% (1Y), -17.4% (3M) and -14% YTD (FMP quote-change 2026-12-21). The stock trades below the $5.00-5.75 Dutch-tender range and below its 200-day average of $4.47, so nothing has been harvested. Remaining to a full affirmance is about +36-39%: roughly $230-245M net, or $1.5-1.6/share on about 153M shares, against $4.13. At a coin-flip probability the expected gain is about +18%. The outcome is a binary legal call with no fixed date, so the edge is medium, not high.",
+   "primary_source": "Arbutus Q3-2026 results press release, GlobeNewswire 2026-11-10 (cash $337.5M incl. $67.3M Genevant dividend; headline only, the full text returned a 403); Seeking Alpha 2026-10-08 ($179.1M Arbutus net from the Moderna settlement; 46M-share buyback); Arbutus tender final results, GlobeNewswire 2026-10-01; FMP quote 2026-12-21 ($4.13, market cap $633.1M).",
+   "verdict": null,
+   "kill_fact": null,
+   "analysis": "The event is real and contractual: Moderna owes up to $1.3B within 90 days of an affirmance in the Section 1498 appeal (argued 2026-11-05). Arbutus's net share is about 19% because Genevant/Roivant splits the proceeds. A Seeking Alpha piece dated 2026-10-08 puts Arbutus's net take from the $950M upfront at $179.1M; applying that share to the contingent gives about $245M gross. Arbutus has no preferred stock or debt ahead of the common, so this passes the numerator check. The share was re-derived from the upfront split, not taken from an analyst target. The stock is down 12.5% over the year, sits below the $5.00-5.75 tender range, and carries a $633M market cap against $337.5M cash at 2026-09-30 (before the $230M tender was paid), so the contingent looks largely unpriced. Gaps: the exact Arbutus/Genevant split of the contingent, tax and fee drag, and post-tender cash were not confirmed from the 10-Q (the 403 blocked the PR fetch, and the web-search budget was used up). A Federal Circuit reversal pays nothing. The ruling date is a window, not a date, so this stays WATCH rather than ACTIVE."
+  },
+  {
    "symbol": "AGIO",
    "score": 5,
    "tier": "WATCH",
-   "lane": "dated_binary",
-   "catalyst": "FDA decision on the mitapivat sickle-cell sNDA (accelerated approval, Priority Review) by the extended PDUFA goal date of 2027-02-01. The FDA extended the date after it classed Agios' answer to its question on whether a REMS is needed as a major amendment. Agios says it is launch-ready and in labeling talks.",
-   "dated_milestone": "PDUFA 2027-02-01 (original date 2026-11-01, extended on 2026-10-30). Before that: ASH 2026 in early December, with new mitapivat sickle-cell data.",
-   "instrument": "AGIO common stock (NASDAQ). Last $28.76, market cap $1.72B, $907M cash at 9/30/26, so about $15/share in cash and about $0.8B EV.",
-   "bloom_gates": "G1: yes, FDA is the named counterparty. G2: yes, the PDUFA date of 2027-02-01 is a concrete regulatory commitment. G3: partial. The de-rating can be measured (pre-delay about $37, now $28.76), but the commercial size of a sickle-cell label that carries a REMS and missed the pain-crisis endpoint is not a hard figure.",
-   "edge": "M-. Run-up from the pre-catalyst base is about -22%, not a gain: the stock was about $37 before the 10/30 delay and is $28.76 now, below the $31 the triage quoted. It had also fallen about 29% in the three months to early October on the tebapivat setbacks. So nothing has been harvested, and the residual is all de-rating. Remaining capture is about +29% to roughly $37 on an approval with REMS, against about -20 to -25% to roughly $22-23 on a CRL (the stock still holds the thalassemia and PKD franchises, about $220M annualized, plus about $15/share in cash). Taking about 70% for approval, the probability-weighted value is about $32.5, roughly +13%. Reward/risk is about 1.2-1.4x. The FDA's concern is safety and REMS, not efficacy, and the liver-monitoring REMS already exists for AQVESME. That is the argument that the market over-discounts. Against it, the sickle-cell efficacy is mixed (pain-crisis endpoint missed, transfusion benefit shown), so even an approval may bring only modest uptake.",
-   "primary_source": "Agios press release 2026-10-30, 'New PDUFA Goal Date of February 1, 2027' (GlobeNewswire). Agios Q3 2026 results 2026-11-05 (GlobeNewswire). FMP quote 2026-11-20 ($28.76).",
+   "lane": "pdufa_binary",
+   "catalyst": "FDA decision on the mitapivat sickle-cell sNDA (accelerated approval, Priority Review), with a PDUFA goal date of 2027-02-01. The date was extended three months after Agios's reply to an FDA question on whether a REMS is needed was classed as a major amendment.",
+   "dated_milestone": "PDUFA 2027-02-01 (original date 2026-11-01, extended on 2026-10-30). Next marker: any update on labeling or REMS terms, or the Q4/FY26 results in roughly late Jan to Feb 2027.",
+   "instrument": "AGIO common (NASDAQ), $30.04 on 2026-12-21; market cap about $1.80B",
+   "bloom_gates": "G1 yes: the counterparty is the FDA, and Agios is in labeling talks that include elements of a possible REMS. G2 yes: a statutory PDUFA goal date of 2027-02-01. G3 partial: the drop on the delay day ($37.23 to $30.55, -17.9%, about $400M of market value) has not come back. The stock trades near the post-delay level, so the value of an approval is largely not in the price, but the remaining figure is my estimate rather than a disclosed one.",
+   "edge": "M. (a) Run-up: none from the pre-event base. The stock was $37.23 on 2026-10-29 before the delay and is $30.04 now (-19%). It is up only +6% from the post-delay low of $28.27 (2026-11-05). (b) Remaining: about +25% to +27% to a favorable-resolution value of about $37.5-38, which is simply the pre-delay level restored; a light REMS label could push it higher. The downside on a CRL is about $22-23 (-25%), with cash near $14/share as the floor plus a thalassemia franchise running at about $220M a year in revenue. At an assumed ~70% approval odds the expected value is about $33.5, or +11%. That is a real but modest edge with a symmetric-looking risk, and the edge relies on unverified assumptions.",
+   "primary_source": "Agios press release, 2026-10-30, \"New PDUFA Goal Date of February 1, 2027 ... in Labeling Discussions with FDA\" (GlobeNewswire). Agios Q3 2026 results, 2026-11-05 ($907.0M cash; mitapivat revenue $55.4M). FMP EOD prices for 2026-10-29 ($37.23) and 2026-10-30 ($30.55), and FMP quote for 2026-12-21 ($30.04).",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "Verified from primary sources. On 2026-10-30 the FDA extended the mitapivat sickle-cell PDUFA to 2027-02-01 after it classed Agios' REMS information response as a major amendment, and Agios says it is in labeling talks that include possible REMS elements. The Q3 release on 2026-11-05 confirms $55.4M quarterly mitapivat revenue and $907M in cash. The event is real, dated, forward, unfired and not a macro bet, and the stock trades below its pre-delay base, so nothing is harvested. The score stays at 5 because the upside on approval is moderate (about +29%) against a meaningful CRL downside, mixed efficacy limits the commercial value of a sickle-cell label with a REMS, and the binary is about 10 weeks out. Gap: the web-search budget was exhausted, so the approval probability, share count and any debt were not checked against the 10-Q. No capital-structure provenance was needed because this is a binary lane with no derived SoP numerator, but the cash figure is taken from the press release."
+   "analysis": "The flag is confirmed by Agios's own press releases. The FDA asked whether mitapivat in sickle cell needs a REMS, and Agios's answer was classed as a major amendment, which moved the PDUFA date from 2026-11-01 to 2027-02-01. The stock fell 17.9% on 2026-10-30, and Agios says it is launch-ready and in labeling talks. The event has not fired and is not priced: AGIO trades at the post-delay level ($30.04), and there was $907M of cash at 2026-09-30 (about $15/share) against a $1.8B market cap. The thalassemia drug AQVESME already sells under a REMS (619 prescriptions; Q3 mitapivat revenue $55.4M), which suggests a REMS does not kill the product, though it may slow sickle-cell uptake. This lane is a regulatory binary, not a derived sum-of-parts, and no preferred stock or debt waterfall is in play. However, I did not pull the 10-Q, and the cash burn since Q3, the approval odds and the post-approval value are my estimates. The web search budget was used up, so only FMP data was used."
   },
   {
-   "symbol": "ALVO",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "binary_regulatory",
-   "catalyst": "FDA decisions on the AVT05 (golimumab, Simponi), AVT06 (aflibercept 2mg, Eylea) and AVT03 (denosumab) biosimilar BLAs, all expected in December 2026 after the Reykjavik site cleared VAI.",
-   "dated_milestone": "FDA action dates in December 2026; management said \"December\" on the Q3 call of 2026-11-11/12, no exact BsUFA day disclosed. Next: the December FDA letters, then the Simponi preliminary-injunction ruling that gates the AVT05 launch.",
-   "instrument": "ALVO common (NASDAQ), $4.29 on 2026-11-20",
-   "bloom_gates": "G1 (FDA is the named counterparty on 3 filed BLAs) + G2 (dated December action). G3 not met: there is no contractual figure. The approval value is a judgement re-rating, and the $8.50 consensus target was NOT re-derived.",
-   "edge": "M. The event is real, dated and unfired. The site risk is retired (FDA closed the Reykjavik inspection as VAI on 2026-07-29, and the DS suites were approved 2026-10-05 and 10-20), so CRL odds are lower than a typical binary. Run-up from the pre-catalyst base: +37% ($3.14 close on 2026-06-03, the day before the resubmission, to $4.29). Remaining to my favorable-resolution value (~$5.30, a reclaim of the 50-day average / post-approval re-rate): about +24%. The downside to the pre-event base (~$3.00-3.14) is about -27%. The stock has already given back the move from its $6.53 high after the Q3 miss, so this is NOT mostly harvested, but the payoff is roughly symmetric (RR ~0.8; probability-weighted at ~75% approval, about +10%).",
-   "primary_source": "Alvotech Q3/9M results press release, GlobeNewswire 2026-11-11, and the Q3 call summary, MarketBeat 2026-11-12 (December FDA decisions, cash $61M, low-end guidance). Also the FDA VAI inspection closure, GlobeNewswire 2026-07-29, and FMP quote/EOD price history to 2026-11-20 (pre-event close $3.14 on 2026-06-03).",
+   "symbol": "AIV",
+   "score": 3,
+   "tier": "NONE",
+   "lane": "capital_return",
+   "catalyst": "Aimco's shareholder-approved plan of sale and liquidation pays further liquidating distributions as the remaining stabilized, lease-up and development assets (34th Street, North Bethesda/DC) are sold. No sale or distribution is announced with a firm date.",
+   "dated_milestone": "Plan approved 2026-02-06. Paid so far: $1.45 (ex 2026-02-27), $1.30 (ex 2026-06-04) and $0.40 per the triage (FMP's dividend feed does not list it, so its date is unconfirmed). Next milestone: none dated. The FY2026 10-K/Q4 update (about Feb-Mar 2027) would be the next revision of the estimate.",
+   "instrument": "AIV common (NYSE), $1.22 on 2026-12-21, market cap about $178M",
+   "bloom_gates": "G2 only, and partly. The plan of liquidation is a concrete commitment, but no buyer is named (G1 fails) and no sale price or remaining distribution is fixed (G3 fails). The remaining range is a company estimate that has been revised down and has no date.",
+   "edge": "L. Remaining distributions were estimated at $2.15-3.45 a share as of 2026-11-27, excluding the $2.75 already paid. If the $0.40 was paid out of that range after Nov 27 (the price fell from $1.46 to $1.22, which fits), the undiscounted residual is about $1.75-3.05. That is +43% to +150% from $1.22, about +96% at the midpoint. Discounted for timing and execution, though, the residual is roughly what the price already says: SA put the present value at $1.51 when the stock was $1.46, about $1.11 after the $0.40. The market implies a 7.5-8% cap rate against about 6% in the company's estimate, and Aimco is a forced seller with a thin buyer pool. Run-up from the pre-catalyst base: none. Total return from before the plan was announced cannot be measured from the data I pulled; the price is down from a $6.04 52-week high that included the distributions, and it fell from about $2.81 (200-day average) to $1.22 as cash went out. Remaining capture: +43% to +150% undiscounted, about 0-10% on a present-value basis.",
+   "primary_source": "FMP quote AIV 2026-12-21 ($1.22); FMP dividends-company AIV ($1.45 ex 2026-02-27; $1.30 ex 2026-06-04); Seeking Alpha 'Aimco: The Liquidation Discount Comes With A Moving Finish Line' 2026-11-27 (remaining $2.15-3.45, PV $1.51); Seeking Alpha 'Markets Seem To Have It Right' 2026-11-20 (implied cap rate 7.5-8% vs 6%). Q3-2026 10-Q not read (search budget used up).",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "The December FDA decisions for AVT05, AVT06 and AVT03 are confirmed, forward and unfired: no approval had been announced by 2026-11-20. Manufacturing-site risk, the cause of the earlier CRL, has been retired. The equity case is weaker than the event. Cash fell to $61M at Q3 (from $143M), interest was $37M in the quarter, FY26 guidance is now at the low end ($650M revenue / $180M adj. EBITDA, implying a heroic Q4 of ~$327M revenue), and the CFO would not rule out raising capital. The AVT05 launch also faces a pending Simponi preliminary-injunction motion, and the controlling holder pledged its shares in June 2026. I could not verify total debt or the GoldenTree loan terms from the 10-Q, because web search was exhausted and the GlobeNewswire release returned 403. So the approval value is a judgement re-rating, not a waterfall-derived one. That gap and the near-symmetric payoff keep this at WATCH 5, not ACTIVE."
+   "analysis": "The liquidation is real and moving forward: three distributions are paid and the estimate covers the rest. But none of the remaining asset sales has a named buyer or a date, and the remaining distribution range has already been cut, so the finish line keeps moving. Two November 2026 analyses (SA 11-20 and 11-27) find the stock fairly priced once forced-sale frictions, lease-up and development risk, and timing are counted, so the gap between the undiscounted estimate and the price is mostly a discount for time and risk, not a mispricing. Gaps in this check: the web search budget was used up, so I could not read the Q3-2026 10-Q directly. That means I did not confirm the current estimate range, the debt or development funding that ranks ahead of the common, or the date of the $0.40 payment. The numbers above come from FMP news summaries and FMP's dividend history."
   }
  ]
 }

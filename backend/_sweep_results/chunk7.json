@@ -2,34 +2,34 @@
  "chunk": "7 (ENPH-FR)",
  "scanned": 150,
  "scan_distribution": {
-  "active": 0,
-  "watch": 5,
-  "none": 145
+  "active": 1,
+  "watch": 3,
+  "none": 146
  },
  "survivors_flagged": [
   {
-   "symbol": "FIP",
-   "score": 5,
-   "tier": "WATCH",
-   "lane": "capital_return_deleveraging",
-   "one_line": "The $1.52B Long Ridge sale to MARA has regulatory approval and is expected to close by the end of Nov-2026. It removes $1.16B of asset debt and pays down about $300M of parent debt (around $25-30M a year in interest saved). The deal was known since Q1 and the stock trades ~$3.5, so the setup is mid-arc; check the Series B preferred and the USD deal."
+   "symbol": "FLEX",
+   "score": 6,
+   "tier": "ACTIVE",
+   "lane": "spin_off",
+   "one_line": "Board approved Axiom (cloud/power infra) spin on 2026-12-11; record date 12-21, distribution and AXM regular-way trading on 2027-01-04, 1:1, Flex keeps 12%. The spin was announced earlier and is well covered, but the stock is about 47% off its high. Watch for post-spin forced selling in either leg and for the 12% retained-stake overhang."
   }
  ],
  "verified": [
   {
-   "symbol": "FIP",
-   "score": 3,
+   "symbol": "FLEX",
+   "score": 4,
    "tier": "WATCH",
-   "lane": "capital_return_deleveraging",
-   "catalyst": "MARA's ~$1.52B purchase of Long Ridge has regulatory approval and should close by end-Nov-2026. It removes about $1.16B of Long Ridge debt and repays about $300M of parent debt. The $255M USD Group terminal purchase also closes in Nov-2026.",
-   "dated_milestone": "Long Ridge close expected by 2026-11-30 (per the Q3 release of 2026-11-05). Next date: the closing 8-K, then Q4/FY results around late Feb 2027, which should show the first post-sale balance sheet.",
-   "instrument": "FIP common (NASDAQ)",
-   "bloom_gates": "G1 yes: named buyer, MARA Holdings. G2 yes: signed sale agreement dated 2026-04-30, regulatory approval received, closing dated end-Nov. G3 no: the debt paydown figures have been public since Q1/Q2, and closing does not create an unpriced equity figure.",
-   "edge": "L. The event is real and close, but the common gains little from it. Run-up: from the pre-deal base of $5.67 (2026-04-29) to $3.79 today is -33%, so the deal itself was sold off. The approval/Q3 leg did run: $2.94 on 2026-11-05 to $3.79, +29% in two weeks, peaking at $4.38 on 11-11. Remaining: about 0-15% to a provenance-checked SoP midpoint of roughly $4, with a range of $0 to $6 depending on the EBITDA multiple. The capital structure does not support a large re-rating.",
-   "primary_source": "FIP 8-K Ex.99.1 Q3 2026 earnings release (2026-11-05, accession 0001899883-26-000042): balance sheet at 2026-09-30; Long Ridge regulatory approval, close by end-Nov. FIP/MARA deal press releases (2026-04-30). FMP EOD prices 2026-04-20 to 2026-11-19 (close $3.79 on 2026-11-19).",
+   "lane": "spin_off",
+   "catalyst": "Flex distributes 88% of Axiom Solutions (cloud/power infrastructure, ticker AXM) 1:1 to holders of record on 2026-12-21. AXM when-issued trading runs 12-28 to 12-31 (AXMVV / FLEXV) and regular-way trading starts 2027-01-04. Flex keeps 12% and plans to sell it within two years.",
+   "dated_milestone": "Record date 2026-12-21 (today). Next: when-issued AXMVV/FLEXV prints on about 2026-12-28, then distribution and AXM regular-way trading on 2027-01-04. Later: 12% stake sale within 24 months, and Flex's 115% cash redemption guarantee on the preferred if the spin misses 2027-12-31.",
+   "instrument": "FLEX common (88.81, 2026-12-21). After the distribution, consider buying AXM on index or forced selling, or RemainCo on any orphan discount.",
+   "bloom_gates": "G2 met: a board-approved distribution with fixed record, when-issued and distribution dates and a 1:1 ratio, and an Oct-2026 $2B preferred from General Catalyst and Koch Equity Development at a $37.5B enterprise value. G1 is partial: the named preferred investors set the mark, but nobody is buying the common. G3 is not met: no contractual, currently unpriced figure. Any upside comes from where AXM trades, not from a contract.",
+   "edge": "L-M. Run-up: the pre-catalyst base (before the spin became public in mid-2026) could not be pinned down in budget. The stock rose about 26% when the Axiom name and Form 10 were announced, then fell to 88.81, 47% below the 166.86 high and below the 200-day average of 105. On today's price the event has given back more than it gained. Remaining: the mechanical sum of the parts is my own estimate and was not checked against any analyst. Start from the $37.5B preferred-round enterprise value, less about $4.4-4.6B of debt, less the $2B preferred ahead of the common (10% cash before the spin, 6% cash or 7% PIK after; liquidation preference not disclosed). That leaves about $31B of Axiom equity. With about 369M Flex shares, 88% gives roughly $74 a share, plus about $10 a share for the retained 12%. RemainCo would then be priced near $5 a share, which implies +20-40% if the mark held. But the mark is a structured-preferred headline with a Flex-guaranteed 115% redemption and 10% coupon, set in early October before the derating, so it overstates what the common is worth. The realistic remaining capture cannot be verified until AXMVV prints on 12-28.",
+   "primary_source": "Flex 8-K Ex.99 press release, board approval of the spin, 2026-12-11 (sec.gov/Archives/edgar/data/0000866374/000086637426000048). Flex 8-K, 2026-12-15 ($2B Series A preferred closed). Dealroom 2026-11-03 ($37.5B enterprise value preferred terms, $4.4B EPC Power term and bridge debt) and Dealroom (Axiom $4.565B secured credit facilities signed 2026-11-17). FMP quote, 2026-12-21: price 88.81, year high 166.86, 200-day average 104.96.",
    "verdict": null,
    "kill_fact": null,
-   "analysis": "Numerator re-derived from the 2026-09-30 balance sheet (8-K Ex.99.1). Consolidated debt is about $2.83B; about $1.53B of it is held-for-sale Long Ridge debt. After the deal and the $300M paydown, roughly $1.0B of debt should remain. Ahead of the common also sit the RailCo Series A pref at $1.4B redemption (carried $1.04B, accreting about $34M a quarter) and the Series B convertible pref at $192M redemption (carried $155M). Claims senior to the common total about $2.6B, plus about $255M more for the USD purchase. Remaining EBITDA is about $218M ex-Long Ridge annualized, plus about $58M from USD: roughly $275M. At 10-12x that is $2.75-3.3B of EV, so common equity comes out at about $0 to $0.7B, or $0 to $6 a share, against a $448M market cap (118.2M shares). The midpoint is about where the stock trades. Scoring the equity, not the event (capped at 4, scored 3). Closing de-risks the balance sheet, but at redemption value the pref stack takes most of the remaining value. The upside depends on the Series A redemption/refinancing and on rail and terminal growth, not on this closing. Gaps: the 10-Q was not read, so the Series A PIK/accrual terms, the exact Long Ridge net proceeds, and the RailCo pref covenants on proceeds are unverified. Accrued unpaid RailCo pref dividends of about $121M were reported secondhand."
+   "analysis": "The spin is real, firmly dated and unfired: AXM starts regular-way trading on 2027-01-04. The upside cannot be re-derived from the capital structure, though. The only valuation anchor is a $37.5B enterprise value set by a $2B convertible preferred with downside protection (10% coupon, Flex-guaranteed 115% redemption), so it is not a clean mark for the common. The $4.4-4.6B of Axiom term and bridge debt, partly used to fund a cash dividend to Flex, and the PIK-accruing preferred both sit ahead of AXM holders. Under the numerator-provenance rule I score the equity, not the event, and cap the score at 4. Known overhangs work against a quick rerating: post-spin index and mandate selling in AXM, and the 12% retained stake to be sold within two years. The setup to watch is the when-issued prints from 12-28 (AXMVV vs FLEXV); a wide orphan discount on either leg after 01-04 would justify re-scoring. Gaps: RemainCo debt and guidance, the preferred's liquidation preference and conversion price, and the pre-announcement price base were not checked within the ~6-lookup budget."
   }
  ]
 }
