@@ -797,7 +797,10 @@ def exits_block(picks, quotes, thesis_break, fair_value=None):
         sym = p["symbol"]
         px = (quotes.get(sym) or {}).get("price")
         tb = thesis_break(p)
-        valid = isinstance(tb, (int, float)) and isinstance(px, (int, float)) and 0 < tb < px
+        # 2026-12-22: `0 < tb < px` called a BREACHED floor invalid, so EXIT_REVIEW below could never fire.
+        # The guard is for unit slips only, the same band as the fair value.
+        valid = (isinstance(tb, (int, float)) and isinstance(px, (int, float)) and tb > 0 and px > 0
+                 and 0.2 < tb / px < 5)
         fv = fair_value(p) if fair_value else None
         # fair value must be a positive number in the SAME ballpark as the quote - this is the guard
         # that catches unit/currency slips (a 21 "target" on a $291 stock, an 8 on a 7,310 yen name).

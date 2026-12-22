@@ -1,0 +1,821 @@
+{
+ "000270.KS|2026-11-16": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-11-16",
+  "levels": [
+   {
+    "from": "2026-11-16",
+    "px": 80000.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 80000.0,
+  "source": "book record at purchase",
+  "source_date": "2026-11-16",
+  "symbol": "000270.KS"
+ },
+ "0175.HK|2026-12-14": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-12-14",
+  "levels": [
+   {
+    "from": "2026-12-14",
+    "px": 10.5,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 10.5,
+  "source": "book record at purchase",
+  "source_date": "2026-12-14",
+  "symbol": "0175.HK"
+ },
+ "1698.HK|2026-08-31": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-08-31",
+  "levels": [
+   {
+    "from": "2026-08-31",
+    "px": 33.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 33.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-08-31",
+  "symbol": "1698.HK"
+ },
+ "2020.HK|2026-08-31": {
+  "adj_through": "2026-08-31",
+  "decision_date": "2026-08-31",
+  "levels": [],
+  "source": "",
+  "source_date": "",
+  "symbol": "2020.HK",
+  "unusable": "no exit price on record at purchase"
+ },
+ "2601.HK|2026-11-30": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-11-30",
+  "levels": [
+   {
+    "from": "2026-11-30",
+    "px": 22.5,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 22.5,
+  "source": "book record at purchase",
+  "source_date": "2026-11-30",
+  "symbol": "2601.HK"
+ },
+ "2618.HK|2026-10-19": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-10-19",
+  "levels": [
+   {
+    "from": "2026-10-19",
+    "px": 7.6,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 7.6,
+  "source": "book record at purchase",
+  "source_date": "2026-10-12",
+  "symbol": "2618.HK"
+ },
+ "9980.HK|2026-09-29": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-09-29",
+  "levels": [
+   {
+    "from": "2026-09-29",
+    "px": 82.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 82.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-09-29",
+  "symbol": "9980.HK"
+ },
+ "ADBE|2026-06-14": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-14",
+  "levels": [
+   {
+    "from": "2026-06-14",
+    "px": 165.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 165.0,
+  "source": "book record at purchase",
+  "source_date": "2026-06-14",
+  "symbol": "ADBE"
+ },
+ "ADBE|2026-12-07": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-12-07",
+  "levels": [
+   {
+    "from": "2026-12-07",
+    "px": 178.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 178.0,
+  "source": "book record at purchase",
+  "source_date": "2026-12-07",
+  "symbol": "ADBE"
+ },
+ "ANF|2026-06-08": {
+  "adj_through": "2026-06-10",
+  "decision_date": "2026-06-08",
+  "levels": [],
+  "source": "book record 2-4 days after purchase",
+  "source_date": "2026-06-10",
+  "symbol": "ANF",
+  "unusable": "exit price 76 was not below the purchase price 75.34"
+ },
+ "APP|2026-08-31": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-08-31",
+  "levels": [
+   {
+    "from": "2026-08-31",
+    "px": 159.5,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 159.5,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-08-31",
+  "symbol": "APP"
+ },
+ "BCRX|2026-08-10": {
+  "adj_through": "2026-08-10",
+  "decision_date": "2026-08-10",
+  "levels": [],
+  "source": "",
+  "source_date": "",
+  "symbol": "BCRX",
+  "unusable": "no exit price on record at purchase"
+ },
+ "BCRX|2026-11-25": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-11-25",
+  "levels": [
+   {
+    "from": "2026-11-25",
+    "px": 6.35,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 6.35,
+  "source": "book record at purchase",
+  "source_date": "2026-11-25",
+  "symbol": "BCRX"
+ },
+ "BKNG|2026-06-08": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-08",
+  "levels": [
+   {
+    "from": "2026-06-08",
+    "px": 125.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 125.0,
+  "source": "book record 2-4 days after purchase",
+  "source_date": "2026-06-10",
+  "symbol": "BKNG"
+ },
+ "BSX|2026-07-21": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-07-21",
+  "levels": [
+   {
+    "from": "2026-07-21",
+    "px": 41.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 41.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-07-21",
+  "symbol": "BSX"
+ },
+ "CMCSA|2026-06-08": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-08",
+  "levels": [
+   {
+    "from": "2026-06-08",
+    "px": 21.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 21.0,
+  "source": "book record 2-4 days after purchase",
+  "source_date": "2026-06-10",
+  "symbol": "CMCSA"
+ },
+ "CMCSA|2026-06-21": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-21",
+  "levels": [
+   {
+    "from": "2026-06-21",
+    "px": 18.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 18.0,
+  "source": "book record at purchase",
+  "source_date": "2026-06-21",
+  "symbol": "CMCSA"
+ },
+ "CTSH|2026-07-02": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-07-02",
+  "levels": [
+   {
+    "from": "2026-07-02",
+    "px": 34.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 34.0,
+  "source": "book record at purchase",
+  "source_date": "2026-07-02",
+  "symbol": "CTSH"
+ },
+ "DECK|2026-07-17": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-07-17",
+  "levels": [
+   {
+    "from": "2026-07-17",
+    "px": 88.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 88.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-07-17",
+  "symbol": "DECK"
+ },
+ "DECK|2026-08-10": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-08-10",
+  "levels": [
+   {
+    "from": "2026-08-10",
+    "px": 79.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 79.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-08-10",
+  "symbol": "DECK"
+ },
+ "DECK|2026-11-02": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-11-02",
+  "levels": [
+   {
+    "from": "2026-11-02",
+    "px": 72.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 72.0,
+  "source": "book record at purchase",
+  "source_date": "2026-11-02",
+  "symbol": "DECK"
+ },
+ "DNLM.L|2026-09-07": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-09-07",
+  "levels": [
+   {
+    "from": "2026-09-07",
+    "px": 690.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 690.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-09-07",
+  "symbol": "DNLM.L"
+ },
+ "DUE.DE|2026-08-24": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-08-24",
+  "levels": [
+   {
+    "from": "2026-08-24",
+    "px": 13.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 13.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-08-24",
+  "symbol": "DUE.DE"
+ },
+ "EEFT|2026-06-08": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-08",
+  "levels": [
+   {
+    "from": "2026-06-08",
+    "px": 58.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 58.0,
+  "source": "book record 2-4 days after purchase",
+  "source_date": "2026-06-10",
+  "symbol": "EEFT"
+ },
+ "EPAM|2026-06-21": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-21",
+  "levels": [
+   {
+    "from": "2026-06-21",
+    "px": 60.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 60.0,
+  "source": "book record at purchase",
+  "source_date": "2026-06-21",
+  "symbol": "EPAM"
+ },
+ "GLOB|2026-06-14": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-14",
+  "levels": [
+   {
+    "from": "2026-06-14",
+    "px": 31.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 31.0,
+  "source": "book record at purchase",
+  "source_date": "2026-06-14",
+  "symbol": "GLOB"
+ },
+ "HRB|2026-06-08": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-08",
+  "levels": [
+   {
+    "from": "2026-06-08",
+    "px": 32.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 32.0,
+  "source": "book record 2-4 days after purchase",
+  "source_date": "2026-06-10",
+  "symbol": "HRB"
+ },
+ "HRB|2026-06-21": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-21",
+  "levels": [
+   {
+    "from": "2026-06-21",
+    "px": 30.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 30.0,
+  "source": "book record at purchase",
+  "source_date": "2026-06-21",
+  "symbol": "HRB"
+ },
+ "HRMY|2026-06-21": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-21",
+  "levels": [
+   {
+    "from": "2026-06-21",
+    "px": 33.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 33.0,
+  "source": "book record at purchase",
+  "source_date": "2026-06-21",
+  "symbol": "HRMY"
+ },
+ "INCH.L|2026-10-12": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-10-12",
+  "levels": [
+   {
+    "from": "2026-10-12",
+    "px": 546.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 546.0,
+  "source": "book record at purchase",
+  "source_date": "2026-10-12",
+  "symbol": "INCH.L"
+ },
+ "INGR|2026-06-08": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-08",
+  "levels": [
+   {
+    "from": "2026-06-08",
+    "px": 95.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 95.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-06-08",
+  "symbol": "INGR"
+ },
+ "KARE.AT|2026-08-24": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-08-24",
+  "levels": [
+   {
+    "from": "2026-08-24",
+    "px": 345.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 345.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-08-24",
+  "symbol": "KARE.AT"
+ },
+ "LNC|2026-07-02": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-07-02",
+  "levels": [
+   {
+    "from": "2026-07-02",
+    "px": 33.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 33.0,
+  "source": "book record at purchase",
+  "source_date": "2026-07-02",
+  "symbol": "LNC"
+ },
+ "LRN|2026-08-10": {
+  "adj_through": "2026-08-10",
+  "decision_date": "2026-08-10",
+  "levels": [],
+  "source": "",
+  "source_date": "",
+  "symbol": "LRN",
+  "unusable": "no exit price on record at purchase"
+ },
+ "MGNS.L|2026-10-26": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-10-26",
+  "levels": [
+   {
+    "from": "2026-10-26",
+    "px": 3345.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 3345.0,
+  "source": "book record at purchase",
+  "source_date": "2026-10-26",
+  "symbol": "MGNS.L"
+ },
+ "MMS|2026-06-14": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-14",
+  "levels": [
+   {
+    "from": "2026-06-14",
+    "px": 51.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 51.0,
+  "source": "book record at purchase",
+  "source_date": "2026-06-14",
+  "symbol": "MMS"
+ },
+ "MMS|2026-08-10": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-08-10",
+  "levels": [
+   {
+    "from": "2026-08-10",
+    "px": 46.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 46.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-08-10",
+  "symbol": "MMS"
+ },
+ "MMS|2026-09-22": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-09-22",
+  "levels": [
+   {
+    "from": "2026-09-22",
+    "px": 42.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 42.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-09-22",
+  "symbol": "MMS"
+ },
+ "NTES|2026-06-17": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-17",
+  "levels": [
+   {
+    "from": "2026-06-17",
+    "px": 113.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 113.0,
+  "source": "book record 2-4 days after purchase",
+  "source_date": "2026-06-21",
+  "symbol": "NTES"
+ },
+ "ODF.OL|2026-08-31": {
+  "adj_through": "2026-08-31",
+  "decision_date": "2026-08-31",
+  "levels": [],
+  "source": "",
+  "source_date": "",
+  "symbol": "ODF.OL",
+  "unusable": "no exit price on record at purchase"
+ },
+ "PETR3.SA|2026-08-31": {
+  "adj_through": "2026-08-31",
+  "decision_date": "2026-08-31",
+  "levels": [],
+  "source": "",
+  "source_date": "",
+  "symbol": "PETR3.SA",
+  "unusable": "no exit price on record at purchase"
+ },
+ "PLX.PA|2026-06-17": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-17",
+  "levels": [
+   {
+    "from": "2026-06-17",
+    "px": 9.2,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 9.2,
+  "source": "book record at purchase",
+  "source_date": "2026-06-15",
+  "symbol": "PLX.PA"
+ },
+ "POOL|2026-07-27": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-07-27",
+  "levels": [
+   {
+    "from": "2026-07-27",
+    "px": 178.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 178.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-07-27",
+  "symbol": "POOL"
+ },
+ "PRDO|2026-06-17": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-17",
+  "levels": [
+   {
+    "from": "2026-06-17",
+    "px": 29.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 29.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-06-17",
+  "symbol": "PRDO"
+ },
+ "SAN.PA|2026-08-10": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-08-10",
+  "levels": [
+   {
+    "from": "2026-08-10",
+    "px": 67.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 67.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-08-10",
+  "symbol": "SAN.PA"
+ },
+ "SAX.DE|2026-06-08": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-08",
+  "levels": [
+   {
+    "from": "2026-06-08",
+    "px": 32.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 32.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-06-08",
+  "symbol": "SAX.DE"
+ },
+ "SBSP3.SA|2026-08-24": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-08-24",
+  "levels": [
+   {
+    "from": "2026-08-24",
+    "px": 16.9,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 16.9,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-08-24",
+  "symbol": "SBSP3.SA"
+ },
+ "SCR.PA|2026-06-08": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-08",
+  "levels": [
+   {
+    "from": "2026-06-08",
+    "px": 28.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 28.0,
+  "source": "book record 2-4 days after purchase",
+  "source_date": "2026-06-10",
+  "symbol": "SCR.PA"
+ },
+ "SCR.PA|2026-06-21": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-21",
+  "levels": [
+   {
+    "from": "2026-06-21",
+    "px": 27.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 27.0,
+  "source": "book record at purchase",
+  "source_date": "2026-06-21",
+  "symbol": "SCR.PA"
+ },
+ "STRA|2026-11-25": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-11-25",
+  "levels": [
+   {
+    "from": "2026-11-25",
+    "px": 45.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 45.0,
+  "source": "book record at purchase",
+  "source_date": "2026-11-25",
+  "symbol": "STRA"
+ },
+ "SWON.SW|2026-11-16": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-11-16",
+  "levels": [
+   {
+    "from": "2026-11-16",
+    "px": 7.51,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 7.51,
+  "source": "book record at purchase",
+  "source_date": "2026-11-16",
+  "symbol": "SWON.SW"
+ },
+ "THC|2026-06-08": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-08",
+  "levels": [
+   {
+    "from": "2026-06-08",
+    "px": 138.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 138.0,
+  "source": "book record 2-4 days after purchase",
+  "source_date": "2026-06-10",
+  "symbol": "THC"
+ },
+ "TNET|2026-06-08": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-08",
+  "levels": [
+   {
+    "from": "2026-06-08",
+    "px": 42.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 42.0,
+  "source": "book record 2-4 days after purchase",
+  "source_date": "2026-06-10",
+  "symbol": "TNET"
+ },
+ "UHS|2026-06-10": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-10",
+  "levels": [
+   {
+    "from": "2026-06-10",
+    "px": 132.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 132.0,
+  "source": "book record at purchase",
+  "source_date": "2026-06-10",
+  "symbol": "UHS"
+ },
+ "UHS|2026-06-17": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-17",
+  "levels": [
+   {
+    "from": "2026-06-17",
+    "px": 120.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 120.0,
+  "source": "book record at purchase",
+  "source_date": "2026-06-15",
+  "symbol": "UHS"
+ },
+ "WKL.AS|2026-06-17": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-06-17",
+  "levels": [
+   {
+    "from": "2026-06-17",
+    "px": 42.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 42.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-06-17",
+  "symbol": "WKL.AS"
+ },
+ "WKL.AS|2026-08-18": {
+  "adj_through": "2026-12-22",
+  "decision_date": "2026-08-18",
+  "levels": [
+   {
+    "from": "2026-08-18",
+    "px": 57.0,
+    "why": "set at purchase"
+   }
+  ],
+  "opening_px": 57.0,
+  "source": "adverse case stated in the debate text at purchase",
+  "source_date": "2026-08-03",
+  "symbol": "WKL.AS"
+ }
+}

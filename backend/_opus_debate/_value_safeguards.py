@@ -182,6 +182,8 @@ def china_hk_limit_check(apx, held, country_of=None, limit=CHINA_HK_MAX_SEATS, t
 def _drop_number(sym, row, skeptic_verdict, fv_then):
     """The number that allows dropping a seat bought less than 56 days ago, or None."""
     row = row or {}
+    if row.get("exit_breach"):
+        return "it closed at or below the exit price set at purchase"
     if row.get("trim_line_hit"):
         return "at its trim line"
     if str(row.get("thesis_state") or "").upper() == "BROKEN":

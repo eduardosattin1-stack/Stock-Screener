@@ -233,7 +233,8 @@ def exits_block(picks, quotes, gin=None):
             return round(px * (1 + mos / 100.0), 4)
         return None
 
-    return _pc.exits_block(picks, quotes, thesis_break=lambda p: p.get("thesis_break_px"), fair_value=_fv)
+    return _pc.exits_block(picks, quotes, thesis_break=lambda p: p.get("entry_exit_px") or p.get("thesis_break_px"),
+                           fair_value=_fv)
 
 
 # ───────────────────────── Fix 1 — market-based stress ─────────────────────────
@@ -372,6 +373,23 @@ def main():
         _vs.china_hk_limit_check(apx, _pos or _already, country_of=_cc.get, memo_keys=("value_memo",))
     except Exception as _e:
         print(f"WARN value-post: Hong Kong / China seat limit skipped ({_e})")
+    # EXIT PRICE SET AT PURCHASE (2026-12-22, Bruno): breach -> warning at the top of the memo + the re-debate's
+    # answer (intact with proof / broken / unresolved). Never sells, never re-grades, never moves a seat.
+    try:
+        import _value_exit_floor as _vx
+        _xs = _vx.load()
+        _xst = _vx.status() if offline else _vx.check(store=_xs)
+
+        def _xrec(sym):
+            try:
+                return json.load(open(RES_DIR / f"{sym}.json", encoding="utf-8"))
+            except Exception:
+                return {}
+        _vx.post_check(apx, _xst, _xs, _xrec, memo_keys=("value_memo",))
+        if not offline:
+            _vx.save(_xs)
+    except Exception as _e:
+        print(f"FAIL-LOUD exit price (value): check could not run ({type(_e).__name__}: {_e})")
     picks = [p for p in apx.get("apex_basket", []) if p.get("symbol")]
     syms = [p["symbol"] for p in picks]
     quotes, weekly_rets, asof = get_market(syms, syms + ["XLY"], offline)

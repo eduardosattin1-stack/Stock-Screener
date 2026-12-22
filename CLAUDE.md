@@ -296,6 +296,27 @@ earnings / cash-flow baskets held in about 2 of 167 entries. Results: `_opus_deb
   the run archive. NOT decided, still Bruno's call: seat limits for sectors, industries, other countries and
   correlated pairs (prompt-only today).
 
+### Exit price set at purchase - value book (2026-12-22, Bruno, do not regress)
+
+`backend/_opus_debate/_value_exit_floor.py`; store `_value_exit_floors.json` (one entry per purchase).
+- **Anchor.** `entry_exit_px` is fixed when a seat opens (`thesis_break_px`, else the bear case). Bad news or a
+  re-debate NEVER lowers it - 8 of the 9 seats held on 2026-12-22 had seen it lowered since purchase. Down only for
+  a split / spin-off / special dividend; up only when a full debate after a new results release raises the bear
+  case >=15%. Copied to `positions[sym].entry_exit_px` at publish.
+- **Breach** (a daily close or the live quote at or below it): prep forces a FULL re-debate, bundle block
+  `exit_breach`, prompt step 1e asks for INTACT + buy now with primary-source solvency proof, or BROKEN. `value-post`
+  puts a warning on top of the memo; a wait grade or missing proof prints FAIL-LOUD as unresolved. **Code never sells,
+  re-grades or moves a seat.** After a proven re-affirmation it asks again on a further 10% fall. No cap on wide
+  exits (BCRX, SWON): the ordinary price-move trigger already forces a re-debate long before.
+- **Paper line** `shadow_stop` in the value payload: sold at the NEXT close, 0.2% cost, cash at 0% to the weekly
+  reset, 56-day lockout. Never replace the published NAV with it. Backfill: 51 of 57 purchases had a recoverable
+  price; ONE breached (1698.HK, which then gained 22%); paper line -0.16% vs published. No evidence either way yet.
+- **Percentage stops were tested and rejected** (57 trades, 135 wider names): no level improved the average.
+- `exits_block` could never print EXIT_REVIEW (a breached floor was classed as invalid); fixed for every book.
+- `exit_breach` is in the blind-export null list: it would tell Gemini we hold the name.
+- `weekly_opus_refresh.py` changes directory to the REAL backend on import: a scratch copy does not isolate it.
+Test: `backend/tests/test_value_exit_floor.py`
+
 ### One prose money parser (2026-12-21, do not regress)
 
 `backend/_money_prose.py` is the ONLY parser of fair-value sentences. `_numeric_core.parse_money_prose`,

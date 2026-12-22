@@ -101,7 +101,8 @@ def capture(sym, online, tmp):
 # prior_record = our last committee answer; washout = the entry level we set; second_opinion = the
 # last Gemini comparison, which quotes OUR base value (our_base_fv_px) - it was added to the bundles
 # on 2026-11-12 and leaked into the Week 47 export until 2026-11-19; dossier = our forensic dossier.
-BLIND_NULL_FIELDS = ("prior_record", "washout", "second_opinion", "dossier")
+# exit_breach = only a seat we own can carry one (2026-12-22).
+BLIND_NULL_FIELDS = ("prior_record", "washout", "second_opinion", "dossier", "exit_breach")
 # Text that must never appear in a blind attachment (checked by leak_scan after every export).
 LEAK_MARKERS = ("our_base_fv_px", "their_base_fv_px", "Margin of Safety", "answer_source")
 
