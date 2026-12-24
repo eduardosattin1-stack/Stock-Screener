@@ -64,7 +64,13 @@ with tempfile.TemporaryDirectory() as td:
                    "moderator_conclusion": "SECRET OUR VIEW", "valuation": {"base_fv_px": 333.0, "live_price": 100.0}},
                   open(os.path.join(wk, sym, "step2_skeptic", "claude_record.json"), "w"))
         json.dump({"listing": {"company": sym + " Inc"}}, open(os.path.join(wk, sym, "pick.json"), "w"))
+    # 2026-W52: a review saved with a byte-order mark was read as "not run"
+    json.dump({"verdict": "REFUTED"}, open(os.path.join(wk, "AAA", "gemini", "skeptic_on_gemini.json"), "w", encoding="utf-8-sig"))
+    open(os.path.join(wk, "BBB.HK", "gemini", "skeptic_on_gemini.json"), "w").write("{broken")
     built = bb.build(wk)
+    sv = {r["symbol"]: r["skeptic_verdict"] for r in built}
+    check("a review with a byte-order mark is read; a broken one is 'unreadable', never 'not run'",
+          sv == {"AAA": "REFUTED", "BBB.HK": "unreadable"})
     txt = open(os.path.join(wk, "blind_book", "INPUT.json"), encoding="utf-8").read()
     check("the blind input holds Gemini's numbers, not ours", len(built) == 2 and "SECRET OUR VIEW" not in txt and "333" not in txt)
     check("'CapEx' does not trip the leak check; a .HK name is flagged as Hong Kong / China",

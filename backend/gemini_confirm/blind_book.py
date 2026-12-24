@@ -85,7 +85,10 @@ def week_label(week_dir):
 
 def _load(path, default=None):
     try:
-        return json.load(open(path, encoding="utf-8"))
+        # utf-8-sig: Gemini sometimes saves with a byte-order mark. Plain utf-8 then failed silently and a
+        # REFUTED review was handed to the picker as "not run" (CURY.L, 2026-W52).
+        with open(path, encoding="utf-8-sig") as f:
+            return json.load(f)
     except Exception:
         return default
 
@@ -193,7 +196,12 @@ def build(week_dir):
         if not (fv and px and fv > 0 and px > 0 and 0.2 < fv / px < 5):
             skipped.append((sym, "no usable fair value / price"))
             continue
-        sk = _load(os.path.join(os.path.dirname(d), "skeptic_on_gemini.json"), {}) or {}
+        sk_f = os.path.join(os.path.dirname(d), "skeptic_on_gemini.json")
+        sk = _load(sk_f)
+        if not isinstance(sk, dict):
+            if os.path.exists(sk_f):
+                print(f"  WARN: {sym} has a review file that cannot be read - passed on as unreadable, not as 'not run'")
+            sk = {"verdict": "unreadable"} if os.path.exists(sk_f) else {}
         rows.append({
             "symbol": sym,
             "company": ((_load(os.path.join(week_dir, sym, "pick.json"), {}) or {}).get("listing") or {}).get("company"),
