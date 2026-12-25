@@ -16,3 +16,8 @@ backend/*.bak_*
 backend/*.broken_*
 backend/patch_*.py
 backend/spot_check_*.py
+
+# Three-vote check: self-contained debate folders, rebuilt every week (results are kept in _blind_repeat)
+/_packs/
+/backend/_opus_debate/_three_votes_jobs.json
+/backend/_opus_debate/_three_votes_workflow.js

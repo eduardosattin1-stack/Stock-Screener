@@ -317,6 +317,19 @@ earnings / cash-flow baskets held in about 2 of 167 entries. Results: `_opus_deb
 - `weekly_opus_refresh.py` changes directory to the REAL backend on import: a scratch copy does not isolate it.
 Test: `backend/tests/test_value_exit_floor.py`
 
+### Three-vote check on the value seats (2026-12-25, Bruno; paper only)
+
+`backend/gemini_confirm/three_votes.py` (runbook STEP 3D2): `build` -> Workflow -> `collect` -> `score`. Every value
+seat is debated three more times from the week's blind export (no earlier answer), at the published price; votes,
+majority and middle fair value go to `_opus_debate/_three_votes_ledger.jsonl` beside the published grade.
+- **Paper only.** No pipeline step reads the ledger. Whether a majority should ever replace the continuity rule
+  (step 1c of the debate prompt) is Bruno's call, after the score has enough weeks.
+- Vote letters go through the pipeline's own `derive_grade`, so they compare like for like. The votes skip the skeptic.
+- Votes run in `/_packs/` (git-ignored) and are audited from the agents' transcripts: one that opened a record of
+  ours, another vote, memory or git history is dropped and queued again.
+- **Never write a vote result, or an expectation about one, in this file or in MEMORY.md**: debate agents load both.
+Test: `backend/tests/test_three_votes.py`.
+
 ### One prose money parser (2026-12-21, do not regress)
 
 `backend/_money_prose.py` is the ONLY parser of fair-value sentences. `_numeric_core.parse_money_prose`,
