@@ -489,7 +489,7 @@ for p in picks:
         "meets_goal": p.get("meets_goal"),
         "goal_note": p.get("goal_note"),
         "wheel": p.get("wheel"),
-        "engine": "opus-5-regime",
+        "engine": "opus-5.6-regime",
     })
 
 # ── Wheel suggestions (CSP->CC) on the regime entries — Director-tag fallback + live CSP yield ──
@@ -637,7 +637,7 @@ try:
     baskets["regime_basis"] = f"CATALYST_WATCH_REGIME.md ({_rm.group(1)} read)" if _rm else "CATALYST_WATCH_REGIME.md (date unparsed)"
 except OSError:
     baskets["regime_basis"] = "CATALYST_WATCH_REGIME.md (unreadable at publish time)"
-baskets["engine"] = "opus-5"  # Fable retired from the Director/Skeptic seats 2026-07-10 (pipeline-v3 Week 1) -- all-Opus again
+baskets["engine"] = "opus-5.6"  # Fable retired from the Director/Skeptic seats 2026-07-10 (pipeline-v3 Week 1) -- all-Opus again
 if track_summary:
     baskets["apex_tracking"] = track_summary
 baskets["weights"] = apex_weights
@@ -807,7 +807,7 @@ def _opus_overlay(sym):
         "forcing_function": rec.get("forcing_function", ""), "conviction": int(rec.get("conviction", 0) or 0),
         "value_conviction": rec.get("value_conviction"),
         "verdict": rec.get("verdict", ""), "interrogator_dossier": d, "interrogator_score": sc_i,
-        "trajectory": (tj.group(1) if tj else rec.get("trajectory", "")), "engine": "opus-5-regime",
+        "trajectory": (tj.group(1) if tj else rec.get("trajectory", "")), "engine": "opus-5.6-regime",
         "sop_fair_value": rec.get("sop_fair_value", ""), "sop_breakdown": rec.get("sop_breakdown", ""),
         "sop_bull": rec.get("sop_bull", ""), "sop_bear": rec.get("sop_bear", ""),
         "risk_reward": rec.get("risk_reward", ""), "catalyst_status": rec.get("catalyst_status", ""),
@@ -897,7 +897,7 @@ def _hist_entry(rec, dossier, date_str, ts):
         "risk_reward": rec.get("risk_reward", ""), "catalyst_status": rec.get("catalyst_status", ""),
         "catalyst_status_plain": rec.get("catalyst_status_plain", ""),
         "peer_comps_note": rec.get("peer_comps_note", ""),
-        "interrogator_dossier": dossier, "engine": "opus-5-regime",
+        "interrogator_dossier": dossier, "engine": "opus-5.6-regime",
         "risk_badge": _badge,
     }
     # Passthrough tags (when the engine stamped them): lane + carry provenance for the history view.

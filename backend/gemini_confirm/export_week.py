@@ -205,7 +205,7 @@ def adapter(mapping, writes):
     lines += [f"    {a}  ->  {b}" for a, b in mapping]
     lines += [f"- {writes}",
               "- 'FMP MCP tools' / ToolSearch / WebSearch / WebFetch / Quartr = your own web search and browsing.",
-              "- 'Claude Opus 5' = you. Ignore 'Reply exactly: DONE'.",
+              "- 'Claude Opus 5.6' = you. Ignore 'Reply exactly: DONE'.",
               "=== ORIGINAL PRODUCTION PROMPT (verbatim) ===", ""]
     return "\n".join(lines)
 

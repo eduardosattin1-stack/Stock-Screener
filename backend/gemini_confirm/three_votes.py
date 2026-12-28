@@ -286,7 +286,7 @@ def access_flags(tool, inp, own):
 def audit(jobs, root=None):
     """{n: {"found", "flags", "shared_temp"}} from the agents' own transcripts. A transcript older than
     the job's pack belongs to an earlier attempt and is ignored."""
-    out = {j["n"]: {"found": False, "flags": [], "shared_temp": False} for j in jobs}
+    out = {j["n"]: {"found": False, "flags": [], "shared_temp": False, "models": []} for j in jobs}
     own = {j["n"]: os.path.abspath(j["dir"]).replace("\\", "/") for j in jobs}
     built = {j["n"]: datetime.datetime.fromisoformat(j["built_at"]).timestamp() for j in jobs}
     want = {p.lower(): n for n, p in own.items()}
@@ -308,6 +308,10 @@ def audit(jobs, root=None):
                             out[me]["found"] = True
                         elif i > 5:
                             break
+                    if me is not None:
+                        for m in re.findall(r'"model":\s?"(claude-[^"]+)"', line):
+                            if m not in out[me]["models"]:
+                                out[me]["models"].append(m)
                     if me is None or '"tool_use"' not in line:
                         continue
                     try:
@@ -345,7 +349,7 @@ def collect():
             slot["dropped"].append({"vote": j["vote"], "why": why})
             continue
         v = vote_of(rec, spec.get("quadrant"))
-        v.update(vote=j["vote"], audited=a["found"])
+        v.update(vote=j["vote"], audited=a["found"], models=a["models"])
         slot["votes"].append(v)
         if not a["found"]:
             unaudited.append(f"{j['n']} {j['symbol']}")
