@@ -2360,7 +2360,16 @@
      "Re-check ATM usage at the mid-November 10-Q; if heavy issuance shrinks the win-leg per-share value below ~$9.50, re-underwrite before adding"
     ]
    },
-   "resolution": null,
+   "resolution": {
+    "resolution_date": "2026-12-29",
+    "resolution_type": "FIRED_LOSS",
+    "exit_price": 1.59,
+    "realized_return_pct": -0.615,
+    "realized_rr": -0.72,
+    "days_held": 90,
+    "catalyst_fired": true,
+    "notes": ""
+   },
    "dossier_refresh": {
     "catalyst_status": "FIRED",
     "thesis_summary": "The event this seat was held for has happened and it missed. On 15 December 2026 Annexon's current report (accepted 16:06 Eastern) said the data monitoring committee found ARCHER II \"did not reach the Month 15 threshold\"; the trial passed futility and safety and continues masked to Month 24. The stock went from $2.77 to $1.54 the next day and is $1.59 now. What remains is a second, later look at the same trial (Month 24 topline, company-guided to the third quarter of 2027, outside the 183-day window) and a separate European opinion on the second drug, tanruprubart, guided for January 2027. At $1.59 the price sits on the probability-weighted value, so there is no spread left on the original event.",
@@ -2398,7 +2407,15 @@
    "resolution_due": {
     "date": "2026-12-29",
     "reason": "weekly diagnosis: catalyst_status=FIRED; weekly diagnosis: verdict=REFUTED"
-   }
+   },
+   "post_track": [
+    {
+     "date": "2026-12-29",
+     "price": 1.59,
+     "since_exit_pct": 0.0
+    }
+   ],
+   "post_track_status": "TRACKING"
   },
   {
    "symbol": "OLMA",
@@ -3638,10 +3655,10 @@
    "price0": 38.465,
    "spy0": 739.09,
    "source": "weekly_director",
-   "last_price": 34.06,
-   "since_pass_pct": -11.45,
+   "last_price": 34.065,
+   "since_pass_pct": -11.44,
    "spy_since_pass_pct": -0.07,
-   "alpha_pp": -11.38,
+   "alpha_pp": -11.37,
    "cf_marked": "2026-12-29"
   },
   {

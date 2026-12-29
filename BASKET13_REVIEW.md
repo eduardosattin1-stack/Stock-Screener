@@ -1,29 +1,14 @@
 # Basket 13 — Catalyst Sleeve · Agent Comments for Review
 
-*Generated 2026-12-29 · 1 held seats (25.0% invested) + 16 resolved · last run 2026-12-29 · paper basket, nothing executed*
+*Generated 2026-12-29 · 0 held seats (0% invested) + 17 resolved · last run 2026-12-29 · paper basket, nothing executed*
 
 Pipeline: enriched board → entry/staging filter → **Catalyst-CRO** (attacks ONLY the trade — live edge / tradeability / window↔expression / driver tag; catalyst reality settled upstream by the scan→deep→skeptic tier; value/quality attacks forbidden) → **Director** (selection + sizing under HARD caps: ≤2/driver, ≤40 NAV weight-points/super-cluster, 8–12 names, risk-to-floor ≤1.5% NAV, binaries defined-risk ≤2%, staging equity-only half-weight; held seats run to resolution and consume combined-cap headroom) → deterministic cap validator → tracker stamps at CRO-verified live prices.
 
 ---
-## 1 · The basket (1 held)
-
-### ANNX — 
-`25.0% · defined risk option exp 2027-04-16 · bio_convergence · FDA_clinical_readout (FDA/biotech) · score 6.0 · edge H · STAGING · entry 2026-09-30 @ 4.13 (cro_structured)`
-- **Expected:** EV 31.0% · milestone 2026-12-31 · review: Mid-November 2026 Q3 10-Q (ATM usage), then the ARCHER II Month 15 topline by 2026-12-31.
-- **Director — why this seat:** The fresh debate is verdict-A/conviction-5, which the pipeline has almost never produced. ARCHER II Month 15 is guided to Q4 2026 and has been restated twice; the CRO legs ($11.00 / $1.70, p=0.40) give EV about +31% against a tape-implied ~26%. It is a binary, so the hard gate forbids the CRO's preferred plain equity; Apr-2027 is the first expiry that clears the Q4 guide by a monthly-plus margin, and the fill gate is there because today's chain (47% wide, open interest 36) is not tradeable.
-- **Director — what kills it:** A Month 15 miss on the vision-protection primary; a readout slipping to 2027; heavy ATM use in the mid-November 10-Q that pushes the per-share win leg below ~$9.50; or the Apr-2027 chain never becoming fillable within the liquidity gate before the readout (seat not opened).
-
-**CRO verdict: TRADE_WITH_CONDITIONS**
-- **1 · Edge at entry (live re-check):** FMP batch-quote 2026-09-30: $4.13 (day 3.94-4.24, 50dma 4.83), same as the dossier's spot, so the edge has not compressed. Legs $11.00 win / $1.70 lose: +166% / -59%, about 2.8:1 gross. EV at p=0.40 is $5.42 (+31%). Tape-implied p is about 26%. The edge holds at full dossier size.
-- **2 · Tradeability:** Equity is the expression. FMP volume is 3.5M shares a day (about $14M), so a realistic position is easy to fill. Options are NOT tradeable at acceptable cost. The IBKR Apr-16-2027 $5C quoted 1.40/2.25 (about 47% wide on mid), with open interest of only 36. That is an untradeable chain, even allowing for a possibly stale off-hours snapshot.
-- **3 · Window ↔ expression:** Month 15 topline is guided to Q4 2026 (milestone 2026-12-31, about 92 days). It has not slipped and was restated on 12-Aug and 24-Sep. The listed expiries are Oct, Nov, Dec 2026, Jan 15 2027, Apr 16 2027 and Jan 2028. Jan-15-2027 is only about 2 weeks past the quarter-end guide, which is not enough margin. Apr-2027 is the first expiry that clears with a monthly-plus margin, but its liquidity is too thin. Equity has no expiry problem. The Month 24 dual endpoint (added 12-Aug) means a miss may print above the floor rather than at a clean terminal floor.
-- **4 · Driver tag:** FDA_clinical_readout confirmed (ARCHER II M15 topline, IDMC-read). SAME driver as GLUE in this batch (FDA_clinical_readout); SVRA is in the same FDA/biotech super-cluster but on FDA_approval_decision. Informational only; concentration is the Director's call.
-- ⚠ **Condition:** Common equity only; limit <= $4.25 (keeps R:R >= ~2.7:1 against the $11.00/$1.70 legs)
-- ⚠ **Condition:** No options unless the Apr-2027 (or later) call trades with a bid/ask spread under ~15% of mid and open interest above 500. Do not use Oct/Nov/Dec-2026 or Jan-2027 (they do not clear the Q4 guide with margin)
-- ⚠ **Condition:** Re-check ATM usage at the mid-November 10-Q; if heavy issuance shrinks the win-leg per-share value below ~$9.50, re-underwrite before adding
+## 1 · The basket (0 held)
 
 ---
-## 1b · Resolved (16)
+## 1b · Resolved (17)
 - **FIG** FIRED_LOSS · 2026-07-28→2026-11-10 (105d) · 24.445→18.465 · realized -24.5% (exp R:R 0.55:1) · Final lock-up tranche released 2026-08-07 (event fired); 29 target never reached on a close; Q3 results 2026-11-04 took the stock down 16.7%. Manual hold expired 2026-08-21. Stamped 2026-11-10 on Bruno's go-ahead.
 - **AQST** EDGE_GONE · 2026-07-28→2026-08-25 (28d) · 3.655→4.8 · realized +31.3% (exp EV 69.8%) · 
 - **WVE** FIRED_LOSS · 2026-07-28→2026-11-10 (105d) · 5.845→3.3892 · realized -42.0% (exp EV 20.6%) · FDA agreed the WVE-006 registration route 2026-10-01 (event went the company's way) but the stock did not re-rate; below the 3.50 floor-break level. Trade outcome = loss. Stamped 2026-11-10 on Bruno's go-ahead.
@@ -39,6 +24,7 @@ Pipeline: enriched board → entry/staging filter → **Catalyst-CRO** (attacks 
 - **AGIO** EDGE_GONE · 2026-08-04→2026-12-14 (132d) · 30.54→33.88 · realized +10.9% (exp R:R 1.62:1) · Same-day held-seat review (2026-12-14): probability-weighted value 31.46 below the 33.88 price; the market implies about an 83% approval chance against our 64% for the 2027-02-01 decision. Auto-exit under the weekly runbook STEP 3D-c.
 - **RARE** FIRED_WIN · 2026-09-08→2026-11-10 (63d) · 15.3→15.9234 · realized +4.1% (exp EV 10.9%) · FDA full approval of UX111 (FAYUVI) 2026-09-17 with a priority review voucher. Stamped late on Bruno's go-ahead 2026-11-10 at the 11-10 close.
 - **SVRA** SLIPPED · 2026-09-30→2026-12-14 (75d) · 5.08→3.94 · realized -22.4% (exp EV 30.0%) · FDA said on 2026-11-20 it would not act by the 2026-11-22 target date; review ongoing, no new date as of 2026-12-14; skeptic no longer backed the seat (2026-12-07). Closed on Bruno's go-ahead 2026-12-14 at the latest quote.
+- **ANNX** FIRED_LOSS · 2026-09-30→2026-12-29 (90d) · 4.13→1.59 · realized -61.5% (exp EV 31.0%) · 
 - **OLMA** EDGE_GONE · 2026-12-14→2026-12-29 (15d) · 8.09→7.22 · realized -10.8% (exp EV 10.6%) · 
 
 ---
