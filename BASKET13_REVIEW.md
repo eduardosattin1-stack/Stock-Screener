@@ -1,11 +1,11 @@
 # Basket 13 — Catalyst Sleeve · Agent Comments for Review
 
-*Generated 2026-12-29 · 2 held seats (50.0% invested) + 15 resolved · last run 2026-12-29 · paper basket, nothing executed*
+*Generated 2026-12-29 · 1 held seats (25.0% invested) + 16 resolved · last run 2026-12-29 · paper basket, nothing executed*
 
 Pipeline: enriched board → entry/staging filter → **Catalyst-CRO** (attacks ONLY the trade — live edge / tradeability / window↔expression / driver tag; catalyst reality settled upstream by the scan→deep→skeptic tier; value/quality attacks forbidden) → **Director** (selection + sizing under HARD caps: ≤2/driver, ≤40 NAV weight-points/super-cluster, 8–12 names, risk-to-floor ≤1.5% NAV, binaries defined-risk ≤2%, staging equity-only half-weight; held seats run to resolution and consume combined-cap headroom) → deterministic cap validator → tracker stamps at CRO-verified live prices.
 
 ---
-## 1 · The basket (2 held)
+## 1 · The basket (1 held)
 
 ### ANNX — 
 `25.0% · defined risk option exp 2027-04-16 · bio_convergence · FDA_clinical_readout (FDA/biotech) · score 6.0 · edge H · STAGING · entry 2026-09-30 @ 4.13 (cro_structured)`
@@ -22,24 +22,8 @@ Pipeline: enriched board → entry/staging filter → **Catalyst-CRO** (attacks 
 - ⚠ **Condition:** No options unless the Apr-2027 (or later) call trades with a bid/ask spread under ~15% of mid and open interest above 500. Do not use Oct/Nov/Dec-2026 or Jan-2027 (they do not clear the Q4 guide with margin)
 - ⚠ **Condition:** Re-check ATM usage at the mid-November 10-Q; if heavy issuance shrinks the win-leg per-share value below ~$9.50, re-underwrite before adding
 
-### OLMA — Olema Pharmaceuticals, Inc.
-`25.0% · debit spread exp 2027-05-21 · bio_convergence · FDA_clinical_readout (FDA/biotech) · score 6 · edge H · entry 2026-12-14 @ 8.09 (cro_structured)`
-- **Expected:** EV 10.6% · milestone 2027-03-31 · review: OPERA-01 top-line data, guided Q1 2027 (window ends 2027-03-31; Feb-Mar most likely). Next interim check: the JPM healthcare conference in January 2027 for any change to timing guidance.
-- **Director — why this seat:** Fully enrolled pivotal Phase 3 (OPERA-01) with top-line guided to Q1 2027 and restated twice (2026-11-10, 2026-12-01). At $8.09 the price implies about a 27% win probability against a fresh, skeptic-confirmed $22 win / $3 floor (+172% / -63%). Because it is a binary, a May-2027 call spread caps the loss at the premium, clears the 2027-03-31 window end by more than one monthly expiry to allow for slip, and accepts that a post-readout raise caps the upper tail anyway.
-- **Director — what kills it:** Guidance moves off Q1 2027 (a second slip); the underlying trades above $8.50 before entry, where the three-state EV approaches zero; a fresh skeptic REFUTED; or the readout shows benefit only in ESR1-mutant patients, which is roughly flat at about $9 and makes this the 4th oral SERD in mutant second line.
-
-**CRO verdict: TRADE_WITH_CONDITIONS**
-- **1 · Edge at entry (live re-check):** FMP batch-quote 2026-12-14: OLMA $8.09 (Olema Oncology, mkt cap $708.7M), the same price the dossier built on. Win $22 / floor $3.00: +172% vs -63%, R:R about 2.73x. Two-state EV at p=0.40 = $10.60 (+31%). Three-state EV (full win 25% at $22 / mutant-only 20% at $9 / fail 55% at $3) = $8.95 (+10.6%). Price-implied p = 26.8%. The edge holds at the live price, but the board's payoff 25.92 / EV 0.888 (from $7.15, $24 / $6.5) are stale and must not be reused. The fresh skeptic is CONFIRMED_WITH_CORRECTIONS (not refuted) and puts the asymmetry at about 2.7:1.
-- **2 · Tradeability:** Equity is liquid: about 3.2M shares/day x $8 = about $25M/day ADV, so a realistic sleeve position fills with no impact. Express in common stock. I did not pull an option chain. Any option leg would need an expiry of May-2027 or later and a check of quoted width and OI before use. Expect a raise right after a positive readout (management said so), so dilution caps the win leg.
-- **3 · Window ↔ expression:** The board's 2027-01-01 / 18 days is wrong. Guidance is the whole of Q1 2027, restated 2026-11-10 and 2026-12-01; one database lock plus cleaning points to Feb-Mar 2027, so the window end 2027-03-31 is about 107 days out. The date slipped once already (fall 2026 to Q1 2027, Aug 2026). Equity has no expiry risk. If options are used, May-2027 or later only (at least one monthly past Mar 31 plus slip margin).
-- **4 · Driver tag:** FDA_clinical_readout (OPERA-01 pivotal Phase 3 topline, PFS in the ESR1-mutant and ESR1-not-detected groups). FLAG: AVIR in this batch resolves on the same driver (FDA_clinical_readout), and AQST is in the same FDA/biotech super-cluster. This is informational only, not a cap.
-- ⚠ **Condition:** Limit <= $8.50 (above that the three-state EV approaches zero).
-- ⚠ **Condition:** Common equity only. If an option is used, the expiry must be May-2027 or later, and only with verified OI and an acceptable bid/ask width.
-- ⚠ **Condition:** Size for the mutant-only branch (about $9, roughly flat) and a post-readout raise. The full payoff needs a wild-type win, which no approved oral SERD has shown.
-- ⚠ **Condition:** Re-check if guidance moves off Q1 2027 (a second slip).
-
 ---
-## 1b · Resolved (15)
+## 1b · Resolved (16)
 - **FIG** FIRED_LOSS · 2026-07-28→2026-11-10 (105d) · 24.445→18.465 · realized -24.5% (exp R:R 0.55:1) · Final lock-up tranche released 2026-08-07 (event fired); 29 target never reached on a close; Q3 results 2026-11-04 took the stock down 16.7%. Manual hold expired 2026-08-21. Stamped 2026-11-10 on Bruno's go-ahead.
 - **AQST** EDGE_GONE · 2026-07-28→2026-08-25 (28d) · 3.655→4.8 · realized +31.3% (exp EV 69.8%) · 
 - **WVE** FIRED_LOSS · 2026-07-28→2026-11-10 (105d) · 5.845→3.3892 · realized -42.0% (exp EV 20.6%) · FDA agreed the WVE-006 registration route 2026-10-01 (event went the company's way) but the stock did not re-rate; below the 3.50 floor-break level. Trade outcome = loss. Stamped 2026-11-10 on Bruno's go-ahead.
@@ -55,6 +39,7 @@ Pipeline: enriched board → entry/staging filter → **Catalyst-CRO** (attacks 
 - **AGIO** EDGE_GONE · 2026-08-04→2026-12-14 (132d) · 30.54→33.88 · realized +10.9% (exp R:R 1.62:1) · Same-day held-seat review (2026-12-14): probability-weighted value 31.46 below the 33.88 price; the market implies about an 83% approval chance against our 64% for the 2027-02-01 decision. Auto-exit under the weekly runbook STEP 3D-c.
 - **RARE** FIRED_WIN · 2026-09-08→2026-11-10 (63d) · 15.3→15.9234 · realized +4.1% (exp EV 10.9%) · FDA full approval of UX111 (FAYUVI) 2026-09-17 with a priority review voucher. Stamped late on Bruno's go-ahead 2026-11-10 at the 11-10 close.
 - **SVRA** SLIPPED · 2026-09-30→2026-12-14 (75d) · 5.08→3.94 · realized -22.4% (exp EV 30.0%) · FDA said on 2026-11-20 it would not act by the 2026-11-22 target date; review ongoing, no new date as of 2026-12-14; skeptic no longer backed the seat (2026-12-07). Closed on Bruno's go-ahead 2026-12-14 at the latest quote.
+- **OLMA** EDGE_GONE · 2026-12-14→2026-12-29 (15d) · 8.09→7.22 · realized -10.8% (exp EV 10.6%) · 
 
 ---
 ## 2 · CRO kills this run — NO_TRADE (7)

@@ -2447,7 +2447,16 @@
      "Re-check if guidance moves off Q1 2027 (a second slip)."
     ]
    },
-   "resolution": null,
+   "resolution": {
+    "resolution_date": "2026-12-29",
+    "resolution_type": "EDGE_GONE",
+    "exit_price": 7.22,
+    "realized_return_pct": -0.1075,
+    "realized_rr": -0.156,
+    "days_held": 15,
+    "catalyst_fired": false,
+    "notes": ""
+   },
    "dossier_refresh": {
     "catalyst_status": "PENDING_HARD",
     "thesis_summary": "Olema's pivotal OPERA-01 trial of palazestrant (an oral estrogen-receptor blocker, 510 patients, enrolment closed) is guided to report top-line data in the first quarter of 2027 and has not reported as of 29 December 2026. The trial judges patients with and without an ESR1 mutation separately, so the result sorts the shares into four values: about $17.30 if both groups win, about $11 for a wild-type-only win, about $5.50 for a mutant-only win, and about $2.50 for a miss. At $7.22 the extreme-case payoff is about 2.1 to 1, but the likeliest outcome (mutant-only) is below the price and the probability-weighted value is about $6.90, so there is no expected gain at this price. The company has $413.8 million of cash and investments and does not need to raise money before the result.",
@@ -2480,7 +2489,15 @@
    "resolution_due": {
     "date": "2026-12-29",
     "reason": "dossier edge-gone: EV 6.94 <= live 7.22 (p=0.3, fv=17.3, floor=2.5)"
-   }
+   },
+   "post_track": [
+    {
+     "date": "2026-12-29",
+     "price": 7.22,
+     "since_exit_pct": 0.0
+    }
+   ],
+   "post_track_status": "TRACKING"
   }
  ],
  "non_selections": [
@@ -3621,10 +3638,10 @@
    "price0": 38.465,
    "spy0": 739.09,
    "source": "weekly_director",
-   "last_price": 34.05,
-   "since_pass_pct": -11.48,
+   "last_price": 34.06,
+   "since_pass_pct": -11.45,
    "spy_since_pass_pct": -0.07,
-   "alpha_pp": -11.41,
+   "alpha_pp": -11.38,
    "cf_marked": "2026-12-29"
   },
   {
@@ -7199,8 +7216,8 @@
   },
   {
    "date": "2026-12-29",
-   "nav": 82.99,
-   "basket_ret_pct": -17.01,
+   "nav": 82.991,
+   "basket_ret_pct": -17.009,
    "seats": {
     "FIG": {
      "price": 18.465,
