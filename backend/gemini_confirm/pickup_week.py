@@ -89,6 +89,21 @@ def _num(x):
     return float(x) if isinstance(x, (int, float)) and not isinstance(x, bool) else None
 
 
+def our_record(week_dir, sym, root=D):
+    """The record of ours that Gemini reviewed: the copy exported into its week folder. The live folders
+    are only a fallback - prep archives results_regime BEFORE it collects the week, so reading that folder
+    made every automatic pickup fail (Week 52, 2026-12-28). None when no copy exists."""
+    for f in (week_dir / sym / "step2_skeptic" / "claude_record.json", root / "results_regime" / f"{sym}.json",
+              root / "_archive_prev" / "results_regime" / f"{sym}.json"):
+        try:
+            rec = json.loads(f.read_text(encoding="utf-8-sig"))
+        except (OSError, ValueError):
+            continue
+        if isinstance(rec, dict):
+            return rec
+    return None
+
+
 def latest_week_dir(root=ROOT):
     weeks = [p for p in root.glob("*/Week *") if (p / "picks.json").exists()]
     return max(weeks, key=lambda p: (p.parent.name, int(p.name.split()[-1]))) if weeks else None
@@ -172,7 +187,12 @@ def pickup(week_dir, push=True):
         opt = lambda n: load(n) if (g / n).exists() else None     # noqa: E731
         rec, skA, skB, run = load("record.json"), opt("skeptic_on_claude.json"), opt("skeptic_on_gemini.json"), load("run.json")
         load("dossier.md")
-        claude = json.load(open(D / "results_regime" / f"{s}.json", encoding="utf-8"))
+        claude = our_record(week_dir, s)
+        if claude is None:
+            e.update(status="unverified", reasons=["no copy of our record to compare with"])
+            out["picks"][s] = e
+            print(f"{s:10} unverified   no copy of our record")
+            continue
         cv = claude.get("valuation") or {}
         # blindness: Gemini's own record must be saved before it opened our record (skeptic pass A);
         # with no pass A it never opened our record, so the record is blind by construction
@@ -274,11 +294,12 @@ def pickup(week_dir, push=True):
     # DISAGREEMENT LEDGER: resolve open rows from our latest records, then log this week's comparisons
     try:
         records = {}
-        for f in (D / "results_regime").glob("*.json"):
-            try:
-                records[f.stem] = json.load(open(f, encoding="utf-8"))
-            except Exception:
-                continue
+        for folder in (D / "_archive_prev" / "results_regime", D / "results_regime"):   # newest wins
+            for f in folder.glob("*.json"):
+                try:
+                    records[f.stem] = json.load(open(f, encoding="utf-8"))
+                except Exception:
+                    continue
         rows, resolved = DIS.update_ledger(LEDGER, out["week"], ledger_rows, records)
         open_n = sum(1 for r in rows if r.get("resolution") is None)
         print(f"disagreements {out['week']}: " + (" | ".join(f"{k} {v}" for k, v in

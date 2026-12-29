@@ -5897,11 +5897,11 @@ def _second_opinion_blocks(root=None, confirmations=None, run_pickup=True):
             wd = max(weeks, key=lambda p: (p.parent.name, int(p.name.split()[-1]))) if weeks else None
             if wd is not None and (wd / "GEMINI_DONE.json").exists() and not (wd / "CONFIRMATION_RESULTS.json").exists():
                 r = _sp.run([sys.executable, os.path.join(BK, "gemini_confirm", "pickup_week.py"),
-                             "--week-dir", str(wd)], capture_output=True, text=True, timeout=420,
+                             "--week-dir", str(wd), "--no-push"], capture_output=True, text=True, timeout=420,
                             encoding="utf-8", errors="replace")
                 tail = [ln for ln in (r.stdout or "").splitlines() if ln.strip()][-2:]
                 print(f"second opinion: collected the uncollected Gemini week {wd.name} -> "
-                      + (" | ".join(tail) if r.returncode == 0 and tail else f"pickup FAILED (exit {r.returncode})"))
+                      + (" | ".join(tail) if r.returncode == 0 and tail else f"pickup FAILED (exit {r.returncode}) " + (r.stderr or "").strip()[-300:]))
             elif wd is not None and not (wd / "GEMINI_DONE.json").exists():
                 print(f"second opinion: Gemini has not finished {wd.name} - using the last collected week")
         except Exception as _e:
