@@ -1,13 +1,13 @@
 # Basket 13 — Catalyst Sleeve · Agent Comments for Review
 
-*Generated 2026-12-21 · 2 held seats (50.0% invested) + 15 resolved · last run 2026-12-14 · paper basket, nothing executed*
+*Generated 2026-12-29 · 2 held seats (50.0% invested) + 15 resolved · last run 2026-12-29 · paper basket, nothing executed*
 
 Pipeline: enriched board → entry/staging filter → **Catalyst-CRO** (attacks ONLY the trade — live edge / tradeability / window↔expression / driver tag; catalyst reality settled upstream by the scan→deep→skeptic tier; value/quality attacks forbidden) → **Director** (selection + sizing under HARD caps: ≤2/driver, ≤40 NAV weight-points/super-cluster, 8–12 names, risk-to-floor ≤1.5% NAV, binaries defined-risk ≤2%, staging equity-only half-weight; held seats run to resolution and consume combined-cap headroom) → deterministic cap validator → tracker stamps at CRO-verified live prices.
 
 ---
 ## 1 · The basket (2 held)
 
-### ANNX — Annexon, Inc.
+### ANNX — 
 `25.0% · defined risk option exp 2027-04-16 · bio_convergence · FDA_clinical_readout (FDA/biotech) · score 6.0 · edge H · STAGING · entry 2026-09-30 @ 4.13 (cro_structured)`
 - **Expected:** EV 31.0% · milestone 2026-12-31 · review: Mid-November 2026 Q3 10-Q (ATM usage), then the ARCHER II Month 15 topline by 2026-12-31.
 - **Director — why this seat:** The fresh debate is verdict-A/conviction-5, which the pipeline has almost never produced. ARCHER II Month 15 is guided to Q4 2026 and has been restated twice; the CRO legs ($11.00 / $1.70, p=0.40) give EV about +31% against a tape-implied ~26%. It is a binary, so the hard gate forbids the CRO's preferred plain equity; Apr-2027 is the first expiry that clears the Q4 guide by a monthly-plus margin, and the fill gate is there because today's chain (47% wide, open interest 36) is not tradeable.
@@ -57,20 +57,58 @@ Pipeline: enriched board → entry/staging filter → **Catalyst-CRO** (attacks 
 - **SVRA** SLIPPED · 2026-09-30→2026-12-14 (75d) · 5.08→3.94 · realized -22.4% (exp EV 30.0%) · FDA said on 2026-11-20 it would not act by the 2026-11-22 target date; review ongoing, no new date as of 2026-12-14; skeptic no longer backed the seat (2026-12-07). Closed on Bruno's go-ahead 2026-12-14 at the latest quote.
 
 ---
-## 2 · CRO kills this run — NO_TRADE (1)
+## 2 · CRO kills this run — NO_TRADE (7)
 
 *Killed on trade grounds only (edge gone / untradeable / window fails) — catalyst reality was settled upstream.*
 
-### DBVT — 
+### AQST — Aquestive Therapeutics, Inc.
 **CRO verdict: NO_TRADE**
-- **1 · Edge at entry (live re-check):** FMP quote 2026-12-14: $8.57 (prev close 8.26, day range 8.30-8.89, 52w 7.46-26.19). This matches the dossier's own repriced figure. The board's $15.70 (as of 2026-06-23) is stale by about 45%. Dossier binary legs are $17 win and $2 loss at p=0.55. Upside is +$8.43 (+98%) against downside -$6.57 (-77%), so R:R is about 1.28:1. EV is 0.55*17 + 0.45*2 = $10.25, about +20% gross over about 9.5 months. The $17 win leg already assumes a pre-PDUFA raise of about $200M at about $8; a raise below that pushes the win leg under $15 (dossier kill_risk). At p=0.55 the breakeven win leg is about $13.94, so about one more unfavourable raise erases the edge. The edge exists on paper, but it is thin and it is exposed to a dilution event that lands BEFORE the catalyst and is near-certain.
-- **2 · Tradeability:** Equity: about 440k ADS today on NASDAQ, about $3.8M notional. That is adequate ADV for a sleeve-sized position, and no short leg is needed. A binary-outcome option expression would need an expiry past 29 Sep 2027 (Oct 2027 or a Jan 2028 LEAP). On a $540M-cap ADR those strikes are likely thin, and I did not verify their open interest. Tradeability is not the binding constraint; the window and financing are.
-- **3 · Window ↔ expression:** FAILS. The resolving event is the PDUFA on 2027-09-29 (standard review; the FDA declined priority on 30 Nov 2026). That is 289 days out, past _basket13_inject.MAX_MILESTONE_DAYS (183), so the inject layer rejects it as a new seat. The date has already slipped in substance, from the priority-case late May 2027 to late Sep 2027. The PDUFA also falls at the end of the stated cash runway ('into Q3 2027', $165.7M cash, going-concern doubt in the 10-Q), so a dilutive raise lands inside the window before the event resolves. The only gate within 183 days is the Fareva Amboise mock pre-approval inspection on 2027-02-01. It is a manufacturing gate, not the resolving event, and its passing does not by itself pay out the spread. Revisit once the PDUFA is inside 183 days (about 2027-03-30), after the financing has printed and the Fareva mock-inspection result is known.
-- **4 · Driver tag:** FDA_approval_decision, confirmed: the BLA was accepted 30 Nov 2026 with a PDUFA of 29 Sep 2027. There is a secondary manufacturing gate (Fareva mock PAI, 1 Feb 2027). No other name is in this batch, so there is no same-driver overlap.
-- ⚠ **Condition:** Re-nominate only when the 2027-09-29 PDUFA is within 183 days (on/after about 2027-03-30)
-- ⚠ **Condition:** Only after the pre-PDUFA financing has priced: recompute the per-ADS win leg on the post-raise count, and it must stay >= about $15
-- ⚠ **Condition:** Only if Fareva Amboise passed the 2027-02-01 mock pre-approval inspection with no critical or repeat findings
-- ⚠ **Condition:** Weekly-diagnosis skeptic (REFUTED, 27.8d old, not fresh) must be refreshed; it also flagged 1.1:1 R:R on the larger share count
+- **1 · Edge at entry (live re-check):** The edge is negative. Latest trade is $4.06 (IBKR, thin overnight print after the 28 Dec close of $4.035 on FMP); pre-open quote $4.00/$4.10. Approval at $4.80 adds $0.74 and rejection at $1.50 costs $2.56, or 0.29 to 1. At 70% odds the weighted value is $3.81, about 6% below the price. Break-even odds are about 78%. The board's 2.81 payoff and +59% expected value are gone. The fresh weekly skeptic verdict is also REFUTED on payoff.
+- **2 · Tradeability:** The shares are tradeable, at about $9.8M a day (90-day average, IBKR). The options do not rescue the trade. May 2027 $4 call: $1.25/$1.80, about 36% wide, open interest 1,547. May $5 call: $0.95/$1.25, about 27% wide, open interest 1,072. These are pre-open quotes and may tighten. Bought at the ask they break even near $5.80 and $6.25, both above the $4.80 approval value.
+- **3 · Window ↔ expression:** The window works. The FDA goal date is 16 March 2027, 77 days away. The March expiry (19 March) leaves only three days; May (21 May) clears with margin. A three-month extension to about 16 June would outlast May, and August would then be needed. The current goal date has not slipped, but the first review ended in a rejection in January 2026.
+- **4 · Driver tag:** FDA_approval_decision confirmed. No other name in this batch resolves on it; AVIR shares only the FDA/biotech cluster.
+
+### AVIR — Atea Pharmaceuticals, Inc.
+**CRO verdict: NO_TRADE**
+- **1 · Edge at entry (live re-check):** There is almost no edge. Price is $3.81 (28 Dec close, FMP and IBKR agree). A win at $4.60 adds $0.79 and a miss at $1.35 costs $2.46, or 0.32 to 1. At 80% odds the weighted value is $3.95, about +4%, and the trial must succeed about 76% of the time to break even. The board's 7.08 payoff is gone. The fresh weekly skeptic verdict is also REFUTED on payoff.
+- **2 · Tradeability:** Poor. The shares trade only about $1.2M a day (90-day average, IBKR), and the pre-open quote is $3.69/$4.00, about 8% wide. Crossing that spread would use up the whole expected gain. Options are not usable: the April 2027 $2.50 call is $0.75/$2.10 with no open interest, and the $5 call has no bid, a $0.95 ask and open interest of 3.
+- **3 · Window ↔ expression:** The date is soft. Results are guided to the first quarter of 2027 with no fixed day, already slipped from around year-end 2026. The April expiry (16 April) clears the end of the quarter by only about two weeks; July (16 July) gives real margin. With an undated event and an untradeable chain, shares are the only expression.
+- **4 · Driver tag:** FDA_clinical_readout kept as the canonical tag. The event is a company Phase 3 result, not an FDA decision. No other name in this batch shares it.
+
+### KBR — KBR, Inc.
+**CRO verdict: NO_TRADE**
+- **1 · Edge at entry (live re-check):** The spread is gone. Price is $36.64 (28 Dec close, FMP and IBKR agree). The parts value of $38.80 adds $2.16 and the $30 downside costs $6.64, or 0.33 to 1, against the board's 6.72. Even the more generous $41.40 parts value from the debate record gives only 0.72 to 1. The fresh weekly skeptic verdict is also REFUTED on the spread.
+- **2 · Tradeability:** The shares are liquid, at about $76M a day (90-day average, IBKR). The options are not: the February 2027 $37.50 call is $1.40/$2.30, about 49% wide, with open interest of 26; the $40 call is $0.75/$1.70 with open interest of 1; the $32.50 put has no bid. These are pre-open quotes. KBR when-issued shares had no quote before the 29 December open, and I did not check Trinzic (TZIC) when-issued shares.
+- **3 · Window ↔ expression:** The distribution is due before the open on 4 January 2027, six days away. The February expiry (19 February) clears it by more than a month, though options held through the split would be adjusted to cover both securities, which usually hurts liquidity. The event delivers two securities rather than cash, so the date does not by itself close a gap. Buying TZIC after the split is a separate trade with no dated resolution and needs its own entry.
+- **4 · Driver tag:** Spin_index_flow kept as the canonical tag. LBTYK carries the same tag (informational flag); the two are separate company events. KBR's own index move is finished, so any remaining forced selling should be in TZIC.
+
+### LBTYK — Liberty Global plc
+**CRO verdict: NO_TRADE**
+- **1 · Edge at entry (live re-check):** The payoff is below even. Price is $12.22 (28 Dec close, FMP and IBKR agree). The event-win value of $16.35 adds $4.13 and the $7.30 downside costs $4.92, or 0.84 to 1, against the board's 3.11. If the spin completes on the low case, about $12.05, holders make nothing. The weekly skeptic confirmed the event but does not support a purchase at this price. On the same levels the payoff reaches 2 to 1 at about $10.30 and 3 to 1 at about $9.55, so a new look needs a price 16-22% lower. That is too far away to call this a conditional trade today.
+- **2 · Tradeability:** The shares are tradeable, at about $26M a day (90-day average, IBKR). The July 2027 options are not usable: the $12.50 call is $0.80/$2.00, about 86% wide, with open interest of 10; the $15 and $17.50 calls and the $10 put have no bid and no open interest. These are pre-open quotes.
+- **3 · Window ↔ expression:** This is a soft company target of the second quarter of 2027, with May as the aim, and no record date, vote date or public registration statement. It has not slipped. The longest listed expiry is 16 July 2027, only 16 days after the 30 June end of the window, which is short of one full monthly expiry of margin. Shares are the only sensible expression.
+- **4 · Driver tag:** Spin_index_flow confirmed. KBR carries the same tag (informational flag); the two are separate company events.
+
+### B — Barrick Mining Corporation
+**CRO verdict: NO_TRADE**
+- **1 · Edge at entry (live re-check):** The trade fails at today's gold price. Latest price is $35.52 (IBKR pre-market trade on 29 Dec; 28 Dec close $35.55). Gold futures are about $3,601 (FMP). At spot gold, $38.50 adds $2.98 and the $30 downside costs $5.52, or 0.54 to 1. On the $4,400 gold deck, $45.50 adds $9.98, or 1.81 to 1, but that needs gold about 22% higher. The board's 6.69 is not reached on either. The better case is a bet on gold, not on the listing, so I do not offer a gold-price condition. The fresh weekly skeptic verdict is also REFUTED.
+- **2 · Tradeability:** Tradeability is not the problem. The shares trade about $339M a day (90-day average, IBKR) and were quoted $35.47/$35.61 pre-market. Listed expiries run from weeklies to January 2029. I did not pull option quotes or open interest because the edge had already failed.
+- **3 · Window ↔ expression:** There is no date to match an expiry to. The listing slipped from the end of 2026 to early 2027, with no price range, share count or pricing date on file. Expiries in June 2027 and later exist, but none can be shown to clear an undated event. Shares would be the only expression.
+- **4 · Driver tag:** Deal_close_generic confirmed, correcting the board's Spin_index_flow. This is a minority share sale; holders receive no shares and there is no index flow. In practice the gold price drives the result. No other name in this batch shares the tag.
+
+### NFG — National Fuel Gas Company
+**CRO verdict: NO_TRADE**
+- **1 · Edge at entry (live re-check):** Price is $70.34, the 28 Dec 2026 close (FMP and IBKR agree; no pre-market trade seen on 29 Dec, only a wide $68.54/$71.39 quote). To the $75 target: +$4.66 (+6.6%). To the $58 downside estimate: -$12.34 (-17.5%). Reward to risk is 0.38 to 1. With gas marked to spot (target about $74, from the dossier) it is +$3.66 / -$12.34, or 0.30 to 1. It fails on both gas-price cases. Separately, this week's fresh skeptic verdict is REFUTED, which by itself means NO_TRADE.
+- **2 · Tradeability:** The shares are easy to trade: about $75M average daily value over 90 days (IBKR). The options are not usable. July 2027 $70 call: $3.80 bid / $6.80 ask, open interest 1. July 2027 $75 call: $2.00 / $4.70, open interest 12. July 2027 $65 put: $1.25 / $4.00, open interest 1. Spreads are roughly 57% to 105% of the mid price, though these are pre-market quotes and may tighten after the open. Shares only.
+- **3 · Window ↔ expression:** No fixed date: the company targets the second half of calendar 2027, and the dossier found no slip. The last listed option expiry is 16 July 2027, near the start of that window, so no option clears completion with a month to spare. Shares are the only expression, and the first public step (a public Form 10) is guided for about March-April 2027.
+- **4 · Driver tag:** Spin_index_flow confirmed. No other name in this batch resolves on the same driver.
+
+### TMC — TMC the metals company Inc.
+**CRO verdict: NO_TRADE**
+- **1 · Edge at entry (live re-check):** Price is $2.56, the last pre-market trade on 29 Dec 2026 (IBKR real-time, bid $2.56 / ask $2.58); the 28 Dec close was $2.57. At current metal prices (target $3.75, downside $0.60): +$1.19 / -$1.96, or 0.61 to 1. At the company's study prices (target $4.50): +$1.94 / -$1.96, or 0.99 to 1. At a 40% win probability the two-outcome expected value is $1.86, about 27% below the price; break-even needs about a 62% chance of winning. The stock rose 18.4% on 28 Dec, which used up part of the upside. It fails at current metal prices and only reaches about even at study prices. Separately, this week's fresh skeptic verdict is REFUTED: certification, the dated event, already happened on 14 December.
+- **2 · Tradeability:** This is not what stops the trade. The shares average about $16.5M a day over 90 days (IBKR), with a $0.02 quote pre-market. January 2028 calls have real open interest: $2 strike $1.41/$1.47 (about 4% wide, open interest 13,930); $3 strike $1.06/$1.24 (about 16% wide, 19,157); $4 strike $0.76/$1.03 (about 30% wide, 18,506). The $2 put is $0.62/$0.81 (about 27% wide, open interest 485). Only the $2 call has a tight spread, and it breaks even near $3.47 at expiry, close to the $3.75 target. Option quotes are pre-market.
+- **3 · Window ↔ expression:** The permit decision has no binding date. The final environmental study is due by about 9 December 2027 on the dossier's count, NOAA can extend it, and the decision comes after it. The 21 January 2028 expiry is only about six weeks past that study date, with no safe margin for the decision itself. The next expiry, 19 January 2029, clears it but was not priced. The date has slipped before: from the end of Q1 2027 to late 2027.
+- **4 · Driver tag:** US_sector_regulator confirmed: the decision-maker is NOAA. The board's FDA_clinical_readout tag was wrong, and the bio_convergence lane and FDA/biotech cluster labels are wrong too, so TMC should not count as biotech exposure. No other name in this batch resolves on the same driver.
 
 ---
 ## 3 · Non-selections (102) — recorded counterfactuals
@@ -185,15 +223,7 @@ Pipeline: enriched board → entry/staging filter → **Catalyst-CRO** (attacks 
 ---
 ## 4 · Latest Director memo (verbatim)
 
-Shape: one new seat (OLMA), which takes the book to 3 seats at 16.67% each (50/3; the remainder is cash). OLMA clears the median held seat. It is a fully enrolled pivotal readout inside the window (Q1 2027, about 107 days to the window end), with a fresh skeptic verdict of CONFIRMED_WITH_CORRECTIONS and a fresh debate grade of B/3. At $8.09 the price implies about 27% against a 40% board estimate, the three-state EV is about +10.6%, and it is about +31% two-state. Expression is a May-2027 debit call spread: the binary gate requires defined risk, and the expiry sits one monthly past the window end plus slip margin. The chain was not pulled this run, so OI and width must be verified before recording; if the chain is unacceptable, use a single long May-2027 call. Never use equity on this binary, even though the CRO preferred common. That CRO condition is overridden by the hard expression gate. Its spirit, defined loss, is kept.
-
-Concentration: the book is now 3 of 3 FDA/biotech (AGIO approval, ANNX readout, OLMA readout), with 2 seats on FDA_clinical_readout. This is a deliberate lean, not an accident: the only other survivor (LBTYK, Spin_index_flow) would have added driver diversity, but it fails the 183-day horizon and has no edge at $11.48. Driver diversity is a tiebreaker between comparable names, and these two are not comparable. The binary-heavy book is survivable only because every binary seat carries a defined-risk structure.
-
-Debt-cycle phase (advisory, stale 2026-07-28 read of FORCING): forced-seller and mandated-divestiture drivers should be getting paid more reliably. None reached the survivor set this run, and a company-optional spin (LBTYK) is not a forced event. A clinical readout is phase-agnostic in its resolution, but the win leg relies on a post-readout raise and partner/takeout appetite, which a tight-financing phase discounts. That is a reason to cap the upper tail in the structure (the spread's short leg), not to skip the name.
-
-Regime block: the biotech M&A context is dated 2026-07 and is now stale (today is 2026-12-14), so it is ignored. The OLMA win leg is NOT raised on takeout grounds; no comparable deal was verified.
-
-On-deck accountability: DBVT, PVLA and MGNI are re-nominated and wait on fresh dossiers (DBVT only stays inside the horizon on a priority clock). EYPT (missed readout), BBIO (PDUFA date passed with no fresh dossier) and CLVT (fired) are demoted because their catalysts have resolved or fired. GERN is demoted on the six-month horizon. The placeholder row is removed. Caps re-checked: none exist (2026-08-11); the only filters applied were the quality gates, the 183-day horizon and dilution against the median held seat.
+(none)
 
 ---
-*Caps at last stamp: 0 violations · 1 added · 0 pending · 0 excluded-at-stamp. Auto-generated by backend/_basket13_review.py.*
+*Caps at last stamp: 0 violations · 0 added · 0 pending · 0 excluded-at-stamp. Auto-generated by backend/_basket13_review.py.*
