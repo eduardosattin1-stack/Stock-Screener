@@ -2259,6 +2259,64 @@ export default function Dashboard(){
     );
   };
 
+  // Second-opinion panel: one row per seat, readable without hovering (works on a phone). Every figure is
+  // Gemini's CLAIM from the last blind run, at the price it was checked at. Advisory only.
+  const secondOpinionPanel = (seats: any[]) => {
+    const rows = (seats || []).map((x: any) => geminiConfirm?.picks?.[x.symbol])
+      .filter((e: any) => e && ["confirmed", "repriced", "disagreement"].includes(e.status));
+    if (rows.length === 0) return null;
+    const num = (v: any) => (typeof v === "number" ? v.toLocaleString("en-US", { maximumFractionDigits: 2 }) : "\u2013");
+    const up = (fv: any, px: any) => (typeof fv === "number" && typeof px === "number" && px > 0 ? (fv / px - 1) * 100 : null);
+    const pct = (v: number | null) => (v === null ? "" : ` (${v >= 0 ? "+" : ""}${v.toFixed(0)}%)`);
+    const LOOK: Record<string, { label: string; color: string }> = {
+      confirmed: { label: "Agrees", color: "var(--green)" },
+      repriced: { label: "Different value", color: "var(--amber)" },
+      disagreement: { label: "Disagrees", color: "var(--red)" },
+    };
+    const count = (k: string) => rows.filter((e: any) => e.status === k).length;
+    const checked = geminiConfirm.generated_at ? String(geminiConfirm.generated_at).slice(0, 10) : geminiConfirm.week;
+    return (
+      <div data-testid="second-opinion" style={{ border: "1px solid var(--border)", borderRadius: 8, padding: 14, marginBottom: 14, fontFamily: "var(--font-mono)" }}>
+        <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 6, marginBottom: 6 }}>
+          <strong style={{ fontSize: 12, color: "var(--text)" }}>Second opinion (Gemini)</strong>
+          <span style={{ fontSize: 10, color: "var(--text-muted)" }}>
+            {`${count("confirmed")} agree \u00b7 ${count("repriced")} different value \u00b7 ${count("disagreement")} disagree \u00b7 checked ${checked}`}
+          </span>
+        </div>
+        <div style={{ fontSize: 10, color: "var(--text-muted)", lineHeight: 1.5, marginBottom: 8 }}>
+          A second AI model valued each name without seeing our answer, then tried to find errors in our record. Its corrections are claims until our next full debate checks them. They change no seat or weight.
+        </div>
+        {rows.map((e: any) => {
+          const look = LOOK[e.status];
+          const px = e.gemini?.live_price ?? e.claude?.live_price;
+          const sk = e.skeptic_on_ours || {};
+          const cells: [string, any][] = [["Our value", e.claude?.base_fv_px], ["Gemini's value", e.gemini?.base_fv_px], ["Ours after its corrections", sk.revised_fv_px]];
+          const finding = String(sk.finding || "").trim();
+          // The upstream summary ends with a cut-off copy of the finding, which is shown in full below it.
+          const summary = finding ? String(e.summary || "").split(" Its skeptic on our record:")[0] : e.summary;
+          return (
+            <details key={e.symbol} style={{ borderTop: "1px solid var(--border)", padding: "8px 0" }}>
+              <summary style={{ cursor: "pointer", fontSize: 11, color: "var(--text)" }}>
+                <strong>{e.symbol}</strong>{" "}
+                <span style={{ color: look.color, fontWeight: 700 }}>{look.label}</span>
+                <span style={{ display: "flex", flexWrap: "wrap", gap: "2px 16px", marginTop: 4, fontSize: 10, color: "var(--text-light)" }}>
+                  {cells.map(([label, v]) => (typeof v === "number" ? (
+                    <span key={label}><span style={{ color: "var(--text-muted)" }}>{label}</span> {num(v)}{pct(up(v, px))}</span>
+                  ) : null))}
+                </span>
+              </summary>
+              <div style={{ fontSize: 10, color: "var(--text-light)", lineHeight: 1.55, marginTop: 6 }}>
+                {summary && <div style={{ marginBottom: 4 }}>{summary}</div>}
+                {finding && <div><span style={{ color: "var(--text-muted)" }}>What it says we got wrong: </span>{finding}{/[.!?]$/.test(finding) ? "" : "\u2026"}</div>}
+                <div style={{ color: "var(--text-muted)", marginTop: 4 }}>Percentages are upside from {num(px)} {e.gemini?.currency || ""}, the price when it was checked.</div>
+              </div>
+            </details>
+          );
+        })}
+      </div>
+    );
+  };
+
   useEffect(() => {
     // DUAL-MODE during the split migration: prefer the FDT payload, fall back to the still-live
     // Future Resources payload until the maiden fdt-publish lands. Once FR is frozen its record
@@ -2787,7 +2845,7 @@ export default function Dashboard(){
 
   return(
 
-    <div style={{display: "flex"}}>
+    <div className="screener-layout" style={{display: "flex"}}>
 
       {tickerMenu && (
 
@@ -4980,6 +5038,7 @@ export default function Dashboard(){
                       </div>
                     )}
                     {rotationLog(valueApex.value_tracking || valueApex.value_tracking_weighted)}
+                    {secondOpinionPanel(valueApex.apex_basket)}
                     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(420px, 1fr))", gap: 14 }}>
                       {(valueApex.apex_basket || []).map((pick: any) => {
                         const stock = findStock(pick.symbol);
@@ -5583,7 +5642,7 @@ export default function Dashboard(){
 
       </div>
 
-      <aside style={{ width: 340, height: "100vh", position: "sticky", top: 0, overflowY: "auto", borderLeft: "1px solid var(--border)", background: "var(--bg-surface)", zIndex: 40, display: "flex", flexDirection: "column" }}>
+      <aside className="screener-side" style={{ width: 340, height: "100vh", position: "sticky", top: 0, overflowY: "auto", borderLeft: "1px solid var(--border)", background: "var(--bg-surface)", zIndex: 40, display: "flex", flexDirection: "column" }}>
 
         <Watchlist embedded />
 

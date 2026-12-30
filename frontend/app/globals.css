@@ -59,3 +59,10 @@ a { color: inherit; text-decoration: none; }
 
 @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Phones and narrow windows: the ticker sidebar goes below the content instead of crushing it. */
+@media (max-width: 900px) {
+  .screener-layout { flex-direction: column; }
+  .screener-layout > * { width: 100%; box-sizing: border-box; }
+  .screener-side { width: 100% !important; height: auto !important; position: static !important; border-left: none !important; }
+}
